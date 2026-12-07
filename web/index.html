@@ -72,7 +72,7 @@ const COL={mask:"#ff5d73",spool:"#f0e6ff",flea:"#ffb347",tool:"#4fc3f7",crest:"#
  locket:"#80cbc4",relic:"#a1887f",memento:"#f48fb1",map:"#aed581",mapper:"#9ccc65",craftmetal:"#90a4ae",paleoil:"#fff59d",key:"#ffcc80",
  shards:"#b0bec5",rosary:"#bcaaa4",bench:"#8d6e63",bellway:"#6d9eeb",misc:"#9e9e9e"};
 const OFF_BY_DEFAULT=new Set(["bench","rosary","shards","bellway","mapper","misc"]);
-const LANGS=["ES","EN","FR","DE","IT","PT","RU","JA","KO","ZH","ZH_TW"];
+const LANGS={"ES": "Español", "EN": "English", "FR": "Français", "DE": "Deutsch", "IT": "Italiano", "PT": "Português (Brasil)", "RU": "Русский", "JA": "日本語", "KO": "한국어", "ZH": "简体中文", "ZH_TW": "繁體中文"};
 const $=s=>document.querySelector(s), NS="http://www.w3.org/2000/svg";
 const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
@@ -81,7 +81,7 @@ let on=new Set(JSON.parse(localStorage.on||"null")||Object.keys(COL).filter(c=>!
 const save=()=>{localStorage.done=JSON.stringify([...done]);localStorage.on=JSON.stringify([...on])};
 let vb;
 const nav=(navigator.language||"en").toLowerCase();
-let lang=localStorage.lang||(/^zh-(tw|hk|mo|hant)/.test(nav)?"ZH_TW":LANGS.find(l=>l.toLowerCase()==nav.slice(0,2))||"EN");
+let lang=localStorage.lang||(/^zh-(tw|hk|mo|hant)/.test(nav)?"ZH_TW":Object.keys(LANGS).find(l=>l.toLowerCase()==nav.slice(0,2))||"EN");
 
 // localised text helpers
 const t=k=>T.ui[k]??k;
@@ -99,15 +99,12 @@ function cond(c){
 
 Promise.all(["items","rooms","shops","map"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([it,rm,sh,mp])=>{
   items=it;rooms=rm.rooms;shops=sh;gmap=mp;
-  $("#lang").innerHTML=LANGS.map(l=>`<option value="${l}">${l}</option>`).join("");
+  $("#lang").innerHTML=Object.entries(LANGS).map(([l,n])=>`<option value="${l}">${n}</option>`).join("");
   $("#lang").onchange=e=>setLang(e.target.value);
-  Promise.all(LANGS.map(l=>fetch(`data/i18n/${l}.json`).then(r=>r.json()))).then(all=>{
-    all.forEach((d,k)=>$("#lang").options[k].textContent=d.ui.langName);window.I18N=Object.fromEntries(LANGS.map((l,k)=>[l,all[k]]));
-    drawRooms();setLang(lang);
-  });
+  drawRooms();setLang(lang);
 });
-function setLang(l){
-  lang=l;T=I18N[l];localStorage.lang=l;$("#lang").value=l;document.documentElement.lang=l.toLowerCase().replace("_","-");
+async function setLang(l){
+  T=await fetch(`data/i18n/${l}.json`).then(r=>r.json());lang=l;localStorage.lang=l;$("#lang").value=l;document.documentElement.lang=l.toLowerCase().replace("_","-");
   document.title=t("title");document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
   $("#q").placeholder=t("searchPh");drawLabels();drawShops();render();$("#info").style.display="none";
 }

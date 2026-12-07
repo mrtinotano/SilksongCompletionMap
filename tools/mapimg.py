@@ -1,11 +1,11 @@
 """Composites every GameMapScene room sprite (tinted with its area colour, as in game) into web/img/map.webp,
-and writes the map's zone labels (Map Zones localisation keys) to web/data/labels.json."""
-import os, json, sys
+and writes the map bounds and zone labels (Map Zones localisation keys) to web/data/map.json."""
+import os, json
 from PIL import Image, ImageChops
 from common import *
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "web")
-S = int(sys.argv[1]) if len(sys.argv) > 1 else 64  # pixels per map unit
+S = 64  # pixels per map unit
 SP = AA + "atlases_assets_assets/sprites/"
 env = load(AA + "maps_assets_all.bundle", *[SP + x for x in os.listdir(SP)])
 tr, gos, srs, gms, labels = {}, {}, {}, set(), []
