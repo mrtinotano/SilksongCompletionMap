@@ -67,7 +67,7 @@ ES	h5
 ES	n6	Mapa del Abismo
 ES	h6	Se recoge examinándolo en esta sala.
 ES	n7	Pulga perdida
-ES	h7	Está en una jaula: rómpela
+ES	h7	Marcha del Cazador: tras un pequeño desafío de plataformas. Antes derrota al Skarr guardián de la entrada. · Está en una jaula: rómpela
 ES	n8	Collar de rosarios
 ES	h8	Cuelga de un hilo: golpéalo para que caiga
 ES	n9	Shakra
@@ -79,7 +79,7 @@ ES	h11	Supera la arena de combate
 ES	n12	Banco
 ES	h12	
 ES	n13	Bestia
-ES	h13	En esta sala se usa Garra elongada
+ES	h13	Dentro de la capilla de la Bestia (Marcha del Cazador), tras derrotar a la Moscabestia salvaje. Se llega por una corriente de viento. Necesitas Capa de flotador. · En esta sala se usa Garra elongada
 ES	n14	Shakra
 ES	h14	
 ES	n15	Relicario de memorias
@@ -109,7 +109,7 @@ ES	h26
 ES	n27	Recipientes voltaicos
 ES	h27	Noreste de Memorium, tras una pared rompible; lo custodian 2 enemigos Memorio. · Supera la arena de combate
 ES	n28	Pulga enorme
-ES	h28	Está en una jaula: rómpela
+ES	h28	Memorium: tras liberarla, la Pulga enorme te ataca y hay que derrotarla. Necesitas Capa de fayforno. · Está en una jaula: rómpela
 ES	n29	Fragmento de carrete
 ES	h29	Oeste de Memorium: sal hacia el oeste desde el cuarto piso (uno por debajo de la estación de Ventrica) y esquiva los pinchos. Necesitas Capa de fayforno y Garra elongada.
 ES	n30	Pieza de corazón de engranajes
@@ -141,7 +141,7 @@ ES	h42	Solo en el Acto 3. Campanilla, encima de Hogar campana. Necesitas Vuelo s
 ES	n43	Alijo de rosarios
 ES	h43	
 ES	n44	Pulga perdida
-ES	h44	
+ES	h44	Campanilla: derrota a la Hermana Vastiguera y ve a la derecha; en el túnel más alto de Vena campana. Necesitas Agarre de pinza.
 ES	n45	Farol de fuego fatuo
 ES	h45	En los restos del núcleo del Padre de la Llama, tras derrotarlo en Espesura Fatua. · Aparece al derrotar al jefe de la sala
 ES	n46	Reclamo de bestezuelas
@@ -197,7 +197,7 @@ ES	h70
 ES	n71	Corazón de seda
 ES	h71	
 ES	n72	Pulga perdida
-ES	h72	Atrapada entre ramas: córtalas
+ES	h72	La Médula: tras un poco de plataformas desde el inicio de la sala. Hay que haber derrotado a la Bestia Campana y activado el Santuario de Campana. · Atrapada entre ramas: córtalas
 ES	n73	Metal artesano
 ES	h73	
 ES	n74	Banco
@@ -229,13 +229,13 @@ ES	h86
 ES	n87	Paso ágil
 ES	h87	
 ES	n88	Pulga perdida
-ES	h88	Dentro de un barril: rómpelo
+ES	h88	Muelles Profundos: desde donde se obtiene Paso ágil, corre a la izquierda y golpea la palanca de la esquina superior derecha de la sala. Necesitas Paso ágil. · Dentro de un barril: rómpelo
 ES	n89	Cinturón lastrado
 ES	h89	Se compra a Mort en Descanso del Peregrino por 160 rosarios. En el Acto 3 aparece aquí, junto a su cadáver, en la sala vertical al oeste de la estación de Vía Campana de Campos Lejanos. · Mort se ha quedado con Cinturón lastrado
 ES	n90	Corazón de seda
 ES	h90	Aparece al derrotar al jefe de la sala
 ES	n91	Pulga perdida
-ES	h91	Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
+ES	h91	Campos Lejanos: la verja de Descanso del Peregrino está cerrada; entra por una zona secreta en la estación de Vía Campana de Campos Lejanos. Necesitas Capa de flotador y Agarre de pinza. · Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
 ES	n92	Banco
 ES	h92	
 ES	n93	Fragmento de carrete
@@ -249,7 +249,7 @@ ES	h96
 ES	n97	Banco
 ES	h97	
 ES	n98	Pulga perdida
-ES	h98	Está en una jaula: rómpela
+ES	h98	Campos Lejanos: si golpeas la jaula o pisas la placa de presión de al lado, aparece un Skarr batidor que la vigila. · Está en una jaula: rómpela
 ES	n99	Banco
 ES	h99	En esta sala se usa Garra elongada
 ES	n100	Muñeca de hierba
@@ -289,7 +289,7 @@ ES	h116
 ES	n117	Efigie de Tejedora
 ES	h117	Valle Óseo: al oeste de Hogar Musgoso, debajo de la entrada a Gusaneras.
 ES	n118	Errante
-ES	h118	
+ES	h118	Dentro de la capilla del Errante, en Cementerio Óseo.
 ES	n119	Corazón siamés
 ES	h119	Derrota a los Bailarines Trifolios en Verdania.
 ES	n120	Banco
@@ -323,7 +323,7 @@ ES	h133	Oeste de Escalones Ajados, al final de un desafío de plataformas. Neces
 ES	n134	Relicario de memorias
 ES	h134	Arenas de Karak: en la primera sala grande a la izquierda. Necesitas Garra elongada.
 ES	n135	Pulga perdida
-ES	h135	
+ES	h135	Arenas de Karak: en lo alto de la sala, tras el coral incrustado de la derecha (o con Vuelo sedeño).
 ES	n136	Filamento voltaico
 ES	h136	Tras derrotar al Voltvyrm en Nido Volt. · Tras derrotar a Voltvyrm
 ES	n137	Metal artesano
@@ -331,7 +331,7 @@ ES	h137
 ES	n138	Dados de magnetita
 ES	h138	Gana a Lumble a los dados hasta dejarlo sin rosarios (antes de vencer a los Bailarines Mecánicos o de tener Garra elongada). Después aparece junto a su cuerpo; en el Acto 3 lo vende Grindle por 300 rosarios.
 ES	n139	Pulga perdida
-ES	h139	Pulga dormida: despiértala
+ES	h139	Escalones Ajados: en lo alto de la sala a la izquierda de la estación de Vía Campana. Necesitas Agarre de pinza. · Pulga dormida: despiértala
 ES	n140	Fragmento de bestia
 ES	h140	
 ES	n141	Recuerdo gris
@@ -381,7 +381,7 @@ ES	h162	Parte baja de Campos Lejanos, junto a la entrada inferior a Muelles Prof
 ES	n163	Fragmento de carrete
 ES	h163	Sureste de Muelles Profundos: abre con Garra elongada la verja del rincón sureste, baja por la trampilla, rompe la roca explosiva de la pared del fondo y supera el desafío de pinchos y lava. Necesitas Garra elongada y Agarre de pinza (Capa de fayforno ayuda). · En esta sala se usa Garra elongada
 ES	n164	Pulga perdida
-ES	h164	Pulga dormida: despiértala
+ES	h164	Parte baja de Muelles Profundos (la puerta se abre con Garra elongada); la vigila una oleada de enemigos. Necesitas Garra elongada. · Pulga dormida: despiértala
 ES	n165	Banco
 ES	h165	
 ES	n166	Fragmento de máscara
@@ -393,7 +393,7 @@ ES	h168
 ES	n169	Relicario de memorias
 ES	h169	Muelles Profundos, al oeste de la campana de buceo. Derrota antes a Hermanos mayores Signis y Gron. Necesitas Garra elongada.
 ES	n170	Pulga perdida
-ES	h170	Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
+ES	h170	Muelles Profundos: tras una pared rompible a la izquierda de la estación de Vía Campana. · Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
 ES	n171	Ristra de rosarios desgastada
 ES	h171	
 ES	n172	Llave sencilla
@@ -401,7 +401,7 @@ ES	h172	Noreste de Camino del Pecador: la suelta un Pastor de cucarachas al derr
 ES	n173	Manojo de fragmentos
 ES	h173	
 ES	n174	Pulga perdida
-ES	h174	Atrapada entre ramas: córtalas
+ES	h174	Aguas Biliares: a la izquierda de la entrada superior a Órgano de Escape; se llega por un pasaje secreto dentro de Órgano de Escape. Hay que haber cruzado La Niebla. · Atrapada entre ramas: córtalas
 ES	n175	Vía Campana
 ES	h175	
 ES	n176	Shakra
@@ -411,7 +411,7 @@ ES	h177
 ES	n178	Banco
 ES	h178	
 ES	n179	Pulga perdida
-ES	h179	Pulga dormida: despiértala
+ES	h179	Camino del Pecador: un Suciaracha ronda cerca y ataca al acercarte. · Pulga dormida: despiértala
 ES	n180	Cilicio
 ES	h180	Camino del Pecador: al fondo de un foso, en el extremo este del pasaje que viene de Páramo Gris.
 ES	n181	Gusasucio en escabeche
@@ -429,7 +429,7 @@ ES	h186	Páramo Gris, encima del banco de Shakra: trepa por los tablones al nore
 ES	n187	Manojo de fragmentos
 ES	h187	
 ES	n188	Pulga perdida
-ES	h188	Pulga dormida: despiértala
+ES	h188	Páramo Gris: en lo alto de la torre de la izquierda. Necesitas Agarre de pinza. · Pulga dormida: despiértala
 ES	n189	Alijo de rosarios
 ES	h189	
 ES	n190	Shakra
@@ -439,7 +439,7 @@ ES	h191
 ES	n192	Ristra de rosarios desgastada
 ES	h192	
 ES	n193	Pulga perdida
-ES	h193	Dentro de un barril: rómpelo
+ES	h193	Páramo Gris: rebota en los globos pegado a la pared derecha. Antes supera la oleada de enemigos de Lago Cuervón. · Dentro de un barril: rómpelo
 ES	n194	Alfiler triple
 ES	h194	En una cueva oculta encima de Lago Cuervón, en el borde este de Páramo Gris.
 ES	n195	Ristra de rosarios desgastada
@@ -447,7 +447,7 @@ ES	h195
 ES	n196	Relicario de memorias
 ES	h196	Páramo Gris, al oeste de la estación de Vía Campana. Sin requisitos.
 ES	n197	Parca
-ES	h197	
+ES	h197	Capilla del Segador, al oeste de Páramo Gris, justo encima de la arena de la Bestia alada del Páramo: tras unas plataformas y un combate contra varios enemigos, examina el cadáver de lo alto. Al salir, la capilla se cierra para siempre.
 ES	n198	Pergamino óseo
 ES	h198	Páramo Gris, al este de Hogar a medio camino.
 ES	n199	Tormenta de hilos
@@ -479,7 +479,7 @@ ES	h211
 ES	n212	Reserva sedeña
 ES	h212	Te lo da el Segundo Centinela en Altos Salones tras derrotarlo y completar el encargo «Audiencia final» (hace falta el Corazón de engranajes). · Tras derrotar a Segundo Centinela
 ES	n213	Pulga perdida
-ES	h213	Está en una jaula: rómpela
+ES	h213	Bóvedas Susurrantes: en lo alto de la sala; empuja la caja que hay a media altura a la izquierda para subir. Necesitas Agarre de pinza. · Está en una jaula: rómpela
 ES	n214	Collar de rosarios pesado
 ES	h214	Supera la arena de combate
 ES	n215	Aceite pálido
@@ -501,7 +501,7 @@ ES	h222	Bóvedas Susurrantes: en la sala de Guardián de las Bóvedas Cardinius.
 ES	n223	Melodía de los Guardianes de las Bóvedas
 ES	h223	
 ES	n224	Pulga perdida
-ES	h224	Pulga dormida: despiértala · En esta sala se usa Garra elongada
+ES	h224	Bóvedas Susurrantes: tras un largo tramo de plataformas; se entra saltando detrás de las cortinas en la sala bajo la de Guardián de las Bóvedas Cardinius. Necesitas Garra elongada y Agarre de pinza. · Pulga dormida: despiértala · En esta sala se usa Garra elongada
 ES	n225	Collar de rosarios pesado
 ES	h225	En esta sala se usa Garra elongada
 ES	n226	Cilindro de salmo
@@ -573,7 +573,7 @@ ES	h258
 ES	n259	Banco
 ES	h259	
 ES	n260	Pulga perdida
-ES	h260	Atrapada entre ramas: córtalas
+ES	h260	Aguas Biliares: tras una pared rompible; antes de liberarla hay que derrotar a dos Ladrón de rosarios. · Atrapada entre ramas: córtalas
 ES	n261	Honda veloz
 ES	h261	Aguas Biliares: en una sala oculta encima de un techo rompible.
 ES	n262	Fragmento de máscara
@@ -593,7 +593,7 @@ ES	h268
 ES	n269	Relicario de memorias
 ES	h269	Aguas Biliares: lo lleva un cadáver dentro de un capullo rompible, justo al oeste del banco oculto. No se ve hasta romper el capullo. Necesitas Capa de fayforno. · Cuelga de un hilo: golpéalo para que caiga
 ES	n270	Pulga perdida
-ES	h270	
+ES	h270	Aguas Biliares: encima de la sala del banco secreto. Necesitas Agarre de pinza.
 ES	n271	Alma del buscador
 ES	h271	
 ES	n272	Herramienta estropeada
@@ -609,7 +609,7 @@ ES	h276
 ES	n277	Banco
 ES	h277	
 ES	n278	Pulga perdida
-ES	h278	Atrapada entre ramas: córtalas
+ES	h278	Bosque Coraza: debajo de una zona con varias Gahlia; hay que llegar desde la parte de arriba de la sala. · Atrapada entre ramas: córtalas
 ES	n279	Vía Campana
 ES	h279	
 ES	n280	Banco
@@ -635,7 +635,7 @@ ES	h289	Está en una jaula: rómpela
 ES	n290	Banco
 ES	h290	
 ES	n291	Pulga perdida
-ES	h291	Pulga dormida: despiértala
+ES	h291	La Losa: encima del banco, en una pequeña cámara arriba a la izquierda de la abertura. Necesitas Capa de fayforno. · Pulga dormida: despiértala
 ES	n292	Furia rúnica
 ES	h292	
 ES	n293	Efigie de Tejedora
@@ -677,9 +677,9 @@ ES	h310
 ES	n311	Banco
 ES	h311	
 ES	n312	Pulga perdida
-ES	h312	Pulga dormida: despiértala
+ES	h312	Cámaras Corales: tras un tramo de plataformas. · Pulga dormida: despiértala
 ES	n313	Pulga perdida
-ES	h313	Está en una jaula: rómpela
+ES	h313	Cámaras Corales: tras una pared rompible. Con Capa de flotador activa el mecanismo de abajo (tras otra pared rompible); si no, rebota con la aguja en las sierras. · Está en una jaula: rómpela
 ES	n314	Banco
 ES	h314	
 ES	n315	Fragmento de carrete
@@ -705,7 +705,7 @@ ES	h324
 ES	n325	Banco
 ES	h325	
 ES	n326	Chamana
-ES	h326	
+ES	h326	Solo en el Acto 3: Capilla en Ruinas en Gruta Musgosa. En la sala del consejo de los chamanes, justo antes de la tablilla, sube con Vuelo sedeño a una zona oculta; rompe las paredes hasta la gran concha de caracol.
 ES	n327	Elegía de las profundidades
 ES	h327	
 ES	n328	Banco
@@ -743,11 +743,11 @@ ES	h343	En esta sala se usa Garra elongada
 ES	n344	Metal artesano
 ES	h344	
 ES	n345	Arquitecta
-ES	h345	
+ES	h345	Capilla del Arquitecto, en Talleres Inferiores: se abre con la Llave de los Arquitectos, que vende el Duodécimo Arquitecto cuando tienes 25 herramientas.
 ES	n346	Pulga perdida
-ES	h346	Dentro de un barril: rómpelo
+ES	h346	Talleres Inferiores: al otro lado de la sala con varios Transportista mecánico. · Dentro de un barril: rómpelo
 ES	n347	Pulga perdida
-ES	h347	Dentro de un barril: rómpelo
+ES	h347	No se llega desde Talleres Inferiores: entra desde Espesura Fatua por un techo rompible y supera unas plataformas. Necesitas Agarre de pinza y Capa de fayforno. · Dentro de un barril: rómpelo
 ES	n348	Banco
 ES	h348	
 ES	n349	Fragmento de carrete
@@ -771,7 +771,7 @@ ES	h357
 ES	n358	Arpa rúnica
 ES	h358	Nido de Tejedora Atla: repisa superior izquierda de una sala a la que se entra por la derecha del hueco del ascensor. Necesitas Agujolín.
 ES	n359	Cazadora
-ES	h359	
+ES	h359	Lo tienes desde el principio. Eva lo mejora en Nido de Tejedora Atla (puerta que se abre con Agujolín en el extremo este de Gruta Musgosa); tras desbloquear 27 ranuras en los demás emblemas, lo mejora del todo.
 ES	n360	Silfonía
 ES	h360	
 ES	n361	Fragmento de carrete
@@ -785,7 +785,7 @@ ES	h364
 ES	n365	Ristra de rosarios desgastada
 ES	h365	
 ES	n366	Bruja
-ES	h366	Recompensa de un evento o personaje
+ES	h366	Completa «Rito de renacimiento»: lleva el Cogollo retorcido de Aguas Biliares a Raíz Gris en Bosque Coraza (quedas maldita). Luego «Extirpación de infestación»: Yarnaby, tras esta puerta, te pide las Púas de acero de Crull y Benjin (160 rosarios; gratis en el Acto 3). · Recompensa de un evento o personaje
 ES	n367	Banco
 ES	h367	
 ES	n368	Metal artesano
@@ -865,7 +865,7 @@ EN	h5
 EN	n6	Abyss Map
 EN	h6	Picked up by inspecting it in this room.
 EN	n7	Lost flea
-EN	h7	Locked in a cage: break it
+EN	h7	Hunter’s March: after a short platforming challenge. Defeat the Skarrgard at the entrance first. · Locked in a cage: break it
 EN	n8	Rosary Necklace
 EN	h8	Hangs from a thread: hit it to drop it
 EN	n9	Shakra
@@ -877,7 +877,7 @@ EN	h11	Clear the battle arena
 EN	n12	Bench
 EN	h12	
 EN	n13	Beast
-EN	h13	This room uses Clawline
+EN	h13	Inside the Chapel of the Beast (Hunter’s March), after defeating the Savage Beastfly. Reached via a wind current. Needs Drifter’s Cloak. · This room uses Clawline
 EN	n14	Shakra
 EN	h14	
 EN	n15	Memory Locket
@@ -907,7 +907,7 @@ EN	h26
 EN	n27	Voltvessels
 EN	h27	Northeast Memorium, behind a breakable wall, guarded by 2 Memoria enemies. · Clear the battle arena
 EN	n28	Huge Flea
-EN	h28	Locked in a cage: break it
+EN	h28	Memorium: once freed, the Huge Flea attacks and must be defeated. Needs Faydown Cloak. · Locked in a cage: break it
 EN	n29	Spool Fragment
 EN	h29	West Memorium: head west from the fourth floor (one below the Ventrica station) and get past the spikes. Needs Faydown Cloak and Clawline.
 EN	n30	Cogheart Piece
@@ -939,7 +939,7 @@ EN	h42	Act 3 only. Bellhart, above Bellhome. Needs Silk Soar.
 EN	n43	Rosary cache
 EN	h43	
 EN	n44	Lost flea
-EN	h44	
+EN	h44	Bellhart: defeat Sister Splinter and head right; in the topmost tunnel of Bellvein. Needs Cling Grip.
 EN	n45	Wispfire Lantern
 EN	h45	In the remains of the Father of the Flame's core, after defeating it in Wisp Thicket. · Appears after defeating the room's boss
 EN	n46	Beastling Call
@@ -995,7 +995,7 @@ EN	h70
 EN	n71	Silk Heart
 EN	h71	
 EN	n72	Lost flea
-EN	h72	Stuck in branches: cut them
+EN	h72	The Marrow: after some platforming from the start of the room. Defeat the Bell Beast and activate the Bellshrine first. · Stuck in branches: cut them
 EN	n73	Craftmetal
 EN	h73	
 EN	n74	Bench
@@ -1027,13 +1027,13 @@ EN	h86
 EN	n87	Swift Step
 EN	h87	
 EN	n88	Lost flea
-EN	h88	Inside a barrel: break it
+EN	h88	Deep Docks: from where Swift Step is obtained, run left and hit the lever in the room's upper right corner. Needs Swift Step. · Inside a barrel: break it
 EN	n89	Weighted Belt
 EN	h89	Bought from Mort in Pilgrim’s Rest for 160 rosaries. In Act 3 it appears here, next to his body, in the vertical room west of the Far Fields Bellway station. · Mort kept the Weighted Belt
 EN	n90	Silk Heart
 EN	h90	Appears after defeating the room's boss
 EN	n91	Lost flea
-EN	h91	Sleeping flea: wake it up (in Act 3, wrapped in black silk)
+EN	h91	Far Fields: the Pilgrim’s Rest gate is locked; go in through a secret area at the Far Fields Bellway station. Needs Drifter’s Cloak and Cling Grip. · Sleeping flea: wake it up (in Act 3, wrapped in black silk)
 EN	n92	Bench
 EN	h92	
 EN	n93	Spool Fragment
@@ -1047,7 +1047,7 @@ EN	h96
 EN	n97	Bench
 EN	h97	
 EN	n98	Lost flea
-EN	h98	Locked in a cage: break it
+EN	h98	Far Fields: hitting the cage or stepping on the pressure plate next to it spawns a guarding Skarr Scout. · Locked in a cage: break it
 EN	n99	Bench
 EN	h99	This room uses Clawline
 EN	n100	Grass Doll
@@ -1087,7 +1087,7 @@ EN	h116
 EN	n117	Weaver Effigy
 EN	h117	Bone Bottom: west of Mosshome, below the entrance to Wormways.
 EN	n118	Wanderer
-EN	h118	
+EN	h118	Inside the Chapel of the Wanderer in Bonegrave.
 EN	n119	Conjoined Heart
 EN	h119	Defeat the Clover Dancers in Verdania.
 EN	n120	Bench
@@ -1121,7 +1121,7 @@ EN	h133	West Blasted Steps, at the end of a platforming challenge. Needs Clawlin
 EN	n134	Memory Locket
 EN	h134	Sands of Karak: in the first big room to the left. Needs Clawline.
 EN	n135	Lost flea
-EN	h135	
+EN	h135	Sands of Karak: at the top of the room, behind the encrusted coral on the right (or with Silk Soar).
 EN	n136	Volt Filament
 EN	h136	After defeating the Voltvyrm in Voltnest. · After defeating Voltvyrm
 EN	n137	Craftmetal
@@ -1129,7 +1129,7 @@ EN	h137
 EN	n138	Magnetite Dice
 EN	h138	Beat Lumble at dice until he runs out of rosaries (before defeating the Cogwork Dancers or getting Clawline). Later it lies next to his body; in Act 3 Grindle sells it for 300 rosaries.
 EN	n139	Lost flea
-EN	h139	Sleeping flea: wake it up
+EN	h139	Blasted Steps: at the top of the room left of the Bellway station. Needs Cling Grip. · Sleeping flea: wake it up
 EN	n140	Beast Shard
 EN	h140	
 EN	n141	Grey Memento
@@ -1179,7 +1179,7 @@ EN	h162	Lower Far Fields, next to the lower entrance to Deep Docks: on a dead Sm
 EN	n163	Spool Fragment
 EN	h163	Southeast Deep Docks: open the gate in the southeast corner with Clawline, go down the hatch, break the explosive rock on the far wall and clear the spike-and-lava challenge. Needs Clawline and Cling Grip (Faydown Cloak helps). · This room uses Clawline
 EN	n164	Lost flea
-EN	h164	Sleeping flea: wake it up
+EN	h164	Lower Deep Docks (its door opens with Clawline); guarded by an enemy gauntlet. Needs Clawline. · Sleeping flea: wake it up
 EN	n165	Bench
 EN	h165	
 EN	n166	Mask Shard
@@ -1191,7 +1191,7 @@ EN	h168
 EN	n169	Memory Locket
 EN	h169	Deep Docks, west of the diving bell. Defeat Forebrothers Signis & Gron first. Needs Clawline.
 EN	n170	Lost flea
-EN	h170	Sleeping flea: wake it up (in Act 3, wrapped in black silk)
+EN	h170	Deep Docks: behind a breakable wall left of the Bellway station. · Sleeping flea: wake it up (in Act 3, wrapped in black silk)
 EN	n171	Frayed Rosary String
 EN	h171	
 EN	n172	Simple Key
@@ -1199,7 +1199,7 @@ EN	h172	Northeast Sinner’s Road: dropped by a Roachkeeper when defeated. · Be
 EN	n173	Shard Bundle
 EN	h173	
 EN	n174	Lost flea
-EN	h174	Stuck in branches: cut them
+EN	h174	Bilewater: left of the upper entrance to Exhaust Organ, reached through a secret passage inside Exhaust Organ. Cross The Mist first. · Stuck in branches: cut them
 EN	n175	Bellway
 EN	h175	
 EN	n176	Shakra
@@ -1209,7 +1209,7 @@ EN	h177
 EN	n178	Bench
 EN	h178	
 EN	n179	Lost flea
-EN	h179	Sleeping flea: wake it up
+EN	h179	Sinner’s Road: a Muckroach wanders nearby and attacks as you approach. · Sleeping flea: wake it up
 EN	n180	Barbed Bracelet
 EN	h180	Sinner’s Road: at the bottom of a pit at the east end of the passage from Greymoor.
 EN	n181	Pickled Muckmaggot
@@ -1227,7 +1227,7 @@ EN	h186	Greymoor, above Shakra's bench: climb the planks northeast of Halfway Ho
 EN	n187	Shard Bundle
 EN	h187	
 EN	n188	Lost flea
-EN	h188	Sleeping flea: wake it up
+EN	h188	Greymoor: at the top of the left tower. Needs Cling Grip. · Sleeping flea: wake it up
 EN	n189	Rosary cache
 EN	h189	
 EN	n190	Shakra
@@ -1237,7 +1237,7 @@ EN	h191
 EN	n192	Frayed Rosary String
 EN	h192	
 EN	n193	Lost flea
-EN	h193	Inside a barrel: break it
+EN	h193	Greymoor: pogo off the balloons hugging the right wall. Beat the Craw Lake enemy gauntlet first. · Inside a barrel: break it
 EN	n194	Threefold Pin
 EN	h194	In a hidden cave above Craw Lake, on the east edge of Greymoor.
 EN	n195	Frayed Rosary String
@@ -1245,7 +1245,7 @@ EN	h195
 EN	n196	Memory Locket
 EN	h196	Greymoor, west of the Bellway station. No requirements.
 EN	n197	Reaper
-EN	h197	
+EN	h197	Chapel of the Reaper, west Greymoor, right above the Moorwing arena: after platforming and a fight against several enemies, interact with the corpse at the top. Once you leave, the chapel locks for good.
 EN	n198	Bone Scroll
 EN	h198	Greymoor, east of Halfway Home.
 EN	n199	Thread Storm
@@ -1277,7 +1277,7 @@ EN	h211
 EN	n212	Reserve Bind
 EN	h212	Given by the Second Sentinel in High Halls after defeating it and completing the “Final Audience” wish (needs the Cogheart). · After defeating Second Sentinel
 EN	n213	Lost flea
-EN	h213	Locked in a cage: break it
+EN	h213	Whispering Vaults: at the top of the room; push the box on the middle left to climb up. Needs Cling Grip. · Locked in a cage: break it
 EN	n214	Heavy Rosary Necklace
 EN	h214	Clear the battle arena
 EN	n215	Pale Oil
@@ -1299,7 +1299,7 @@ EN	h222	Whispering Vaults: in Vaultkeeper Cardinius's room.
 EN	n223	Vaultkeeper’s Melody
 EN	h223	
 EN	n224	Lost flea
-EN	h224	Sleeping flea: wake it up · This room uses Clawline
+EN	h224	Whispering Vaults: after a long platforming section, entered by jumping behind the curtains in the room below Vaultkeeper Cardinius's. Needs Clawline and Cling Grip. · Sleeping flea: wake it up · This room uses Clawline
 EN	n225	Heavy Rosary Necklace
 EN	h225	This room uses Clawline
 EN	n226	Psalm Cylinder
@@ -1371,7 +1371,7 @@ EN	h258
 EN	n259	Bench
 EN	h259	
 EN	n260	Lost flea
-EN	h260	Stuck in branches: cut them
+EN	h260	Bilewater: behind a breakable wall; defeat two Snitchfly before freeing it. · Stuck in branches: cut them
 EN	n261	Quick Sling
 EN	h261	Bilewater: in a hidden room above a breakable ceiling.
 EN	n262	Mask Shard
@@ -1391,7 +1391,7 @@ EN	h268
 EN	n269	Memory Locket
 EN	h269	Bilewater: held by a corpse in a breakable cocoon just west of the hidden bench. Not visible until you break the cocoon. Needs Faydown Cloak. · Hangs from a thread: hit it to drop it
 EN	n270	Lost flea
-EN	h270	
+EN	h270	Bilewater: above the secret bench room. Needs Cling Grip.
 EN	n271	Seeker’s Soul
 EN	h271	
 EN	n272	Ruined Tool
@@ -1407,7 +1407,7 @@ EN	h276
 EN	n277	Bench
 EN	h277	
 EN	n278	Lost flea
-EN	h278	Stuck in branches: cut them
+EN	h278	Shellwood: below a stretch with several Gahlia; reach it from the top of the room. · Stuck in branches: cut them
 EN	n279	Bellway
 EN	h279	
 EN	n280	Bench
@@ -1433,7 +1433,7 @@ EN	h289	Locked in a cage: break it
 EN	n290	Bench
 EN	h290	
 EN	n291	Lost flea
-EN	h291	Sleeping flea: wake it up
+EN	h291	The Slab: above the bench, in a small chamber up and left of the opening. Needs Faydown Cloak. · Sleeping flea: wake it up
 EN	n292	Rune Rage
 EN	h292	
 EN	n293	Weaver Effigy
@@ -1475,9 +1475,9 @@ EN	h310
 EN	n311	Bench
 EN	h311	
 EN	n312	Lost flea
-EN	h312	Sleeping flea: wake it up
+EN	h312	Choral Chambers: after a platforming section. · Sleeping flea: wake it up
 EN	n313	Lost flea
-EN	h313	Locked in a cage: break it
+EN	h313	Choral Chambers: behind a breakable wall. With Drifter’s Cloak, trigger the mechanism below (behind another breakable wall); otherwise pogo off the sawblades. · Locked in a cage: break it
 EN	n314	Bench
 EN	h314	
 EN	n315	Spool Fragment
@@ -1503,7 +1503,7 @@ EN	h324
 EN	n325	Bench
 EN	h325	
 EN	n326	Shaman
-EN	h326	
+EN	h326	Act 3 only: Ruined Chapel in Moss Grotto. In the shamans' council room, just before the lore tablet, use Silk Soar to reach a hidden area above; break the walls up to the large snail shell.
 EN	n327	Elegy of the Deep
 EN	h327	
 EN	n328	Bench
@@ -1541,11 +1541,11 @@ EN	h343	This room uses Clawline
 EN	n344	Craftmetal
 EN	h344	
 EN	n345	Architect
-EN	h345	
+EN	h345	Chapel of the Architect in Underworks: opened with the Architect’s Key, sold by the Twelfth Architect once you have 25 tools.
 EN	n346	Lost flea
-EN	h346	Inside a barrel: break it
+EN	h346	Underworks: across the room with several Cogwork Haulers. · Inside a barrel: break it
 EN	n347	Lost flea
-EN	h347	Inside a barrel: break it
+EN	h347	Not reachable from Underworks: enter from Wisp Thicket through a breakable ceiling and some platforming. Needs Cling Grip and Faydown Cloak. · Inside a barrel: break it
 EN	n348	Bench
 EN	h348	
 EN	n349	Spool Fragment
@@ -1569,7 +1569,7 @@ EN	h357
 EN	n358	Rune Harp
 EN	h358	Weavenest Atla: upper left ledge of a room reached from the right side of the lift shaft. Needs Needolin.
 EN	n359	Hunter
-EN	h359	
+EN	h359	You start with it. Eva upgrades it in Weavenest Atla (door opened with Needolin at the east edge of Moss Grotto); after unlocking 27 slots on the other crests, she fully upgrades it.
 EN	n360	Sylphsong
 EN	h360	
 EN	n361	Spool Fragment
@@ -1583,7 +1583,7 @@ EN	h364
 EN	n365	Frayed Rosary String
 EN	h365	
 EN	n366	Witch
-EN	h366	Reward from an event or character
+EN	h366	Complete “Rite of Rebirth”: bring the Twisted Bud from Bilewater to Greyroot in Shellwood (you get cursed). Then “Infestation Operation”: Yarnaby, behind this door, asks for the Steel Spines from Crull and Benjin (160 rosaries; free in Act 3). · Reward from an event or character
 EN	n367	Bench
 EN	h367	
 EN	n368	Craftmetal
@@ -1663,7 +1663,7 @@ FR	h5
 FR	n6	Carte des Abysses
 FR	h6	S'obtient en l'examinant dans cette salle.
 FR	n7	Puce perdue
-FR	h7	Enfermé dans une cage : brisez-la
+FR	h7	Sentier du Chasseur : après un petit défi de plateformes. Bats d'abord le Skarragarde de l'entrée. · Enfermé dans une cage : brisez-la
 FR	n8	Collier de perles
 FR	h8	Suspendu à un fil : frappez-le pour le faire tomber
 FR	n9	Shakra
@@ -1675,7 +1675,7 @@ FR	h11	Terminez l'arène de combat
 FR	n12	Banc
 FR	h12	
 FR	n13	Bête
-FR	h13	Cette salle utilise Serrefil
+FR	h13	Dans la chapelle de la Bête (Sentier du Chasseur), après avoir vaincu la Volpeste Enragée. Accès par un courant d'air. Nécessite Cape flottante. · Cette salle utilise Serrefil
 FR	n14	Shakra
 FR	h14	
 FR	n15	Médaillon de souvenir
@@ -1705,7 +1705,7 @@ FR	h26
 FR	n27	Orbéclair
 FR	h27	Nord-est de Mémorium, derrière un mur cassable, gardé par 2 ennemis Mémoria. · Terminez l'arène de combat
 FR	n28	Puce Colossal
-FR	h28	Enfermé dans une cage : brisez-la
+FR	h28	Mémorium : une fois libérée, la Puce Colossal t'attaque et doit être vaincue. Nécessite Cape de plumes. · Enfermé dans une cage : brisez-la
 FR	n29	Fragment de bobine
 FR	h29	Ouest de Mémorium : pars vers l'ouest depuis le quatrième étage (un sous la station Ventrica) et évite les pics. Nécessite Cape de plumes et Serrefil.
 FR	n30	Composant mécanique
@@ -1737,7 +1737,7 @@ FR	h42	Seulement à l'acte 3. Clochelle, au-dessus de Clochetoit. Nécessite Él
 FR	n43	Cache de chapelets
 FR	h43	
 FR	n44	Puce perdue
-FR	h44	
+FR	h44	Clochelle : bats Sœur Écorceuse et va à droite ; dans le tunnel le plus haut de Clocheveines. Nécessite Prise ferme.
 FR	n45	Lanterne de flambrume
 FR	h45	Dans les restes du noyau du Père de la Flamme, après l'avoir vaincu dans Bosquet de Feu Follet. · Apparaît après avoir vaincu le boss de la salle
 FR	n46	Mélodie des Bestiots
@@ -1793,7 +1793,7 @@ FR	h70
 FR	n71	Cœur de Soie
 FR	h71	
 FR	n72	Puce perdue
-FR	h72	Coincée dans des branches : coupez-les
+FR	h72	L’Antre : après un peu de plateformes depuis l'entrée de la salle. Il faut avoir vaincu la Bête des Cloches et activé le Sanctuaire de Clochelle. · Coincée dans des branches : coupez-les
 FR	n73	Métal artisanal
 FR	h73	
 FR	n74	Banc
@@ -1825,13 +1825,13 @@ FR	h86
 FR	n87	Pas rapide
 FR	h87	
 FR	n88	Puce perdue
-FR	h88	Dans un tonneau : cassez-le
+FR	h88	Quais Profonds : depuis l'endroit où l'on obtient Pas rapide, cours à gauche et frappe le levier dans le coin supérieur droit de la salle. Nécessite Pas rapide. · Dans un tonneau : cassez-le
 FR	n89	Anneau lourd
 FR	h89	S'achète auprès de Mott à Repos du Pèlerin pour 160 chapelets. À l'acte 3, il apparaît ici, près de son corps, dans la salle verticale à l'ouest de la station Clochevoies de Terres Lointaines. · Mott a gardé Anneau lourd
 FR	n90	Cœur de Soie
 FR	h90	Apparaît après avoir vaincu le boss de la salle
 FR	n91	Puce perdue
-FR	h91	Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
+FR	h91	Terres Lointaines : la grille de Repos du Pèlerin est fermée ; passe par une zone secrète de la station Clochevoies de Terres Lointaines. Nécessite Cape flottante et Prise ferme. · Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
 FR	n92	Banc
 FR	h92	
 FR	n93	Fragment de bobine
@@ -1845,7 +1845,7 @@ FR	h96
 FR	n97	Banc
 FR	h97	
 FR	n98	Puce perdue
-FR	h98	Enfermé dans une cage : brisez-la
+FR	h98	Terres Lointaines : frapper la cage ou marcher sur la plaque de pression voisine fait apparaître un Skarralleur. · Enfermé dans une cage : brisez-la
 FR	n99	Banc
 FR	h99	Cette salle utilise Serrefil
 FR	n100	Poupée d’herbe
@@ -1885,7 +1885,7 @@ FR	h116
 FR	n117	Effigie de tisserande
 FR	h117	Gouffre d’os : à l'ouest de Verdoison, sous l'entrée de Vermiterres.
 FR	n118	Vagabond
-FR	h118	
+FR	h118	Dans la chapelle du Vagabond, à L’Ossuaire.
 FR	n119	Cœur conjoint
 FR	h119	Bats les Duo-trèfleur dans Tréfloria.
 FR	n120	Banc
@@ -1919,7 +1919,7 @@ FR	h133	Ouest de Marches Érodées, au bout d'un défi de plateformes. Nécessit
 FR	n134	Médaillon de souvenir
 FR	h134	Sables Karak : dans la première grande salle à gauche. Nécessite Serrefil.
 FR	n135	Puce perdue
-FR	h135	
+FR	h135	Sables Karak : en haut de la salle, derrière le corail incrusté à droite (ou avec Élan de soie).
 FR	n136	Voltine
 FR	h136	Après avoir vaincu le Foudrelon dans Foudre-Nid. · Après avoir vaincu Foudrelon
 FR	n137	Métal artisanal
@@ -1927,7 +1927,7 @@ FR	h137
 FR	n138	Dés de magnétite
 FR	h138	Bats Lumble aux dés jusqu'à ce qu'il n'ait plus de chapelets (avant de vaincre les Duo-mécanique ou d'avoir Serrefil). Ensuite, il est près de son corps ; à l'acte 3, Grindle le vend 300 chapelets.
 FR	n139	Puce perdue
-FR	h139	Puce endormie : réveillez-la
+FR	h139	Marches Érodées : en haut de la salle à gauche de la station Clochevoies. Nécessite Prise ferme. · Puce endormie : réveillez-la
 FR	n140	Fragment de bête
 FR	h140	
 FR	n141	Souvenir gris
@@ -1977,7 +1977,7 @@ FR	h162	Bas de Terres Lointaines, près de l'entrée inférieure de Quais Profon
 FR	n163	Fragment de bobine
 FR	h163	Sud-est de Quais Profonds : ouvre la grille du coin sud-est avec Serrefil, descends par la trappe, brise la roche explosive du mur du fond et réussis le défi de pics et de lave. Nécessite Serrefil et Prise ferme (Cape de plumes aide). · Cette salle utilise Serrefil
 FR	n164	Puce perdue
-FR	h164	Puce endormie : réveillez-la
+FR	h164	Bas de Quais Profonds (la porte s'ouvre avec Serrefil) ; gardée par une vague d'ennemis. Nécessite Serrefil. · Puce endormie : réveillez-la
 FR	n165	Banc
 FR	h165	
 FR	n166	Fragment de masque
@@ -1989,7 +1989,7 @@ FR	h168
 FR	n169	Médaillon de souvenir
 FR	h169	Quais Profonds, à l'ouest de la cloche de plongée. Bats d'abord Frères Précurseurs Signis & Gron. Nécessite Serrefil.
 FR	n170	Puce perdue
-FR	h170	Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
+FR	h170	Quais Profonds : derrière un mur cassable à gauche de la station Clochevoies. · Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
 FR	n171	Chapelet usé
 FR	h171	
 FR	n172	Clé simple
@@ -1997,7 +1997,7 @@ FR	h172	Nord-est de Chemin du Pécheur : lâchée par un Férogarde vaincu. · A
 FR	n173	Paquet de fragments de carapace
 FR	h173	
 FR	n174	Puce perdue
-FR	h174	Coincée dans des branches : coupez-les
+FR	h174	Bilesac : à gauche de l'entrée supérieure de Orgue de Ventilation, par un passage secret dans Orgue de Ventilation. Il faut d'abord traverser Les Brumes. · Coincée dans des branches : coupez-les
 FR	n175	Clochevoies
 FR	h175	
 FR	n176	Shakra
@@ -2007,7 +2007,7 @@ FR	h177
 FR	n178	Banc
 FR	h178	
 FR	n179	Puce perdue
-FR	h179	Puce endormie : réveillez-la
+FR	h179	Chemin du Pécheur : une Férochard rôde et attaque quand tu t'approches. · Puce endormie : réveillez-la
 FR	n180	Bracelet épineux
 FR	h180	Chemin du Pécheur : au fond d'une fosse, à l'extrémité est du passage venant de Sombrevale.
 FR	n181	Bouefrasse marinée
@@ -2025,7 +2025,7 @@ FR	h186	Sombrevale, au-dessus du banc de Shakra : grimpe les planches au nord-es
 FR	n187	Paquet de fragments de carapace
 FR	h187	
 FR	n188	Puce perdue
-FR	h188	Puce endormie : réveillez-la
+FR	h188	Sombrevale : au sommet de la tour de gauche. Nécessite Prise ferme. · Puce endormie : réveillez-la
 FR	n189	Cache de chapelets
 FR	h189	
 FR	n190	Shakra
@@ -2035,7 +2035,7 @@ FR	h191
 FR	n192	Chapelet usé
 FR	h192	
 FR	n193	Puce perdue
-FR	h193	Dans un tonneau : cassez-le
+FR	h193	Sombrevale : rebondis sur les ballons en longeant le mur de droite. Termine d'abord la vague d'ennemis de Lac Corbo. · Dans un tonneau : cassez-le
 FR	n194	Lame trifoldée
 FR	h194	Dans une grotte cachée au-dessus de Lac Corbo, à l'est de Sombrevale.
 FR	n195	Chapelet usé
@@ -2043,7 +2043,7 @@ FR	h195
 FR	n196	Médaillon de souvenir
 FR	h196	Sombrevale, à l'ouest de la station Clochevoies. Aucun prérequis.
 FR	n197	Faucheur
-FR	h197	
+FR	h197	Chapelle du Faucheur, à l'ouest de Sombrevale, juste au-dessus de l'arène de la Ailebrume : après des plateformes et un combat contre plusieurs ennemis, examine le cadavre au sommet. En sortant, la chapelle se ferme définitivement.
 FR	n198	Manuscrit d’os
 FR	h198	Sombrevale, à l'est de Mi-Chemin.
 FR	n199	Tisse-tempête
@@ -2075,7 +2075,7 @@ FR	h211
 FR	n212	Réserve de soie
 FR	h212	Donné par le Seconde Sentinelle dans Grandes Galeries après l'avoir vaincu et accompli le vœu « L’ultime audience » (nécessite le Cœur mécanique). · Après avoir vaincu Seconde Sentinelle
 FR	n213	Puce perdue
-FR	h213	Enfermé dans une cage : brisez-la
+FR	h213	Voûtes des Murmures : en haut de la salle ; pousse la caisse au milieu à gauche pour monter. Nécessite Prise ferme. · Enfermé dans une cage : brisez-la
 FR	n214	Lourd collier de perles
 FR	h214	Terminez l'arène de combat
 FR	n215	Huile Pâle
@@ -2097,7 +2097,7 @@ FR	h222	Voûtes des Murmures : dans la salle de Archiviste Cardinius.
 FR	n223	Mélodie Archivistes
 FR	h223	
 FR	n224	Puce perdue
-FR	h224	Puce endormie : réveillez-la · Cette salle utilise Serrefil
+FR	h224	Voûtes des Murmures : après une longue section de plateformes ; accès en sautant derrière les rideaux dans la salle sous celle de Archiviste Cardinius. Nécessite Serrefil et Prise ferme. · Puce endormie : réveillez-la · Cette salle utilise Serrefil
 FR	n225	Lourd collier de perles
 FR	h225	Cette salle utilise Serrefil
 FR	n226	Cylindre de psaume
@@ -2169,7 +2169,7 @@ FR	h258
 FR	n259	Banc
 FR	h259	
 FR	n260	Puce perdue
-FR	h260	Coincée dans des branches : coupez-les
+FR	h260	Bilesac : derrière un mur cassable ; bats deux Mouchardon avant de la libérer. · Coincée dans des branches : coupez-les
 FR	n261	Jet-éclair
 FR	h261	Bilesac : dans une salle cachée au-dessus d'un plafond cassable.
 FR	n262	Fragment de masque
@@ -2189,7 +2189,7 @@ FR	h268
 FR	n269	Médaillon de souvenir
 FR	h269	Bilesac : tenu par un cadavre dans un cocon cassable, juste à l'ouest du banc caché. Invisible tant que le cocon n'est pas brisé. Nécessite Cape de plumes. · Suspendu à un fil : frappez-le pour le faire tomber
 FR	n270	Puce perdue
-FR	h270	
+FR	h270	Bilesac : au-dessus de la salle du banc secret. Nécessite Prise ferme.
 FR	n271	L’âme du chercheur
 FR	h271	
 FR	n272	Outil endommagé
@@ -2205,7 +2205,7 @@ FR	h276
 FR	n277	Banc
 FR	h277	
 FR	n278	Puce perdue
-FR	h278	Coincée dans des branches : coupez-les
+FR	h278	Coquibois : sous une zone avec plusieurs Gallia ; il faut venir du haut de la salle. · Coincée dans des branches : coupez-les
 FR	n279	Clochevoies
 FR	h279	
 FR	n280	Banc
@@ -2231,7 +2231,7 @@ FR	h289	Enfermé dans une cage : brisez-la
 FR	n290	Banc
 FR	h290	
 FR	n291	Puce perdue
-FR	h291	Puce endormie : réveillez-la
+FR	h291	Le Bloc : au-dessus du banc, dans une petite salle en haut à gauche de l'ouverture. Nécessite Cape de plumes. · Puce endormie : réveillez-la
 FR	n292	Furie runique
 FR	h292	
 FR	n293	Effigie de tisserande
@@ -2273,9 +2273,9 @@ FR	h310
 FR	n311	Banc
 FR	h311	
 FR	n312	Puce perdue
-FR	h312	Puce endormie : réveillez-la
+FR	h312	Alcôves de la Chorale : après une section de plateformes. · Puce endormie : réveillez-la
 FR	n313	Puce perdue
-FR	h313	Enfermé dans une cage : brisez-la
+FR	h313	Alcôves de la Chorale : derrière un mur cassable. Avec Cape flottante, active le mécanisme en dessous (derrière un autre mur cassable) ; sinon, rebondis sur les scies. · Enfermé dans une cage : brisez-la
 FR	n314	Banc
 FR	h314	
 FR	n315	Fragment de bobine
@@ -2301,7 +2301,7 @@ FR	h324
 FR	n325	Banc
 FR	h325	
 FR	n326	Chaman
-FR	h326	
+FR	h326	Seulement à l'acte 3 : Ancienne Chapelle dans Grotte Verdoyante. Dans la salle du conseil des chamans, juste avant la tablette, utilise Élan de soie pour atteindre une zone cachée au-dessus ; brise les murs jusqu'à la grande coquille.
 FR	n327	Élégie des Profondeurs
 FR	h327	
 FR	n328	Banc
@@ -2339,11 +2339,11 @@ FR	h343	Cette salle utilise Serrefil
 FR	n344	Métal artisanal
 FR	h344	
 FR	n345	Architecte
-FR	h345	
+FR	h345	Chapelle de l'Architecte, dans Fonderie : s'ouvre avec la Clé de l’architecte, vendue par le Douzième Architecte dès que tu as 25 outils.
 FR	n346	Puce perdue
-FR	h346	Dans un tonneau : cassez-le
+FR	h346	Fonderie : de l'autre côté de la salle aux Transporteur Mécanique. · Dans un tonneau : cassez-le
 FR	n347	Puce perdue
-FR	h347	Dans un tonneau : cassez-le
+FR	h347	Inaccessible depuis Fonderie : entre depuis Bosquet de Feu Follet par un plafond cassable, puis quelques plateformes. Nécessite Prise ferme et Cape de plumes. · Dans un tonneau : cassez-le
 FR	n348	Banc
 FR	h348	
 FR	n349	Fragment de bobine
@@ -2367,7 +2367,7 @@ FR	h357
 FR	n358	Harpe runique
 FR	h358	Tisse-nid d’Alta : corniche en haut à gauche d'une salle accessible par la droite du puits de l'ascenseur. Nécessite Aiguilline.
 FR	n359	Chasseur
-FR	h359	
+FR	h359	Tu l'as dès le début. Eva l'améliore dans Tisse-nid d’Alta (porte ouverte avec Aiguilline à l'extrémité est de Grotte Verdoyante) ; après 27 emplacements débloqués sur les autres blasons, elle l'améliore complètement.
 FR	n360	Sylphonie
 FR	h360	
 FR	n361	Fragment de bobine
@@ -2381,7 +2381,7 @@ FR	h364
 FR	n365	Chapelet usé
 FR	h365	
 FR	n366	Sorcière
-FR	h366	Récompense d'un événement ou d'un personnage
+FR	h366	Accomplis « Rite de réincarnation » : apporte le Mandrago de Bilesac à Griseracine dans Coquibois (tu es maudite). Puis « Chirurgie parasitaire » : Yarnaby, derrière cette porte, demande les Épines d’acier de Crull et Benjin (160 chapelets ; gratuites à l'acte 3). · Récompense d'un événement ou d'un personnage
 FR	n367	Banc
 FR	h367	
 FR	n368	Métal artisanal
@@ -2461,7 +2461,7 @@ DE	h5
 DE	n6	Karte des Abgrunds
 DE	h6	Wird in diesem Raum durch Untersuchen aufgenommen.
 DE	n7	Verlorener Floh
-DE	h7	In einem Käfig: zerbrich ihn
+DE	h7	Jägermark: nach einer kurzen Plattform-Herausforderung. Besiege zuerst den Skarrwache am Eingang. · In einem Käfig: zerbrich ihn
 DE	n8	Rosenkranz
 DE	h8	Hängt an einem Faden: schlag zu, damit es fällt
 DE	n9	Shakra
@@ -2473,7 +2473,7 @@ DE	h11	Bestehe die Kampfarena
 DE	n12	Bank
 DE	h12	
 DE	n13	Bestie
-DE	h13	Dieser Raum erfordert Greifschnur
+DE	h13	In der Kapelle der Bestie (Jägermark), nach dem Sieg über die Wilde Biestfliege. Erreichbar über eine Windströmung. Benötigt Schwebeumhang. · Dieser Raum erfordert Greifschnur
 DE	n14	Shakra
 DE	h14	
 DE	n15	Erinnerungsmedaillon
@@ -2503,7 +2503,7 @@ DE	h26
 DE	n27	Voltbehälter
 DE	h27	Nordöstlich in Memorium, hinter einer zerbrechlichen Wand, bewacht von 2 Memoria-Gegnern. · Bestehe die Kampfarena
 DE	n28	Riesenfloh
-DE	h28	In einem Käfig: zerbrich ihn
+DE	h28	Memorium: einmal befreit, greift der Riesenfloh an und muss besiegt werden. Benötigt Feidaunen-Umhang. · In einem Käfig: zerbrich ihn
 DE	n29	Spulenfragment
 DE	h29	Westlich in Memorium: geh vom vierten Stock (einer unter der Ventrica-Station) nach Westen und weich den Stacheln aus. Benötigt Feidaunen-Umhang und Greifschnur.
 DE	n30	Teil eines Räderherzens
@@ -2535,7 +2535,7 @@ DE	h42	Nur in Akt 3. Glockenherz, über Glockenheim. Benötigt Seidenaufschwung.
 DE	n43	Rosenkranz-Versteck
 DE	h43	
 DE	n44	Verlorener Floh
-DE	h44	
+DE	h44	Glockenherz: besiege Schwester Splitter und geh nach rechts; im obersten Tunnel von Glockenader. Benötigt Klammergriff.
 DE	n45	Irrwisch-Laterne
 DE	h45	In den Überresten des Kerns von Vater der Flamme, nachdem du ihn in Irrwisch- Dickicht besiegt hast. · Erscheint nach dem Sieg über den Boss des Raums
 DE	n46	Biestlingsruf
@@ -2591,7 +2591,7 @@ DE	h70
 DE	n71	Seidenherz
 DE	h71	
 DE	n72	Verlorener Floh
-DE	h72	In Ästen gefangen: schneide sie durch
+DE	h72	Tal der Knochen: nach etwas Plattform-Springen vom Raumanfang. Vorher Glockenbestie besiegen und den Glockenschrein aktivieren. · In Ästen gefangen: schneide sie durch
 DE	n73	Fertigungsmetall
 DE	h73	
 DE	n74	Bank
@@ -2623,13 +2623,13 @@ DE	h86
 DE	n87	Flinkschritt
 DE	h87	
 DE	n88	Verlorener Floh
-DE	h88	In einem Fass: zerbrich es
+DE	h88	Tiefenkai: von dort, wo man Flinkschritt erhält, nach links laufen und den Hebel in der oberen rechten Ecke des Raums schlagen. Benötigt Flinkschritt. · In einem Fass: zerbrich es
 DE	n89	Beschwerter Gürtel
 DE	h89	Bei Mort in Pilgerruh für 160 Rosenkränze kaufen. In Akt 3 liegt es hier neben seiner Leiche, im senkrechten Raum westlich der Glockenweg-Station von Weite Felder. · Mort hat Beschwerter Gürtel behalten
 DE	n90	Seidenherz
 DE	h90	Erscheint nach dem Sieg über den Boss des Raums
 DE	n91	Verlorener Floh
-DE	h91	Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
+DE	h91	Weite Felder: das Tor bei Pilgerruh ist verschlossen; geh durch einen geheimen Bereich an der Glockenweg-Station von Weite Felder. Benötigt Schwebeumhang und Klammergriff. · Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
 DE	n92	Bank
 DE	h92	
 DE	n93	Spulenfragment
@@ -2643,7 +2643,7 @@ DE	h96
 DE	n97	Bank
 DE	h97	
 DE	n98	Verlorener Floh
-DE	h98	In einem Käfig: zerbrich ihn
+DE	h98	Weite Felder: Schlägst du den Käfig oder trittst auf die Druckplatte daneben, erscheint ein Skarrspäher. · In einem Käfig: zerbrich ihn
 DE	n99	Bank
 DE	h99	Dieser Raum erfordert Greifschnur
 DE	n100	Graspuppe
@@ -2683,7 +2683,7 @@ DE	h116
 DE	n117	Weberabbild
 DE	h117	Knochengrund: westlich von Moosheim, unter dem Eingang zu Wurmwege.
 DE	n118	Wanderer
-DE	h118	
+DE	h118	In der Kapelle des Wanderers in Knochengrab.
 DE	n119	Verbundenes Herz
 DE	h119	Besiege die Kleeblatt-Tänzer in Verdania.
 DE	n120	Bank
@@ -2717,7 +2717,7 @@ DE	h133	Westlich in Windgepeitschte Stufen, am Ende einer Plattform-Herausforder
 DE	n134	Erinnerungsmedaillon
 DE	h134	Sande von Karak: im ersten großen Raum links. Benötigt Greifschnur.
 DE	n135	Verlorener Floh
-DE	h135	
+DE	h135	Sande von Karak: oben im Raum, hinter der verkrusteten Koralle rechts (oder mit Seidenaufschwung).
 DE	n136	Voltfaser
 DE	h136	Nach dem Sieg über Voltvyrm in Voltnest. · Nach dem Sieg über Voltvyrm
 DE	n137	Fertigungsmetall
@@ -2725,7 +2725,7 @@ DE	h137
 DE	n138	Magnetit-Würfel
 DE	h138	Besiege Lumble beim Würfeln, bis er keine Rosenkränze mehr hat (bevor du die Räderwerk-Tänzer besiegst oder Greifschnur hast). Danach liegt es neben seiner Leiche; in Akt 3 verkauft es Grindle für 300 Rosenkränze.
 DE	n139	Verlorener Floh
-DE	h139	Schlafender Floh: weck ihn auf
+DE	h139	Windgepeitschte Stufen: oben im Raum links der Glockenweg-Station. Benötigt Klammergriff. · Schlafender Floh: weck ihn auf
 DE	n140	Biestsplitter
 DE	h140	
 DE	n141	Graues Memento
@@ -2775,7 +2775,7 @@ DE	h162	Unteres Weite Felder, neben dem unteren Eingang zu Tiefenkai: bei einem 
 DE	n163	Spulenfragment
 DE	h163	Südöstlich in Tiefenkai: öffne mit Greifschnur das Gitter in der Südostecke, steig durch die Luke hinab, zerbrich den Sprengfels an der hinteren Wand und meistere die Stachel-und-Lava-Herausforderung. Benötigt Greifschnur und Klammergriff (Feidaunen-Umhang hilft). · Dieser Raum erfordert Greifschnur
 DE	n164	Verlorener Floh
-DE	h164	Schlafender Floh: weck ihn auf
+DE	h164	Unteres Tiefenkai (die Tür öffnet sich mit Greifschnur); bewacht von einer Gegnerwelle. Benötigt Greifschnur. · Schlafender Floh: weck ihn auf
 DE	n165	Bank
 DE	h165	
 DE	n166	Maskenscherbe
@@ -2787,7 +2787,7 @@ DE	h168
 DE	n169	Erinnerungsmedaillon
 DE	h169	Tiefenkai, westlich der Taucherglocke. Besiege zuerst Vorbrüder Signis & Gron. Benötigt Greifschnur.
 DE	n170	Verlorener Floh
-DE	h170	Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
+DE	h170	Tiefenkai: hinter einer zerbrechlichen Wand links der Glockenweg-Station. · Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
 DE	n171	Ausgefranste Rosenkranzschnur
 DE	h171	
 DE	n172	Einfacher Schlüssel
@@ -2795,7 +2795,7 @@ DE	h172	Nordöstlich in Sündenstraße: lässt ein Schabenhüter fallen, wenn du
 DE	n173	Splitterbündel
 DE	h173	
 DE	n174	Verlorener Floh
-DE	h174	In Ästen gefangen: schneide sie durch
+DE	h174	Gallwasser: links vom oberen Eingang zu Abluft-Orgel, über einen Geheimgang in Abluft-Orgel. Vorher Der Nebel durchqueren. · In Ästen gefangen: schneide sie durch
 DE	n175	Glockenweg
 DE	h175	
 DE	n176	Shakra
@@ -2805,7 +2805,7 @@ DE	h177
 DE	n178	Bank
 DE	h178	
 DE	n179	Verlorener Floh
-DE	h179	Schlafender Floh: weck ihn auf
+DE	h179	Sündenstraße: ein Mistschabe streift umher und greift an, wenn du näherkommst. · Schlafender Floh: weck ihn auf
 DE	n180	Stachelarmreif
 DE	h180	Sündenstraße: am Grund einer Grube am Ostende des Gangs aus Graumoor.
 DE	n181	Eingelegte Mistmade
@@ -2823,7 +2823,7 @@ DE	h186	Graumoor, über Shakras Bank: kletter die Planken nordöstlich von Über
 DE	n187	Splitterbündel
 DE	h187	
 DE	n188	Verlorener Floh
-DE	h188	Schlafender Floh: weck ihn auf
+DE	h188	Graumoor: oben auf dem linken Turm. Benötigt Klammergriff. · Schlafender Floh: weck ihn auf
 DE	n189	Rosenkranz-Versteck
 DE	h189	
 DE	n190	Shakra
@@ -2833,7 +2833,7 @@ DE	h191
 DE	n192	Ausgefranste Rosenkranzschnur
 DE	h192	
 DE	n193	Verlorener Floh
-DE	h193	In einem Fass: zerbrich es
+DE	h193	Graumoor: an der rechten Wand entlang auf den Ballons hochspringen. Vorher die Gegnerwelle in Krähfersee schlagen. · In einem Fass: zerbrich es
 DE	n194	Dreifach-Nadel
 DE	h194	In einer versteckten Höhle über Krähfersee, am Ostrand von Graumoor.
 DE	n195	Ausgefranste Rosenkranzschnur
@@ -2841,7 +2841,7 @@ DE	h195
 DE	n196	Erinnerungsmedaillon
 DE	h196	Graumoor, westlich der Glockenweg-Station. Keine Voraussetzungen.
 DE	n197	Schnitter
-DE	h197	
+DE	h197	Kapelle des Schnitters, im Westen von Graumoor, direkt über der Arena von Moorschwinge: nach Plattformen und einem Kampf gegen mehrere Gegner die Leiche oben untersuchen. Danach ist die Kapelle für immer verschlossen.
 DE	n198	Knochenschriftrolle
 DE	h198	Graumoor, östlich von Übergangshaus.
 DE	n199	Fadensturm
@@ -2873,7 +2873,7 @@ DE	h211
 DE	n212	Reservebinde
 DE	h212	Gibt dir der Zweiter Wächter in Hohe Hallen, nachdem du ihn besiegt und den Wunsch „Letzte Audienz“ erfüllt hast (braucht das Räderherz). · Nach dem Sieg über Zweiter Wächter
 DE	n213	Verlorener Floh
-DE	h213	In einem Käfig: zerbrich ihn
+DE	h213	Raunendes Archiv: oben im Raum; schieb die Kiste links in der Mitte, um hochzukommen. Benötigt Klammergriff. · In einem Käfig: zerbrich ihn
 DE	n214	Schwerer Rosenkranz
 DE	h214	Bestehe die Kampfarena
 DE	n215	Bleiches Öl
@@ -2895,7 +2895,7 @@ DE	h222	Raunendes Archiv: im Raum von Glaubenshüter Cardinius.
 DE	n223	Melodie der Glaubenshüter
 DE	h223	
 DE	n224	Verlorener Floh
-DE	h224	Schlafender Floh: weck ihn auf · Dieser Raum erfordert Greifschnur
+DE	h224	Raunendes Archiv: nach einem langen Plattform-Abschnitt; Zugang durch einen Sprung hinter die Vorhänge im Raum unter dem von Glaubenshüter Cardinius. Benötigt Greifschnur und Klammergriff. · Schlafender Floh: weck ihn auf · Dieser Raum erfordert Greifschnur
 DE	n225	Schwerer Rosenkranz
 DE	h225	Dieser Raum erfordert Greifschnur
 DE	n226	Psalmenwalze
@@ -2967,7 +2967,7 @@ DE	h258
 DE	n259	Bank
 DE	h259	
 DE	n260	Verlorener Floh
-DE	h260	In Ästen gefangen: schneide sie durch
+DE	h260	Gallwasser: hinter einer zerbrechlichen Wand; besiege zwei Stibitzling, bevor du ihn befreist. · In Ästen gefangen: schneide sie durch
 DE	n261	Schnellschleuder
 DE	h261	Gallwasser: in einem versteckten Raum über einer zerbrechlichen Decke.
 DE	n262	Maskenscherbe
@@ -2987,7 +2987,7 @@ DE	h268
 DE	n269	Erinnerungsmedaillon
 DE	h269	Gallwasser: bei einer Leiche in einem zerbrechlichen Kokon direkt westlich der versteckten Bank. Erst sichtbar, wenn der Kokon zerbrochen ist. Benötigt Feidaunen-Umhang. · Hängt an einem Faden: schlag zu, damit es fällt
 DE	n270	Verlorener Floh
-DE	h270	
+DE	h270	Gallwasser: über dem Raum mit der geheimen Bank. Benötigt Klammergriff.
 DE	n271	Sucherseele
 DE	h271	
 DE	n272	Ramponiertes Werkzeug
@@ -3003,7 +3003,7 @@ DE	h276
 DE	n277	Bank
 DE	h277	
 DE	n278	Verlorener Floh
-DE	h278	In Ästen gefangen: schneide sie durch
+DE	h278	Schalenwald: unter einem Abschnitt mit mehreren Gahlia; von oben im Raum kommen. · In Ästen gefangen: schneide sie durch
 DE	n279	Glockenweg
 DE	h279	
 DE	n280	Bank
@@ -3029,7 +3029,7 @@ DE	h289	In einem Käfig: zerbrich ihn
 DE	n290	Bank
 DE	h290	
 DE	n291	Verlorener Floh
-DE	h291	Schlafender Floh: weck ihn auf
+DE	h291	Der Brocken: über der Bank, in einer kleinen Kammer oben links von der Öffnung. Benötigt Feidaunen-Umhang. · Schlafender Floh: weck ihn auf
 DE	n292	Runenzorn
 DE	h292	
 DE	n293	Weberabbild
@@ -3071,9 +3071,9 @@ DE	h310
 DE	n311	Bank
 DE	h311	
 DE	n312	Verlorener Floh
-DE	h312	Schlafender Floh: weck ihn auf
+DE	h312	Chorkammern: nach einem Plattform-Abschnitt. · Schlafender Floh: weck ihn auf
 DE	n313	Verlorener Floh
-DE	h313	In einem Käfig: zerbrich ihn
+DE	h313	Chorkammern: hinter einer zerbrechlichen Wand. Mit Schwebeumhang den Mechanismus darunter (hinter einer weiteren zerbrechlichen Wand) auslösen; sonst auf den Sägeblättern abprallen. · In einem Käfig: zerbrich ihn
 DE	n314	Bank
 DE	h314	
 DE	n315	Spulenfragment
@@ -3099,7 +3099,7 @@ DE	h324
 DE	n325	Bank
 DE	h325	
 DE	n326	Schamane
-DE	h326	
+DE	h326	Nur in Akt 3: Ruinierte Kapelle in Moosgrotte. Im Ratsraum der Schamanen kurz vor der Tafel mit Seidenaufschwung in einen versteckten Bereich darüber; die Wände bis zum großen Schneckenhaus zerbrechen.
 DE	n327	Klagelied der Tiefe
 DE	h327	
 DE	n328	Bank
@@ -3137,11 +3137,11 @@ DE	h343	Dieser Raum erfordert Greifschnur
 DE	n344	Fertigungsmetall
 DE	h344	
 DE	n345	Architekt
-DE	h345	
+DE	h345	Kapelle des Architekten in Unterwerk: öffnet sich mit dem Architektenschlüssel, den der Zwölfter Architekt verkauft, sobald du 25 Werkzeuge hast.
 DE	n346	Verlorener Floh
-DE	h346	In einem Fass: zerbrich es
+DE	h346	Unterwerk: auf der anderen Seite des Raums mit mehreren Räderwerk-Schlepper. · In einem Fass: zerbrich es
 DE	n347	Verlorener Floh
-DE	h347	In einem Fass: zerbrich es
+DE	h347	Nicht von Unterwerk aus erreichbar: von Irrwisch- Dickicht durch eine zerbrechliche Decke und etwas Plattform-Springen. Benötigt Klammergriff und Feidaunen-Umhang. · In einem Fass: zerbrich es
 DE	n348	Bank
 DE	h348	
 DE	n349	Spulenfragment
@@ -3165,7 +3165,7 @@ DE	h357
 DE	n358	Runenharfe
 DE	h358	Webnest Atla: oberer linker Vorsprung eines Raums rechts vom Aufzugsschacht. Benötigt Nadoline.
 DE	n359	Jäger
-DE	h359	
+DE	h359	Du hast es von Anfang an. Eva verbessert es in Webnest Atla (Tür, die sich mit Nadoline am Ostrand von Moosgrotte öffnet); nach 27 freigeschalteten Plätzen auf den anderen Wappen verbessert sie es vollständig.
 DE	n360	Sylphenlied
 DE	h360	
 DE	n361	Spulenfragment
@@ -3179,7 +3179,7 @@ DE	h364
 DE	n365	Ausgefranste Rosenkranzschnur
 DE	h365	
 DE	n366	Hexe
-DE	h366	Belohnung für ein Ereignis oder eine Figur
+DE	h366	Erfülle „Ritual der Wiedergeburt“: bring die Verdrehte Knospe aus Gallwasser zu Grauwurz in Schalenwald (du wirst verflucht). Dann „Odiöse Operation“: Yarnaby hinter dieser Tür will die Stahlstacheln von Crull und Benjin (160 Rosenkränze; in Akt 3 gratis). · Belohnung für ein Ereignis oder eine Figur
 DE	n367	Bank
 DE	h367	
 DE	n368	Fertigungsmetall
@@ -3259,7 +3259,7 @@ IT	h5
 IT	n6	Mappa dell’Abisso
 IT	h6	Si ottiene esaminandola in questa stanza.
 IT	n7	Pulce smarrita
-IT	h7	Chiuso in una gabbia: rompila
+IT	h7	Marcia del Cacciatore: dopo una breve sfida di piattaforme. Prima sconfiggi lo Mirmede Guardia all'ingresso. · Chiuso in una gabbia: rompila
 IT	n8	Collana di grani
 IT	h8	Appeso a un filo: colpiscilo per farlo cadere
 IT	n9	Shakra
@@ -3271,7 +3271,7 @@ IT	h11	Supera l'arena di combattimento
 IT	n12	Panchina
 IT	h12	
 IT	n13	Bestia
-IT	h13	In questa stanza si usa Pescartiglio
+IT	h13	Nella cappella della Bestia (Marcia del Cacciatore), dopo aver sconfitto la Moscabestia Brutale. Si raggiunge con una corrente d'aria. Richiede Mantello del nomade. · In questa stanza si usa Pescartiglio
 IT	n14	Shakra
 IT	h14	
 IT	n15	Medaglione del ricordo
@@ -3301,7 +3301,7 @@ IT	h26
 IT	n27	Voltrecipienti
 IT	h27	Nord-est di Memorium, dietro un muro distruttibile, sorvegliato da 2 nemici Memoria. · Supera l'arena di combattimento
 IT	n28	Pulce Gigante
-IT	h28	Chiuso in una gabbia: rompila
+IT	h28	Memorium: una volta liberata, la Pulce Gigante ti attacca e va sconfitta. Richiede Mantello fatato. · Chiuso in una gabbia: rompila
 IT	n29	Frammento di spola
 IT	h29	Ovest di Memorium: vai a ovest dal quarto piano (uno sotto la stazione Ventricoli) e supera le spine. Richiede Mantello fatato e Pescartiglio.
 IT	n30	Pezzo di cuore meccanico
@@ -3333,7 +3333,7 @@ IT	h42	Solo nell'Atto 3. Cuorcampana, sopra Casacampana. Richiede Seta Planante.
 IT	n43	Scorta di rosari
 IT	h43	
 IT	n44	Pulce smarrita
-IT	h44	
+IT	h44	Cuorcampana: sconfiggi Sorella Stecco e vai a destra; nel tunnel più alto di Venacampana. Richiede Presa Avvinghiante.
 IT	n45	Lanterna fatua
 IT	h45	Nei resti del nucleo del Padre della Fiamma, dopo averlo sconfitto in Fratta Fatua. · Appare dopo aver sconfitto il boss della stanza
 IT	n46	Richiamo delle Bestiole
@@ -3389,7 +3389,7 @@ IT	h70
 IT	n71	Cuor di Seta
 IT	h71	
 IT	n72	Pulce smarrita
-IT	h72	Intrappolata tra i rami: tagliali
+IT	h72	L’Antro: dopo un po' di piattaforme dall'inizio della stanza. Prima sconfiggi la Bestia Campana e attiva il Campanario. · Intrappolata tra i rami: tagliali
 IT	n73	Metallo artigiano
 IT	h73	
 IT	n74	Panchina
@@ -3421,13 +3421,13 @@ IT	h86
 IT	n87	Passo Rapido
 IT	h87	
 IT	n88	Pulce smarrita
-IT	h88	Dentro un barile: rompilo
+IT	h88	Piattafonde: da dove si ottiene Passo Rapido, corri a sinistra e colpisci la leva nell'angolo in alto a destra della stanza. Richiede Passo Rapido. · Dentro un barile: rompilo
 IT	n89	Fascia zavorrata
 IT	h89	Si compra da Mort in Stazione di Posta per 160 rosari. Nell'Atto 3 compare qui, accanto al suo corpo, nella stanza verticale a ovest della stazione Viacampana di Campi Ermi. · Mort ha tenuto Fascia zavorrata
 IT	n90	Cuor di Seta
 IT	h90	Appare dopo aver sconfitto il boss della stanza
 IT	n91	Pulce smarrita
-IT	h91	Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
+IT	h91	Campi Ermi: il cancello di Stazione di Posta è chiuso; entra da una zona segreta nella stazione Viacampana di Campi Ermi. Richiede Mantello del nomade e Presa Avvinghiante. · Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
 IT	n92	Panchina
 IT	h92	
 IT	n93	Frammento di spola
@@ -3441,7 +3441,7 @@ IT	h96
 IT	n97	Panchina
 IT	h97	
 IT	n98	Pulce smarrita
-IT	h98	Chiuso in una gabbia: rompila
+IT	h98	Campi Ermi: colpendo la gabbia o calpestando la piastra a pressione accanto compare uno Mirmede Ricognitore. · Chiuso in una gabbia: rompila
 IT	n99	Panchina
 IT	h99	In questa stanza si usa Pescartiglio
 IT	n100	Bambola d’erba
@@ -3481,7 +3481,7 @@ IT	h116
 IT	n117	Effigie di Tessitrice
 IT	h117	Bossopiano: a ovest di Borgomuschio, sotto l'ingresso di Vie dei Vermi.
 IT	n118	Errante
-IT	h118	
+IT	h118	Nella cappella del Viandante, a Ossario.
 IT	n119	Cuore congiunto
 IT	h119	Sconfiggi i Duo del Trifoglio in Verdania.
 IT	n120	Panchina
@@ -3515,7 +3515,7 @@ IT	h133	Ovest di Gradini Distrutti, alla fine di una sfida di piattaforme. Richi
 IT	n134	Medaglione del ricordo
 IT	h134	Sabbie di Karak: nella prima grande stanza a sinistra. Richiede Pescartiglio.
 IT	n135	Pulce smarrita
-IT	h135	
+IT	h135	Sabbie di Karak: in cima alla stanza, dietro il corallo incrostato a destra (o con Seta Planante).
 IT	n136	Voltfilamento
 IT	h136	Dopo aver sconfitto il Voltverme in Voltnido. · Dopo aver sconfitto Voltverme
 IT	n137	Metallo artigiano
@@ -3523,7 +3523,7 @@ IT	h137
 IT	n138	Dadi di magnetite
 IT	h138	Batti Lumble ai dadi finché resta senza rosari (prima di sconfiggere i Duo Meccanico o di avere Pescartiglio). Dopo si trova accanto al suo corpo; nell'Atto 3 lo vende Grindle per 300 rosari.
 IT	n139	Pulce smarrita
-IT	h139	Pulce addormentata: svegliala
+IT	h139	Gradini Distrutti: in cima alla stanza a sinistra della stazione Viacampana. Richiede Presa Avvinghiante. · Pulce addormentata: svegliala
 IT	n140	Scheggia di bestia
 IT	h140	
 IT	n141	Cimelio plumbeo
@@ -3573,7 +3573,7 @@ IT	h162	Parte bassa di Campi Ermi, accanto all'ingresso inferiore di Piattafonde
 IT	n163	Frammento di spola
 IT	h163	Sud-est di Piattafonde: apri con Pescartiglio il cancello nell'angolo sud-est, scendi dalla botola, rompi la roccia esplosiva sulla parete in fondo e supera la sfida di spine e lava. Richiede Pescartiglio e Presa Avvinghiante (Mantello fatato aiuta). · In questa stanza si usa Pescartiglio
 IT	n164	Pulce smarrita
-IT	h164	Pulce addormentata: svegliala
+IT	h164	Parte bassa di Piattafonde (la porta si apre con Pescartiglio); sorvegliata da un'ondata di nemici. Richiede Pescartiglio. · Pulce addormentata: svegliala
 IT	n165	Panchina
 IT	h165	
 IT	n166	Frammento di maschera
@@ -3585,7 +3585,7 @@ IT	h168
 IT	n169	Medaglione del ricordo
 IT	h169	Piattafonde, a ovest della campana da immersione. Prima sconfiggi Capofratelli Brace e Torbo. Richiede Pescartiglio.
 IT	n170	Pulce smarrita
-IT	h170	Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
+IT	h170	Piattafonde: dietro un muro distruttibile a sinistra della stazione Viacampana. · Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
 IT	n171	Filo di grani rovinato
 IT	h171	
 IT	n172	Chiave semplice
@@ -3593,7 +3593,7 @@ IT	h172	Nord-est di Via del Peccato: la lascia un Guardablatte sconfitto. · Pri
 IT	n173	Fascio di schegge
 IT	h173	
 IT	n174	Pulce smarrita
-IT	h174	Intrappolata tra i rami: tagliali
+IT	h174	Acquafiele: a sinistra dell'ingresso superiore di Organo di Scarico, tramite un passaggio segreto dentro Organo di Scarico. Prima attraversa La Bruma. · Intrappolata tra i rami: tagliali
 IT	n175	Viacampana
 IT	h175	
 IT	n176	Shakra
@@ -3603,7 +3603,7 @@ IT	h177
 IT	n178	Panchina
 IT	h178	
 IT	n179	Pulce smarrita
-IT	h179	Pulce addormentata: svegliala
+IT	h179	Via del Peccato: uno Scarafango gironzola vicino e attacca quando ti avvicini. · Pulce addormentata: svegliala
 IT	n180	Bracciale spinato
 IT	h180	Via del Peccato: in fondo a una fossa, all'estremità est del passaggio da Terruggiosa.
 IT	n181	Bacofango sottaceto
@@ -3621,7 +3621,7 @@ IT	h186	Terruggiosa, sopra la panchina di Shakra: arrampicati sulle assi a nord-
 IT	n187	Fascio di schegge
 IT	h187	
 IT	n188	Pulce smarrita
-IT	h188	Pulce addormentata: svegliala
+IT	h188	Terruggiosa: in cima alla torre di sinistra. Richiede Presa Avvinghiante. · Pulce addormentata: svegliala
 IT	n189	Scorta di rosari
 IT	h189	
 IT	n190	Shakra
@@ -3631,7 +3631,7 @@ IT	h191
 IT	n192	Filo di grani rovinato
 IT	h192	
 IT	n193	Pulce smarrita
-IT	h193	Dentro un barile: rompilo
+IT	h193	Terruggiosa: rimbalza sui palloncini restando vicino alla parete destra. Prima supera l'ondata di nemici di Lago dei Corvidi. · Dentro un barile: rompilo
 IT	n194	Spillo triplo
 IT	h194	In una grotta nascosta sopra Lago dei Corvidi, al margine est di Terruggiosa.
 IT	n195	Filo di grani rovinato
@@ -3639,7 +3639,7 @@ IT	h195
 IT	n196	Medaglione del ricordo
 IT	h196	Terruggiosa, a ovest della stazione Viacampana. Nessun requisito.
 IT	n197	Agreste
-IT	h197	
+IT	h197	Cappella del Mietitore, a ovest di Terruggiosa, proprio sopra l'arena della Voliterrio: dopo piattaforme e uno scontro con vari nemici, esamina il cadavere in cima. Uscendo, la cappella si chiude per sempre.
 IT	n198	Rotolo d’ossa
 IT	h198	Terruggiosa, a est di Mezzastrada.
 IT	n199	Tempesta di Fili
@@ -3671,7 +3671,7 @@ IT	h211
 IT	n212	Legatura di riserva
 IT	h212	Te lo dà il Seconda Sentinella in Sale Eccelse dopo averlo sconfitto e completato il desiderio «Incontro finale» (serve il Cuore meccanico). · Dopo aver sconfitto Seconda Sentinella
 IT	n213	Pulce smarrita
-IT	h213	Chiuso in una gabbia: rompila
+IT	h213	Volte dei Sussurri: in cima alla stanza; spingi la cassa a metà a sinistra per salire. Richiede Presa Avvinghiante. · Chiuso in una gabbia: rompila
 IT	n214	Collana di grani pesante
 IT	h214	Supera l'arena di combattimento
 IT	n215	Olio pallido
@@ -3693,7 +3693,7 @@ IT	h222	Volte dei Sussurri: nella stanza di Archivista Cardinius.
 IT	n223	Melodia degli Archivisti
 IT	h223	
 IT	n224	Pulce smarrita
-IT	h224	Pulce addormentata: svegliala · In questa stanza si usa Pescartiglio
+IT	h224	Volte dei Sussurri: dopo una lunga sezione di piattaforme; si entra saltando dietro le tende nella stanza sotto quella di Archivista Cardinius. Richiede Pescartiglio e Presa Avvinghiante. · Pulce addormentata: svegliala · In questa stanza si usa Pescartiglio
 IT	n225	Collana di grani pesante
 IT	h225	In questa stanza si usa Pescartiglio
 IT	n226	Cilindro dei salmi
@@ -3765,7 +3765,7 @@ IT	h258
 IT	n259	Panchina
 IT	h259	
 IT	n260	Pulce smarrita
-IT	h260	Intrappolata tra i rami: tagliali
+IT	h260	Acquafiele: dietro un muro distruttibile; sconfiggi due Ladro di Grani prima di liberarla. · Intrappolata tra i rami: tagliali
 IT	n261	Fionda rapida
 IT	h261	Acquafiele: in una stanza nascosta sopra un soffitto distruttibile.
 IT	n262	Frammento di maschera
@@ -3785,7 +3785,7 @@ IT	h268
 IT	n269	Medaglione del ricordo
 IT	h269	Acquafiele: lo tiene un cadavere in un bozzolo distruttibile, appena a ovest della panchina nascosta. Non si vede finché non rompi il bozzolo. Richiede Mantello fatato. · Appeso a un filo: colpiscilo per farlo cadere
 IT	n270	Pulce smarrita
-IT	h270	
+IT	h270	Acquafiele: sopra la stanza della panchina segreta. Richiede Presa Avvinghiante.
 IT	n271	Anima del cercatore
 IT	h271	
 IT	n272	Strumento rovinato
@@ -3801,7 +3801,7 @@ IT	h276
 IT	n277	Panchina
 IT	h277	
 IT	n278	Pulce smarrita
-IT	h278	Intrappolata tra i rami: tagliali
+IT	h278	Carapiano: sotto una zona con diverse Galia; bisogna arrivare dall'alto della stanza. · Intrappolata tra i rami: tagliali
 IT	n279	Viacampana
 IT	h279	
 IT	n280	Panchina
@@ -3827,7 +3827,7 @@ IT	h289	Chiuso in una gabbia: rompila
 IT	n290	Panchina
 IT	h290	
 IT	n291	Pulce smarrita
-IT	h291	Pulce addormentata: svegliala
+IT	h291	La Lastra: sopra la panchina, in una piccola camera in alto a sinistra dell'apertura. Richiede Mantello fatato. · Pulce addormentata: svegliala
 IT	n292	Collera Runica
 IT	h292	
 IT	n293	Effigie di Tessitrice
@@ -3869,9 +3869,9 @@ IT	h310
 IT	n311	Panchina
 IT	h311	
 IT	n312	Pulce smarrita
-IT	h312	Pulce addormentata: svegliala
+IT	h312	Stanze Corali: dopo una sezione di piattaforme. · Pulce addormentata: svegliala
 IT	n313	Pulce smarrita
-IT	h313	Chiuso in una gabbia: rompila
+IT	h313	Stanze Corali: dietro un muro distruttibile. Con Mantello del nomade attiva il meccanismo sotto (dietro un altro muro); altrimenti rimbalza sulle seghe. · Chiuso in una gabbia: rompila
 IT	n314	Panchina
 IT	h314	
 IT	n315	Frammento di spola
@@ -3897,7 +3897,7 @@ IT	h324
 IT	n325	Panchina
 IT	h325	
 IT	n326	Augure
-IT	h326	
+IT	h326	Solo nell'Atto 3: Cappella in Rovina in Grottamuschio. Nella sala del consiglio degli sciamani, poco prima della tavoletta, usa Seta Planante per salire in una zona nascosta; rompi i muri fino al grande guscio.
 IT	n327	Elegia del Profondo
 IT	h327	
 IT	n328	Panchina
@@ -3935,11 +3935,11 @@ IT	h343	In questa stanza si usa Pescartiglio
 IT	n344	Metallo artigiano
 IT	h344	
 IT	n345	Artefice
-IT	h345	
+IT	h345	Cappella dell'Architetto, in Fonderie: si apre con la Chiave dell’Artefice, venduta dal Artefice-13 quando hai 25 strumenti.
 IT	n346	Pulce smarrita
-IT	h346	Dentro un barile: rompilo
+IT	h346	Fonderie: dall'altra parte della stanza con diversi Meccanismo Vettore. · Dentro un barile: rompilo
 IT	n347	Pulce smarrita
-IT	h347	Dentro un barile: rompilo
+IT	h347	Non si raggiunge da Fonderie: entra da Fratta Fatua attraverso un soffitto distruttibile e un po' di piattaforme. Richiede Presa Avvinghiante e Mantello fatato. · Dentro un barile: rompilo
 IT	n348	Panchina
 IT	h348	
 IT	n349	Frammento di spola
@@ -3963,7 +3963,7 @@ IT	h357
 IT	n358	Arpa runica
 IT	h358	Tessinido Atla: sporgenza in alto a sinistra di una stanza raggiungibile dal lato destro del pozzo dell'ascensore. Richiede Aghironda.
 IT	n359	Cacciatore
-IT	h359	
+IT	h359	Lo hai dall'inizio. Eva lo potenzia in Tessinido Atla (porta che si apre con Aghironda all'estremità est di Grottamuschio); dopo 27 slot sbloccati sugli altri stemmi, lo potenzia del tutto.
 IT	n360	Silfonia
 IT	h360	
 IT	n361	Frammento di spola
@@ -3977,7 +3977,7 @@ IT	h364
 IT	n365	Filo di grani rovinato
 IT	h365	
 IT	n366	Strega
-IT	h366	Ricompensa di un evento o di un personaggio
+IT	h366	Completa «Rito di rinascita»: porta il Bocciotorto da Acquafiele a Ceneradice in Carapiano (resti maledetta). Poi «Operazione di rimozione»: Sutunia, dietro questa porta, chiede le Spine d’acciaio di Crull e Benjin (160 rosari; gratis nell'Atto 3). · Ricompensa di un evento o di un personaggio
 IT	n367	Panchina
 IT	h367	
 IT	n368	Metallo artigiano
@@ -4057,7 +4057,7 @@ PT	h5
 PT	n6	Mapa do Abismo
 PT	h6	Obtém-se examinando-o nesta sala.
 PT	n7	Pulga perdida
-PT	h7	Preso numa jaula: quebre-a
+PT	h7	Trilha de Skarr: após um pequeno desafio de plataformas. Antes derrota o Skarr-sentinela da entrada. · Preso numa jaula: quebre-a
 PT	n8	Colar de Rosários
 PT	h8	Pendurado por um fio: golpeie para derrubar
 PT	n9	Shakra
@@ -4069,7 +4069,7 @@ PT	h11	Vença a arena de combate
 PT	n12	Banco
 PT	h12	
 PT	n13	Besta
-PT	h13	Nesta sala se usa Garra de Seda
+PT	h13	Dentro da capela da Besta (Trilha de Skarr), depois de derrotar a Besta-alada Selvagem. Chega-se por uma corrente de vento. Requer Manto do Errante. · Nesta sala se usa Garra de Seda
 PT	n14	Shakra
 PT	h14	
 PT	n15	Medalhão Memorial
@@ -4099,7 +4099,7 @@ PT	h26
 PT	n27	Orbevolts
 PT	h27	Nordeste de Memorium, atrás de uma parede quebrável, guardado por 2 inimigos Memoriel. · Vença a arena de combate
 PT	n28	Pulga Gigante
-PT	h28	Preso numa jaula: quebre-a
+PT	h28	Memorium: depois de libertada, a Pulga Gigante ataca e tem de ser derrotada. Requer Manto de Plumídio. · Preso numa jaula: quebre-a
 PT	n29	Fragmento de Carretel
 PT	h29	Oeste de Memorium: vai para oeste a partir do quarto andar (um abaixo da estação Ventrícula) e desvia dos espinhos. Requer Manto de Plumídio e Garra de Seda.
 PT	n30	Peça de Coração Mecânico
@@ -4131,7 +4131,7 @@ PT	h42	Só no Ato 3. Campânula, acima de Campalar. Requer Impulso de Seda.
 PT	n43	Esconderijo de rosários
 PT	h43	
 PT	n44	Pulga perdida
-PT	h44	
+PT	h44	Campânula: derrota Irmã Lasca e vai para a direita; no túnel mais alto de Vale das Campânulas. Requer Garra Aderente.
 PT	n45	Lanterna de Lumefogo
 PT	h45	Nos restos do núcleo do Pai da Chama, depois de derrotá-lo em Bosque dos Lumes. · Aparece ao derrotar o chefe da sala
 PT	n46	Chamado dos Bestiotes
@@ -4187,7 +4187,7 @@ PT	h70
 PT	n71	Coração de Seda
 PT	h71	
 PT	n72	Pulga perdida
-PT	h72	Presa entre galhos: corte-os
+PT	h72	A Medula: após algumas plataformas desde o início da sala. Antes derrota a Besta dos Sinos e ativa o Templo do Campanário. · Presa entre galhos: corte-os
 PT	n73	Metal Artesanal
 PT	h73	
 PT	n74	Banco
@@ -4219,13 +4219,13 @@ PT	h86
 PT	n87	Passo Veloz
 PT	h87	
 PT	n88	Pulga perdida
-PT	h88	Dentro de um barril: quebre-o
+PT	h88	Docas Profundas: de onde se obtém Passo Veloz, corre para a esquerda e golpeia a alavanca no canto superior direito da sala. Requer Passo Veloz. · Dentro de um barril: quebre-o
 PT	n89	Cinto Pesado
 PT	h89	Compra-se de Mort em Estação de Descanso por 160 rosários. No Ato 3 aparece aqui, ao lado do corpo dele, na sala vertical a oeste da estação Via Campanária de Campos Longínquos. · Mort ficou com Cinto Pesado
 PT	n90	Coração de Seda
 PT	h90	Aparece ao derrotar o chefe da sala
 PT	n91	Pulga perdida
-PT	h91	Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
+PT	h91	Campos Longínquos: o portão de Estação de Descanso está fechado; entra por uma área secreta na estação Via Campanária de Campos Longínquos. Requer Manto do Errante e Garra Aderente. · Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
 PT	n92	Banco
 PT	h92	
 PT	n93	Fragmento de Carretel
@@ -4239,7 +4239,7 @@ PT	h96
 PT	n97	Banco
 PT	h97	
 PT	n98	Pulga perdida
-PT	h98	Preso numa jaula: quebre-a
+PT	h98	Campos Longínquos: ao golpear a jaula ou pisar a placa de pressão ao lado aparece um Skarr-batedor. · Preso numa jaula: quebre-a
 PT	n99	Banco
 PT	h99	Nesta sala se usa Garra de Seda
 PT	n100	Camarada da Relva
@@ -4279,7 +4279,7 @@ PT	h116
 PT	n117	Efígie de Tecelã
 PT	h117	Vale dos Ossos: a oeste de Musgália, abaixo da entrada de Covil dos Vermes.
 PT	n118	Viajante
-PT	h118	
+PT	h118	Dentro da capela do Andarilho, em Necrósseo.
 PT	n119	Coração Confluído
 PT	h119	Derrota os Dançarinos do Trevo em Verdânia.
 PT	n120	Banco
@@ -4313,7 +4313,7 @@ PT	h133	Oeste de Degraus Devastados, no fim de um desafio de plataformas. Requer
 PT	n134	Medalhão Memorial
 PT	h134	Areias de Karak: na primeira sala grande à esquerda. Requer Garra de Seda.
 PT	n135	Pulga perdida
-PT	h135	
+PT	h135	Areias de Karak: no alto da sala, atrás do coral incrustado à direita (ou com Impulso de Seda).
 PT	n136	Filamento Voltaico
 PT	h136	Depois de derrotar o Voltvyrm em Voltninho. · Depois de derrotar Voltvyrm
 PT	n137	Metal Artesanal
@@ -4321,7 +4321,7 @@ PT	h137
 PT	n138	Dados de Magnetita
 PT	h138	Vence Lumble nos dados até ele ficar sem rosários (antes de derrotar os Dançarinos Mecânicos ou de ter Garra de Seda). Depois fica ao lado do corpo dele; no Ato 3 Grindle vende-o por 300 rosários.
 PT	n139	Pulga perdida
-PT	h139	Pulga adormecida: acorde-a
+PT	h139	Degraus Devastados: no alto da sala à esquerda da estação Via Campanária. Requer Garra Aderente. · Pulga adormecida: acorde-a
 PT	n140	Fragmento de Besta
 PT	h140	
 PT	n141	Memento Cinza
@@ -4371,7 +4371,7 @@ PT	h162	Parte baixa de Campos Longínquos, junto à entrada inferior de Docas Pr
 PT	n163	Fragmento de Carretel
 PT	h163	Sudeste de Docas Profundas: abre com Garra de Seda o portão do canto sudeste, desce pelo alçapão, quebra a rocha explosiva da parede do fundo e supera o desafio de espinhos e lava. Requer Garra de Seda e Garra Aderente (Manto de Plumídio ajuda). · Nesta sala se usa Garra de Seda
 PT	n164	Pulga perdida
-PT	h164	Pulga adormecida: acorde-a
+PT	h164	Parte baixa de Docas Profundas (a porta abre-se com Garra de Seda); guardada por uma onda de inimigos. Requer Garra de Seda. · Pulga adormecida: acorde-a
 PT	n165	Banco
 PT	h165	
 PT	n166	Fragmento de Máscara
@@ -4383,7 +4383,7 @@ PT	h168
 PT	n169	Medalhão Memorial
 PT	h169	Docas Profundas, a oeste do sino de mergulho. Derrota antes Arqui-irmãos Signis e Gron. Requer Garra de Seda.
 PT	n170	Pulga perdida
-PT	h170	Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
+PT	h170	Docas Profundas: atrás de uma parede quebrável à esquerda da estação Via Campanária. · Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
 PT	n171	Cordão de Rosários Desgastado
 PT	h171	
 PT	n172	Chave Simples
@@ -4391,7 +4391,7 @@ PT	h172	Nordeste de Caminho dos Pecadores: um Guarda-baratas larga-a quando derr
 PT	n173	Feixe de Fragmentos
 PT	h173	
 PT	n174	Pulga perdida
-PT	h174	Presa entre galhos: corte-os
+PT	h174	Bilebrejo: à esquerda da entrada superior de Órgão Exaustor, por uma passagem secreta dentro de Órgão Exaustor. Antes atravessa A Bruma. · Presa entre galhos: corte-os
 PT	n175	Via Campanária
 PT	h175	
 PT	n176	Shakra
@@ -4401,7 +4401,7 @@ PT	h177
 PT	n178	Banco
 PT	h178	
 PT	n179	Pulga perdida
-PT	h179	Pulga adormecida: acorde-a
+PT	h179	Caminho dos Pecadores: uma Barata-do-Lodo anda por perto e ataca quando te aproximas. · Pulga adormecida: acorde-a
 PT	n180	Bracelete Farpado
 PT	h180	Caminho dos Pecadores: no fundo de um fosso, no extremo leste da passagem vinda de Pântano Cinzento.
 PT	n181	Larva-do-Lodo em Conserva
@@ -4419,7 +4419,7 @@ PT	h186	Pântano Cinzento, acima do banco de Shakra: escala as tábuas a nordest
 PT	n187	Feixe de Fragmentos
 PT	h187	
 PT	n188	Pulga perdida
-PT	h188	Pulga adormecida: acorde-a
+PT	h188	Pântano Cinzento: no topo da torre da esquerda. Requer Garra Aderente. · Pulga adormecida: acorde-a
 PT	n189	Esconderijo de rosários
 PT	h189	
 PT	n190	Shakra
@@ -4429,7 +4429,7 @@ PT	h191
 PT	n192	Cordão de Rosários Desgastado
 PT	h192	
 PT	n193	Pulga perdida
-PT	h193	Dentro de um barril: quebre-o
+PT	h193	Pântano Cinzento: quica nos balões junto à parede direita. Antes vence a onda de inimigos de Lago dos Corbos. · Dentro de um barril: quebre-o
 PT	n194	Pino Tríplice
 PT	h194	Numa caverna escondida acima de Lago dos Corbos, na borda leste de Pântano Cinzento.
 PT	n195	Cordão de Rosários Desgastado
@@ -4437,7 +4437,7 @@ PT	h195
 PT	n196	Medalhão Memorial
 PT	h196	Pântano Cinzento, a oeste da estação Via Campanária. Sem requisitos.
 PT	n197	Ceifador
-PT	h197	
+PT	h197	Capela do Ceifeiro, a oeste de Pântano Cinzento, logo acima da arena da Asa do Pântano: após plataformas e um combate contra vários inimigos, examina o cadáver no topo. Ao sair, a capela fecha para sempre.
 PT	n198	Pergaminho de Osso
 PT	h198	Pântano Cinzento, a leste de Quase Lar.
 PT	n199	Turbilhão de Fios
@@ -4469,7 +4469,7 @@ PT	h211
 PT	n212	Vínculo Reserva
 PT	h212	Dado pelo Segundo Sentinela em Salões Supremos depois de derrotá-lo e completar o desejo «Audiência Final» (requer o Coração Mecânico). · Depois de derrotar Segundo Sentinela
 PT	n213	Pulga perdida
-PT	h213	Preso numa jaula: quebre-a
+PT	h213	Câmaras Sussurrantes: no alto da sala; empurra a caixa a meio à esquerda para subir. Requer Garra Aderente. · Preso numa jaula: quebre-a
 PT	n214	Colar de Rosários Pesado
 PT	h214	Vença a arena de combate
 PT	n215	Óleo Pálido
@@ -4491,7 +4491,7 @@ PT	h222	Câmaras Sussurrantes: na sala de Sentinela das Câmaras Cardinius.
 PT	n223	Melodia do Sentinela das Câmaras
 PT	h223	
 PT	n224	Pulga perdida
-PT	h224	Pulga adormecida: acorde-a · Nesta sala se usa Garra de Seda
+PT	h224	Câmaras Sussurrantes: após um longo trecho de plataformas; entra-se saltando atrás das cortinas na sala abaixo da de Sentinela das Câmaras Cardinius. Requer Garra de Seda e Garra Aderente. · Pulga adormecida: acorde-a · Nesta sala se usa Garra de Seda
 PT	n225	Colar de Rosários Pesado
 PT	h225	Nesta sala se usa Garra de Seda
 PT	n226	Cilindro dos Salmos
@@ -4563,7 +4563,7 @@ PT	h258
 PT	n259	Banco
 PT	h259	
 PT	n260	Pulga perdida
-PT	h260	Presa entre galhos: corte-os
+PT	h260	Bilebrejo: atrás de uma parede quebrável; derrota dois Ladrão de Rosários antes de a libertar. · Presa entre galhos: corte-os
 PT	n261	Sela Rápida
 PT	h261	Bilebrejo: numa sala escondida acima de um teto quebrável.
 PT	n262	Fragmento de Máscara
@@ -4583,7 +4583,7 @@ PT	h268
 PT	n269	Medalhão Memorial
 PT	h269	Bilebrejo: está com um cadáver num casulo quebrável, logo a oeste do banco escondido. Só aparece depois de quebrar o casulo. Requer Manto de Plumídio. · Pendurado por um fio: golpeie para derrubar
 PT	n270	Pulga perdida
-PT	h270	
+PT	h270	Bilebrejo: acima da sala do banco secreto. Requer Garra Aderente.
 PT	n271	Alma de Colecionador
 PT	h271	
 PT	n272	Ferramenta Arruinada
@@ -4599,7 +4599,7 @@ PT	h276
 PT	n277	Banco
 PT	h277	
 PT	n278	Pulga perdida
-PT	h278	Presa entre galhos: corte-os
+PT	h278	Cascomadeira: abaixo de uma zona com várias Gália; chega-se pela parte de cima da sala. · Presa entre galhos: corte-os
 PT	n279	Via Campanária
 PT	h279	
 PT	n280	Banco
@@ -4625,7 +4625,7 @@ PT	h289	Preso numa jaula: quebre-a
 PT	n290	Banco
 PT	h290	
 PT	n291	Pulga perdida
-PT	h291	Pulga adormecida: acorde-a
+PT	h291	O Rochedo: acima do banco, numa pequena câmara em cima à esquerda da abertura. Requer Manto de Plumídio. · Pulga adormecida: acorde-a
 PT	n292	Fúria de Runas
 PT	h292	
 PT	n293	Efígie de Tecelã
@@ -4667,9 +4667,9 @@ PT	h310
 PT	n311	Banco
 PT	h311	
 PT	n312	Pulga perdida
-PT	h312	Pulga adormecida: acorde-a
+PT	h312	Salões Harmônicos: depois de um trecho de plataformas. · Pulga adormecida: acorde-a
 PT	n313	Pulga perdida
-PT	h313	Preso numa jaula: quebre-a
+PT	h313	Salões Harmônicos: atrás de uma parede quebrável. Com Manto do Errante, ativa o mecanismo de baixo (atrás de outra parede quebrável); senão, quica nas serras. · Preso numa jaula: quebre-a
 PT	n314	Banco
 PT	h314	
 PT	n315	Fragmento de Carretel
@@ -4695,7 +4695,7 @@ PT	h324
 PT	n325	Banco
 PT	h325	
 PT	n326	Xamã
-PT	h326	
+PT	h326	Só no Ato 3: Capela Arruinada em Gruta Musgosa. Na sala do conselho dos xamãs, logo antes da tábua, usa Impulso de Seda para chegar a uma área escondida acima; quebra as paredes até à grande concha.
 PT	n327	Elegia das Profundezas
 PT	h327	
 PT	n328	Banco
@@ -4733,11 +4733,11 @@ PT	h343	Nesta sala se usa Garra de Seda
 PT	n344	Metal Artesanal
 PT	h344	
 PT	n345	Arquiteto
-PT	h345	
+PT	h345	Capela do Arquiteto, em Claustroforjas: abre-se com a Chave de Arquiteto, vendida pelo Arquiteto-13 quando tens 25 ferramentas.
 PT	n346	Pulga perdida
-PT	h346	Dentro de um barril: quebre-o
+PT	h346	Claustroforjas: do outro lado da sala com vários Transportador Mecânico. · Dentro de um barril: quebre-o
 PT	n347	Pulga perdida
-PT	h347	Dentro de um barril: quebre-o
+PT	h347	Não se chega por Claustroforjas: entra por Bosque dos Lumes através de um teto quebrável e algumas plataformas. Requer Garra Aderente e Manto de Plumídio. · Dentro de um barril: quebre-o
 PT	n348	Banco
 PT	h348	
 PT	n349	Fragmento de Carretel
@@ -4761,7 +4761,7 @@ PT	h357
 PT	n358	Harpa Rúnica
 PT	h358	Ninho de Tecelã Atla: saliência superior esquerda de uma sala acessível pelo lado direito do poço do elevador. Requer Agulino.
 PT	n359	Caçador
-PT	h359	
+PT	h359	Tens desde o início. Eva melhora-o em Ninho de Tecelã Atla (porta aberta com Agulino no extremo leste de Gruta Musgosa); após desbloquear 27 espaços nos outros brasões, melhora-o por completo.
 PT	n360	Silfonia
 PT	h360	
 PT	n361	Fragmento de Carretel
@@ -4775,7 +4775,7 @@ PT	h364
 PT	n365	Cordão de Rosários Desgastado
 PT	h365	
 PT	n366	Bruxa
-PT	h366	Recompensa de um evento ou personagem
+PT	h366	Completa «Rito de Renascimento»: leva o Broto Retorcido de Bilebrejo a Grisradix em Cascomadeira (ficas amaldiçoada). Depois «Operação Infestação»: Yarnaby, atrás desta porta, pede os Espinhas de Aço de Crull e Benjin (160 rosários; grátis no Ato 3). · Recompensa de um evento ou personagem
 PT	n367	Banco
 PT	h367	
 PT	n368	Metal Artesanal
@@ -4855,7 +4855,7 @@ RU	h5
 RU	n6	Карта Бездны
 RU	h6	Подбирается, если осмотреть его в этой комнате.
 RU	n7	Потерянная блоха
-RU	h7	Заперто в клетке: сломайте её
+RU	h7	Путь охотника: после короткого платформенного испытания. Сначала победи врага «Скарр-страж» у входа. · Заперто в клетке: сломайте её
 RU	n8	Чётки-ожерелье
 RU	h8	Висит на нити: ударьте, чтобы упало
 RU	n9	Шакра
@@ -4867,7 +4867,7 @@ RU	h11	Пройдите боевую арену
 RU	n12	Скамейка
 RU	h12	
 RU	n13	Зверь
-RU	h13	В этой комнате нужно: Цепкая нить
+RU	h13	В часовне Зверя (Путь охотника) после победы над боссом «Дикая зверомуха». Добраться можно по потоку ветра. Нужно: Плащ бродяги. · В этой комнате нужно: Цепкая нить
 RU	n14	Шакра
 RU	h14	
 RU	n15	Медальон на память
@@ -4897,7 +4897,7 @@ RU	h26
 RU	n27	Вольт-шары
 RU	h27	Северо-восток локации Мемориум, за разрушаемой стеной; охраняют 2 врага «Мемория». · Пройдите боевую арену
 RU	n28	Гигантская блоха
-RU	h28	Заперто в клетке: сломайте её
+RU	h28	Мемориум: освобождённая «Гигантская блоха» нападёт — её нужно победить. Нужно: Плащ из пуха фейфорнов. · Заперто в клетке: сломайте её
 RU	n29	Обломок катушки
 RU	h29	Запад локации Мемориум: с четвёртого этажа (на этаж ниже станции «Артерио») иди на запад и обойди шипы. Нужно: Плащ из пуха фейфорнов и Цепкая нить.
 RU	n30	Часть заводного сердца
@@ -4929,7 +4929,7 @@ RU	h42	Только в акте 3. Звонвилль, над локацией �
 RU	n43	Тайник с чётками
 RU	h43	
 RU	n44	Потерянная блоха
-RU	h44	
+RU	h44	Звонвилль: победи босса «Сестра Лучина» и иди вправо; в самом верхнем туннеле локации Звонкие дебри. Нужно: Цепкий захват.
 RU	n45	Трутовый фонарь
 RU	h45	В останках ядра босса «Отец пламени» после победы над ним (Трутовая чаща). · Появляется после победы над боссом комнаты
 RU	n46	Звериный зов
@@ -4985,7 +4985,7 @@ RU	h70
 RU	n71	Шёлковое сердце
 RU	h71	
 RU	n72	Потерянная блоха
-RU	h72	Застряла в ветвях: разрубите их
+RU	h72	Костяк: немного платформинга от начала комнаты. Сначала победи босса «Колокольный зверь» и активируй Звонкий алтарь. · Застряла в ветвях: разрубите их
 RU	n73	Ремесленный металл
 RU	h73	
 RU	n74	Скамейка
@@ -5017,13 +5017,13 @@ RU	h86
 RU	n87	Быстрый шаг
 RU	h87	
 RU	n88	Потерянная блоха
-RU	h88	В бочке: разбейте её
+RU	h88	Глубокие доки: от места, где получают «Быстрый шаг», беги влево и ударь рычаг в правом верхнем углу комнаты. Нужно: Быстрый шаг. · В бочке: разбейте её
 RU	n89	Увесистая обвязка
 RU	h89	Покупается у торговца «Морт» (Приют пилигрима) за 160 чёток. В акте 3 лежит здесь, рядом с его телом, в вертикальной комнате к западу от станции «Звонкий путь» (Дальние поля). · Морт оставляет себе: Увесистая обвязка
 RU	n90	Шёлковое сердце
 RU	h90	Появляется после победы над боссом комнаты
 RU	n91	Потерянная блоха
-RU	h91	Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
+RU	h91	Дальние поля: ворота у локации Приют пилигрима заперты; иди через тайную зону у станции «Звонкий путь» (Дальние поля). Нужно: Плащ бродяги и Цепкий захват. · Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
 RU	n92	Скамейка
 RU	h92	
 RU	n93	Обломок катушки
@@ -5037,7 +5037,7 @@ RU	h96
 RU	n97	Скамейка
 RU	h97	
 RU	n98	Потерянная блоха
-RU	h98	Заперто в клетке: сломайте её
+RU	h98	Дальние поля: если ударить клетку или наступить на плиту рядом, появится «Скарр-разведчик». · Заперто в клетке: сломайте её
 RU	n99	Скамейка
 RU	h99	В этой комнате нужно: Цепкая нить
 RU	n100	Травяная кукла
@@ -5077,7 +5077,7 @@ RU	h116
 RU	n117	Фигурка Ткача
 RU	h117	Костяная Низина: к западу от локации Мохоум, под входом в локацию Червоточины.
 RU	n118	Странница
-RU	h118	
+RU	h118	В часовне Странника (Костяной погост).
 RU	n119	Сросшееся сердце
 RU	h119	Победи боссов «Клеверные танцоры» (Вердания).
 RU	n120	Скамейка
@@ -5111,7 +5111,7 @@ RU	h133	Запад локации Подточенные ступени, в ко
 RU	n134	Медальон на память
 RU	h134	Пески Карака: в первой большой комнате слева. Нужно: Цепкая нить.
 RU	n135	Потерянная блоха
-RU	h135	
+RU	h135	Пески Карака: наверху комнаты, за наростом коралла справа (или с «Окрыляющий Шёлк»).
 RU	n136	Вольт-жила
 RU	h136	После победы над боссом «Червевольт» (Вольт-нора). · После победы над: Червевольт
 RU	n137	Ремесленный металл
@@ -5119,7 +5119,7 @@ RU	h137
 RU	n138	Магнетитовые кубики
 RU	h138	Обыграй персонажа «Ламбл» в кости, пока у него не кончатся чётки (до победы над боссом «Заводные танцоры» или получения «Цепкая нить»). Потом предмет лежит у его тела; в акте 3 его продаёт «Гриндл» за 300 чёток.
 RU	n139	Потерянная блоха
-RU	h139	Спящая блоха: разбудите её
+RU	h139	Подточенные ступени: наверху комнаты слева от станции «Звонкий путь». Нужно: Цепкий захват. · Спящая блоха: разбудите её
 RU	n140	Осколок зверя
 RU	h140	
 RU	n141	Серый сувенир
@@ -5169,7 +5169,7 @@ RU	h162	Нижняя часть локации Дальние поля, у ни�
 RU	n163	Обломок катушки
 RU	h163	Юго-восток локации Глубокие доки: открой с помощью «Цепкая нить» решётку в юго-восточном углу, спустись через люк, разбей взрывную скалу у дальней стены и пройди испытание с шипами и лавой. Нужно: Цепкая нить и Цепкий захват («Плащ из пуха фейфорнов» помогает). · В этой комнате нужно: Цепкая нить
 RU	n164	Потерянная блоха
-RU	h164	Спящая блоха: разбудите её
+RU	h164	Нижняя часть локации Глубокие доки (дверь открывается с помощью «Цепкая нить»); охраняет волна врагов. Нужно: Цепкая нить. · Спящая блоха: разбудите её
 RU	n165	Скамейка
 RU	h165	
 RU	n166	Обломок маски
@@ -5181,7 +5181,7 @@ RU	h168
 RU	n169	Медальон на память
 RU	h169	Глубокие доки, к западу от водолазного колокола. Сначала победи боссов «Старшие братья Сигнис и Грон». Нужно: Цепкая нить.
 RU	n170	Потерянная блоха
-RU	h170	Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
+RU	h170	Глубокие доки: за разрушаемой стеной слева от станции «Звонкий путь». · Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
 RU	n171	Ветхие чётки
 RU	h171	
 RU	n172	Простой ключ
@@ -5189,7 +5189,7 @@ RU	h172	Северо-восток локации Дорога грешников
 RU	n173	Набор осколков
 RU	h173	
 RU	n174	Потерянная блоха
-RU	h174	Застряла в ветвях: разрубите их
+RU	h174	Желчноводье: слева от верхнего входа в локацию Выпускной орган, через тайный проход внутри неё. Сначала пройди локацию Мгла. · Застряла в ветвях: разрубите их
 RU	n175	Звонкий путь
 RU	h175	
 RU	n176	Шакра
@@ -5199,7 +5199,7 @@ RU	h177
 RU	n178	Скамейка
 RU	h178	
 RU	n179	Потерянная блоха
-RU	h179	Спящая блоха: разбудите её
+RU	h179	Дорога грешников: рядом бродит «Навозный таракан» и нападает, когда подходишь. · Спящая блоха: разбудите её
 RU	n180	Колючий браслет
 RU	h180	Дорога грешников: на дне ямы в восточном конце прохода из локации Мрачная топь.
 RU	n181	Маринованная навозная личинка
@@ -5217,7 +5217,7 @@ RU	h186	Мрачная топь, над скамейкой персонажа Ш
 RU	n187	Набор осколков
 RU	h187	
 RU	n188	Потерянная блоха
-RU	h188	Спящая блоха: разбудите её
+RU	h188	Мрачная топь: на вершине левой башни. Нужно: Цепкий захват. · Спящая блоха: разбудите её
 RU	n189	Тайник с чётками
 RU	h189	
 RU	n190	Шакра
@@ -5227,7 +5227,7 @@ RU	h191
 RU	n192	Ветхие чётки
 RU	h192	
 RU	n193	Потерянная блоха
-RU	h193	В бочке: разбейте её
+RU	h193	Мрачная топь: отталкивайся от шаров у правой стены. Сначала одолей волну врагов в локации Кар-озеро. · В бочке: разбейте её
 RU	n194	Тройная булавка
 RU	h194	В скрытой пещере над локацией Кар-озеро, на восточном краю локации Мрачная топь.
 RU	n195	Ветхие чётки
@@ -5235,7 +5235,7 @@ RU	h195
 RU	n196	Медальон на память
 RU	h196	Мрачная топь, к западу от станции «Звонкий путь». Без требований.
 RU	n197	Жнец
-RU	h197	
+RU	h197	Часовня Жнеца на западе локации Мрачная топь, прямо над ареной босса «Топекрыл»: после платформинга и боя с несколькими врагами осмотри труп наверху. Когда выйдешь, часовня закроется навсегда.
 RU	n198	Костяной свиток
 RU	h198	Мрачная топь, к востоку от локации На полпути к дому.
 RU	n199	Буйство нитей
@@ -5267,7 +5267,7 @@ RU	h211
 RU	n212	Резерв для связывания
 RU	h212	Даёт «Второй Страж» в локации Верхние палаты после победы над ним и выполнения желания «Последняя аудиенция» (нужно «Заводное сердце»). · После победы над: Второй Страж
 RU	n213	Потерянная блоха
-RU	h213	Заперто в клетке: сломайте её
+RU	h213	Шепчущие катакомбы: наверху комнаты; подвинь ящик слева посередине, чтобы забраться. Нужно: Цепкий захват. · Заперто в клетке: сломайте её
 RU	n214	Тяжёлые чётки-ожерелье
 RU	h214	Пройдите боевую арену
 RU	n215	Бледное масло
@@ -5289,7 +5289,7 @@ RU	h222	Шепчущие катакомбы: в комнате персонаж�
 RU	n223	Мелодия Смотрителей Катакомб
 RU	h223	
 RU	n224	Потерянная блоха
-RU	h224	Спящая блоха: разбудите её · В этой комнате нужно: Цепкая нить
+RU	h224	Шепчущие катакомбы: после долгого платформинга; вход — прыжок за занавеси в комнате под комнатой персонажа «Смотритель Катакомб Кардиниус». Нужно: Цепкая нить и Цепкий захват. · Спящая блоха: разбудите её · В этой комнате нужно: Цепкая нить
 RU	n225	Тяжёлые чётки-ожерелье
 RU	h225	В этой комнате нужно: Цепкая нить
 RU	n226	Псалмовый цилиндр
@@ -5361,7 +5361,7 @@ RU	h258
 RU	n259	Скамейка
 RU	h259	
 RU	n260	Потерянная блоха
-RU	h260	Застряла в ветвях: разрубите их
+RU	h260	Желчноводье: за разрушаемой стеной; сначала победи двух врагов «Бусинокрад». · Застряла в ветвях: разрубите их
 RU	n261	Быстрая праща
 RU	h261	Желчноводье: в тайной комнате над разрушаемым потолком.
 RU	n262	Обломок маски
@@ -5381,7 +5381,7 @@ RU	h268
 RU	n269	Медальон на память
 RU	h269	Желчноводье: у трупа в разрушаемом коконе к западу от скрытой скамейки. Не виден, пока не разобьёшь кокон. Нужно: Плащ из пуха фейфорнов. · Висит на нити: ударьте, чтобы упало
 RU	n270	Потерянная блоха
-RU	h270	
+RU	h270	Желчноводье: над комнатой с тайной скамейкой. Нужно: Цепкий захват.
 RU	n271	Душа искателя
 RU	h271	
 RU	n272	Испорченный инструмент
@@ -5397,7 +5397,7 @@ RU	h276
 RU	n277	Скамейка
 RU	h277	
 RU	n278	Потерянная блоха
-RU	h278	Застряла в ветвях: разрубите их
+RU	h278	Панцирный лес: под участком с несколькими «Уфилла»; заходи с верха комнаты. · Застряла в ветвях: разрубите их
 RU	n279	Звонкий путь
 RU	h279	
 RU	n280	Скамейка
@@ -5423,7 +5423,7 @@ RU	h289	Заперто в клетке: сломайте её
 RU	n290	Скамейка
 RU	h290	
 RU	n291	Потерянная блоха
-RU	h291	Спящая блоха: разбудите её
+RU	h291	Плита: над скамейкой, в маленькой камере слева вверху от проёма. Нужно: Плащ из пуха фейфорнов. · Спящая блоха: разбудите её
 RU	n292	Ярость рун
 RU	h292	
 RU	n293	Фигурка Ткача
@@ -5465,9 +5465,9 @@ RU	h310
 RU	n311	Скамейка
 RU	h311	
 RU	n312	Потерянная блоха
-RU	h312	Спящая блоха: разбудите её
+RU	h312	Хоровые палаты: после платформенного участка. · Спящая блоха: разбудите её
 RU	n313	Потерянная блоха
-RU	h313	Заперто в клетке: сломайте её
+RU	h313	Хоровые палаты: за разрушаемой стеной. С «Плащ бродяги» включи механизм ниже (за ещё одной стеной); иначе отталкивайся иглой от пил. · Заперто в клетке: сломайте её
 RU	n314	Скамейка
 RU	h314	
 RU	n315	Обломок катушки
@@ -5493,7 +5493,7 @@ RU	h324
 RU	n325	Скамейка
 RU	h325	
 RU	n326	Шаманка
-RU	h326	
+RU	h326	Только в акте 3: Старая капелла в локации Мшистый грот. В зале совета шаманов, перед табличкой, взлети с «Окрыляющий Шёлк» в тайную зону сверху и разбей стены до большой раковины.
 RU	n327	Элегия глубин
 RU	h327	
 RU	n328	Скамейка
@@ -5531,11 +5531,11 @@ RU	h343	В этой комнате нужно: Цепкая нить
 RU	n344	Ремесленный металл
 RU	h344	
 RU	n345	Архитектор
-RU	h345	
+RU	h345	Часовня Архитектора (Нижние цеха): открывается ключом «Ключ Архитектора», который продаёт «Архитектор-13», когда у тебя 25 инструментов.
 RU	n346	Потерянная блоха
-RU	h346	В бочке: разбейте её
+RU	h346	Нижние цеха: на другой стороне комнаты с несколькими «Заводной носильщик». · В бочке: разбейте её
 RU	n347	Потерянная блоха
-RU	h347	В бочке: разбейте её
+RU	h347	Из локации Нижние цеха не попасть: заходи из локации Трутовая чаща через разрушаемый потолок и немного платформинга. Нужно: Цепкий захват и Плащ из пуха фейфорнов. · В бочке: разбейте её
 RU	n348	Скамейка
 RU	h348	
 RU	n349	Обломок катушки
@@ -5559,7 +5559,7 @@ RU	h357
 RU	n358	Рунная арфа
 RU	h358	Ткачедом Атла: верхний левый уступ комнаты, вход справа от шахты лифта. Нужно: Иглончель.
 RU	n359	Охотница
-RU	h359	
+RU	h359	Есть с самого начала. «Ева» улучшает его в локации Ткачедом Атла (дверь открывается с «Иглончель» на восточном краю локации Мшистый грот); после 27 открытых ячеек на других гербах улучшает полностью.
 RU	n360	Песнь сильфиды
 RU	h360	
 RU	n361	Обломок катушки
@@ -5573,7 +5573,7 @@ RU	h364
 RU	n365	Ветхие чётки
 RU	h365	
 RU	n366	Ведьма
-RU	h366	Награда за событие или персонажа
+RU	h366	Выполни «Ритуал возрождения»: отнеси «Искривлённый бутон» из локации Желчноводье к персонажу «Сизокорень» (Панцирный лес) — получишь проклятие. Затем «Инвазивная операция»: «Ярнаби» за этой дверью попросит «Стальные шипы» у «Крулл» и «Бенджин» (160 чёток; в акте 3 бесплатно). · Награда за событие или персонажа
 RU	n367	Скамейка
 RU	h367	
 RU	n368	Ремесленный металл
@@ -5653,7 +5653,7 @@ JA	h5
 JA	n6	"アビス"の地図
 JA	h6	この部屋で調べると入手できる。
 JA	n7	迷子のノミ
-JA	h7	檻の中：檻を壊す
+JA	h7	捕食者の狩場：短い足場チャレンジの先。先に入口のスカールの守り手を倒す。 · 檻の中：檻を壊す
 JA	n8	ロザリーの首飾り
 JA	h8	糸に吊るされている：叩いて落とす
 JA	n9	シャクラ
@@ -5665,7 +5665,7 @@ JA	h11	戦闘アリーナを突破する
 JA	n12	ベンチ
 JA	h12	
 JA	n13	獣者
-JA	h13	この部屋では シルクの銛 を使う
+JA	h13	獣の礼拝堂（捕食者の狩場）の中、オオケモノバエを倒した後。上昇気流で行く。漂流者のクロークが必要。 · この部屋では シルクの銛 を使う
 JA	n14	シャクラ
 JA	h14	
 JA	n15	記憶のロケット
@@ -5695,7 +5695,7 @@ JA	h26
 JA	n27	電撃の器
 JA	h27	記憶庫の北東、壊せる壁の奥。キオクリア2体が守っている。 · 戦闘アリーナを突破する
 JA	n28	巨大なノミ
-JA	h28	檻の中：檻を壊す
+JA	h28	記憶庫：解放すると巨大なノミが襲ってくるので倒す。フェイのクロークが必要。 · 檻の中：檻を壊す
 JA	n29	糸巻の破片
 JA	h29	記憶庫の西：4階（聖脈行路駅の1つ下）から西へ進み、トゲを避ける。フェイのクロークとシルクの銛が必要。
 JA	n30	カラクリの心臓のかけら
@@ -5727,7 +5727,7 @@ JA	h42	第3幕のみ。ベルハート、鐘の家の上。シルクの跳躍が
 JA	n43	ロザリオの隠し場所
 JA	h43	
 JA	n44	迷子のノミ
-JA	h44	
+JA	h44	ベルハート：アマエダモドキを倒して右へ。鐘脈の一番上のトンネル。接着の爪が必要。
 JA	n45	ウィスプの火の ランタン
 JA	h45	ウィスプの 茂みで業炎の父を倒した後、その核の残骸から入手。 · 部屋のボスを倒すと現れる
 JA	n46	獣の呼び声
@@ -5783,7 +5783,7 @@ JA	h70
 JA	n71	シルクの心
 JA	h71	
 JA	n72	迷子のノミ
-JA	h72	枝に挟まっている：枝を切る
+JA	h72	脊髄の道：部屋の入口から少し足場を進んだ先。先に鐘脈の獣を倒し、鐘の聖堂を起動しておく。 · 枝に挟まっている：枝を切る
 JA	n73	素材金属
 JA	h73	
 JA	n74	ベンチ
@@ -5815,13 +5815,13 @@ JA	h86
 JA	n87	俊敏なる脚
 JA	h87	
 JA	n88	迷子のノミ
-JA	h88	樽の中：樽を壊す
+JA	h88	深層の港：俊敏なる脚を得た場所から左へ走り、部屋の右上のレバーを叩く。俊敏なる脚が必要。 · 樽の中：樽を壊す
 JA	n89	重いベルト
 JA	h89	巡礼者の休息地のモートから160ロザリーで購入。第3幕ではここ（遠景の地の鐘の道駅の西の縦長の部屋、彼の死骸のそば）にある。 · モート が 重いベルト を持っている
 JA	n90	シルクの心
 JA	h90	部屋のボスを倒すと現れる
 JA	n91	迷子のノミ
-JA	h91	眠っているノミ：起こす（第3幕では黒い絹に包まれている）
+JA	h91	遠景の地：巡礼者の休息地側の門は閉まっている。遠景の地の鐘の道駅の隠しエリアから入る。漂流者のクロークと接着の爪が必要。 · 眠っているノミ：起こす（第3幕では黒い絹に包まれている）
 JA	n92	ベンチ
 JA	h92	
 JA	n93	糸巻の破片
@@ -5835,7 +5835,7 @@ JA	h96
 JA	n97	ベンチ
 JA	h97	
 JA	n98	迷子のノミ
-JA	h98	檻の中：檻を壊す
+JA	h98	遠景の地：檻を叩くか隣の感圧板を踏むとスカールの斥候が現れる。 · 檻の中：檻を壊す
 JA	n99	ベンチ
 JA	h99	この部屋では シルクの銛 を使う
 JA	n100	ムシ形
@@ -5875,7 +5875,7 @@ JA	h116
 JA	n117	紡ぐ者の像
 JA	h117	骨溜まりの麓：苔の里の西、地虫の穴の入口の下。
 JA	n118	放浪者
-JA	h118	
+JA	h118	骨の墓所にある放浪者の礼拝堂の中。
 JA	n119	結合した心臓
 JA	h119	ヴェルダニアでクローバーの舞踏者を倒す。
 JA	n120	ベンチ
@@ -5909,7 +5909,7 @@ JA	h133	暴風の石段の西、足場チャレンジの先。シルクの銛と
 JA	n134	記憶のロケット
 JA	h134	カラクの砂：左側の最初の大部屋。シルクの銛が必要。
 JA	n135	迷子のノミ
-JA	h135	
+JA	h135	カラクの砂：部屋の上部、右側の固まった珊瑚の奥（またはシルクの跳躍で）。
 JA	n136	電撃の繊維
 JA	h136	電撃の巣でパチパチニアを倒した後。 · パチパチニア を倒した後
 JA	n137	素材金属
@@ -5917,7 +5917,7 @@ JA	h137
 JA	n138	サイコロ
 JA	h138	ランブルのロザリーが尽きるまでサイコロで勝つ（カラクリの舞踏者を倒すかシルクの銛を得る前）。その後は彼の死骸のそば。第3幕ではグリンドルが300ロザリーで売る。
 JA	n139	迷子のノミ
-JA	h139	眠っているノミ：起こす
+JA	h139	暴風の石段：鐘の道駅の左の部屋の上部。接着の爪が必要。 · 眠っているノミ：起こす
 JA	n140	野獣の破片
 JA	h140	
 JA	n141	灰色のメメント
@@ -5967,7 +5967,7 @@ JA	h162	遠景の地の下部、深層の港への下の入口のそば：溶鉱
 JA	n163	糸巻の破片
 JA	h163	深層の港の南東：シルクの銛で南東の角の格子を開け、ハッチから降り、奥の壁の爆発岩を壊し、トゲと溶岩のチャレンジを越える。シルクの銛と接着の爪が必要（フェイのクロークがあると楽）。 · この部屋では シルクの銛 を使う
 JA	n164	迷子のノミ
-JA	h164	眠っているノミ：起こす
+JA	h164	深層の港の下層（扉はシルクの銛で開く）。敵の連戦が守っている。シルクの銛が必要。 · 眠っているノミ：起こす
 JA	n165	ベンチ
 JA	h165	
 JA	n166	仮面の破片
@@ -5979,7 +5979,7 @@ JA	h168
 JA	n169	記憶のロケット
 JA	h169	深層の港、潜水鐘の西。先に港の監督者 シグニス&グロンを倒す。シルクの銛が必要。
 JA	n170	迷子のノミ
-JA	h170	眠っているノミ：起こす（第3幕では黒い絹に包まれている）
+JA	h170	深層の港：鐘の道駅の左、壊せる壁の奥。 · 眠っているノミ：起こす（第3幕では黒い絹に包まれている）
 JA	n171	傷んだ ロザリーの紐
 JA	h171	
 JA	n172	単純な鍵
@@ -5987,7 +5987,7 @@ JA	h172	罪深き者の道の北東：ツチゴキブリの管理者を倒すと
 JA	n173	破片の束
 JA	h173	
 JA	n174	迷子のノミ
-JA	h174	枝に挟まっている：枝を切る
+JA	h174	胆液の沼：朽ちたオルガンの上の入口の左。朽ちたオルガン内の隠し通路から行く。先に迷いの霧を抜けておく。 · 枝に挟まっている：枝を切る
 JA	n175	鐘の道
 JA	h175	
 JA	n176	シャクラ
@@ -5997,7 +5997,7 @@ JA	h177
 JA	n178	ベンチ
 JA	h178	
 JA	n179	迷子のノミ
-JA	h179	眠っているノミ：起こす
+JA	h179	罪深き者の道：近くをツチゴキブリがうろつき、近づくと襲ってくる。 · 眠っているノミ：起こす
 JA	n180	トゲの腕輪
 JA	h180	罪深き者の道：灰色の丘陵から続く通路の東端、穴の底。
 JA	n181	ドロウジの漬け物
@@ -6005,7 +6005,7 @@ JA	h181	戦闘アリーナを突破する
 JA	n182	ベンチ
 JA	h182	
 JA	n183	足止めの鋲
-JA	h183	罪深き者の道のクルル&ベンジンとベンジン&クルルの願い「はらわた収集」の報酬。第3幕では二人の死骸のそば。
+JA	h183	罪深き者の道のクルル&ベンジンの願い「はらわた収集」の報酬。第3幕では二人の死骸のそば。
 JA	n184	ベンチ
 JA	h184	
 JA	n185	シャクラ
@@ -6015,7 +6015,7 @@ JA	h186	灰色の丘陵、シャクラのベンチの上：途上の家の北東
 JA	n187	破片の束
 JA	h187	
 JA	n188	迷子のノミ
-JA	h188	眠っているノミ：起こす
+JA	h188	灰色の丘陵：左の塔の頂上。接着の爪が必要。 · 眠っているノミ：起こす
 JA	n189	ロザリオの隠し場所
 JA	h189	
 JA	n190	シャクラ
@@ -6025,7 +6025,7 @@ JA	h191
 JA	n192	傷んだ ロザリーの紐
 JA	h192	
 JA	n193	迷子のノミ
-JA	h193	樽の中：樽を壊す
+JA	h193	灰色の丘陵：右の壁沿いに風船を踏んで上る。先にボロガワの湖の敵の連戦を突破する。 · 樽の中：樽を壊す
 JA	n194	三連ピン
 JA	h194	灰色の丘陵の東端、ボロガワの湖の上の隠し洞窟。
 JA	n195	傷んだ ロザリーの紐
@@ -6033,7 +6033,7 @@ JA	h195
 JA	n196	記憶のロケット
 JA	h196	灰色の丘陵、鐘の道駅の西。条件なし。
 JA	n197	収奪者
-JA	h197	
+JA	h197	灰色の丘陵西部、ヌレガラスのアリーナの真上にある死神の礼拝堂：足場と複数の敵との戦闘の後、頂上の死骸を調べる。出ると礼拝堂は二度と開かない。
 JA	n198	骨の巻物
 JA	h198	灰色の丘陵、途上の家の東。
 JA	n199	シルクの嵐
@@ -6065,7 +6065,7 @@ JA	h211
 JA	n212	予備のシルク
 JA	h212	高貴の広間で第二の歩哨を倒し、願い「最後の対面」を達成するともらえる（カラクリの心臓が必要）。 · 第二の歩哨 を倒した後
 JA	n213	迷子のノミ
-JA	h213	檻の中：檻を壊す
+JA	h213	囁きの貯蔵庫：部屋の上部。中段左の箱を押して足場にする。接着の爪が必要。 · 檻の中：檻を壊す
 JA	n214	重いロザリーの 首飾り
 JA	h214	戦闘アリーナを突破する
 JA	n215	蒼白の油
@@ -6087,7 +6087,7 @@ JA	h222	囁きの貯蔵庫：貯蔵庫の管理者 カーディナスの部屋�
 JA	n223	管理者の メロディ
 JA	h223	
 JA	n224	迷子のノミ
-JA	h224	眠っているノミ：起こす · この部屋では シルクの銛 を使う
+JA	h224	囁きの貯蔵庫：長い足場の区間の先。貯蔵庫の管理者 カーディナスの部屋の下の部屋でカーテンの裏へ跳んで入る。シルクの銛と接着の爪が必要。 · 眠っているノミ：起こす · この部屋では シルクの銛 を使う
 JA	n225	重いロザリーの 首飾り
 JA	h225	この部屋では シルクの銛 を使う
 JA	n226	聖歌のシリンダー
@@ -6159,7 +6159,7 @@ JA	h258
 JA	n259	ベンチ
 JA	h259	
 JA	n260	迷子のノミ
-JA	h260	枝に挟まっている：枝を切る
+JA	h260	胆液の沼：壊せる壁の奥。助ける前にコソドロバエを2体倒す。 · 枝に挟まっている：枝を切る
 JA	n261	スリング
 JA	h261	胆液の沼：壊せる天井の上の隠し部屋。
 JA	n262	仮面の破片
@@ -6179,7 +6179,7 @@ JA	h268
 JA	n269	記憶のロケット
 JA	h269	胆液の沼：隠しベンチのすぐ西、壊せる繭の中の死骸が持っている。繭を壊すまで見えない。フェイのクロークが必要。 · 糸に吊るされている：叩いて落とす
 JA	n270	迷子のノミ
-JA	h270	
+JA	h270	胆液の沼：隠しベンチの部屋の上。接着の爪が必要。
 JA	n271	求者の魂
 JA	h271	
 JA	n272	壊れた道具
@@ -6195,7 +6195,7 @@ JA	h276
 JA	n277	ベンチ
 JA	h277	
 JA	n278	迷子のノミ
-JA	h278	枝に挟まっている：枝を切る
+JA	h278	殻木の森：ガハリアが並ぶ場所の下。部屋の上から向かう。 · 枝に挟まっている：枝を切る
 JA	n279	鐘の道
 JA	h279	
 JA	n280	ベンチ
@@ -6221,7 +6221,7 @@ JA	h289	檻の中：檻を壊す
 JA	n290	ベンチ
 JA	h290	
 JA	n291	迷子のノミ
-JA	h291	眠っているノミ：起こす
+JA	h291	巨石の牢：ベンチの上、開口部の左上の小部屋。フェイのクロークが必要。 · 眠っているノミ：起こす
 JA	n292	ルーンの憤怒
 JA	h292	
 JA	n293	紡ぐ者の像
@@ -6263,9 +6263,9 @@ JA	h310
 JA	n311	ベンチ
 JA	h311	
 JA	n312	迷子のノミ
-JA	h312	眠っているノミ：起こす
+JA	h312	合唱の間：足場の区間の先。 · 眠っているノミ：起こす
 JA	n313	迷子のノミ
-JA	h313	檻の中：檻を壊す
+JA	h313	合唱の間：壊せる壁の奥。漂流者のクロークがあれば下の装置（別の壊せる壁の奥）を作動させる。なければ回転ノコを踏み台にする。 · 檻の中：檻を壊す
 JA	n314	ベンチ
 JA	h314	
 JA	n315	糸巻の破片
@@ -6291,7 +6291,7 @@ JA	h324
 JA	n325	ベンチ
 JA	h325	
 JA	n326	憑依者
-JA	h326	
+JA	h326	第3幕のみ：苔の洞穴の朽ちたチャペル。シャーマンの評議の間で石板の手前からシルクの跳躍で上の隠しエリアへ。壁を壊して大きな巻貝まで進む。
 JA	n327	深淵の哀歌
 JA	h327	
 JA	n328	ベンチ
@@ -6329,11 +6329,11 @@ JA	h343	この部屋では シルクの銛 を使う
 JA	n344	素材金属
 JA	h344	
 JA	n345	設計者
-JA	h345	
+JA	h345	聖域の礎の建築家の礼拝堂：設計者の鍵で開く。道具を25個集めると十二番目の設計者が売ってくれる。
 JA	n346	迷子のノミ
-JA	h346	樽の中：樽を壊す
+JA	h346	聖域の礎：カラクリウンパンムシが並ぶ部屋の向こう側。 · 樽の中：樽を壊す
 JA	n347	迷子のノミ
-JA	h347	樽の中：樽を壊す
+JA	h347	聖域の礎からは行けない。ウィスプの 茂みから壊せる天井を抜け、少し足場を進む。接着の爪とフェイのクロークが必要。 · 樽の中：樽を壊す
 JA	n348	ベンチ
 JA	h348	
 JA	n349	糸巻の破片
@@ -6357,7 +6357,7 @@ JA	h357
 JA	n358	ルーンのハープ
 JA	h358	紡ぎの巣アトラ：昇降機の縦穴の右側から入る部屋の左上の岩棚。ニードリンが必要。
 JA	n359	狩猟者
-JA	h359	
+JA	h359	最初から持っている。紡ぎの巣アトラのエヴァが強化する（苔の洞穴東端の扉をニードリンで開く）。他の紋章のスロットを27個解放すると完全に強化される。
 JA	n360	シルフソング
 JA	h360	
 JA	n361	糸巻の破片
@@ -6371,7 +6371,7 @@ JA	h364
 JA	n365	傷んだ ロザリーの紐
 JA	h365	
 JA	n366	魔導者
-JA	h366	イベントやキャラクターからの報酬
+JA	h366	「再誕の儀式」を達成：胆液の沼のねじれた芽を殻木の森のハイネに届ける（呪われる）。次に「手術の準備」：この扉の奥のヤーナビィがクルル&ベンジンの鋼鉄のトゲを求める（160ロザリー、第3幕は無料）。 · イベントやキャラクターからの報酬
 JA	n367	ベンチ
 JA	h367	
 JA	n368	素材金属
@@ -6451,7 +6451,7 @@ KO	h5
 KO	n6	심연 지도
 KO	h6	이 방에서 조사하면 얻는다.
 KO	n7	잃어버린 벼룩
-KO	h7	우리 안에 갇혀 있음: 부수기
+KO	h7	사냥꾼의 행진로: 짧은 플랫폼 도전 너머. 먼저 입구의 스카르 경비병을(를) 처치한다. · 우리 안에 갇혀 있음: 부수기
 KO	n8	묵주 목걸이
 KO	h8	실에 매달려 있음: 쳐서 떨어뜨리기
 KO	n9	샤크라
@@ -6463,7 +6463,7 @@ KO	h11	전투 아레나를 돌파하기
 KO	n12	의자
 KO	h12	
 KO	n13	야수
-KO	h13	이 방에서는 발톱 실 사용
+KO	h13	짐승의 예배당(사냥꾼의 행진로) 안, 흉포한 야수파리 처치 후. 바람 기류를 타고 간다.방랑자의 망토 필요. · 이 방에서는 발톱 실 사용
 KO	n14	샤크라
 KO	h14	
 KO	n15	기억 로켓
@@ -6493,7 +6493,7 @@ KO	h26
 KO	n27	벼락 그릇
 KO	h27	보존실 북동쪽, 부술 수 있는 벽 뒤. 보존 관리자 2마리가 지킨다. · 전투 아레나를 돌파하기
 KO	n28	거대 벼룩
-KO	h28	우리 안에 갇혀 있음: 부수기
+KO	h28	보존실: 풀어 주면 거대 벼룩이(가) 공격하니 처치해야 한다.페이 털 망토 필요. · 우리 안에 갇혀 있음: 부수기
 KO	n29	실타래 조각
 KO	h29	보존실 서쪽: 4층(벤트리카 역 한 층 아래)에서 서쪽으로 가서 가시를 피한다. 페이 털 망토, 발톱 실 필요.
 KO	n30	톱니심장 조각
@@ -6525,7 +6525,7 @@ KO	h42	3막 전용. 종의 심장부, 종의 집 위.솟구치는 실크 필요.
 KO	n43	묵주 은닉처
 KO	h43	
 KO	n44	잃어버린 벼룩
-KO	h44	
+KO	h44	종의 심장부: 자매 가지충을(를) 처치하고 오른쪽으로. 종의 광맥의 가장 위 터널.매달리기 필요.
 KO	n45	정령불 등
 KO	h45	정령의 덤불에서 불꽃의 아버지을(를) 처치한 뒤 그 핵의 잔해에서 얻는다. · 방의 보스를 쓰러뜨리면 나타남
 KO	n46	비스틀링 부르기
@@ -6581,7 +6581,7 @@ KO	h70
 KO	n71	실크 심장
 KO	h71	
 KO	n72	잃어버린 벼룩
-KO	h72	가지에 걸려 있음: 베어내기
+KO	h72	골수: 방 입구에서 플랫폼을 조금 지나서. 먼저 종 야수을(를) 처치하고 종의 성소을(를) 활성화해야 한다. · 가지에 걸려 있음: 베어내기
 KO	n73	제작금속
 KO	h73	
 KO	n74	의자
@@ -6613,13 +6613,13 @@ KO	h86
 KO	n87	재빠른 발걸음
 KO	h87	
 KO	n88	잃어버린 벼룩
-KO	h88	통 안: 부수기
+KO	h88	깊은 부두: 재빠른 발걸음을(를) 얻는 곳에서 왼쪽으로 달려 방 오른쪽 위 구석의 레버를 친다.재빠른 발걸음 필요. · 통 안: 부수기
 KO	n89	가중 허리끈
 KO	h89	순례자의 휴식처의 모트에게서 160 묵주에 구매. 3막에서는 여기(머나먼 들판 종의 길 역 서쪽 세로 방, 그의 시체 옆)에 있다. · 모트이(가) 가중 허리끈을(를) 보관
 KO	n90	실크 심장
 KO	h90	방의 보스를 쓰러뜨리면 나타남
 KO	n91	잃어버린 벼룩
-KO	h91	잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
+KO	h91	머나먼 들판: 순례자의 휴식처 쪽 문은 잠겨 있다. 머나먼 들판 종의 길 역의 비밀 구역으로 들어간다.방랑자의 망토, 매달리기 필요. · 잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
 KO	n92	의자
 KO	h92	
 KO	n93	실타래 조각
@@ -6633,7 +6633,7 @@ KO	h96
 KO	n97	의자
 KO	h97	
 KO	n98	잃어버린 벼룩
-KO	h98	우리 안에 갇혀 있음: 부수기
+KO	h98	머나먼 들판: 우리를 치거나 옆의 압력판을 밟으면 스카르 정찰대이(가) 나타난다. · 우리 안에 갇혀 있음: 부수기
 KO	n99	의자
 KO	h99	이 방에서는 발톱 실 사용
 KO	n100	잔디 인형
@@ -6673,7 +6673,7 @@ KO	h116
 KO	n117	방직자 모형
 KO	h117	뼈의 바닥: 이끼 집 서쪽, 벌레의 길 입구 아래.
 KO	n118	방랑자
-KO	h118	
+KO	h118	뼈의 무덤의 방랑자의 예배당 안.
 KO	n119	결합된 심장
 KO	h119	베르다니아에서 클로버 춤꾼들을(를) 처치한다.
 KO	n120	의자
@@ -6707,7 +6707,7 @@ KO	h133	풍화된 계단 서쪽, 플랫폼 도전 끝. 발톱 실, 페이 털 �
 KO	n134	기억 로켓
 KO	h134	카라크의 모래밭: 왼쪽 첫 번째 큰 방.발톱 실 필요.
 KO	n135	잃어버린 벼룩
-KO	h135	
+KO	h135	카라크의 모래밭: 방 위쪽, 오른쪽 굳은 산호 뒤(솟구치는 실크(으)로도 가능).
 KO	n136	벼락의 가는 실
 KO	h136	벼락둥지에서 벼락벌레을(를) 처치한 뒤. · 벼락벌레 처치 후
 KO	n137	제작금속
@@ -6715,7 +6715,7 @@ KO	h137
 KO	n138	자철석 주사위
 KO	h138	럼블의 묵주가 바닥날 때까지 주사위에서 이긴다(톱니바퀴 춤꾼들 처치 또는 발톱 실 획득 전). 이후엔 그의 시체 옆에 있고, 3막에서는 그린들이(가) 300 묵주에 판다.
 KO	n139	잃어버린 벼룩
-KO	h139	잠든 벼룩: 깨우기
+KO	h139	풍화된 계단: 종의 길 역 왼쪽 방의 위쪽.매달리기 필요. · 잠든 벼룩: 깨우기
 KO	n140	야수 조각
 KO	h140	
 KO	n141	회색 증표
@@ -6765,7 +6765,7 @@ KO	h162	머나먼 들판 아래쪽, 깊은 부두 아래 입구 옆: 죽은 제�
 KO	n163	실타래 조각
 KO	h163	깊은 부두 남동쪽: 발톱 실(으)로 남동쪽 구석의 철문을 열고 해치로 내려가 안쪽 벽의 폭발 바위를 부순 뒤 가시와 용암 도전을 통과한다. 발톱 실, 매달리기 필요(페이 털 망토이(가) 있으면 쉬움). · 이 방에서는 발톱 실 사용
 KO	n164	잃어버린 벼룩
-KO	h164	잠든 벼룩: 깨우기
+KO	h164	깊은 부두 아래쪽(발톱 실(으)로 문을 연다). 적 연속 전투가 지킨다.발톱 실 필요. · 잠든 벼룩: 깨우기
 KO	n165	의자
 KO	h165	
 KO	n166	가면 조각
@@ -6777,7 +6777,7 @@ KO	h168
 KO	n169	기억 로켓
 KO	h169	깊은 부두, 잠수종 서쪽. 먼저 감독관 형제들 시그니스 & 그론을(를) 처치한다.발톱 실 필요.
 KO	n170	잃어버린 벼룩
-KO	h170	잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
+KO	h170	깊은 부두: 종의 길 역 왼쪽, 부술 수 있는 벽 뒤. · 잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
 KO	n171	닳은 묵주 줄
 KO	h171	
 KO	n172	단순한 열쇠
@@ -6785,7 +6785,7 @@ KO	h172	죄인의 길 북동쪽: 바퀴관리자을(를) 처치하면 떨어뜨�
 KO	n173	조각 꾸러미
 KO	h173	
 KO	n174	잃어버린 벼룩
-KO	h174	가지에 걸려 있음: 베어내기
+KO	h174	담즙의 늪: 배기 오르간 위쪽 입구 왼쪽, 배기 오르간 안의 비밀 통로로 간다. 먼저 안개을(를) 통과해야 한다. · 가지에 걸려 있음: 베어내기
 KO	n175	종의 길
 KO	h175	
 KO	n176	샤크라
@@ -6795,7 +6795,7 @@ KO	h177
 KO	n178	의자
 KO	h178	
 KO	n179	잃어버린 벼룩
-KO	h179	잠든 벼룩: 깨우기
+KO	h179	죄인의 길: 근처를 진흙바퀴이(가) 돌아다니다 다가가면 공격한다. · 잠든 벼룩: 깨우기
 KO	n180	가시 팔찌
 KO	h180	죄인의 길: 회색 황야에서 오는 통로 동쪽 끝 구덩이 바닥.
 KO	n181	절인 진흙구더기
@@ -6813,7 +6813,7 @@ KO	h186	회색 황야, 샤크라의 벤치 위: 집까지 반걸음 북동쪽 �
 KO	n187	조각 꾸러미
 KO	h187	
 KO	n188	잃어버린 벼룩
-KO	h188	잠든 벼룩: 깨우기
+KO	h188	회색 황야: 왼쪽 탑 꼭대기.매달리기 필요. · 잠든 벼룩: 깨우기
 KO	n189	묵주 은닉처
 KO	h189	
 KO	n190	샤크라
@@ -6823,7 +6823,7 @@ KO	h191
 KO	n192	닳은 묵주 줄
 KO	h192	
 KO	n193	잃어버린 벼룩
-KO	h193	통 안: 부수기
+KO	h193	회색 황야: 오른쪽 벽에 붙어 풍선을 밟고 오른다. 먼저 까마귀 호수의 적 연속 전투를 이긴다. · 통 안: 부수기
 KO	n194	삼중 핀
 KO	h194	회색 황야 동쪽 끝, 까마귀 호수 위의 숨겨진 동굴.
 KO	n195	닳은 묵주 줄
@@ -6831,7 +6831,7 @@ KO	h195
 KO	n196	기억 로켓
 KO	h196	회색 황야, 종의 길 역 서쪽. 조건 없음.
 KO	n197	사신
-KO	h197	
+KO	h197	회색 황야 서쪽, 황야날개 경기장 바로 위의 사신의 예배당: 플랫폼과 여러 적과의 전투 뒤 꼭대기의 시체를 조사한다. 나가면 예배당은 영영 닫힌다.
 KO	n198	뼈 두루마리
 KO	h198	회색 황야, 집까지 반걸음 동쪽.
 KO	n199	실 폭풍
@@ -6863,7 +6863,7 @@ KO	h211
 KO	n212	결속의 비축구
 KO	h212	왕의 궁정에서 두 번째 파수병을(를) 처치하고 소원 「최후의 관객」을(를) 완료하면 받는다(톱니심장 필요). · 두 번째 파수병 처치 후
 KO	n213	잃어버린 벼룩
-KO	h213	우리 안에 갇혀 있음: 부수기
+KO	h213	속삭이는 금고: 방 위쪽. 왼쪽 중간의 상자를 밀어 올라간다.매달리기 필요. · 우리 안에 갇혀 있음: 부수기
 KO	n214	무거운 묵주 목걸이
 KO	h214	전투 아레나를 돌파하기
 KO	n215	창백 기름
@@ -6885,7 +6885,7 @@ KO	h222	속삭이는 금고: 금고지기 카르디니우스의 방.
 KO	n223	금고지기의 선율
 KO	h223	
 KO	n224	잃어버린 벼룩
-KO	h224	잠든 벼룩: 깨우기 · 이 방에서는 발톱 실 사용
+KO	h224	속삭이는 금고: 긴 플랫폼 구간 너머. 금고지기 카르디니우스의 방 아래 방에서 커튼 뒤로 뛰어 들어간다.발톱 실, 매달리기 필요. · 잠든 벼룩: 깨우기 · 이 방에서는 발톱 실 사용
 KO	n225	무거운 묵주 목걸이
 KO	h225	이 방에서는 발톱 실 사용
 KO	n226	찬송가 실린더
@@ -6957,7 +6957,7 @@ KO	h258
 KO	n259	의자
 KO	h259	
 KO	n260	잃어버린 벼룩
-KO	h260	가지에 걸려 있음: 베어내기
+KO	h260	담즙의 늪: 부술 수 있는 벽 뒤. 구하기 전에 묵주 도둑 두 마리를 처치한다. · 가지에 걸려 있음: 베어내기
 KO	n261	신속 투척기
 KO	h261	담즙의 늪: 부술 수 있는 천장 위의 숨겨진 방.
 KO	n262	가면 조각
@@ -6977,7 +6977,7 @@ KO	h268
 KO	n269	기억 로켓
 KO	h269	담즙의 늪: 숨겨진 벤치 바로 서쪽, 부술 수 있는 고치 속 시체가 들고 있다. 고치를 부수기 전엔 보이지 않는다.페이 털 망토 필요. · 실에 매달려 있음: 쳐서 떨어뜨리기
 KO	n270	잃어버린 벼룩
-KO	h270	
+KO	h270	담즙의 늪: 비밀 벤치 방 위.매달리기 필요.
 KO	n271	추적자의 영혼
 KO	h271	
 KO	n272	망가진 도구
@@ -6993,7 +6993,7 @@ KO	h276
 KO	n277	의자
 KO	h277	
 KO	n278	잃어버린 벼룩
-KO	h278	가지에 걸려 있음: 베어내기
+KO	h278	갑목의 숲: 가면초 여러 마리가 있는 구간 아래. 방 위쪽에서 내려가야 한다. · 가지에 걸려 있음: 베어내기
 KO	n279	종의 길
 KO	h279	
 KO	n280	의자
@@ -7019,7 +7019,7 @@ KO	h289	우리 안에 갇혀 있음: 부수기
 KO	n290	의자
 KO	h290	
 KO	n291	잃어버린 벼룩
-KO	h291	잠든 벼룩: 깨우기
+KO	h291	석판: 벤치 위, 입구 왼쪽 위의 작은 방.페이 털 망토 필요. · 잠든 벼룩: 깨우기
 KO	n292	룬 격노
 KO	h292	
 KO	n293	방직자 모형
@@ -7061,9 +7061,9 @@ KO	h310
 KO	n311	의자
 KO	h311	
 KO	n312	잃어버린 벼룩
-KO	h312	잠든 벼룩: 깨우기
+KO	h312	합창의 방: 플랫폼 구간 너머. · 잠든 벼룩: 깨우기
 KO	n313	잃어버린 벼룩
-KO	h313	우리 안에 갇혀 있음: 부수기
+KO	h313	합창의 방: 부술 수 있는 벽 뒤. 방랑자의 망토이(가) 있으면 아래 장치(다른 부술 수 있는 벽 뒤)를 작동, 없으면 톱날을 밟고 튀어 오른다. · 우리 안에 갇혀 있음: 부수기
 KO	n314	의자
 KO	h314	
 KO	n315	실타래 조각
@@ -7089,7 +7089,7 @@ KO	h324
 KO	n325	의자
 KO	h325	
 KO	n326	주술사
-KO	h326	
+KO	h326	3막 전용: 이끼 동굴의 황폐한 예배당. 주술사 회의실의 석판 바로 앞에서 솟구치는 실크(으)로 위의 숨겨진 구역에 가서 벽을 부수며 큰 달팽이 껍데기까지 간다.솟구치는 실크 필요.
 KO	n327	깊은 곳의 애도가
 KO	h327	
 KO	n328	의자
@@ -7127,11 +7127,11 @@ KO	h343	이 방에서는 발톱 실 사용
 KO	n344	제작금속
 KO	h344	
 KO	n345	설계자
-KO	h345	
+KO	h345	지하 작업장의 건축가의 예배당: 설계자의 열쇠(으)로 연다. 도구 25개를 모으면 설계자-13이(가) 판다.
 KO	n346	잃어버린 벼룩
-KO	h346	통 안: 부수기
+KO	h346	지하 작업장: 톱니바퀴 운반자 여러 대가 있는 방 건너편. · 통 안: 부수기
 KO	n347	잃어버린 벼룩
-KO	h347	통 안: 부수기
+KO	h347	지하 작업장에서는 갈 수 없다. 정령의 덤불에서 부술 수 있는 천장을 지나 플랫폼을 조금 넘는다.매달리기, 페이 털 망토 필요. · 통 안: 부수기
 KO	n348	의자
 KO	h348	
 KO	n349	실타래 조각
@@ -7155,7 +7155,7 @@ KO	h357
 KO	n358	룬 하프
 KO	h358	방직둥지 아틀라: 승강기 통로 오른쪽으로 들어가는 방의 왼쪽 위 턱.바늘의 선율 필요.
 KO	n359	사냥꾼
-KO	h359	
+KO	h359	처음부터 가지고 있다. 방직둥지 아틀라의 에바이(가) 강화한다(이끼 동굴 동쪽 끝의 문을 바늘의 선율(으)로 연다). 다른 문장 슬롯 27개를 열면 완전히 강화된다.
 KO	n360	실프의 노래
 KO	h360	
 KO	n361	실타래 조각
@@ -7169,7 +7169,7 @@ KO	h364
 KO	n365	닳은 묵주 줄
 KO	h365	
 KO	n366	마녀
-KO	h366	이벤트나 인물의 보상
+KO	h366	「부활의 의식」 완료: 담즙의 늪의 뒤틀린 싹을(를) 갑목의 숲의 회색 뿌리에게 가져간다(저주받음). 다음 「기생충 제거 수술」: 이 문 뒤의 야르나비이(가) 크룰와(과) 벤진의 강철 가시을(를) 요구한다(160 묵주, 3막엔 무료). · 이벤트나 인물의 보상
 KO	n367	의자
 KO	h367	
 KO	n368	제작금속
@@ -7249,7 +7249,7 @@ ZH	h5
 ZH	n6	深渊地图
 ZH	h6	在此房间调查即可获得。
 ZH	n7	走失的跳蚤
-ZH	h7	关在笼子里：打破笼子
+ZH	h7	猎者小径：一小段平台挑战之后。需先击败入口处的斯卡尔守卫。 · 关在笼子里：打破笼子
 ZH	n8	念珠项链
 ZH	h8	挂在丝线上：击打使其掉落
 ZH	n9	沙克拉
@@ -7261,7 +7261,7 @@ ZH	h11	通过战斗竞技场
 ZH	n12	长椅
 ZH	h12	
 ZH	n13	野兽
-ZH	h13	此房间需要使用飞针冲刺
+ZH	h13	野兽礼拜堂（猎者小径）内，击败残暴的兽蝇后。乘气流到达。需要飘泊者披风。 · 此房间需要使用飞针冲刺
 ZH	n14	沙克拉
 ZH	h14	
 ZH	n15	忆境纪念盒
@@ -7291,7 +7291,7 @@ ZH	h26
 ZH	n27	电枢球
 ZH	h27	忆廊东北，可破坏的墙后，由2只忆廊使徒守卫。 · 通过战斗竞技场
 ZH	n28	巨蚤
-ZH	h28	关在笼子里：打破笼子
+ZH	h28	忆廊：解救后巨蚤会攻击，需将其击败。需要雪灵披风。 · 关在笼子里：打破笼子
 ZH	n29	灵丝轴碎片
 ZH	h29	忆廊西侧：从四层（圣脉枢管站下一层）向西走，避开尖刺。需要雪灵披风和飞针冲刺。
 ZH	n30	机心部件
@@ -7323,7 +7323,7 @@ ZH	h42	仅第3幕。钟心镇，钟居上方。需要灵丝升腾。
 ZH	n43	念珠藏匿处
 ZH	h43	
 ZH	n44	走失的跳蚤
-ZH	h44	
+ZH	h44	钟心镇：击败碎裂者长姊后向右，钟脉最上方的隧道。需要蛛攀术。
 ZH	n45	灵火提灯
 ZH	h45	在火灵竹丛击败炽焰之父后，从其核心残骸中获得。 · 击败房间首领后出现
 ZH	n46	唤兽曲
@@ -7379,7 +7379,7 @@ ZH	h70
 ZH	n71	丝之心
 ZH	h71	
 ZH	n72	走失的跳蚤
-ZH	h72	卡在树枝间：砍断树枝
+ZH	h72	髓骨洞窟：从房间起点经过一段平台跳跃。需先击败钟道兽并启动钟殿。 · 卡在树枝间：砍断树枝
 ZH	n73	制造金属
 ZH	h73	
 ZH	n74	长椅
@@ -7411,13 +7411,13 @@ ZH	h86
 ZH	n87	疾风步
 ZH	h87	
 ZH	n88	走失的跳蚤
-ZH	h88	在木桶里：打破木桶
+ZH	h88	深坞：从获得疾风步处向左跑，击打房间右上角的拉杆。需要疾风步。 · 在木桶里：打破木桶
 ZH	n89	负重环带
 ZH	h89	在朝圣者憩所向莫特以160念珠购买。第3幕时出现在这里（远野钟道站以西的竖直房间，他的尸体旁）。 · 莫特留下了负重环带
 ZH	n90	丝之心
 ZH	h90	击败房间首领后出现
 ZH	n91	走失的跳蚤
-ZH	h91	沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
+ZH	h91	远野：朝圣者憩所的栅门锁着；从远野钟道站的秘密区域进入。需要飘泊者披风和蛛攀术。 · 沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
 ZH	n92	长椅
 ZH	h92	
 ZH	n93	灵丝轴碎片
@@ -7431,7 +7431,7 @@ ZH	h96
 ZH	n97	长椅
 ZH	h97	
 ZH	n98	走失的跳蚤
-ZH	h98	关在笼子里：打破笼子
+ZH	h98	远野：击打笼子或踩到旁边的压力板会出现斯卡尔斥候。 · 关在笼子里：打破笼子
 ZH	n99	长椅
 ZH	h99	此房间需要使用飞针冲刺
 ZH	n100	草娃娃
@@ -7471,7 +7471,7 @@ ZH	h116
 ZH	n117	编织者雕像
 ZH	h117	骸底镇：苔栖乡以西，沙噬虫道入口下方。
 ZH	n118	漫游者
-ZH	h118	
+ZH	h118	骸冢的流浪者礼拜堂内。
 ZH	n119	双生之心
 ZH	h119	在翠庭击败三叶草舞者。
 ZH	n120	长椅
@@ -7505,7 +7505,7 @@ ZH	h133	风蚀长阶西侧，平台挑战的尽头。需要飞针冲刺和雪灵
 ZH	n134	忆境纪念盒
 ZH	h134	卡拉卡沙川：左边第一个大房间。需要飞针冲刺。
 ZH	n135	走失的跳蚤
-ZH	h135	
+ZH	h135	卡拉卡沙川：房间顶部，右侧结壳珊瑚之后（或用灵丝升腾）。
 ZH	n136	伏特丝
 ZH	h136	在电荷巢穴击败伏特维姆后。 · 击败伏特维姆之后
 ZH	n137	制造金属
@@ -7513,7 +7513,7 @@ ZH	h137
 ZH	n138	磁石骰
 ZH	h138	掷骰子赢兰布尔，直到他输光念珠（在击败机枢舞者或获得飞针冲刺之前）。之后在他的尸体旁；第3幕由格林德尔以300念珠出售。
 ZH	n139	走失的跳蚤
-ZH	h139	沉睡的跳蚤：叫醒它
+ZH	h139	风蚀长阶：钟道站左侧房间的顶部。需要蛛攀术。 · 沉睡的跳蚤：叫醒它
 ZH	n140	兽甲碎片
 ZH	h140	
 ZH	n141	灰色忆痕
@@ -7563,7 +7563,7 @@ ZH	h162	远野下部，深坞下方入口旁：一只死去的炼岩工身上。
 ZH	n163	灵丝轴碎片
 ZH	h163	深坞东南：用飞针冲刺打开东南角的栅门，从舱口下去，打碎远处墙上的爆炸岩，通过尖刺与熔岩挑战。需要飞针冲刺和蛛攀术（有雪灵披风更容易）。 · 此房间需要使用飞针冲刺
 ZH	n164	走失的跳蚤
-ZH	h164	沉睡的跳蚤：叫醒它
+ZH	h164	深坞下层（门要用飞针冲刺打开），有一波敌人把守。需要飞针冲刺。 · 沉睡的跳蚤：叫醒它
 ZH	n165	长椅
 ZH	h165	
 ZH	n166	面具碎片
@@ -7575,7 +7575,7 @@ ZH	h168
 ZH	n169	忆境纪念盒
 ZH	h169	深坞，潜水钟以西。需先击败监工兄弟 西格尼斯 & 格隆。需要飞针冲刺。
 ZH	n170	走失的跳蚤
-ZH	h170	沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
+ZH	h170	深坞：钟道站左侧可破坏的墙后。 · 沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
 ZH	n171	朽损念珠串
 ZH	h171	
 ZH	n172	简易钥匙
@@ -7583,7 +7583,7 @@ ZH	h172	罪途东北：击败蟑螂监管者后掉落。 · 拾取罪途的笼�
 ZH	n173	碎片包
 ZH	h173	
 ZH	n174	走失的跳蚤
-ZH	h174	卡在树枝间：砍断树枝
+ZH	h174	腐汁泽：废鸣管风琴上方入口左侧，经废鸣管风琴内的秘密通道到达。需先穿过迷瘴。 · 卡在树枝间：砍断树枝
 ZH	n175	钟道
 ZH	h175	
 ZH	n176	沙克拉
@@ -7593,7 +7593,7 @@ ZH	h177
 ZH	n178	长椅
 ZH	h178	
 ZH	n179	走失的跳蚤
-ZH	h179	沉睡的跳蚤：叫醒它
+ZH	h179	罪途：附近有淤秽蟑螂游荡，靠近时会攻击。 · 沉睡的跳蚤：叫醒它
 ZH	n180	棘刺手环
 ZH	h180	罪途：从灰沼过来的通道东端，坑底。
 ZH	n181	腌淤秽蛆
@@ -7611,7 +7611,7 @@ ZH	h186	灰沼，沙克拉长椅上方：爬上中途酒馆东北方的木板，
 ZH	n187	碎片包
 ZH	h187	
 ZH	n188	走失的跳蚤
-ZH	h188	沉睡的跳蚤：叫醒它
+ZH	h188	灰沼：左边塔楼的顶端。需要蛛攀术。 · 沉睡的跳蚤：叫醒它
 ZH	n189	念珠藏匿处
 ZH	h189	
 ZH	n190	沙克拉
@@ -7621,7 +7621,7 @@ ZH	h191
 ZH	n192	朽损念珠串
 ZH	h192	
 ZH	n193	走失的跳蚤
-ZH	h193	在木桶里：打破木桶
+ZH	h193	灰沼：贴着右墙踩气球弹上去。需先打败鸦虫湖的一波敌人。 · 在木桶里：打破木桶
 ZH	n194	三重镖
 ZH	h194	灰沼东缘，鸦虫湖上方的隐藏洞穴。
 ZH	n195	朽损念珠串
@@ -7629,7 +7629,7 @@ ZH	h195
 ZH	n196	忆境纪念盒
 ZH	h196	灰沼，钟道站以西。无条件。
 ZH	n197	收割者
-ZH	h197	
+ZH	h197	灰沼西部、荒沼翼主竞技场正上方的收割者礼拜堂：经过平台跳跃和与多名敌人的战斗后，调查顶部的尸体。离开后礼拜堂将永久关闭。
 ZH	n198	骨卷轴
 ZH	h198	灰沼，中途酒馆以东。
 ZH	n199	灵丝风暴
@@ -7661,7 +7661,7 @@ ZH	h211
 ZH	n212	储备缚丝
 ZH	h212	在高庭击败次席戍卫并完成心愿「最终会面」后获得（需要机心）。 · 击败次席戍卫之后
 ZH	n213	走失的跳蚤
-ZH	h213	关在笼子里：打破笼子
+ZH	h213	低语书库：房间顶部；推动左侧中间的箱子爬上去。需要蛛攀术。 · 关在笼子里：打破笼子
 ZH	n214	沉甸甸的念珠项链
 ZH	h214	通过战斗竞技场
 ZH	n215	苍白油
@@ -7683,7 +7683,7 @@ ZH	h222	低语书库：书库管理员 卡迪尼乌斯的房间。
 ZH	n223	管理员的旋律
 ZH	h223	
 ZH	n224	走失的跳蚤
-ZH	h224	沉睡的跳蚤：叫醒它 · 此房间需要使用飞针冲刺
+ZH	h224	低语书库：一长段平台跳跃之后；在书库管理员 卡迪尼乌斯房间下方的房间里跳到帘子后面进入。需要飞针冲刺和蛛攀术。 · 沉睡的跳蚤：叫醒它 · 此房间需要使用飞针冲刺
 ZH	n225	沉甸甸的念珠项链
 ZH	h225	此房间需要使用飞针冲刺
 ZH	n226	圣咏音筒
@@ -7755,7 +7755,7 @@ ZH	h258
 ZH	n259	长椅
 ZH	h259	
 ZH	n260	走失的跳蚤
-ZH	h260	卡在树枝间：砍断树枝
+ZH	h260	腐汁泽：可破坏的墙后；解救前需击败两只念珠窃贼。 · 卡在树枝间：砍断树枝
 ZH	n261	速射索
 ZH	h261	腐汁泽：可破坏天花板上方的隐藏房间。
 ZH	n262	面具碎片
@@ -7775,7 +7775,7 @@ ZH	h268
 ZH	n269	忆境纪念盒
 ZH	h269	腐汁泽：隐藏长椅正西方，可破坏的茧中尸体持有。打破茧之前看不到。需要雪灵披风。 · 挂在丝线上：击打使其掉落
 ZH	n270	走失的跳蚤
-ZH	h270	
+ZH	h270	腐汁泽：秘密长椅房间的上方。需要蛛攀术。
 ZH	n271	追寻者之魂
 ZH	h271	
 ZH	n272	损坏的工具
@@ -7791,7 +7791,7 @@ ZH	h276
 ZH	n277	长椅
 ZH	h277	
 ZH	n278	走失的跳蚤
-ZH	h278	卡在树枝间：砍断树枝
+ZH	h278	壳木林：一排假面丽花所在区域的下方，需从房间上方过去。 · 卡在树枝间：砍断树枝
 ZH	n279	钟道
 ZH	h279	
 ZH	n280	长椅
@@ -7817,7 +7817,7 @@ ZH	h289	关在笼子里：打破笼子
 ZH	n290	长椅
 ZH	h290	
 ZH	n291	走失的跳蚤
-ZH	h291	沉睡的跳蚤：叫醒它
+ZH	h291	罪石牢狱：长椅上方，开口左上方的小隔间。需要雪灵披风。 · 沉睡的跳蚤：叫醒它
 ZH	n292	符文之怒
 ZH	h292	
 ZH	n293	编织者雕像
@@ -7859,9 +7859,9 @@ ZH	h310
 ZH	n311	长椅
 ZH	h311	
 ZH	n312	走失的跳蚤
-ZH	h312	沉睡的跳蚤：叫醒它
+ZH	h312	圣咏殿：一段平台跳跃之后。 · 沉睡的跳蚤：叫醒它
 ZH	n313	走失的跳蚤
-ZH	h313	关在笼子里：打破笼子
+ZH	h313	圣咏殿：可破坏的墙后。有飘泊者披风可启动下方机关（在另一道可破坏的墙后）；否则踩锯片弹上去。 · 关在笼子里：打破笼子
 ZH	n314	长椅
 ZH	h314	
 ZH	n315	灵丝轴碎片
@@ -7887,7 +7887,7 @@ ZH	h324
 ZH	n325	长椅
 ZH	h325	
 ZH	n326	萨满
-ZH	h326	
+ZH	h326	仅第3幕：苔藓洞穴的颓败教堂。在萨满议事厅的石板前用灵丝升腾飞上隐藏区域，打破墙壁直到巨大的蜗牛壳。
 ZH	n327	深邃挽歌
 ZH	h327	
 ZH	n328	长椅
@@ -7925,11 +7925,11 @@ ZH	h343	此房间需要使用飞针冲刺
 ZH	n344	制造金属
 ZH	h344	
 ZH	n345	建筑师
-ZH	h345	
+ZH	h345	圣堡工厂的建筑师礼拜堂：用建筑师钥匙打开，集齐25件工具后第十二席建筑师才会出售。
 ZH	n346	走失的跳蚤
-ZH	h346	在木桶里：打破木桶
+ZH	h346	圣堡工厂：有多台机枢搬运工的房间另一侧。 · 在木桶里：打破木桶
 ZH	n347	走失的跳蚤
-ZH	h347	在木桶里：打破木桶
+ZH	h347	无法从圣堡工厂到达：从火灵竹丛穿过可破坏的天花板，再经过一些平台。需要蛛攀术和雪灵披风。 · 在木桶里：打破木桶
 ZH	n348	长椅
 ZH	h348	
 ZH	n349	灵丝轴碎片
@@ -7953,7 +7953,7 @@ ZH	h357
 ZH	n358	符文竖琴
 ZH	h358	阿特拉织巢：从升降机井右侧进入的房间的左上岩架。需要织忆弦针。
 ZH	n359	猎手
-ZH	h359	
+ZH	h359	开局即有。阿特拉织巢的伊娃可将其升级（用织忆弦针打开苔藓洞穴最东端的门）；解锁其他纹章共27个槽位后可完全升级。
 ZH	n360	风灵谣
 ZH	h360	
 ZH	n361	灵丝轴碎片
@@ -7967,7 +7967,7 @@ ZH	h364
 ZH	n365	朽损念珠串
 ZH	h365	
 ZH	n366	女巫
-ZH	h366	事件或角色的奖励
+ZH	h366	完成「重生仪式」：把腐汁泽的畸芽交给壳木林的灰根（会被诅咒）。再完成「寄生手术」：此门后的雅纳碧需要克鲁尔和班金的钢棘（160念珠；第3幕免费）。 · 事件或角色的奖励
 ZH	n367	长椅
 ZH	h367	
 ZH	n368	制造金属
@@ -8047,7 +8047,7 @@ ZH_TW	h5
 ZH_TW	n6	深淵地圖
 ZH_TW	h6	在此房間調查即可獲得。
 ZH_TW	n7	走失的跳蚤
-ZH_TW	h7	關在籠子裡：打破籠子
+ZH_TW	h7	獵手的行軍道：一小段平台挑戰之後。需先擊敗入口處的斯卡爾守衛。 · 關在籠子裡：打破籠子
 ZH_TW	n8	念珠項鍊
 ZH_TW	h8	掛在絲線上：擊打使其掉落
 ZH_TW	n9	沙克拉
@@ -8059,7 +8059,7 @@ ZH_TW	h11	通過戰鬥競技場
 ZH_TW	n12	長椅
 ZH_TW	h12	
 ZH_TW	n13	野獸
-ZH_TW	h13	此房間需要使用飛針衝刺
+ZH_TW	h13	野獸禮拜堂（獵手的行軍道）內，擊敗殘暴的獸虻後。乘氣流到達。需要飄泊者斗篷。 · 此房間需要使用飛針衝刺
 ZH_TW	n14	沙克拉
 ZH_TW	h14	
 ZH_TW	n15	回憶掛墜盒
@@ -8089,7 +8089,7 @@ ZH_TW	h26
 ZH_TW	n27	電樞球
 ZH_TW	h27	銘錄館東北，可破壞的牆後，由2隻銘錄館使徒守衛。 · 通過戰鬥競技場
 ZH_TW	n28	巨大跳蚤
-ZH_TW	h28	關在籠子裡：打破籠子
+ZH_TW	h28	銘錄館：解救後巨大跳蚤會攻擊，需將其擊敗。需要雪靈斗篷。 · 關在籠子裡：打破籠子
 ZH_TW	n29	靈絲軸碎片
 ZH_TW	h29	銘錄館西側：從四層（聖脈樞管站下一層）向西走，避開尖刺。需要雪靈斗篷和飛針衝刺。
 ZH_TW	n30	機心部件
@@ -8121,7 +8121,7 @@ ZH_TW	h42	僅第3幕。鐘心鎮，鐘屋上方。需要靈絲升騰。
 ZH_TW	n43	念珠藏匿處
 ZH_TW	h43	
 ZH_TW	n44	走失的跳蚤
-ZH_TW	h44	
+ZH_TW	h44	鐘心鎮：擊敗碎裂者長姊後向右，鐘脈最上方的隧道。需要蛛攀術。
 ZH_TW	n45	靈火提燈
 ZH_TW	h45	在火靈竹叢擊敗熾焰之父後，從其核心殘骸中獲得。 · 擊敗房間首領後出現
 ZH_TW	n46	喚獸曲
@@ -8177,7 +8177,7 @@ ZH_TW	h70
 ZH_TW	n71	絲之心
 ZH_TW	h71	
 ZH_TW	n72	走失的跳蚤
-ZH_TW	h72	卡在樹枝間：砍斷樹枝
+ZH_TW	h72	骨髓地基：從房間起點經過一段平台跳躍。需先擊敗鐘道獸並啟動鐘殿。 · 卡在樹枝間：砍斷樹枝
 ZH_TW	n73	工匠金屬
 ZH_TW	h73	
 ZH_TW	n74	長椅
@@ -8209,13 +8209,13 @@ ZH_TW	h86
 ZH_TW	n87	疾風步
 ZH_TW	h87	
 ZH_TW	n88	走失的跳蚤
-ZH_TW	h88	在木桶裡：打破木桶
+ZH_TW	h88	深塢：從獲得疾風步處向左跑，擊打房間右上角的拉桿。需要疾風步。 · 在木桶裡：打破木桶
 ZH_TW	n89	負重腰帶
 ZH_TW	h89	在朝聖者憩所向莫特以160念珠購買。第3幕時出現在這裡（遠野鐘道站以西的豎直房間，他的屍體旁）。 · 莫特留下了負重腰帶
 ZH_TW	n90	絲之心
 ZH_TW	h90	擊敗房間首領後出現
 ZH_TW	n91	走失的跳蚤
-ZH_TW	h91	沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
+ZH_TW	h91	遠野：朝聖者憩所的柵門鎖著；從遠野鐘道站的秘密區域進入。需要飄泊者斗篷和蛛攀術。 · 沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
 ZH_TW	n92	長椅
 ZH_TW	h92	
 ZH_TW	n93	靈絲軸碎片
@@ -8229,7 +8229,7 @@ ZH_TW	h96
 ZH_TW	n97	長椅
 ZH_TW	h97	
 ZH_TW	n98	走失的跳蚤
-ZH_TW	h98	關在籠子裡：打破籠子
+ZH_TW	h98	遠野：擊打籠子或踩到旁邊的壓力板會出現斯卡爾斥候。 · 關在籠子裡：打破籠子
 ZH_TW	n99	長椅
 ZH_TW	h99	此房間需要使用飛針衝刺
 ZH_TW	n100	草娃娃
@@ -8269,7 +8269,7 @@ ZH_TW	h116
 ZH_TW	n117	編織者雕像
 ZH_TW	h117	骸底鎮：苔棲鄉以西，蠕蟲甬道入口下方。
 ZH_TW	n118	漫遊者
-ZH_TW	h118	
+ZH_TW	h118	骸骨墓地的流浪者禮拜堂內。
 ZH_TW	n119	雙生之心
 ZH_TW	h119	在翠庭擊敗三葉草舞者。
 ZH_TW	n120	長椅
@@ -8303,7 +8303,7 @@ ZH_TW	h133	風蝕長階西側，平台挑戰的盡頭。需要飛針衝刺和雪
 ZH_TW	n134	回憶掛墜盒
 ZH_TW	h134	卡拉克沙地：左邊第一個大房間。需要飛針衝刺。
 ZH_TW	n135	走失的跳蚤
-ZH_TW	h135	
+ZH_TW	h135	卡拉克沙地：房間頂部，右側結殼珊瑚之後（或用靈絲升騰）。
 ZH_TW	n136	雷電纖維
 ZH_TW	h136	在雷電巢穴擊敗雷電維姆後。 · 擊敗雷電維姆之後
 ZH_TW	n137	工匠金屬
@@ -8311,7 +8311,7 @@ ZH_TW	h137
 ZH_TW	n138	磁石骰子
 ZH_TW	h138	擲骰子贏蘭布爾，直到他輸光念珠（在擊敗機樞舞者或獲得飛針衝刺之前）。之後在他的屍體旁；第3幕由格林德爾以300念珠出售。
 ZH_TW	n139	走失的跳蚤
-ZH_TW	h139	沉睡的跳蚤：叫醒牠
+ZH_TW	h139	風蝕長階：鐘道站左側房間的頂部。需要蛛攀術。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n140	獸甲碎片
 ZH_TW	h140	
 ZH_TW	n141	灰色紀念章
@@ -8361,7 +8361,7 @@ ZH_TW	h162	遠野下部，深塢下方入口旁：一隻死去的煉岩工身上
 ZH_TW	n163	靈絲軸碎片
 ZH_TW	h163	深塢東南：用飛針衝刺打開東南角的柵門，從艙口下去，打碎遠處牆上的爆炸岩，通過尖刺與熔岩挑戰。需要飛針衝刺和蛛攀術（有雪靈斗篷更容易）。 · 此房間需要使用飛針衝刺
 ZH_TW	n164	走失的跳蚤
-ZH_TW	h164	沉睡的跳蚤：叫醒牠
+ZH_TW	h164	深塢下層（門要用飛針衝刺打開），有一波敵人把守。需要飛針衝刺。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n165	長椅
 ZH_TW	h165	
 ZH_TW	n166	面具碎片
@@ -8373,7 +8373,7 @@ ZH_TW	h168
 ZH_TW	n169	回憶掛墜盒
 ZH_TW	h169	深塢，潛水鐘以西。需先擊敗監工兄弟 西格尼斯 & 格隆。需要飛針衝刺。
 ZH_TW	n170	走失的跳蚤
-ZH_TW	h170	沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
+ZH_TW	h170	深塢：鐘道站左側可破壞的牆後。 · 沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
 ZH_TW	n171	殘破念珠串
 ZH_TW	h171	
 ZH_TW	n172	簡易鑰匙
@@ -8381,7 +8381,7 @@ ZH_TW	h172	罪途東北：擊敗蟑螂監管者後掉落。 · 拾取罪途的�
 ZH_TW	n173	碎片包
 ZH_TW	h173	
 ZH_TW	n174	走失的跳蚤
-ZH_TW	h174	卡在樹枝間：砍斷樹枝
+ZH_TW	h174	腐汁澤：廢鳴管風琴上方入口左側，經廢鳴管風琴內的秘密通道到達。需先穿過迷瘴。 · 卡在樹枝間：砍斷樹枝
 ZH_TW	n175	鐘道
 ZH_TW	h175	
 ZH_TW	n176	沙克拉
@@ -8391,7 +8391,7 @@ ZH_TW	h177
 ZH_TW	n178	長椅
 ZH_TW	h178	
 ZH_TW	n179	走失的跳蚤
-ZH_TW	h179	沉睡的跳蚤：叫醒牠
+ZH_TW	h179	罪途：附近有淤泥蟑螂遊蕩，靠近時會攻擊。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n180	棘刺手環
 ZH_TW	h180	罪途：從灰沼過來的通道東端，坑底。
 ZH_TW	n181	醃製泥蛆
@@ -8409,7 +8409,7 @@ ZH_TW	h186	灰沼，沙克拉長椅上方：爬上中途酒館東北方的木板
 ZH_TW	n187	碎片包
 ZH_TW	h187	
 ZH_TW	n188	走失的跳蚤
-ZH_TW	h188	沉睡的跳蚤：叫醒牠
+ZH_TW	h188	灰沼：左邊塔樓的頂端。需要蛛攀術。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n189	念珠藏匿處
 ZH_TW	h189	
 ZH_TW	n190	沙克拉
@@ -8419,7 +8419,7 @@ ZH_TW	h191
 ZH_TW	n192	殘破念珠串
 ZH_TW	h192	
 ZH_TW	n193	走失的跳蚤
-ZH_TW	h193	在木桶裡：打破木桶
+ZH_TW	h193	灰沼：貼著右牆踩氣球彈上去。需先打敗鴉蟲湖的一波敵人。 · 在木桶裡：打破木桶
 ZH_TW	n194	三重釘
 ZH_TW	h194	灰沼東緣，鴉蟲湖上方的隱藏洞穴。
 ZH_TW	n195	殘破念珠串
@@ -8427,7 +8427,7 @@ ZH_TW	h195
 ZH_TW	n196	回憶掛墜盒
 ZH_TW	h196	灰沼，鐘道站以西。無條件。
 ZH_TW	n197	收割者
-ZH_TW	h197	
+ZH_TW	h197	灰沼西部、荒沼翼主競技場正上方的收割者禮拜堂：經過平台跳躍和與多名敵人的戰鬥後，調查頂部的屍體。離開後禮拜堂將永久關閉。
 ZH_TW	n198	骸骨卷軸
 ZH_TW	h198	灰沼，中途酒館以東。
 ZH_TW	n199	靈絲風暴
@@ -8459,7 +8459,7 @@ ZH_TW	h211
 ZH_TW	n212	儲備縛絲
 ZH_TW	h212	在高庭擊敗第二戍衛並完成心願「最終會面」後獲得（需要機心）。 · 擊敗第二戍衛之後
 ZH_TW	n213	走失的跳蚤
-ZH_TW	h213	關在籠子裡：打破籠子
+ZH_TW	h213	低語書庫：房間頂部；推動左側中間的箱子爬上去。需要蛛攀術。 · 關在籠子裡：打破籠子
 ZH_TW	n214	沉甸甸的念珠項鍊
 ZH_TW	h214	通過戰鬥競技場
 ZH_TW	n215	蒼白油
@@ -8481,7 +8481,7 @@ ZH_TW	h222	低語書庫：書庫管理員 卡迪尼烏斯的房間。
 ZH_TW	n223	管理員的旋律
 ZH_TW	h223	
 ZH_TW	n224	走失的跳蚤
-ZH_TW	h224	沉睡的跳蚤：叫醒牠 · 此房間需要使用飛針衝刺
+ZH_TW	h224	低語書庫：一長段平台跳躍之後；在書庫管理員 卡迪尼烏斯房間下方的房間裡跳到簾子後面進入。需要飛針衝刺和蛛攀術。 · 沉睡的跳蚤：叫醒牠 · 此房間需要使用飛針衝刺
 ZH_TW	n225	沉甸甸的念珠項鍊
 ZH_TW	h225	此房間需要使用飛針衝刺
 ZH_TW	n226	聖詠音筒
@@ -8553,7 +8553,7 @@ ZH_TW	h258
 ZH_TW	n259	長椅
 ZH_TW	h259	
 ZH_TW	n260	走失的跳蚤
-ZH_TW	h260	卡在樹枝間：砍斷樹枝
+ZH_TW	h260	腐汁澤：可破壞的牆後；解救前需擊敗兩隻念珠竊賊。 · 卡在樹枝間：砍斷樹枝
 ZH_TW	n261	速射索
 ZH_TW	h261	腐汁澤：可破壞天花板上方的隱藏房間。
 ZH_TW	n262	面具碎片
@@ -8573,7 +8573,7 @@ ZH_TW	h268
 ZH_TW	n269	回憶掛墜盒
 ZH_TW	h269	腐汁澤：隱藏長椅正西方，可破壞的繭中屍體持有。打破繭之前看不到。需要雪靈斗篷。 · 掛在絲線上：擊打使其掉落
 ZH_TW	n270	走失的跳蚤
-ZH_TW	h270	
+ZH_TW	h270	腐汁澤：秘密長椅房間的上方。需要蛛攀術。
 ZH_TW	n271	追尋者之魂
 ZH_TW	h271	
 ZH_TW	n272	損壞的工具
@@ -8589,7 +8589,7 @@ ZH_TW	h276
 ZH_TW	n277	長椅
 ZH_TW	h277	
 ZH_TW	n278	走失的跳蚤
-ZH_TW	h278	卡在樹枝間：砍斷樹枝
+ZH_TW	h278	殼木林：一排假面麗花所在區域的下方，需從房間上方過去。 · 卡在樹枝間：砍斷樹枝
 ZH_TW	n279	鐘道
 ZH_TW	h279	
 ZH_TW	n280	長椅
@@ -8615,7 +8615,7 @@ ZH_TW	h289	關在籠子裡：打破籠子
 ZH_TW	n290	長椅
 ZH_TW	h290	
 ZH_TW	n291	走失的跳蚤
-ZH_TW	h291	沉睡的跳蚤：叫醒牠
+ZH_TW	h291	罪石牢獄：長椅上方，開口左上方的小隔間。需要雪靈斗篷。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n292	符文之怒
 ZH_TW	h292	
 ZH_TW	n293	編織者雕像
@@ -8657,9 +8657,9 @@ ZH_TW	h310
 ZH_TW	n311	長椅
 ZH_TW	h311	
 ZH_TW	n312	走失的跳蚤
-ZH_TW	h312	沉睡的跳蚤：叫醒牠
+ZH_TW	h312	聖詠殿：一段平台跳躍之後。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n313	走失的跳蚤
-ZH_TW	h313	關在籠子裡：打破籠子
+ZH_TW	h313	聖詠殿：可破壞的牆後。有飄泊者斗篷可啟動下方機關（在另一道可破壞的牆後）；否則踩鋸片彈上去。 · 關在籠子裡：打破籠子
 ZH_TW	n314	長椅
 ZH_TW	h314	
 ZH_TW	n315	靈絲軸碎片
@@ -8685,7 +8685,7 @@ ZH_TW	h324
 ZH_TW	n325	長椅
 ZH_TW	h325	
 ZH_TW	n326	薩滿
-ZH_TW	h326	
+ZH_TW	h326	僅第3幕：苔蘚洞窟的頹敗教堂。在薩滿議事廳的石板前用靈絲升騰飛上隱藏區域，打破牆壁直到巨大的蝸牛殼。
 ZH_TW	n327	深邃輓歌
 ZH_TW	h327	
 ZH_TW	n328	長椅
@@ -8723,11 +8723,11 @@ ZH_TW	h343	此房間需要使用飛針衝刺
 ZH_TW	n344	工匠金屬
 ZH_TW	h344	
 ZH_TW	n345	建築師
-ZH_TW	h345	
+ZH_TW	h345	下層工廠的建築師禮拜堂：用建築師鑰匙打開，集齊25件工具後第十二建築師才會出售。
 ZH_TW	n346	走失的跳蚤
-ZH_TW	h346	在木桶裡：打破木桶
+ZH_TW	h346	下層工廠：有多台機樞搬運工的房間另一側。 · 在木桶裡：打破木桶
 ZH_TW	n347	走失的跳蚤
-ZH_TW	h347	在木桶裡：打破木桶
+ZH_TW	h347	無法從下層工廠到達：從火靈竹叢穿過可破壞的天花板，再經過一些平台。需要蛛攀術和雪靈斗篷。 · 在木桶裡：打破木桶
 ZH_TW	n348	長椅
 ZH_TW	h348	
 ZH_TW	n349	靈絲軸碎片
@@ -8751,7 +8751,7 @@ ZH_TW	h357
 ZH_TW	n358	符文豎琴
 ZH_TW	h358	阿特拉織巢：從升降機井右側進入的房間的左上岩架。需要織憶弦針。
 ZH_TW	n359	獵手
-ZH_TW	h359	
+ZH_TW	h359	開局即有。阿特拉織巢的伊娃可將其升級（用織憶弦針打開苔蘚洞窟最東端的門）；解鎖其他紋章共27個槽位後可完全升級。
 ZH_TW	n360	風靈謠
 ZH_TW	h360	
 ZH_TW	n361	靈絲軸碎片
@@ -8765,7 +8765,7 @@ ZH_TW	h364
 ZH_TW	n365	殘破念珠串
 ZH_TW	h365	
 ZH_TW	n366	女巫
-ZH_TW	h366	事件或角色的獎勵
+ZH_TW	h366	完成「重生儀式」：把腐汁澤的畸芽交給殼木林的灰根（會被詛咒）。再完成「寄生手術」：此門後的雅納碧需要克魯爾和班金的鋼棘（160念珠；第3幕免費）。 · 事件或角色的獎勵
 ZH_TW	n367	長椅
 ZH_TW	h367	
 ZH_TW	n368	工匠金屬
