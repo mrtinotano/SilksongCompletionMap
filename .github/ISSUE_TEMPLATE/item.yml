@@ -1,0 +1,30 @@
+name: Wrong or missing item
+description: An item is in the wrong place, missing, has a wrong hint, or the mod does not hide it once collected
+labels: [data]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: Its name as the map shows it (any language).
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Web map, In-game mod, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Where it really is, or what the hint should say. A screenshot of the spot in the game helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Bottom-right of the game's title screen.

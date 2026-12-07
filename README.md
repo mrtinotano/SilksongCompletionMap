@@ -1,10 +1,36 @@
-# Silksong 100% Map — Interactive Map, Completion Guide & In-Game Mod
+<p align="center">
+  <img src="web/icon.svg" width="96" height="96" alt="Silksong 100% Map logo">
+</p>
 
-**Hollow Knight: Silksong 100% completion map**: every mask shard, spool fragment, lost flea, tool, crest, ability, silk heart, locket, relic, memento, map and key, drawn on **the game's own map** with **the game's own item icons**, plus how to get each one. Free, no ads, in **all 11 languages the game supports**, and an **in-game mod** that shows the same markers inside Silksong's map and hides what you already collected.
+<h1 align="center">Silksong 100% Map</h1>
 
-**🗺️ Open the interactive map:** https://mrtinotano.github.io/SilksongCompletionMap/web/ · **⬇️ Mod download:** [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases/latest)
+<p align="center">
+  <b>Hollow Knight: Silksong interactive map, 100% completion guide and in-game mod.</b><br>
+  Every collectible on the game's own map, with the game's own icons, how to get each one, in the game's 11 languages.
+</p>
 
-![Silksong 100% Map](web/img/og.png)
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/"><img src="https://img.shields.io/badge/open-the%20map-c9a46b?style=flat-square" alt="Open the map"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><img src="https://img.shields.io/github/v/release/mrtinotano/SilksongCompletionMap?style=flat-square&label=mod&color=c9a46b" alt="Latest mod version"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases"><img src="https://img.shields.io/github/downloads/mrtinotano/SilksongCompletionMap/total?style=flat-square&color=4a4a4a" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/languages-11-4a4a4a?style=flat-square" alt="Eleven languages">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mrtinotano/SilksongCompletionMap?style=flat-square&color=4a4a4a" alt="MIT license"></a>
+  <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/"><b>Interactive map</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><b>Download the mod</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose">Report a wrong item</a> ·
+  <a href="https://ko-fi.com/adriamartin">Donate</a> ·
+  <a href="#español">Español</a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/"><img src="web/img/og.png" width="860" alt="Silksong 100% Map: the game's map with every collectible"></a>
+</p>
+
+## Highlights
 
 - **Interactive map / checklist (web + installable app):** zoom and pan the full Silksong world map, filter by category, search, tick items off; progress is saved in your browser and can be exported. Works offline after the first visit.
 - **Exact locations:** every position is extracted from the game files (scenes + map prefab), not copied from wikis.
@@ -16,13 +42,30 @@
 
 Keywords: Silksong map, Silksong 100%, Silksong guide, Silksong interactive map, Silksong collectibles, Silksong mask shards, Silksong spool fragments, Silksong fleas, Silksong crests, Silksong tools, Silksong DLC, Silksong mod.
 
+Fan-made, not affiliated with or endorsed by Team Cherry. The map art, icons and game texts are (c) Team Cherry; see
+`LICENSE` and `NOTICE.md`.
+
+## Install the mod
+1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) in the game folder and start the game once.
+2. Download `Silksong100Map.zip` from [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases/latest) and unzip it into `BepInEx/plugins/Silksong100Map/`.
+3. Open the inventory map. Keys: **F6** markers on/off · **F7** extras · **F9** what is missing in this area · **F10** show collected too.
+
+## Feedback
+Found an item in the wrong place, a missing one, or have an idea? [Open an issue](https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose) (there is a form for each).
+
+## Support
+The map and the mod are free and have no ads. If they helped you get your 100% and you want to thank the work, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/adriamartin). Thank you!
+
+<a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi"></a>
+
 ---
 
 ## Español
 
 Mapa interactivo para completar **Hollow Knight: Silksong** al 100%, con web/app instalable y un mod que pinta los coleccionables dentro del mapa del propio juego.
 
-**🌐 Web / app:** https://mrtinotano.github.io/SilksongCompletionMap/
+**🌐 Web / app:** https://mrtinotano.github.io/SilksongCompletionMap/web/
 
 Todo el dataset sale **directamente de los archivos del juego** (escenas Addressables + prefab del mapa), no de wikis: posiciones reales de cada objeto en su sala.
 
@@ -83,4 +126,11 @@ python mapimg.py; python icons.py; python i18n.py .; python ogimage.py
 - Los textos que no vienen del juego (interfaz, categorías, pistas y condiciones) son traducciones propias; los nombres de objetos, zonas, jefes y personajes son los oficiales.
 - Dos corazones de seda, bancos, alijos de rosarios y Shakra no tienen forma de detectarse como recogidos y siempre se ven.
 
-Proyecto de fans sin relación con Team Cherry. El dibujo del mapa, los iconos y los textos traducidos se extraen de los archivos del juego y son propiedad de Team Cherry.
+## Apoya el proyecto
+
+El mapa y el mod son gratis y sin anuncios. Si te han ayudado y quieres agradecer el trabajo, puedes
+[invitarme a un café en Ko-fi](https://ko-fi.com/adriamartin). ¡Gracias!
+
+## Licencia
+
+El código es MIT (`LICENSE`). Proyecto de fans sin relación con Team Cherry. El dibujo del mapa, los iconos y los textos traducidos se extraen de los archivos del juego y son propiedad de Team Cherry.

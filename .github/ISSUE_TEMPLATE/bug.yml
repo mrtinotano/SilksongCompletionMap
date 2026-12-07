@@ -1,0 +1,33 @@
+name: Bug report
+description: The web map or the mod fails or shows something wrong
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Web map, In-game mod]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: "1. Open the map in Chrome...\n2. Switch to Deutsch...\n3. ..."
+  - type: input
+    id: env
+    attributes:
+      label: Browser / mod version
+      description: For the mod, the version in BepInEx/LogOutput.log (for example 1.2.0) and the game version.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshot
+      description: For the mod, press F8 in the game and paste the lines of BepInEx/LogOutput.log that start with [Silksong 100% Map].
+      render: text
