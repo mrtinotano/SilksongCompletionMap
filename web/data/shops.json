@@ -1,0 +1,604 @@
+[
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Key",
+"item": "Architect Key",
+"cat": "misc",
+"cost": 110
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect SilkShot",
+"item": "WebShot Architect",
+"cat": "tool",
+"cost": 130
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Scuttlebrace",
+"item": "Scuttlebrace",
+"cat": "tool",
+"cost": 140
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Brolly Spike",
+"item": "Brolly Spike",
+"cat": "tool",
+"cost": 230
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Cogwork Saw",
+"item": "Cogwork Saw",
+"cat": "tool",
+"cost": 360
+},
+{
+"vendor": "Arquitecto",
+"shopItem": "Architect Tool Kit",
+"item": "Tool Kit Pickup",
+"cat": "kit",
+"cost": 450
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Multibind",
+"item": "Multibind",
+"cat": "tool",
+"cost": 120
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Furnishing Lights",
+"item": "Furnishing Lights",
+"cat": "misc",
+"cost": 320
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Crest Socket",
+"item": "Crest Socket Unlocker",
+"cat": "locket",
+"cost": 330
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Furnishing Desk",
+"item": "Furnishing Desk",
+"cat": "misc",
+"cost": 380
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Furnishing Gramaphone",
+"item": "Furnishing Gramaphone",
+"cat": "misc",
+"cost": 490
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Furnishing Paint",
+"item": "Furnishing Paint",
+"cat": "misc",
+"cost": 520
+},
+{
+"vendor": "Bellhart (mobiliario)",
+"shopItem": "Bellhart Furnishing Spa",
+"item": "Furnishing Spa",
+"cat": "misc",
+"cost": 1100
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge Tacks Tool",
+"item": "Tack",
+"cat": "tool",
+"cost": 90
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge Lava Charm Tool",
+"item": "Lava Charm",
+"cat": "tool",
+"cost": 110
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge Sting Shard Tool",
+"item": "Sting Shard",
+"cat": "tool",
+"cost": 140
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge Tool Kit",
+"item": "Tool Kit Pickup",
+"cat": "kit",
+"cost": 180
+},
+{
+"vendor": "Forja",
+"shopItem": "Forge SilkShot",
+"item": "WebShot Forge",
+"cat": "tool",
+"cost": 240
+},
+{
+"vendor": "Frey",
+"shopItem": "Belltown Rosary String Medium",
+"item": "Rosary_Set_Medium",
+"cat": "misc",
+"cost": 50
+},
+{
+"vendor": "Frey",
+"shopItem": "Belltown Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Frey",
+"shopItem": "Belltown Tool Pouch",
+"item": "Tool Pouch Pickup",
+"cat": "pouch",
+"cost": 250
+},
+{
+"vendor": "Frey",
+"shopItem": "Belltown Spool Segment",
+"item": "Silk Spool",
+"cat": "spool",
+"cost": 270
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Rosary String",
+"item": "Rosary_Set_Small",
+"cat": "misc",
+"cost": 50
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Tool Metal",
+"item": "Tool Metal",
+"cat": "craftmetal",
+"cost": 120
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Rosary Magnet",
+"item": "Rosary Magnet",
+"cat": "tool",
+"cost": 220
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Tool Pouch",
+"item": "Tool Pouch Pickup",
+"cat": "pouch",
+"cost": 220
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Psalm Cylinder",
+"item": "Psalm Cylinder Grindle",
+"cat": "misc",
+"cost": 240
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Crest Socket",
+"item": "Crest Socket Unlocker",
+"cat": "locket",
+"cost": 250
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Lucky Dice Tool",
+"item": "Magnetite Dice",
+"cat": "tool",
+"cost": 300
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Mask Shard",
+"item": "Heart Piece",
+"cat": "mask",
+"cost": 320
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Thief Charm",
+"item": "Thief Charm",
+"cat": "tool",
+"cost": 350
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Simple Key",
+"item": "Simple Key",
+"cat": "misc",
+"cost": 600
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Spool Piece",
+"item": "Silk Spool",
+"cat": "spool",
+"cost": 680
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Tool Kit",
+"item": "Tool Kit Pickup",
+"cat": "kit",
+"cost": 700
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Thief Claw",
+"item": "Thief Claw",
+"cat": "tool",
+"cost": 740
+},
+{
+"vendor": "Grindle",
+"shopItem": "Grindle Reserve Bind",
+"item": "Reserve Bind",
+"cat": "tool",
+"cost": 800
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Rosary String",
+"item": "Rosary_Set_Small",
+"cat": "misc",
+"cost": 50
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Seal Chit",
+"item": "Seal Chit City Merchant",
+"cat": "misc",
+"cost": 180
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Tool Metal",
+"item": "Tool Metal",
+"cat": "craftmetal",
+"cost": 180
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Ward Key",
+"item": "Ward Key",
+"cat": "misc",
+"cost": 220
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Needolin Tool",
+"item": "Musician Charm",
+"cat": "tool",
+"cost": 320
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Wallcling Tool",
+"item": "Wallcling",
+"cat": "tool",
+"cost": 350
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Spool Piece",
+"item": "Silk Spool",
+"cat": "spool",
+"cost": 500
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Simple Key",
+"item": "Simple Key",
+"cat": "misc",
+"cost": 650
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Spool Extender",
+"item": "Spool Extender",
+"cat": "tool",
+"cost": 720
+},
+{
+"vendor": "Jubilana",
+"shopItem": "City Merchant Heart Piece",
+"item": "Heart Piece",
+"cat": "mask",
+"cost": 750
+},
+{
+"vendor": "Mercader de la Senda del Cazador",
+"shopItem": "Ant Merchant Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Mercader de la Senda del Cazador",
+"shopItem": "Ant Merchant Curve Claws Tool",
+"item": "Curve Claws",
+"cat": "tool",
+"cost": 140
+},
+{
+"vendor": "Mercader de la Senda del Cazador",
+"shopItem": "Ant Merchant Fractured Mask Tool",
+"item": "Fractured Mask",
+"cat": "tool",
+"cost": 260
+},
+{
+"vendor": "Mort",
+"shopItem": "Pilgrims Rest Rosary String Small",
+"item": "Rosary_Set_Small",
+"cat": "misc",
+"cost": 50
+},
+{
+"vendor": "Mort",
+"shopItem": "Pilgrims Rest Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Mort",
+"shopItem": "Pilgrims Rest Crest Socket Unlocker",
+"item": "Crest Socket Unlocker",
+"cat": "locket",
+"cost": 150
+},
+{
+"vendor": "Mort",
+"shopItem": "Pilgrims Rest Weighted Anklet Tool",
+"item": "Weighted Anklet",
+"cat": "tool",
+"cost": 160
+},
+{
+"vendor": "Mort",
+"shopItem": "Pilgrims Rest Tool Pouch",
+"item": "Tool Pouch Pickup",
+"cat": "pouch",
+"cost": 220
+},
+{
+"vendor": "Pebb",
+"shopItem": "Bonebottom Tool Metal",
+"item": "Tool Metal",
+"cat": "craftmetal",
+"cost": 60
+},
+{
+"vendor": "Pebb",
+"shopItem": "Bonebottom Rosary Set",
+"item": "Rosary_Set_Small",
+"cat": "misc",
+"cost": 100
+},
+{
+"vendor": "Pebb",
+"shopItem": "Bonebottom Rosary Magnet Tool",
+"item": "Rosary Magnet",
+"cat": "tool",
+"cost": 120
+},
+{
+"vendor": "Pebb",
+"shopItem": "Bonebottom Mask Shard",
+"item": "Heart Piece",
+"cat": "mask",
+"cost": 300
+},
+{
+"vendor": "Pebb",
+"shopItem": "Bonebottom Faith Token",
+"item": "Simple Key",
+"cat": "misc",
+"cost": 500
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Bellhart Map",
+"item": "Bellhart Map",
+"cat": "map",
+"cost": 40
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Map Marker B",
+"item": "Map Marker B",
+"cat": "map",
+"cost": 40
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Moss Grotto Map",
+"item": "Moss Grotto Map",
+"cat": "map",
+"cost": 40
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Peak Map",
+"item": "Peak Map",
+"cat": "map",
+"cost": 40
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Map Marker A",
+"item": "Map Marker A",
+"cat": "map",
+"cost": 40
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Wilds Map",
+"item": "Wilds Map",
+"cat": "map",
+"cost": 50
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Quill",
+"item": "Quill",
+"cat": "map",
+"cost": 50
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Docks Map",
+"item": "Docks Map",
+"cat": "map",
+"cost": 50
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Boneforest Map",
+"item": "Boneforest Map",
+"cat": "map",
+"cost": 50
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Bench Map Pin",
+"item": "Bench Map Pin",
+"cat": "map",
+"cost": 60
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Bellway Map Pin",
+"item": "Bellway Map Pin",
+"cat": "map",
+"cost": 60
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Map Marker C",
+"item": "Map Marker C",
+"cat": "map",
+"cost": 60
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Greymoor Map",
+"item": "Greymoor Map",
+"cat": "map",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Shellwood Map",
+"item": "Shellwood Map",
+"cat": "map",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Crawl Map",
+"item": "Crawl Map",
+"cat": "map",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Hunters Nest Map",
+"item": "Hunters Nest Map",
+"cat": "map",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper JudgeSteps Map",
+"item": "JudgeSteps Map",
+"cat": "map",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Compass Tool",
+"item": "Compass",
+"cat": "tool",
+"cost": 70
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Tube Map Pin",
+"item": "Tube Map Pin",
+"cat": "map",
+"cost": 80
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Shop Map Pin",
+"item": "Shop Map Pin",
+"cat": "map",
+"cost": 80
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Coral Caverns Map",
+"item": "Coral Caverns Map",
+"cat": "map",
+"cost": 90
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Shadow Map",
+"item": "Shadow Map",
+"cat": "map",
+"cost": 90
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Dustpens Map",
+"item": "Dustpens Map",
+"cat": "map",
+"cost": 90
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Map Marker D",
+"item": "Map Marker D",
+"cat": "map",
+"cost": 90
+},
+{
+"vendor": "Shakra",
+"shopItem": "Mapper Map Marker E",
+"item": "Map Marker E",
+"cat": "map",
+"cost": 120
+}
+]
