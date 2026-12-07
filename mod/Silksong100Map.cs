@@ -8,7 +8,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.2")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.3")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -20,7 +20,7 @@ public class Silksong100Map : BaseUnityPlugin
 
     static readonly Dictionary<string, Color> Colors = new Dictionary<string, Color> {
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
-        {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
+        {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"melody", Hex(0x7fdbff)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
         {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)},
     };

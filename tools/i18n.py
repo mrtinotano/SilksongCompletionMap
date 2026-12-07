@@ -32,11 +32,16 @@ gmap = json.load(open(os.path.join(D, "map.json")))
 ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKILL_SPRINT", "hasThreadSphere": "UI/INV_NAME_SKILL_SPHERE",
         "hasWalljump": "UI/INV_NAME_WALLJUMP", "hasSilkCharge": "UI/INV_NAME_SKILL_SILKDASH", "hasHarpoonDash": "UI/INV_NAME_SKILL_HARPOON",
         "hasSuperJump": "UI/INV_NAME_SKILL_ASCENT", "hasNeedolin": "UI/INV_NAME_SKILL_NEEDOLIN", "hasBrolly": "UI/INV_NAME_DRESS_BROLLY",
-        "hasDoubleJump": "UI/INV_NAME_DRESS_DJ", "hasChargeSlash": "UI/INV_NAME_SKILL_CHARGESLASH", "hasParry": "UI/INV_NAME_SKILL_PARRY", "hasSilkBomb": "UI/INV_NAME_SKILL_SILKBOMB", "hasSilkBossNeedle": "UI/INV_NAME_SKILL_SILKBOSS_NEEDLE"}
+        "hasDoubleJump": "UI/INV_NAME_DRESS_DJ", "hasChargeSlash": "UI/INV_NAME_SKILL_CHARGESLASH", "hasParry": "UI/INV_NAME_SKILL_PARRY", "HasBoundCrestUpgrader": "UI/INV_NAME_SKILL_EVAHEAL",
+        "hasNeedolinMemoryPowerup": "UI/INV_NAME_SKILL_MEMORY_MELODY", "UnlockedFastTravelTeleport": "UI/INV_NAME_SKILL_BELLBEAST_MELODY",
+        "HasMelodyArchitect": "Quests/SQ_MELODY_ARCHITECT_NAME", "HasMelodyConductor": "Quests/SQ_MELODY_CONDUCTOR_NAME",
+        "HasMelodyLibrarian": "Quests/SQ_MELODY_LIBRARIAN_NAME", "hasSilkBomb": "UI/INV_NAME_SKILL_SILKBOMB", "hasSilkBossNeedle": "UI/INV_NAME_SKILL_SILKBOSS_NEEDLE"}
 CAT_NAME = {"bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
             "spool": "UI/INV_NAME_SPOOL_PIECE_HALF", "silkheart": "Prompts/MEMORY_MSG_TITLE_SILKHEART"}
 CAT_ONE = {"rosary": "one.rosary", "craftmetal": "one.craft", "flea": "one.flea", "crest": "one.crest", "ability": "one.ability"}
-ABIL_IMG = {"hasDash": "Ability Sprint", "hasWalljump": "Ability Wall Jump", "hasHarpoonDash": "Ability Harpoon Dash", "hasSuperJump": "Ability Super Jump", "hasNeedolin": "Ability Needolin", "hasDoubleJump": "Ability Faydown Cloak", "hasBrolly": "Ability Drifters Cloak", "hasChargeSlash": "Ability Needle Strike"}
+ABIL_IMG = {"hasDash": "Ability Sprint", "hasWalljump": "Ability Wall Jump", "hasHarpoonDash": "Ability Harpoon Dash", "hasSuperJump": "Ability Super Jump", "hasNeedolin": "Ability Needolin", "hasDoubleJump": "Ability Faydown Cloak", "hasBrolly": "Ability Drifters Cloak", "hasChargeSlash": "Ability Needle Strike",
+            "HasBoundCrestUpgrader": "Melody Sylphsong", "hasNeedolinMemoryPowerup": "Melody Elegy", "UnlockedFastTravelTeleport": "Melody Beastling Call",
+            "HasMelodyArchitect": "Melody Architect", "HasMelodyConductor": "Melody Conductor", "HasMelodyLibrarian": "Melody Librarian"}
 CAT_IMG = {"bench": "pin_bench", "bellway": "pin_bench_bell", "flea": "pin_flea", "rosary": "Rosary_Set_Small", "craftmetal": "Tool Metal",
            "mapper": "Abyss Map", "mask": "Heart Piece", "spool": "Silk Spool"}
 VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja": "FORGEDAUGHTER", "Frey": "BELLHART_SHOPKEEP", "Grindle": "GRINDLE",

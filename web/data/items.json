@@ -1021,6 +1021,26 @@
 "img": "Wisp Lantern"
 },
 {
+"id": "belltown_basement:Bone Beast NPC",
+"cat": "melody",
+"name": "Llamada bestial",
+"scene": "Belltown_basement",
+"room": "Belltown_basement",
+"area": "Belltown",
+"u": 0.1866,
+"v": 0.7053,
+"x": -395.522,
+"y": 60.598,
+"key": null,
+"pd": "UnlockedFastTravelTeleport",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_BELLBEAST_MELODY",
+"img": "Melody Beastling Call"
+},
+{
 "id": "belltown_basement_03:rosary_cache_bell_ground (1)",
 "cat": "rosary",
 "name": "Alijo de rosarios",
@@ -4657,6 +4677,26 @@
 "img": "Weaver Record Conductor"
 },
 {
+"id": "hang_12:Last Conductor NPC",
+"cat": "melody",
+"name": "Melodía del Director",
+"scene": "Hang_12",
+"room": "Hang_12",
+"area": "Hang",
+"u": 0.1902,
+"v": 0.4263,
+"x": -396.587,
+"y": 75.409,
+"key": null,
+"pd": "HasMelodyConductor",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "Quests/SQ_MELODY_CONDUCTOR_NAME",
+"img": "Melody Conductor"
+},
+{
 "id": "hang_16:Collectable Item Pickup",
 "cat": "rosary",
 "name": "Rosary Set Frayed",
@@ -4924,6 +4964,26 @@
 "hint": [],
 "nk": "UI/INV_NAME_R_PSALM_CYL",
 "img": "Psalm Cylinder Librarian"
+},
+{
+"id": "library_08:Librarian",
+"cat": "melody",
+"name": "Melodía de la Guardiana",
+"scene": "Library_08",
+"room": "Library_08",
+"area": "Library",
+"u": 0.2564,
+"v": 0.2933,
+"x": -383.776,
+"y": 72.95,
+"key": null,
+"pd": "HasMelodyLibrarian",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "Quests/SQ_MELODY_LIBRARIAN_NAME",
+"img": "Melody Librarian"
 },
 {
 "id": "library_09:Flea Rescue Sleeping",
@@ -7197,6 +7257,26 @@
 "img": "Spell"
 },
 {
+"id": "tut_04:Snail Shamans Set",
+"cat": "melody",
+"name": "Elegía de lo profundo",
+"scene": "Tut_04",
+"room": "Tut_04",
+"area": "Tut",
+"u": 0.5513,
+"v": 0.1872,
+"x": -409.904,
+"y": 54.922,
+"key": null,
+"pd": "hasNeedolinMemoryPowerup",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_MEMORY_MELODY",
+"img": "Melody Elegy"
+},
+{
 "id": "under_01b:RestBench",
 "cat": "bench",
 "name": "Banco",
@@ -7506,6 +7586,28 @@
 "hint": [],
 "nk": "UI/INV_NAME_PRISTINE_CORE",
 "img": "Pristine Core"
+},
+{
+"id": "under_17:Architect NPC",
+"cat": "melody",
+"name": "Melodía de la Arquitecta",
+"scene": "Under_17",
+"room": "Under_17",
+"area": "Under",
+"u": 0.4684,
+"v": 0.566,
+"x": -389.923,
+"y": 68.194,
+"key": null,
+"pd": "HasMelodyArchitect",
+"icon": null,
+"check": "item",
+"req": [
+"room:hasHarpoonDash"
+],
+"hint": [],
+"nk": "Quests/SQ_MELODY_ARCHITECT_NAME",
+"img": "Melody Architect"
 },
 {
 "id": "under_18:Shrine Weaver Ability",
@@ -7911,6 +8013,26 @@
 "hint": [],
 "nk": "Tools/CREST_HUNTER_NAME",
 "img": "Hunter_v3"
+},
+{
+"id": "weave_10:Eva (Crest Upgrade Shrine)",
+"cat": "melody",
+"name": "Canto de las sílfides",
+"scene": "Weave_10",
+"room": "Weave_10",
+"area": "Weavehome",
+"u": 0.92,
+"v": 0.2429,
+"x": -402.42,
+"y": 52.786,
+"key": null,
+"pd": "HasBoundCrestUpgrader",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_EVAHEAL",
+"img": "Melody Sylphsong"
 },
 {
 "id": "weave_11:Silk Spool",

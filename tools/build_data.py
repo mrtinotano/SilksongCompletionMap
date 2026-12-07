@@ -13,16 +13,23 @@ ABIL_NAME = {"hasNeedleThrow": "Silkspear", "hasDash": "Swift Step (carrera)", "
              "hasSilkCharge": "Sharpdart", "hasHarpoonDash": "Clawline (garfio)", "hasSuperJump": "Silk Soar (supersalto)", "hasNeedolin": "Needolin",
              "hasBrolly": "Capa (planear)", "hasDoubleJump": "Faydown Cloak (doble salto)", "hasSilkBossNeedle": "Pale Nails", "hasChargeSlash": "Needle Strike (golpe de aguja)",
              "hasParry": "Cross Stitch (puntada cruzada)", "hasSilkBomb": "Rune Rage (furia rúnica)"}
-# (scene, object that sets the flag, its position in the scene, flag, hints): read from each scene's FSMs.
-# Crests/skills also carry the item they unlock (icon; the mod checks it like a pickup). The Witch crest is given by the doctor
-# behind Wisp_03's door, whose room the game map does not draw: the marker goes on that door.
-GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"]),
-           ("slab_10b", "Shrine First Weaver NPC", [38.49, 9.52], "hasSilkBomb", []),
-           ("wisp_03", "door1", [50.79, 5.92], None, ["reward"]),
-           ("peak_08b", "DJ Get Sequence", [279.5, 105.53], "hasDoubleJump", []),
-           ("bone_east_umbrella", "Seamstress", [27.63, 8.37], "hasBrolly", []),
-           ("room_pinstress", "Pinstress", [30.7, 7.31], "hasChargeSlash", []),
-           ("belltown_shrine", "Boss Scene", [60.82, 17.69], "hasNeedolin", ["boss"])]
+# Things the game grants without a pickup (an NPC, a boss, a cutscene), placed where it grants them; read from each scene's FSMs:
+# (scene, object that sets the flag, its position in the scene, PlayerData flag, hints, category, unlocked item (icon), name).
+# Crests/skills carry their item, which the mod checks like a pickup. The Witch crest is given by the doctor behind Wisp_03's
+# door, whose room the game map does not draw: the marker goes on that door. Sylphsong comes from Eva, next to her crest upgrade.
+GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"], "ability", "Parry", None),
+           ("slab_10b", "Shrine First Weaver NPC", [38.49, 9.52], "hasSilkBomb", [], "ability", "Silk Bomb", None),
+           ("wisp_03", "door1", [50.79, 5.92], None, ["reward"], "crest", "Witch", "Emblema de la Bruja"),
+           ("peak_08b", "DJ Get Sequence", [279.5, 105.53], "hasDoubleJump", [], "ability", None, None),
+           ("bone_east_umbrella", "Seamstress", [27.63, 8.37], "hasBrolly", [], "ability", None, None),
+           ("room_pinstress", "Pinstress", [30.7, 7.31], "hasChargeSlash", [], "ability", None, None),
+           ("belltown_shrine", "Boss Scene", [60.82, 17.69], "hasNeedolin", ["boss"], "ability", None, None),
+           ("weave_10", "Eva (Crest Upgrade Shrine)", [92.0, 10.93], "HasBoundCrestUpgrader", [], "melody", None, "Canto de las sílfides"),
+           ("tut_04", "Snail Shamans Set", [47.96, 6.74], "hasNeedolinMemoryPowerup", [], "melody", None, "Elegía de lo profundo"),
+           ("belltown_basement", "Bone Beast NPC", [17.73, 95.22], "UnlockedFastTravelTeleport", [], "melody", None, "Llamada bestial"),
+           ("under_17", "Architect NPC", [76.82, 27.17], "HasMelodyArchitect", [], "melody", None, "Melodía de la Arquitecta"),
+           ("hang_12", "Last Conductor NPC", [12.17, 8.1], "HasMelodyConductor", [], "melody", None, "Melodía del Director"),
+           ("library_08", "Librarian", [29.49, 11.73], "HasMelodyLibrarian", [], "melody", None, "Melodía de la Guardiana")]
 # Weaver shrine "Ability" enum (GlobalEnums.WeaverSpireAbility) read from each scene's FSM -> PlayerData bool + icon item.
 SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("hasDash", None), "greymoor_22": ("hasThreadSphere", "Thread Sphere"),
           "shellwood_10": ("hasWalljump", None), "crawl_05": ("hasSilkCharge", "Silk Charge"), "under_18": ("hasHarpoonDash", None),
@@ -88,11 +95,12 @@ def cat_from_item(name, klass):
     return "misc"
 
 
-ONE_OFF = {"tool", "relic", "memento", "map", "crest", "ability"}  # unique items: "collected" = the game no longer offers it
+ONE_OFF = {"tool", "relic", "memento", "map", "crest", "ability", "melody"}  # unique items: "collected" = the game no longer offers it
 items = []
 for scene, sv in scenes.items():
     real = sv["scene"]
-    granted = [{"c": "Granted", "go": go, "pos": p, "key": None, "req": [], "hint": h, "pd": pd} for s, go, p, pd, h in GRANTED if s == scene]
+    granted = [{"c": "Granted", "go": go, "pos": p, "key": None, "req": [], "hint": h, "pd": pd, "cat": c, "icon": ic, "name": n}
+               for s, go, p, pd, h, c, ic, n in GRANTED if s == scene]
     for e in sv["objs"] + granted:
         c, go = e["c"], re.sub(r" \(\d+\)$", "", e["go"])
         icon = pd = None
@@ -114,8 +122,7 @@ for scene, sv in scenes.items():
         elif go == "Shrine Weaver Ability":
             pd, icon = SHRINE.get(scene, (None, None)); cat = "ability"
             name = "Santuario: " + ABIL_NAME[pd] if pd else "Santuario tejedor"
-        elif c == "Granted" and not e["pd"]: cat, name, icon = "crest", "Emblema de la Bruja", "Witch"
-        elif c == "Granted": cat, name, pd, icon = "ability", ABIL_NAME[e["pd"]], e["pd"], {"hasParry": "Parry", "hasSilkBomb": "Silk Bomb"}.get(e["pd"])
+        elif c == "Granted": cat, pd, icon, name = e["cat"], e["pd"], e["icon"], e["name"] or ABIL_NAME[e["pd"]]
         elif go == "Silk Needle Spell Get": cat, name, pd, icon = "ability", "Pale Nails", "hasSilkBossNeedle", "Silk Boss Needle"
         elif go == "Silk Heart": cat, name, pd, icon = "silkheart", "Corazón de seda", SILK_HEART.get(scene), "Silk Heart"
         elif go.startswith("Mapper"): cat, name = "mapper", "Shakra (mapas)"
