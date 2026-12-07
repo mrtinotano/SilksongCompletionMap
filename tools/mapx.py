@@ -33,7 +33,4 @@ for g in gms:
         except Exception as e: b=str(e)
     out[name]={"path":path,"pos":[round(x,3),round(y,3)],"b":b}
 json.dump(out,open("map.json","w"),indent=0)
-import collections
-print(len(out), sum(1 for v in out.values() if isinstance(v["b"],list)))
-print(collections.Counter(v["path"][1] if len(v["path"])>1 else "-" for v in out.values()))
-print(list(out.items())[:3])
+print(len(out))

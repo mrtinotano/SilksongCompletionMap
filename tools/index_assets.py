@@ -13,6 +13,6 @@ for f in fs:
         if o.type.name=="MonoBehaviour":
             try:
                 d=o.read(check_read=False); idx[str(o.path_id)]=[d.m_Name, cls(o), os.path.basename(f)]
-            except Exception as e: pass
+            except Exception: pass
 json.dump(idx,open("asset_index.json","w"))
 print(len(idx))

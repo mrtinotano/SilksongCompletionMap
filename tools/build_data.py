@@ -37,7 +37,7 @@ def cat_from_item(name,klass):
     if name=="Crest Socket Unlocker": return "locket"
     if name.endswith(" Map") and klass=="PlayerDataCollectable": return "map"
     if name=="Cog Heart Pieces": return "mask"
-    if name in("Tool Metal",): return "craftmetal"
+    if name=="Tool Metal": return "craftmetal"
     if name=="Pale_Oil": return "paleoil"
     if name.startswith("Rosary_Set"): return "rosary"
     if name in("Shard Pouch","Great Shard"): return "shards"
@@ -55,7 +55,7 @@ def add(scene,cat,name,pos,src):
 
 for scene,v in scenes.items():
     for e in v["objs"]:
-        c=e["c"]; leaf=e["go"].split("/")[-1]
+        c=e["c"]
         if c=="CollectableItemPickup" and "item" in e and len(e["item"])==2:
             n,k=e["item"]
             if k=="Quest": continue
@@ -67,7 +67,6 @@ for scene,lst in named.items():
     if scene=="menu_title": continue
     for e in lst:
         leaf=re.sub(r" \(\d+\)$","",e["go"].split("/")[-1]); go=e["go"]
-        if leaf=="Get Glow": continue
         if leaf=="Heart Piece": add(scene,"mask","Fragmento de máscara",e["pos"],go)
         elif leaf=="Silk Spool": add(scene,"spool","Fragmento de carrete",e["pos"],go)
         elif leaf.startswith(("Flea Rescue","Lost Flea","Giant Flea Cage")): add(scene,"flea","Pulga perdida",e["pos"],go)

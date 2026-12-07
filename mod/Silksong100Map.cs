@@ -69,8 +69,7 @@ public class Silksong100Map : BaseUnityPlugin
 
         foreach (Item it in items)
         {
-            bool extra = Extra.Contains(it.cat);
-            if (extra && !showExtra) continue;
+            if (!showExtra && Extra.Contains(it.cat)) continue;
             var go = new GameObject(it.cat + ": " + it.name);
             go.layer = root.layer;
             go.transform.SetParent(root.transform, false);

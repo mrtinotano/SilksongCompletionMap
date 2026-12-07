@@ -1,13 +1,9 @@
-import os,json,re
+import os,json
 from multiprocessing import Pool
 def work(f):
     from common import load,cls,SC
-    import json
     idx=json.load(open("asset_index.json"))
-    env=load(SC+f); objs={}
-    for o in env.objects:
-        if o.assets_file.name.endswith(".sharedAssets") : pass
-        objs[(o.assets_file.name,o.path_id)]=o
+    env=load(SC+f)
     tr={}; gos={}
     for o in env.objects:
         t=o.type.name
