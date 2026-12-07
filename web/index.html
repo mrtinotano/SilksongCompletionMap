@@ -205,8 +205,10 @@ function drawShops(){
 const svg=$("#svg");let drag=null;
 svg.onwheel=e=>{e.preventDefault();const p=pt(e),k=e.deltaY>0?1.15:1/1.15;
   vb=[p.x-(p.x-vb[0])*k,p.y-(p.y-vb[1])*k,vb[2]*k,vb[3]*k];setVB();render()};
-svg.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,vb:[...vb]};svg.setPointerCapture(e.pointerId)};
+// Capture the pointer only once it really drags: capturing on pointerdown sends the click to the svg, not the marker.
+svg.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,vb:[...vb]}};
 svg.onpointermove=e=>{if(!drag)return;const s=vb[2]/svg.clientWidth;
+  if(!svg.hasPointerCapture(e.pointerId)){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<4)return;svg.setPointerCapture(e.pointerId)}
   vb=[drag.vb[0]-(e.clientX-drag.x)*s,drag.vb[1]-(e.clientY-drag.y)*s,vb[2],vb[3]];setVB()};
 svg.onpointerup=()=>drag=null;
 function pt(e){const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);

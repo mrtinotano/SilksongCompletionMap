@@ -73,6 +73,9 @@ for d in labels:
     if n[0] == "Game_Map_Hornet" and n[-1].startswith("Area Name") and "Next Area" not in "/".join(n):
         x, y, _, _ = world(g)
         lab.append({"key": d["text"]["Key"], "area": n[1], "sub": n[-1].startswith("Area Name Sub"), "x": round(x, 3), "y": round(y, 3)})
-json.dump({"bounds": [round(x0, 3), round(y0, 3), round(x1 - x0, 3), round(y1 - y0, 3)], "labels": lab},
-          open(os.path.join(OUT, "data", "map.json"), "w"), separators=(",", ":"))
+mj = os.path.join(OUT, "data", "map.json")
+# keep the areaKey that i18n.py adds, so re-running only this script does not break the web's zone names
+old = json.load(open(mj)) if os.path.exists(mj) else {}
+json.dump({"bounds": [round(x0, 3), round(y0, 3), round(x1 - x0, 3), round(y1 - y0, 3)], "labels": lab, **({"areaKey": old["areaKey"]} if "areaKey" in old else {})},
+          open(mj, "w"), separators=(",", ":"))
 print("missing", missing); print(len(parts), "room sprites", canvas.size, len(lab), "labels")
