@@ -66,7 +66,7 @@ Progetto di fan, non affiliato né approvato da Team Cherry. Il disegno della ma
 
 Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle stanze, pulci, abilità, mappe, strumenti, stemmi, reliquie e ricordi). Il pannello F9 segue la lingua del gioco.
 
-**F6** mostra/nascondi i segnalini · **F7** extra · **F8** diagnostica nel log · **F9** cosa manca in questa zona e come ottenerlo
+**F6** mostra/nascondi i segnalini · **F7** extra · **F8** diagnostica nel log · **F9** cosa manca in questa zona e come ottenerlo · **F10** anche cosa manca nelle stanze non ancora sulla tua mappa
 
 ## Limiti noti
 - Gli oggetti dati da missioni, boss o dialoghi senza un oggetto nella stanza non sono sulla mappa (gli acquisti sì, nella scheda Negozi).

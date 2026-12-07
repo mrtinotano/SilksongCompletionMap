@@ -1,6 +1,6 @@
 // Silksong 100% Map — BepInEx 5 plugin.
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
-// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints.
+// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints. F10: also show what you lack in rooms not on your map yet.
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -8,7 +8,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.17")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.18")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -36,7 +36,7 @@ public class Silksong100Map : BaseUnityPlugin
     Dictionary<string, SavedItem> savedItems;
     GameMap map;
     GameObject root;
-    bool show = true, showExtra, showList;
+    bool show = true, showExtra, showList, showUnmapped;
     HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
     float nextSearch, nextRefresh;
     Vector2 scroll;
@@ -75,6 +75,7 @@ public class Silksong100Map : BaseUnityPlugin
         if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
         if (Input.GetKeyDown(KeyCode.F8)) Diag();
         if (Input.GetKeyDown(KeyCode.F9)) showList = !showList;
+        if (Input.GetKeyDown(KeyCode.F10)) { showUnmapped = !showUnmapped; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
         if (map == null && Time.unscaledTime > nextSearch)
@@ -94,10 +95,10 @@ public class Silksong100Map : BaseUnityPlugin
         }
     }
 
-    // On the map only while you lack it and its room is on your map.
+    // On the map only while you lack it and its room is on your map (F10: any room).
     bool Pending(Item it)
     {
-        return !Collected(it) && (string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
+        return !Collected(it) && (showUnmapped || string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
     }
 
     void LoadMapped()

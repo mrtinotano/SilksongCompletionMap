@@ -66,7 +66,7 @@ Fanprojekt, nicht mit Team Cherry verbunden oder von ihnen unterstützt. Karteng
 
 Was du schon hast, wird von selbst ausgeblendet: Der Mod liest deinen Spielstand (Raum-Flags, Flöhe, Fähigkeiten, Karten, Werkzeuge, Wappen, Relikte und Andenken). Das F9-Fenster folgt der Spielsprache.
 
-**F6** Markierungen ein/aus · **F7** Extras · **F8** Diagnose im Log · **F9** was in diesem Gebiet fehlt und wie man es bekommt
+**F6** Markierungen ein/aus · **F7** Extras · **F8** Diagnose im Log · **F9** was in diesem Gebiet fehlt und wie man es bekommt · **F10** auch, was in Räumen fehlt, die noch nicht auf deiner Karte sind
 
 ## Bekannte Einschränkungen
 - Objekte aus Quests, von Bossen oder aus Dialogen ohne Objekt im Raum sind nicht auf der Karte (Käufe schon, im Tab Läden).
