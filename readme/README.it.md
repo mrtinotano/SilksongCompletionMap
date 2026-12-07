@@ -66,13 +66,17 @@ Progetto di fan, non affiliato né approvato da Team Cherry. Il disegno della ma
 
 Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle stanze, pulci, abilità, mappe, strumenti, stemmi, reliquie e ricordi). Il pannello F9 segue la lingua del gioco.
 
-**F6** mostra/nascondi i segnalini · **F7** extra · **F8** diagnostica nel log · **F9** cosa manca in questa zona e come ottenerlo · **F10** anche cosa manca nelle stanze non ancora sulla tua mappa
+- **F6**: mostra o nasconde tutti i segnalini della mod.
+- **F7**: mostra anche gli extra che non servono per il 100%: panchine, scorte di grani, schegge di carapace, stazioni della Viacampana, Shakra (la venditrice di mappe) e oggetti delle missioni. Premi di nuovo per nasconderli.
+- **F8**: scrive in `Player.log` una diagnostica con i segnalini visibili. Serve solo per segnalare un bug.
+- **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo.
+- **F10**: mostra anche ciò che manca nelle stanze non ancora scoperte (di solito un oggetto appare quando la sua stanza è sulla tua mappa). Ciò che hai già non appare mai. Si disattiva a ogni avvio del gioco.
 
 ## Limiti noti
 - Gli oggetti dati da missioni, boss o dialoghi senza un oggetto nella stanza non sono sulla mappa (gli acquisti sì, nella scheda Negozi).
-- Gli indizi sono costruiti dai dati del gioco (boss della stanza, arena, gabbia, condizioni); non sono una guida scritta a mano.
+- Come ottenere ogni oggetto è riassunto da [hollowknight.wiki](https://hollowknight.wiki); gli indizi extra (boss della stanza, arena, gabbia, condizioni) vengono dai dati del gioco.
 - Le stanze che la mappa del gioco non disegna appaiono come un contorno tratteggiato di dimensione stimata.
-- Due cuori di seta, le panchine, le scorte di rosari e Shakra non si possono rilevare come raccolti e restano sempre visibili.
+- Le panchine, le scorte di grani e Shakra non si possono rilevare come raccolti: con F7 attivo restano sempre visibili.
 - I testi che non vengono dal gioco (interfaccia, indizi e condizioni) sono traduzioni nostre.
 
 ## Segnalazioni

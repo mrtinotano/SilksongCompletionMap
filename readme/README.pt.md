@@ -66,13 +66,17 @@ Projeto de fã, sem afiliação nem aprovação da Team Cherry. O desenho do map
 
 O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pulgas, habilidades, mapas, ferramentas, brasões, relíquias e lembranças). O painel F9 segue o idioma do jogo.
 
-**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico no log · **F9** o que falta nesta área e como conseguir · **F10** também o que falta em salas que ainda não estão no seu mapa
+- **F6**: mostra ou oculta todos os marcadores do mod.
+- **F7**: mostra também os extras que não são necessários para os 100%: bancos, esconderijos de rosários, fragmentos de carapaça, estações da Via Campanária, Shakra (a vendedora de mapas) e itens de missões. Pressione de novo para ocultá-los.
+- **F8**: grava em `Player.log` um diagnóstico com os marcadores visíveis. Só serve para relatar um bug.
+- **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar.
+- **F10**: mostra também o que falta em salas ainda não descobertas (normalmente um item aparece quando a sala dele já está no seu mapa). O que você já tem nunca aparece. Desliga toda vez que você abre o jogo.
 
 ## Limitações conhecidas
 - Itens dados por missões, chefes ou diálogos sem um objeto na sala não estão no mapa (as compras estão, na aba Lojas).
-- As dicas são montadas a partir dos dados do jogo (chefe da sala, arena, jaula, condições); não são um guia escrito à mão.
+- Como conseguir cada item é resumido da [hollowknight.wiki](https://hollowknight.wiki); as dicas extras (chefe da sala, arena, jaula, condições) vêm dos dados do jogo.
 - Salas que o mapa do jogo não desenha aparecem como um contorno tracejado de tamanho estimado.
-- Dois corações de seda, bancos, esconderijos de rosários e Shakra não podem ser detectados como coletados e sempre aparecem.
+- Bancos, esconderijos de rosários e Shakra não podem ser detectados como coletados: com F7 ativado, sempre aparecem.
 - Os textos que não vêm do jogo (interface, dicas e condições) são traduções próprias.
 
 ## Comentários

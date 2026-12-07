@@ -66,13 +66,17 @@ Fan-made, not affiliated with or endorsed by Team Cherry. The map art, icons and
 
 What you already have hides on its own: the mod reads your save (room flags, fleas, abilities, maps, tools, crests, relics and mementos). The F9 panel follows the game's language.
 
-**F6** markers on/off · **F7** extras · **F8** diagnostics in the log · **F9** what is missing in this area and how to get it · **F10** also what is missing in rooms not yet on your map
+- **F6**: show or hide all of the mod's markers.
+- **F7**: also show the extras you don't need for 100%: benches, rosary caches, shell shards, Bellway stations, Shakra (the map seller) and quest items. Press again to hide them.
+- **F8**: write a diagnostic to `Player.log` with the markers currently visible. Only useful when reporting a bug.
+- **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it.
+- **F10**: also show what you lack in rooms you have not discovered yet (normally an item appears once its room is on your map). What you already have never shows. It turns off every time you start the game.
 
 ## Known limitations
 - Items given by quests, bosses or dialogue with no object in the room are not on the map (purchases are, in the Shops tab).
-- The hints are built from the game's data (room boss, arena, cage, conditions); they are not a hand-written guide.
+- How to get each item is summarized from [hollowknight.wiki](https://hollowknight.wiki); the extra hints (room boss, arena, cage, conditions) come from the game's data.
 - Rooms the game's map does not draw show as a dashed outline of estimated size.
-- Two silk hearts, benches, rosary caches and Shakra cannot be detected as collected and always show.
+- Benches, rosary caches and Shakra cannot be detected as collected: with F7 on, they always show.
 - Texts not taken from the game (interface, hints and conditions) are our own translations.
 
 ## Feedback

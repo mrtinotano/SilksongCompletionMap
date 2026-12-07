@@ -66,13 +66,17 @@ Fanprojekt, nicht mit Team Cherry verbunden oder von ihnen unterstützt. Karteng
 
 Was du schon hast, wird von selbst ausgeblendet: Der Mod liest deinen Spielstand (Raum-Flags, Flöhe, Fähigkeiten, Karten, Werkzeuge, Wappen, Relikte und Andenken). Das F9-Fenster folgt der Spielsprache.
 
-**F6** Markierungen ein/aus · **F7** Extras · **F8** Diagnose im Log · **F9** was in diesem Gebiet fehlt und wie man es bekommt · **F10** auch, was in Räumen fehlt, die noch nicht auf deiner Karte sind
+- **F6**: blendet alle Markierungen des Mods ein oder aus.
+- **F7**: zeigt auch die Extras, die für 100 % nicht nötig sind: Bänke, Rosenkranzperlen-Verstecke, Panzersplitter, Glockenweg-Stationen, Shakra (die Kartenverkäuferin) und Questgegenstände. Erneut drücken blendet sie aus.
+- **F8**: schreibt eine Diagnose mit den sichtbaren Markierungen in `Player.log`. Nur nützlich, um einen Fehler zu melden.
+- **F9**: öffnet ein Fenster mit dem, was dir im aktuellen Gebiet noch fehlt, und wie man es bekommt. Erneut drücken schließt es.
+- **F10**: zeigt auch, was in noch nicht entdeckten Räumen fehlt (normalerweise erscheint etwas, sobald sein Raum auf deiner Karte ist). Was du schon hast, wird nie angezeigt. Wird bei jedem Spielstart ausgeschaltet.
 
 ## Bekannte Einschränkungen
 - Objekte aus Quests, von Bossen oder aus Dialogen ohne Objekt im Raum sind nicht auf der Karte (Käufe schon, im Tab Läden).
-- Die Hinweise werden aus den Spieldaten gebaut (Boss des Raums, Arena, Käfig, Bedingungen); sie sind kein handgeschriebener Guide.
+- Wie man jeden Gegenstand bekommt, ist aus [hollowknight.wiki](https://hollowknight.wiki) zusammengefasst; die zusätzlichen Hinweise (Boss des Raums, Arena, Käfig, Bedingungen) stammen aus den Spieldaten.
 - Räume, die die Spielkarte nicht zeichnet, erscheinen als gestrichelter Umriss geschätzter Größe.
-- Zwei Seidenherzen, Bänke, Rosenkranz-Verstecke und Shakra lassen sich nicht als gesammelt erkennen und bleiben sichtbar.
+- Bänke, Rosenkranzperlen-Verstecke und Shakra lassen sich nicht als gesammelt erkennen: Mit F7 bleiben sie immer sichtbar.
 - Texte, die nicht aus dem Spiel stammen (Oberfläche, Hinweise und Bedingungen), sind eigene Übersetzungen.
 
 ## Feedback

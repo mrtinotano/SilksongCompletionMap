@@ -66,13 +66,17 @@ Proyecto de fans, sin relación con Team Cherry ni respaldado por ellos. El dibu
 
 Lo que ya tienes se oculta solo: el mod lee tu partida (banderas de sala, pulgas, habilidades, mapas, herramientas, emblemas, reliquias y recuerdos). El panel F9 sale en el idioma del juego.
 
-**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico en el log · **F9** lo que falta en esta zona y cómo conseguirlo · **F10** también lo que falta en salas que aún no están en tu mapa
+- **F6**: muestra u oculta todos los marcadores del mod.
+- **F7**: muestra también los extras que no hacen falta para el 100%: bancos, alijos de rosarios, fragmentos de coraza, estaciones de la Vía Campana, Shakra (la vendedora de mapas) y objetos de misiones. Púlsala otra vez para ocultarlos.
+- **F8**: escribe un diagnóstico en `Player.log` con los marcadores visibles. Solo sirve para informar de un fallo.
+- **F9**: abre un panel con lo que te falta en la zona en la que estás y cómo conseguir cada cosa. Púlsala otra vez para cerrarlo.
+- **F10**: muestra también lo que te falta en salas que aún no has descubierto (normalmente algo aparece cuando su sala ya está en tu mapa). Lo que ya tienes no sale nunca. Se desactiva cada vez que abres el juego.
 
 ## Limitaciones conocidas
 - Los objetos que dan misiones, jefes o diálogos sin un objeto en la sala no están en el mapa (las compras sí, en la pestaña Tiendas).
-- Las pistas se construyen con los datos del juego (jefe de la sala, arena, jaula, condiciones); no son una guía escrita a mano.
+- Cómo conseguir cada objeto está resumido de [hollowknight.wiki](https://hollowknight.wiki); las pistas extra (jefe de la sala, arena, jaula, condiciones) salen de los datos del juego.
 - Las salas que el mapa del juego no dibuja se muestran con un contorno discontinuo de tamaño estimado.
-- Dos corazones de seda, los bancos, los alijos de rosarios y Shakra no se pueden detectar como recogidos y siempre se ven.
+- Los bancos, los alijos de rosarios y Shakra no se pueden detectar como recogidos: con F7 activado se ven siempre.
 - Los textos que no vienen del juego (interfaz, pistas y condiciones) son traducciones propias.
 
 ## Comentarios

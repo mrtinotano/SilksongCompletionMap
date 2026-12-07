@@ -66,13 +66,17 @@ Projet de fan, non affilié à Team Cherry ni approuvé par eux. Le dessin de la
 
 Ce que vous avez déjà se masque tout seul : le mod lit votre sauvegarde (drapeaux des salles, puces, capacités, cartes, outils, emblèmes, reliques et souvenirs). Le panneau F9 suit la langue du jeu.
 
-**F6** afficher/masquer les marqueurs · **F7** extras · **F8** diagnostic dans le log · **F9** ce qui manque dans cette zone et comment l'obtenir · **F10** aussi ce qui manque dans les salles pas encore sur votre carte
+- **F6**: affiche ou masque tous les marqueurs du mod.
+- **F7**: affiche aussi les extras inutiles pour le 100 % : bancs, caches de perles, fragments de carapace, stations des Clochevoies, Shakra (la vendeuse de cartes) et objets de quête. Appuyez à nouveau pour les masquer.
+- **F8**: écrit un diagnostic dans `Player.log` avec les marqueurs visibles. Utile seulement pour signaler un bug.
+- **F9**: ouvre un panneau avec ce qui vous manque dans la zone où vous êtes et comment obtenir chaque objet. Appuyez à nouveau pour le fermer.
+- **F10**: affiche aussi ce qui vous manque dans les salles pas encore découvertes (normalement un objet apparaît quand sa salle est sur votre carte). Ce que vous avez déjà n'apparaît jamais. Se désactive à chaque lancement du jeu.
 
 ## Limites connues
 - Les objets donnés par des quêtes, des boss ou des dialogues sans objet dans la salle ne sont pas sur la carte (les achats oui, dans l'onglet Boutiques).
-- Les indices sont construits à partir des données du jeu (boss de la salle, arène, cage, conditions) ; ce n'est pas un guide écrit à la main.
+- La façon d'obtenir chaque objet est résumée depuis [hollowknight.wiki](https://hollowknight.wiki) ; les indices en plus (boss de la salle, arène, cage, conditions) viennent des données du jeu.
 - Les salles que la carte du jeu ne dessine pas apparaissent en contour pointillé de taille estimée.
-- Deux cœurs de soie, les bancs, les caches de chapelets et Shakra ne peuvent pas être détectés comme récupérés et restent toujours visibles.
+- Les bancs, les caches de perles et Shakra ne peuvent pas être détectés comme récupérés : avec F7 activé, ils restent toujours visibles.
 - Les textes qui ne viennent pas du jeu (interface, indices et conditions) sont nos propres traductions.
 
 ## Retours
