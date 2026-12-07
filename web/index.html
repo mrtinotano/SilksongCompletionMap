@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Silksong 100% — Mapa interactivo</title>
+<title>Silksong 100%</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1a1416">
 <style>
@@ -23,12 +23,14 @@ button:hover{border-color:var(--acc)}
 .row{display:flex;gap:6px;flex-wrap:wrap}
 #map{position:relative;overflow:hidden;cursor:grab;touch-action:none}
 svg{width:100%;height:100%;display:block}
-.room{stroke:#000c;stroke-width:.03;fill-opacity:.6}.room.est{stroke-dasharray:.08 .05}
-.alabel{font-size:.9px;fill:#fff;opacity:.55;text-anchor:middle;pointer-events:none;font-weight:600;paint-order:stroke;stroke:#000;stroke-width:.12px}
-.mk{stroke:#000;stroke-width:.04;cursor:pointer}.mk.done{opacity:.25}
-.mk:hover{stroke:#fff;stroke-width:.07}
+.room{fill:none;stroke:#aaa5;stroke-width:.03;stroke-dasharray:.08 .05}
+.alabel{fill:#f3ead8;text-anchor:middle;pointer-events:none;font-family:Georgia,serif;paint-order:stroke;stroke:#000c;stroke-width:.1px}.alabel.sub{opacity:.8;font-style:italic}
+.mk{cursor:pointer}.mk.done{opacity:.3}.mk circle{stroke:#000;stroke-width:.04}
+.mk:hover{filter:drop-shadow(0 0 .12px #fff) brightness(1.3)}
+#lang{width:100%;margin-top:8px;padding:5px;background:#120e10;color:var(--text);border:1px solid var(--line);border-radius:6px}
+.ico{width:18px;height:18px;vertical-align:middle;object-fit:contain}
 #info{position:absolute;right:12px;top:12px;width:280px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;display:none}
-#info h3{margin:0 0 4px;font-size:15px}
+#info h3{margin:0 0 4px;font-size:15px;display:flex;gap:8px;align-items:center}#info h3 img{width:40px;height:40px;object-fit:contain}
 #tabs{display:flex;gap:4px;margin-top:10px}#tabs button.on{border-color:var(--acc)}
 table{width:100%;border-collapse:collapse;font-size:12px}td{padding:3px 2px;border-bottom:1px solid var(--line)}
 td:last-child{text-align:right;color:var(--dim)}
@@ -39,102 +41,131 @@ td:last-child{text-align:right;color:var(--dim)}
 <body>
 <aside>
   <h1>Silksong 100%</h1>
-  <div class="sub">Datos extraídos de los archivos del juego. Progreso guardado en este navegador.</div>
-  <div id="tabs"><button data-t="map" class="on">Mapa</button><button data-t="shops">Tiendas</button></div>
+  <div class="sub" data-i="sub"></div>
+  <select id="lang" aria-label="Language"></select>
+  <div id="tabs"><button data-t="map" class="on" data-i="tabMap"></button><button data-t="shops" data-i="tabShops"></button></div>
   <div id="t-map">
-    <h2>Buscar</h2>
-    <input type="search" id="q" placeholder="Nombre, escena o zona…">
-    <h2>Progreso <span id="total" class="cnt"></span></h2>
+    <h2 data-i="search"></h2>
+    <input type="search" id="q">
+    <h2><span data-i="progress"></span> <span id="total" class="cnt"></span></h2>
     <div id="cats"></div>
-    <h2>Opciones</h2>
-    <label><input type="checkbox" id="hideDone"> Ocultar recogidos</label>
+    <h2 data-i="options"></h2>
+    <label><input type="checkbox" id="hideDone"> <span data-i="hideDone"></span></label>
     <div class="row" style="margin-top:8px">
-      <button id="all">Todo</button><button id="none">Nada</button>
-      <button id="exp">Exportar</button><button id="imp">Importar</button>
+      <button id="all" data-i="all"></button><button id="none" data-i="none"></button>
+      <button id="exp" data-i="export"></button><button id="imp" data-i="import"></button>
     </div>
   </div>
   <div id="t-shops" hidden>
-    <h2>Objetos de tienda</h2>
-    <div class="sub">Lo que no está en el suelo: máscaras, carretes, herramientas y mejoras que se compran.</div>
+    <h2 data-i="shopsTitle"></h2>
+    <div class="sub" data-i="shopsSub"></div>
     <div id="shops"></div>
   </div>
 </aside>
 <main id="map">
   <svg id="svg"><g id="rooms"></g><g id="labels"></g><g id="marks"></g></svg>
   <div id="info"></div>
-  <div class="hint">Rueda: zoom · Arrastrar: mover · Clic en un punto: detalles · Doble clic: marcar</div>
+  <div class="hint" data-i="help"></div>
 </main>
 <script>
-const CATS={
- mask:["Fragmentos de máscara","#ff5d73"],spool:["Fragmentos de carrete","#f0e6ff"],flea:["Pulgas perdidas","#ffb347"],
- tool:["Herramientas","#4fc3f7"],crest:["Emblemas","#c792ea"],ability:["Habilidades / hechizos","#ffd54f"],
- silkheart:["Corazones de seda","#e53935"],locket:["Medallones de memoria","#80cbc4"],relic:["Reliquias","#a1887f"],
- memento:["Recuerdos","#f48fb1"],map:["Mapas","#aed581"],mapper:["Shakra (mapas)","#9ccc65"],
- craftmetal:["Metal de fabricación","#90a4ae"],paleoil:["Aceite pálido","#fff59d"],key:["Llaves","#ffcc80"],
- shards:["Fragmentos de concha","#b0bec5"],rosary:["Rosarios","#bcaaa4"],bench:["Bancos","#8d6e63"],
- bellway:["Campanovía","#6d9eeb"],misc:["Otros","#9e9e9e"]};
+const COL={mask:"#ff5d73",spool:"#f0e6ff",flea:"#ffb347",tool:"#4fc3f7",crest:"#c792ea",ability:"#ffd54f",silkheart:"#e53935",
+ locket:"#80cbc4",relic:"#a1887f",memento:"#f48fb1",map:"#aed581",mapper:"#9ccc65",craftmetal:"#90a4ae",paleoil:"#fff59d",key:"#ffcc80",
+ shards:"#b0bec5",rosary:"#bcaaa4",bench:"#8d6e63",bellway:"#6d9eeb",misc:"#9e9e9e"};
 const OFF_BY_DEFAULT=new Set(["bench","rosary","shards","bellway","mapper","misc"]);
-const AREA_COL=a=>`hsl(${[...a].reduce((h,c)=>h*31+c.charCodeAt(0)&0xffff,7)%360} 22% 28%)`;
+const LANGS=["ES","EN","FR","DE","IT","PT","RU","JA","KO","ZH","ZH_TW"];
 const $=s=>document.querySelector(s), NS="http://www.w3.org/2000/svg";
 const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
-let items=[],rooms={},areas={},done=new Set(JSON.parse(localStorage.done||"[]"));
-let on=new Set(JSON.parse(localStorage.on||"null")||Object.keys(CATS).filter(c=>!OFF_BY_DEFAULT.has(c)));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+let items=[],rooms={},gmap,shops=[],T,done=new Set(JSON.parse(localStorage.done||"[]"));
+let on=new Set(JSON.parse(localStorage.on||"null")||Object.keys(COL).filter(c=>!OFF_BY_DEFAULT.has(c)));
 const save=()=>{localStorage.done=JSON.stringify([...done]);localStorage.on=JSON.stringify([...on])};
 let vb;
+const nav=(navigator.language||"en").toLowerCase();
+let lang=localStorage.lang||(/^zh-(tw|hk|mo|hant)/.test(nav)?"ZH_TW":LANGS.find(l=>l.toLowerCase()==nav.slice(0,2))||"EN");
 
-Promise.all(["items","rooms","shops"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([it,rm,sh])=>{
-  items=it;rooms=rm.rooms;areas=rm.areas;drawRooms();drawShops(sh);render();
+// localised text helpers
+const t=k=>T.ui[k]??k;
+const nameOf=i=>i.nk?.startsWith("ui:")?t(i.nk.slice(3)):T.names[i.nk]||i.name||i.item;
+const zone=a=>T.zones[gmap.areaKey[a]]||a;
+const words=s=>s.replace(/([a-z0-9])([A-Z])/g,"$1 $2").toLowerCase();
+function cond(c){
+  if(c.startsWith("room:"))return t("req.room").replace("{x}",T.abil[c.slice(5)]);
+  const neg=c[0]=="!",b=c.replace(/^!/,""),x=s=>t(s).replace("{x}",T.abil[b]||words(b.replace(/^defeated/i,"")));
+  if(b=="blackThreadWorld")return t(neg?"req.act3before":"req.act3only");
+  if(T.abil[b])return x(neg?"req.before":"req.needs");
+  if(/^defeated/i.test(b))return x(neg?"req.beforeDefeat":"req.defeated");
+  return x(neg?"req.not":"req.cond");
+}
+
+Promise.all(["items","rooms","shops","map"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([it,rm,sh,mp])=>{
+  items=it;rooms=rm.rooms;shops=sh;gmap=mp;
+  $("#lang").innerHTML=LANGS.map(l=>`<option value="${l}">${l}</option>`).join("");
+  $("#lang").onchange=e=>setLang(e.target.value);
+  Promise.all(LANGS.map(l=>fetch(`data/i18n/${l}.json`).then(r=>r.json()))).then(all=>{
+    all.forEach((d,k)=>$("#lang").options[k].textContent=d.ui.langName);window.I18N=Object.fromEntries(LANGS.map((l,k)=>[l,all[k]]));
+    drawRooms();setLang(lang);
+  });
 });
+function setLang(l){
+  lang=l;T=I18N[l];localStorage.lang=l;$("#lang").value=l;document.documentElement.lang=l.toLowerCase().replace("_","-");
+  document.title=t("title");document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+  $("#q").placeholder=t("searchPh");drawLabels();drawShops();render();$("#info").style.display="none";
+}
 
 function drawRooms(){
-  const g=$("#rooms"),L=$("#labels"),acc={};let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
-  for(const [n,r] of Object.entries(rooms)){
-    const [x,y,w,h]=r.b;
-    const rect=el("rect",{x,y:-(y+h),width:w,height:h,fill:AREA_COL(r.area),class:"room"+(r.est?" est":"")});
-    rect.append(el("title",{}));rect.lastChild.textContent=`${n} — ${areas[r.area]||r.area}`;g.append(rect);
-    const a=acc[r.area]||(acc[r.area]={x:0,y:0,n:0});a.x+=x+w/2;a.y+=y+h/2;a.n++;
-    x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x+w);y1=Math.max(y1,y+h);
+  const g=$("#rooms"),[x,y,w,h]=gmap.bounds;
+  g.append(el("image",{href:"img/map.webp",x,y:-(y+h),width:w,height:h,preserveAspectRatio:"none"}));
+  for(const [n,r] of Object.entries(rooms)){  // rooms with no map art (shrines, small rooms): estimated outline
+    if(!r.est)continue;const [x,y,w,h]=r.b;
+    const rect=el("rect",{x,y:-(y+h),width:w,height:h,class:"room"});rect.append(el("title",{}));rect.lastChild.textContent=n;g.append(rect);
   }
-  for(const [a,v] of Object.entries(acc)){const t=el("text",{x:v.x/v.n,y:-v.y/v.n,class:"alabel"});t.textContent=areas[a]||a;L.append(t)}
-  vb=[x0-1,-y1-1,x1-x0+2,y1-y0+2];setVB();
+  vb=[x-1,-(y+h)-1,w+2,h+2];setVB();
+}
+function drawLabels(){
+  const L=$("#labels"),seen=new Set();L.replaceChildren();
+  const drawn=[];  // the game stacks alternative labels on one spot (state-dependent): keep the first
+  for(const l of gmap.labels){if(seen.has(l.key)||drawn.some(d=>Math.hypot(d.x-l.x,d.y-l.y)<.3))continue;seen.add(l.key);drawn.push(l);
+    const e=el("text",{x:l.x,y:-l.y,class:"alabel"+(l.sub?" sub":"")});e.textContent=T.zones[l.key]||l.key;L.append(e)}
 }
 function setVB(){$("#svg").setAttribute("viewBox",vb.join(" "))}
 
 function render(){
   const q=$("#q").value.trim().toLowerCase(),hide=$("#hideDone").checked,M=$("#marks");M.replaceChildren();
-  const r=Math.max(.1,Math.min(.4,vb[2]/220));
-  document.querySelectorAll(".alabel").forEach(t=>t.style.fontSize=Math.max(.35,vb[2]/50)+"px");
+  const s=Math.max(.35,Math.min(1.1,vb[2]/45));
+  document.querySelectorAll(".alabel").forEach(e=>{const sub=e.classList.contains("sub");
+    e.style.fontSize=Math.max(.25,vb[2]/70)*(sub?.75:1)+"px";e.style.display=sub&&vb[2]>25?"none":""});
   for(const i of items){
     if(!on.has(i.cat)||(hide&&done.has(i.id)))continue;
-    if(q&&!`${i.name} ${i.scene} ${areas[i.area]||""} ${CATS[i.cat][0]}`.toLowerCase().includes(q))continue;
-    const c=el("circle",{cx:i.x,cy:-i.y,r,fill:CATS[i.cat][1],class:"mk"+(done.has(i.id)?" done":"")});
-    c.onclick=e=>{e.stopPropagation();show(i)};c.ondblclick=e=>{e.stopPropagation();toggle(i)};M.append(c);
+    if(q&&!`${nameOf(i)} ${i.scene} ${zone(i.area)} ${t("cat."+i.cat)}`.toLowerCase().includes(q))continue;
+    const g=el("g",{class:"mk"+(done.has(i.id)?" done":""),transform:`translate(${i.x} ${-i.y})`});
+    g.append(i.img?el("image",{href:`img/icons/${i.img}.png`,x:-s/2,y:-s/2,width:s,height:s}):el("circle",{r:s/3,fill:COL[i.cat]}));
+    g.onclick=e=>{e.stopPropagation();show(i)};g.ondblclick=e=>{e.stopPropagation();toggle(i)};M.append(g);
   }
   drawCats();
 }
 function drawCats(){
   const box=$("#cats");box.replaceChildren();let tt=0,td=0;
-  for(const [k,[name,col]] of Object.entries(CATS)){
+  for(const [k,col] of Object.entries(COL)){
     const all=items.filter(i=>i.cat==k);if(!all.length)continue;const d=all.filter(i=>done.has(i.id)).length;
     if(!OFF_BY_DEFAULT.has(k)){tt+=all.length;td+=d}
     const row=document.createElement("label");row.className="cat";
-    row.innerHTML=`<input type="checkbox" ${on.has(k)?"checked":""} hidden><span class="dot" style="background:${on.has(k)?col:"transparent"};border-color:${col}"></span><span>${name}</span><span class="cnt">${d}/${all.length}</span><span class="bar"><i style="width:${100*d/all.length}%;background:${col}"></i></span>`;
+    row.innerHTML=`<input type="checkbox" ${on.has(k)?"checked":""} hidden><span class="dot" style="background:${on.has(k)?col:"transparent"};border-color:${col}"></span><span>${esc(t("cat."+k))}</span><span class="cnt">${d}/${all.length}</span><span class="bar"><i style="width:${100*d/all.length}%;background:${col}"></i></span>`;
     row.querySelector("input").onchange=e=>{e.target.checked?on.add(k):on.delete(k);save();render()};box.append(row);
   }
   $("#total").textContent=`${td}/${tt}`;
 }
 function show(i){
   const b=$("#info");b.style.display="block";
-  const tips=[...(i.hint||[]),...(i.req||[])];
-  b.innerHTML=`<h3>${i.name}</h3><div class="sub">${CATS[i.cat][0]} · ${areas[i.area]||i.area}<br>Escena: <code>${i.scene}</code></div>
-  ${tips.length?`<div style="margin-top:8px"><b>Cómo conseguirlo</b><ul style="margin:4px 0 0 18px;padding:0">${tips.map(t=>`<li>${t}</li>`).join("")}</ul></div>`:""}
-  <div class="row" style="margin-top:10px"><button id="tg">${done.has(i.id)?"Desmarcar":"Marcar como recogido"}</button><button id="cl">Cerrar</button></div>`;
+  const tips=[...i.hint.map(h=>t("hint."+h)),...i.req.map(cond)];
+  b.innerHTML=`<h3>${i.img?`<img src="img/icons/${i.img}.png" alt="">`:""}${esc(nameOf(i))}</h3><div class="sub">${esc(t("cat."+i.cat))} · ${esc(zone(i.area))}<br>${t("scene")}: <code>${i.scene}</code></div>
+  ${tips.length?`<div style="margin-top:8px"><b>${t("howTo")}</b><ul style="margin:4px 0 0 18px;padding:0">${tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+  <div class="row" style="margin-top:10px"><button id="tg">${t(done.has(i.id)?"unmark":"mark")}</button><button id="cl">${t("close")}</button></div>`;
   $("#tg").onclick=()=>{toggle(i);show(i)};$("#cl").onclick=()=>b.style.display="none";
 }
 function toggle(i){done.has(i.id)?done.delete(i.id):done.add(i.id);save();render()}
-function drawShops(sh){
-  const by={};for(const s of sh)(by[s.vendor]||(by[s.vendor]=[])).push(s);
-  $("#shops").innerHTML=Object.entries(by).map(([v,l])=>`<h2>${v}</h2><table>${l.map(s=>`<tr><td><span class="dot" style="display:inline-block;background:${(CATS[s.cat]||CATS.misc)[1]}"></span> ${s.item}</td><td>${s.cost??""} ◈</td></tr>`).join("")}</table>`).join("");
+function drawShops(){
+  const by={};for(const s of shops)(by[s.vendor]||(by[s.vendor]=[])).push(s);
+  $("#shops").innerHTML=Object.entries(by).map(([v,l])=>`<h2>${esc(T.vendors[v]||v)}</h2><table>${l.map(s=>`<tr><td>${s.img?`<img class="ico" src="img/icons/${s.img}.png" alt="">`:`<span class="dot" style="display:inline-block;background:${COL[s.cat]||COL.misc}"></span>`} ${esc(T.names[s.nk]||s.item)}</td><td>${s.cost??""} ◈</td></tr>`).join("")}</table>`).join("");
 }
 
 // pan / zoom
@@ -149,9 +180,9 @@ function pt(e){const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3
   return{x:vb[0]+(e.clientX-r.left-(r.width-vb[2]/s)/2)*s,y:vb[1]+(e.clientY-r.top-(r.height-vb[3]/s)/2)*s}}
 
 $("#q").oninput=render;$("#hideDone").onchange=render;
-$("#all").onclick=()=>{on=new Set(Object.keys(CATS));save();render()};
+$("#all").onclick=()=>{on=new Set(Object.keys(COL));save();render()};
 $("#none").onclick=()=>{on=new Set();save();render()};
-$("#exp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify([...done])]));a.download="silksong-progreso.json";a.click()};
+$("#exp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify([...done])]));a.download="silksong-progress.json";a.click()};
 $("#imp").onclick=()=>{const f=document.createElement("input");f.type="file";f.accept=".json";
   f.onchange=async()=>{done=new Set(JSON.parse(await f.files[0].text()));save();render()};f.click()};
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{

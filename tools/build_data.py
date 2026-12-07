@@ -32,6 +32,7 @@ def words(s):
 
 
 def readable(cond):
+    if cond.startswith("room:"): return "En esta sala se usa " + ABIL_NAME[cond[5:]]
     neg, b = cond.startswith("!"), cond.lstrip("!")
     if b == "blackThreadWorld": return "Antes del Acto 3" if neg else "Solo en el Acto 3"
     if b in ABIL_NAME: return ("Antes de conseguir " if neg else "Requiere ") + ABIL_NAME[b]
@@ -109,11 +110,11 @@ for scene, sv in scenes.items():
         size = sv["size"]; room, b = room_for(scene)
         if not size or not room or not size[0] or "IsDemoMode" in e["req"]: continue
         u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
-        req = [readable(x) for x in e["req"]] + ["En esta sala se usa " + ABIL_NAME[a] for a in sv["room_abil"]]
+        req = e["req"] + ["room:" + a for a in sv["room_abil"]]  # raw conditions; the web localises them, the mod gets readable()
         items.append({"id": f'{scene}:{e["go"]}', "cat": cat, "name": name, "scene": real, "room": room, "area": rooms[room]["area"],
                       "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                       "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,
-                      "req": req, "hint": [HINT[h] for h in e["hint"]]})
+                      "req": req, "hint": e["hint"]})
 
 seen, out = set(), []
 for i in items:  # dedupe variants of the same scene object
@@ -128,7 +129,7 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join(i["hint"] + i["req"]), AREA.get(i["area"], i["area"])]) + "\n")
+                           i["icon"] or "", i["check"] or "", " · ".join([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]]), AREA.get(i["area"], i["area"])]) + "\n")
 with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone, for the F9 panel
     for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{AREA.get(r["area"], r["area"])}\n')
 import collections

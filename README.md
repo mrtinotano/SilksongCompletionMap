@@ -11,7 +11,8 @@ Todo el dataset sale **directamente de los archivos del juego** (escenas Address
 | Carpeta | Contenido |
 |---|---|
 | `web/` | Mapa interactivo (HTML + JS sin dependencias). Instalable como app (PWA) y funciona sin conexión tras la primera visita. |
-| `web/data/` | `items.json` (384 ubicaciones), `rooms.json` (826 salas del mapa), `shops.json` (86 objetos de tienda). |
+| `web/data/` | `items.json` (382 ubicaciones), `rooms.json` (826 salas), `map.json` (rótulos de zona), `shops.json` (86 objetos de tienda), `i18n/` (11 idiomas). |
+| `web/img/` | `map.webp` (el mapa del juego, sala a sala) e `icons/` (iconos de los objetos). |
 | `mod/` | Plugin BepInEx 5 que dibuja los puntos en el mapa del juego. |
 | `tools/` | Scripts Python (UnityPy) que regeneran los datos desde tu instalación del juego. |
 
@@ -23,7 +24,10 @@ La pestaña **Tiendas** lista lo que se compra (máscaras, carretes, herramienta
 
 ## Web
 
-- Rueda para zoom, arrastrar para mover, clic en un punto para ver detalles, doble clic para marcarlo como recogido.
+- El mapa es **el del propio juego**: cada sala con su dibujo y el color de su zona, y los rótulos de zona como en el juego.
+- Cada objeto se muestra con **su icono del juego**.
+- **11 idiomas**, los mismos que el juego (español, inglés, francés, alemán, italiano, portugués de Brasil, ruso, japonés, coreano, chino simplificado y tradicional). Los nombres de objetos, zonas, habilidades y vendedores son los oficiales de cada idioma; se elige arriba a la izquierda.
+- Rueda para zoom, arrastrar para mover, clic en un icono para ver detalles, doble clic para marcarlo como recogido.
 - El progreso se guarda en el navegador; se puede exportar/importar en JSON.
 - En local: `python -m http.server` en la raíz del repo y abre `http://localhost:8000/web/`.
 
@@ -42,18 +46,20 @@ Compilar: `powershell -File mod/build.ps1` (usa el `csc.exe` de .NET Framework; 
 ## Regenerar los datos
 
 ```powershell
-pip install UnityPy TypeTreeGeneratorAPI
+pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
 python build_data.py .; python shops.py .
+python mapimg.py; python icons.py; python i18n.py .
 ```
 
 ## Limitaciones conocidas
 
 - Los objetos que se obtienen por misiones, jefes o diálogos sin un objeto físico en la escena no aparecen en el mapa (las compras sí, en la pestaña Tiendas).
 - Las pistas de «Cómo conseguirlo» salen de los datos del juego (jefe de la sala, arena, jaula, condiciones de activación, anillas de garfio o plataformas de supersalto en la sala); no son una guía escrita a mano.
-- Las salas sin sprite de mapa (santuarios, salas pequeñas) se dibujan con tamaño estimado (borde discontinuo).
-- Los nombres de objetos son los internos del juego (en inglés); las zonas usan los nombres oficiales en español.
+- Las salas sin dibujo en el mapa del juego (santuarios, salas pequeñas) se marcan con un contorno discontinuo de tamaño estimado.
+- Algunas condiciones de «Cómo conseguirlo» son variables internas del juego sin texto oficial y salen en inglés (p. ej. «ant merchant killed»).
+- Los textos de la interfaz que no vienen del juego (categorías, pistas) son traducciones propias.
 - Dos corazones de seda, bancos, alijos de rosarios y Shakra no tienen forma de detectarse como recogidos y siempre se ven.
 
-Proyecto de fans sin relación con Team Cherry. No incluye ningún recurso gráfico ni de audio del juego.
+Proyecto de fans sin relación con Team Cherry. El dibujo del mapa, los iconos y los textos traducidos se extraen de los archivos del juego y son propiedad de Team Cherry.
