@@ -8,7 +8,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.15")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.16")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -147,11 +147,28 @@ public class Silksong100Map : BaseUnityPlugin
             if (s != null && !savedItems.ContainsKey(s.name)) savedItems[s.name] = s;
     }
 
+    // The item's own sprite from the game; else the web's icon shipped in icons/ (masks, spools, fleas, shrines... have no item sprite).
     Sprite Icon(Item it)
     {
         SavedItem s;
-        if (string.IsNullOrEmpty(it.icon) || !savedItems.TryGetValue(it.icon.Split('|')[0], out s)) return null;
-        try { return s.GetPopupIcon(); } catch { return null; }
+        if (!string.IsNullOrEmpty(it.icon) && savedItems.TryGetValue(it.icon.Split('|')[0], out s))
+            try { Sprite g = s.GetPopupIcon(); if (g != null) return g; } catch { }
+        string img;
+        return texts.TryGetValue("*\ti" + it.id, out img) ? Png(img) : null;
+    }
+
+    readonly Dictionary<string, Sprite> pngs = new Dictionary<string, Sprite>();
+    Sprite Png(string name)
+    {
+        Sprite sp;
+        if (pngs.TryGetValue(name, out sp)) return sp;
+        string f = Path.Combine(Path.Combine(Path.GetDirectoryName(typeof(Silksong100Map).Assembly.Location), "icons"), name + ".png");
+        if (File.Exists(f))
+        {
+            var t = new Texture2D(2, 2);
+            if (t.LoadImage(File.ReadAllBytes(f))) sp = UnityEngine.Sprite.Create(t, new Rect(0, 0, t.width, t.height), new Vector2(0.5f, 0.5f), 100);
+        }
+        return pngs[name] = sp;
     }
 
     // Collected if any source says so: its PlayerData bool, its scene save flag, or (unique items) the item's own save data.

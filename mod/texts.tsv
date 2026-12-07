@@ -8732,3 +8732,370 @@ ZH_TW	n368	面具碎片
 ZH_TW	h368	火靈竹叢東側。需要雪靈斗篷。
 ZH_TW	n369	骸骨卷軸
 ZH_TW	h369	火靈竹叢：長椅以東的房間。
+*	i0	Memento Surface
+*	i1	Ancient Egg Abyss Middle
+*	i2	Ability Super Jump
+*	i3	Farsight
+*	i4	pin_bench
+*	i5	pin_bench
+*	i6	Abyss Map
+*	i7	pin_flea
+*	i8	Rosary_Set_Medium
+*	i9	Abyss Map
+*	i10	Rosary_Set_Small
+*	i11	Vintage Nectar
+*	i12	pin_bench
+*	i13	Warrior
+*	i14	Abyss Map
+*	i15	Crest Socket Unlocker
+*	i16	Curve Claws
+*	i17	Fractured Mask
+*	i18	Hunter Heart
+*	i19	Rosary_Set_Frayed
+*	i20	Slab Key C
+*	i21	Tool Metal
+*	i22	Maggot Charm
+*	i23	Aqueduct Map
+*	i24	pin_bench
+*	i25	Crest Socket Unlocker
+*	i26	Materium
+*	i27	Lightning Rod
+*	i28	pin_flea
+*	i29	Silk Spool
+*	i30	Cog Heart Pieces
+*	i31	Shard Pouch
+*	i32	Seal Chit Aspid_01
+*	i33	pin_bench
+*	i34	pin_bench
+*	i35	pin_bench
+*	i36	pin_bench
+*	i37	pin_bench
+*	i38	Simple Key
+*	i39	pin_bench
+*	i40	pin_bench
+*	i41	Abyss Map
+*	i42	Crest Socket Unlocker
+*	i43	Rosary_Set_Small
+*	i44	pin_flea
+*	i45	Wisp Lantern
+*	i46	Melody Beastling Call
+*	i47	Rosary_Set_Small
+*	i48	Rosary_Set_Small
+*	i49	Harpoon
+*	i50	pin_bench
+*	i51	pin_bench
+*	i52	Ability Needolin
+*	i53	pin_bench_bell
+*	i54	pin_bench
+*	i55	pin_bench_bell
+*	i56	pin_bench
+*	i57	pin_bench_bell
+*	i58	pin_bench
+*	i59	pin_bench
+*	i60	Crest Socket Unlocker
+*	i61	pin_bench_bell
+*	i62	pin_bench
+*	i63	Revenge Crystal
+*	i64	pin_bench_bell
+*	i65	pin_bench
+*	i66	Rosary_Set_Small
+*	i67	pin_bench_bell
+*	i68	pin_bench
+*	i69	pin_bench
+*	i70	Abyss Map
+*	i71	Silk Heart
+*	i72	pin_flea
+*	i73	Tool Metal
+*	i74	pin_bench
+*	i75	Rosary_Set_Small
+*	i76	Crest Socket Unlocker
+*	i77	Rosary_Set_Frayed
+*	i78	Silk Spool
+*	i79	pin_bench
+*	i80	Straight Pin
+*	i81	Tool Pouch Pickup
+*	i82	Skull King Fragment
+*	i83	Bone Necklace
+*	i84	Crest Socket Unlocker
+*	i85	Abyss Map
+*	i86	Rosary_Set_Frayed
+*	i87	Ability Sprint
+*	i88	pin_flea
+*	i89	Weighted Anklet
+*	i90	pin_flea
+*	i91	pin_bench
+*	i92	Silk Spool
+*	i93	Bone Record Bone_East_14
+*	i94	Rosary_Set_Small
+*	i95	pin_bench_bell
+*	i96	pin_bench
+*	i97	pin_flea
+*	i98	pin_bench
+*	i99	Ant Trapper Item
+*	i100	Heart Piece
+*	i101	Abyss Map
+*	i102	Curve Claws Upgraded
+*	i103	Rosary_Set_Huge_White
+*	i104	Crest Socket Unlocker
+*	i105	pin_bench
+*	i106	pin_bench
+*	i107	Heart Piece
+*	i108	pin_bench
+*	i109	Ability Drifters Cloak
+*	i110	pin_bench
+*	i111	Weaver Record Sprint_Challenge
+*	i112	Sprintmaster
+*	i113	pin_bench
+*	i114	Rosary_Set_Small
+*	i115	Abyss Map
+*	i116	Weaver Totem Bonetown_upper_room
+*	i117	Wanderer
+*	i118	Clover Heart
+*	i119	pin_bench
+*	i120	Clover Map
+*	i121	Silk Spool
+*	i122	Pristine Core
+*	i123	Melody Architect
+*	i124	Shard Pouch
+*	i125	pin_bench
+*	i126	Cog Map
+*	i127	pin_bench_bell
+*	i128	Crest Socket Unlocker
+*	i129	pin_bench
+*	i130	Rosary_Set_Frayed
+*	i131	Abyss Map
+*	i132	Heart Piece
+*	i133	Crest Socket Unlocker
+*	i134	pin_flea
+*	i135	Zap Imbuement
+*	i136	Tool Metal
+*	i137	Magnetite Dice
+*	i138	pin_flea
+*	i139	Great Shard
+*	i140	Grey Memento
+*	i141	Abyss Map
+*	i142	Coral Ingredient
+*	i143	Memento Garmond
+*	i144	pin_bench
+*	i145	pin_bench
+*	i146	Conch Drill
+*	i147	Coral Heart
+*	i148	Silk Boss Needle
+*	i149	Abyss Map
+*	i151	Heart Piece
+*	i152	Rosary_Set_Frayed
+*	i153	Silk Charge
+*	i154	pin_bench
+*	i155	Crest Socket Unlocker
+*	i156	pin_bench_bell
+*	i157	pin_bench
+*	i158	Shard Pouch
+*	i159	Flintstone
+*	i160	Tool Metal
+*	i161	Bell Bind
+*	i162	Silk Spool
+*	i163	pin_flea
+*	i164	pin_bench
+*	i165	Heart Piece
+*	i166	pin_bench
+*	i167	Great Shard
+*	i168	Crest Socket Unlocker
+*	i169	pin_flea
+*	i170	Rosary_Set_Frayed
+*	i171	Simple Key
+*	i172	Shard Pouch
+*	i173	pin_flea
+*	i174	pin_bench_bell
+*	i175	Abyss Map
+*	i176	pin_bench
+*	i177	pin_bench
+*	i178	pin_flea
+*	i179	Barbed Wire
+*	i180	Pickled Roach Egg
+*	i181	pin_bench
+*	i182	Tack
+*	i183	pin_bench
+*	i184	Abyss Map
+*	i185	Silk Spool
+*	i186	Shard Pouch
+*	i187	pin_flea
+*	i188	Rosary_Set_Small
+*	i189	Abyss Map
+*	i190	Shard Pouch
+*	i191	Rosary_Set_Frayed
+*	i192	pin_flea
+*	i193	Tri Pin
+*	i194	Rosary_Set_Frayed
+*	i195	Crest Socket Unlocker
+*	i196	Reaper
+*	i197	Bone Record Greymoor_flooded_corridor
+*	i198	Thread Sphere
+*	i199	pin_bench
+*	i200	Crest Socket Unlocker
+*	i201	pin_bench
+*	i202	Silk Spool
+*	i203	Rosary_Set_Huge_White
+*	i204	Rosary Cannon
+*	i205	pin_bench
+*	i207	Psalm Cylinder Hang
+*	i208	Weaver Record Conductor
+*	i209	Melody Conductor
+*	i210	Rosary_Set_Frayed
+*	i211	Reserve Bind
+*	i212	pin_flea
+*	i213	Rosary_Set_Large
+*	i214	Pale_Oil
+*	i215	Rosary_Set_Small
+*	i216	Heart Piece
+*	i217	Rosary_Set_Small
+*	i218	Rosary_Set_Small
+*	i219	pin_bench
+*	i220	Crest Socket Unlocker
+*	i221	Psalm Cylinder Librarian
+*	i222	Melody Librarian
+*	i223	pin_flea
+*	i224	Rosary_Set_Large
+*	i225	Psalm Cylinder Library Roof
+*	i226	pin_bench
+*	i227	Librarian Melody Cylinder
+*	i228	Silk Spool
+*	i229	Shard Pouch
+*	i230	Dazzle Bind Upgraded
+*	i231	Trobbio Quill Red
+*	i232	Cog Heart Pieces
+*	i233	Silk Spear
+*	i234	Rosary_Set_Frayed
+*	i235	pin_bench
+*	i236	pin_bench
+*	i237	pin_bench
+*	i238	Parry
+*	i239	Silk Spool
+*	i240	pin_bench
+*	i241	Abyss Map
+*	i242	Heart Piece
+*	i243	Heart Piece
+*	i244	pin_bench
+*	i245	Ability Faydown Cloak
+*	i246	pin_bench
+*	i247	Crowman Memento
+*	i248	Crawbell
+*	i249	pin_bench
+*	i250	pin_bench
+*	i251	pin_bench
+*	i252	pin_bench
+*	i253	Shard Pouch
+*	i254	pin_bench
+*	i255	pin_bench
+*	i256	Ability Needle Strike
+*	i257	Rosary_Set_Frayed
+*	i258	pin_bench
+*	i259	pin_flea
+*	i260	Quick Sling
+*	i261	Heart Piece
+*	i262	pin_bench
+*	i263	pin_bench
+*	i264	Wood Witch Item
+*	i265	Crest Socket Unlocker
+*	i266	Abyss Map
+*	i267	Abyss Map
+*	i268	Crest Socket Unlocker
+*	i269	pin_flea
+*	i270	Snare Soul Swamp Bug
+*	i271	Broken SilkShot
+*	i272	Abyss Map
+*	i273	Rosary_Set_Frayed
+*	i274	pin_bench_bell
+*	i275	Rosary_Set_Small
+*	i276	pin_bench
+*	i277	pin_flea
+*	i278	pin_bench_bell
+*	i279	pin_bench
+*	i280	Ability Wall Jump
+*	i281	Flower Heart
+*	i282	Shard Pouch
+*	i283	Heart Piece
+*	i284	Abyss Map
+*	i285	Rosary_Set_Small
+*	i286	Weaver Totem Witch
+*	i287	Rosary_Set_Frayed
+*	i288	Shard Pouch
+*	i289	pin_bench
+*	i290	pin_flea
+*	i291	Silk Bomb
+*	i292	Weaver Totem Slab_Bottom
+*	i293	Slab Key A
+*	i294	pin_bench
+*	i295	pin_bench
+*	i296	Slab Key B
+*	i297	Broodmother Remains
+*	i298	Heart Piece
+*	i299	Rosary_Set_Frayed
+*	i300	Slab Map
+*	i301	pin_bench
+*	i302	Rosary_Set_Frayed
+*	i303	Crest Socket Unlocker
+*	i304	pin_bench
+*	i305	Rosary_Set_Large
+*	i306	Rosary_Set_Medium
+*	i307	Heart Piece
+*	i308	Rosary_Set_Medium
+*	i309	pin_bench
+*	i310	pin_flea
+*	i311	pin_flea
+*	i312	pin_bench
+*	i313	Silk Spool
+*	i314	Cog Heart Pieces
+*	i315	pin_bench
+*	i316	Ward Key
+*	i317	Silk Heart
+*	i318	pin_bench
+*	i319	pin_bench
+*	i320	Cradle Map
+*	i321	Rosary_Set_Frayed
+*	i322	pin_bench
+*	i323	pin_bench
+*	i324	Spell
+*	i325	Melody Elegy
+*	i326	pin_bench
+*	i327	Shard Pouch
+*	i328	pin_bench
+*	i329	Rosary_Set_Frayed
+*	i330	Psalm Cylinder Ward
+*	i331	Crest Socket Unlocker
+*	i332	pin_bench
+*	i333	Silk Spool
+*	i334	Rosary_Set_Frayed
+*	i335	Screw Attack
+*	i336	Bone Record Understore_Map_Room
+*	i337	Understore Map
+*	i338	pin_bench
+*	i339	Pristine Core
+*	i340	Ability Harpoon Dash
+*	i341	Shard Pouch
+*	i342	Tool Metal
+*	i343	Toolmaster
+*	i344	pin_flea
+*	i345	pin_flea
+*	i346	pin_bench
+*	i347	Silk Spool
+*	i348	Silk Heart
+*	i349	Seal Chit Ward Corpse
+*	i350	Quickbind
+*	i351	Seal Chit Silk Siphon
+*	i352	Ward Boss Key
+*	i353	White Ring
+*	i354	Heart Piece
+*	i355	pin_bench
+*	i356	Weaver Record Weave_08
+*	i357	Hunter_v3
+*	i358	Melody Sylphsong
+*	i359	Silk Spool
+*	i360	Weavehome Map
+*	i361	Silk Snare
+*	i362	Rosary_Set_Medium
+*	i363	Rosary_Set_Frayed
+*	i364	Witch
+*	i365	pin_bench
+*	i366	Tool Metal
+*	i368	Heart Piece
+*	i369	Bone Record Wisp Top
