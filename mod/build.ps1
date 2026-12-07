@@ -10,8 +10,8 @@ if (-not (Test-Path $bep)) {
     & $csc /nologo /noconfig /nostdlib /target:library /out:$bep "/r:$m\mscorlib.dll" "/r:$m\netstandard.dll" "/r:$m\UnityEngine.CoreModule.dll" "$PSScriptRoot\BepInExStub.cs"
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
 }
-$refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","TeamCherry.SharedUtils","Assembly-CSharp" | % { "/r:$m\$_.dll" }
+$refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","TeamCherry.SharedUtils","TeamCherry.Localization","Assembly-CSharp" | % { "/r:$m\$_.dll" }
 & $csc /nologo /noconfig /nostdlib /optimize /target:library /out:"$out\Silksong100Map.dll" @refs "/r:$bep" "$PSScriptRoot\Silksong100Map.cs"
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
-Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv" $out
+Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv","$PSScriptRoot\texts.tsv" $out
 Write-Host "OK -> $out"

@@ -34,12 +34,14 @@ La pestaña **Tiendas** lista lo que se compra (máscaras, carretes, herramienta
 ## Mod (en el juego)
 
 1. Instala [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) en la carpeta del juego y arranca el juego una vez.
-2. Descarga `Silksong100Map.zip` de [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases) y descomprímelo en `BepInEx/plugins/Silksong100Map/` (`Silksong100Map.dll`, `items.tsv` y `areas.tsv`).
+2. Descarga `Silksong100Map.zip` de [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases) y descomprímelo en `BepInEx/plugins/Silksong100Map/` (`Silksong100Map.dll`, `items.tsv`, `areas.tsv` y `texts.tsv`).
 3. Abre el mapa del inventario.
 
 Cada objeto se dibuja con **su propio icono del juego** (o un punto de color si no tiene) y **lo que ya tienes se oculta solo**, leyendo tu partida: banderas de cada sala, variables de PlayerData (pulgas, habilidades, mapas) y el estado de herramientas, emblemas, reliquias y recuerdos.
 
 Teclas: **F6** muestra/oculta los marcadores · **F7** alterna extras (bancos, rosarios…) · **F8** escribe un diagnóstico en el log · **F9** panel con lo pendiente en tu zona y cómo conseguirlo · **F10** muestra también lo ya recogido.
+
+El panel F9 sale en el idioma que tengas puesto en el juego (los mismos 11 idiomas que la web).
 
 Compilar: `powershell -File mod/build.ps1` (usa el `csc.exe` de .NET Framework; no necesita SDK).
 
@@ -58,8 +60,7 @@ python mapimg.py; python icons.py; python i18n.py .
 - Los objetos que se obtienen por misiones, jefes o diálogos sin un objeto físico en la escena no aparecen en el mapa (las compras sí, en la pestaña Tiendas).
 - Las pistas de «Cómo conseguirlo» salen de los datos del juego (jefe de la sala, arena, jaula, condiciones de activación, anillas de garfio o plataformas de supersalto en la sala); no son una guía escrita a mano.
 - Las salas sin dibujo en el mapa del juego (santuarios, salas pequeñas) se marcan con un contorno discontinuo de tamaño estimado.
-- Algunas condiciones de «Cómo conseguirlo» son variables internas del juego sin texto oficial y salen en inglés (p. ej. «ant merchant killed»).
-- Los textos de la interfaz que no vienen del juego (categorías, pistas) son traducciones propias.
+- Los textos que no vienen del juego (interfaz, categorías, pistas y condiciones) son traducciones propias; los nombres de objetos, zonas, jefes y personajes son los oficiales.
 - Dos corazones de seda, bancos, alijos de rosarios y Shakra no tienen forma de detectarse como recogidos y siempre se ven.
 
 Proyecto de fans sin relación con Team Cherry. El dibujo del mapa, los iconos y los textos traducidos se extraen de los archivos del juego y son propiedad de Team Cherry.

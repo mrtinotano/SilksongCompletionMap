@@ -48,8 +48,27 @@ for i in items:
 for s in shops:
     s["nk"] = (icons.get(s["shopItem"]) or {}).get("name") or (icons.get(s["item"]) or {}).get("name")
     s["img"] = next((n for n in (s["item"], s["shopItem"]) if n in ICONS), None)
+# Internal save flags used as conditions -> (template if set, template if not set, names filled into {x}/{y}); "vendor:" = Titles name
+COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_CORAL_WARRIOR_GREY"]),
+        "defeatedLastJudge": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_LAST_JUDGE"]),
+        "defeatedSongChevalierBoss": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_SONG_KNIGHT"]),
+        "defeatedZapCoreEnemy": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_ZAP_CORE_ENEMY"]),
+        "skullKingDefeated": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_SKULL_KING"]),
+        "skullKingInvaded": ("c.appeared", "c.beforeAppeared", ["Journal/NAME_SKULL_KING"]),
+        "skullKingWillInvade": ("c.appeared", "c.beforeAppeared", ["Journal/NAME_SKULL_KING"]),
+        "coralKingHeartAppeared": ("c.appeared", "c.beforeAppeared", ["UI/INV_NAME_HEART_CORAL"]),
+        "tinyBroodMotherAppeared": ("c.appeared", "c.beforeAppeared", ["Journal/NAME_SLAB_FLY_BROODMOTHER"]),
+        "antMerchantKilled": ("req.defeated", "req.beforeDefeat", ["vendor:ANT_MERCHANT"]),
+        "MottledChildNewTool": ("c.newTool", "c.newTool", ["vendor:ANT_MERCHANT"]),
+        "mortKeptWeightedAnklet": ("c.kept", "c.kept", ["Titles/PILGRIM_REST_SHOP_MAIN", "Tools/WEIGHTED_ANKLET_NAME"]),
+        "CollectedDustCageKey": ("c.beforeCageKey", "c.beforeCageKey", ["Map Zones/DUSTPENS"]),
+        "gotPickledRoachEgg": ("req.before", "req.before", ["UI/INV_NAME_PICKLEDEGG"]),
+        "HasSlabKeyC": ("req.needs", "req.before", ["UI/INV_NAME_SLAB_KEY_C"]),
+        "HasCradleMap": ("req.needs", "req.before", ["Inspect/CRADLE_MAP_GET_MSG"])}
+unknown = {c.lstrip("!") for i in items for c in i["req"] if not c.startswith("room:")} - set(COND) - set(ABIL) - {"blackThreadWorld"}
+assert not unknown, f"conditions without a translation: {unknown}"
 # zone of each map folder: its main on-map label (a sub-label if it has none)
-area_key = {"Dust Maze": "DUST_MAZE", "Bonetown": "BONETOWN"}
+area_key = {"Dust Maze": "DUST_MAZE", "Bonetown": "BONETOWN", "Surface": "SURFACE"}
 for sub in (False, True):
     for l in gmap["labels"]:
         if l["sub"] == sub: area_key.setdefault(l["area"], l["key"])
@@ -57,13 +76,38 @@ gmap["areaKey"] = area_key
 
 keys = {i["nk"] for i in items} | {s["nk"] for s in shops if s["nk"]}
 os.makedirs(os.path.join(D, "i18n"), exist_ok=True)
+out = {}
 for lang, u in ui.items():
     L = loc[lang]; get = lambda k: L.get(k.split("/")[0], {}).get(k.split("/")[1])
     u = dict(u, **{"cat.mapper": get("Titles/MAPPER_MAIN"), "cat.bellway": get("UI/KEY_BELLWAY")})
-    vendors = {v: " ".join(filter(None, (get(f"Titles/{k}_{p}") for p in ("SUPER", "MAIN", "SUB")))) for v, k in VENDOR.items()}
+    title = lambda k: " ".join(filter(None, (get(f"Titles/{k}_{p}") for p in ("SUPER", "MAIN", "SUB"))))
+    vendors = {v: title(k) for v, k in VENDOR.items()}
+    nm = lambda k: title(k[7:]) if k.startswith("vendor:") else get(k)
+    conds = {}
+    for f, (pos, neg, ks) in COND.items():
+        a = dict(zip("xy", map(nm, ks)))
+        conds[f], conds["!" + f] = (u[t].replace("{x}", a["x"]).replace("{y}", a.get("y", "")) for t in (pos, neg))
+    zones = dict(L["Map Zones"], SURFACE=get("MainMenu/UI_MENU_STYLE_SURFACE"))
     names = {k: get(k) for k in keys if not k.startswith("ui:") and get(k)}
-    json.dump({"ui": u, "names": names, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "zones": L["Map Zones"]}, open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"),
-              ensure_ascii=False, separators=(",", ":"))
+    out[lang] = {"ui": u, "names": names, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
+    json.dump(out[lang], open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# Mod texts: lang, key, text. n<i> / h<i> = name / hints of line i of items.tsv (same order as items.json).
+with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
+    for lang, d in out.items():
+        T = d["ui"]
+
+        def cond(c):
+            if c in d["conds"]: return d["conds"][c]
+            if c.startswith("room:"): return T["req.room"].replace("{x}", d["abil"][c[5:]])
+            neg, b = c.startswith("!"), c.lstrip("!")
+            if b == "blackThreadWorld": return T["req.act3before" if neg else "req.act3only"]
+            return T["req.before" if neg else "req.needs"].replace("{x}", d["abil"][b])
+        rows = [("pending", T["mod.pending"])] + [("c" + c, T["cat." + c]) for c in sorted({i["cat"] for i in items})]
+        rows += [("z" + a, d["zones"][k]) for a, k in area_key.items()]
+        for n, i in enumerate(items):
+            rows += [(f"n{n}", T[i["nk"][3:]] if i["nk"].startswith("ui:") else d["names"][i["nk"]]),
+                     (f"h{n}", " · ".join([T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]]))]
+        mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
 json.dump(items, open(os.path.join(D, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(shops, open(os.path.join(D, "shops.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(gmap, open(os.path.join(D, "map.json"), "w"), separators=(",", ":"))

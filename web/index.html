@@ -89,6 +89,7 @@ const nameOf=i=>i.nk?.startsWith("ui:")?t(i.nk.slice(3)):T.names[i.nk]||i.name||
 const zone=a=>T.zones[gmap.areaKey[a]]||a;
 const words=s=>s.replace(/([a-z0-9])([A-Z])/g,"$1 $2").toLowerCase();
 function cond(c){
+  if(T.conds[c])return T.conds[c];
   if(c.startsWith("room:"))return t("req.room").replace("{x}",T.abil[c.slice(5)]);
   const neg=c[0]=="!",b=c.replace(/^!/,""),x=s=>t(s).replace("{x}",T.abil[b]||words(b.replace(/^defeated/i,"")));
   if(b=="blackThreadWorld")return t(neg?"req.act3before":"req.act3only");

@@ -129,9 +129,9 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]]), AREA.get(i["area"], i["area"])]) + "\n")
-with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone, for the F9 panel
-    for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{AREA.get(r["area"], r["area"])}\n')
+                           i["icon"] or "", i["check"] or "", " · ".join([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]]), i["area"]]) + "\n")
+with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone folder, for the F9 panel
+    for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{r["area"]}\n')
 import collections
 print(len(rooms), "rooms", len(out), "items", collections.Counter(i["cat"] for i in out))
 print("sin forma de detectar recogido:", collections.Counter(i["cat"] for i in out if not (i["key"] or i["pd"] or i["check"])))

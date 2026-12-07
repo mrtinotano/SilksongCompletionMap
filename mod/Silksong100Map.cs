@@ -8,12 +8,12 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.1.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
     {
-        public string cat, name, keyScene, keyId, pd, icon, check, hint, area;
+        public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id;
         public Vector2 pos;
         public GameObject marker;
     }
@@ -24,17 +24,14 @@ public class Silksong100Map : BaseUnityPlugin
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
         {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)},
     };
-    static readonly Dictionary<string, string> CatNames = new Dictionary<string, string> {
-        {"mask", "Fragmento de máscara"}, {"spool", "Fragmento de carrete"}, {"flea", "Pulga"}, {"tool", "Herramienta"}, {"crest", "Emblema"},
-        {"ability", "Habilidad"}, {"silkheart", "Corazón de seda"}, {"locket", "Medallón"}, {"relic", "Reliquia"}, {"memento", "Recuerdo"},
-        {"map", "Mapa"}, {"craftmetal", "Metal"}, {"paleoil", "Aceite pálido"}, {"key", "Llave"},
-    };
     // Categories hidden unless F7 is pressed (not needed for 100%).
     static readonly HashSet<string> Extra = new HashSet<string> { "bench", "rosary", "shards", "bellway", "mapper", "misc" };
     const float DotSize = 0.35f, IconSize = 0.5f;
 
     readonly List<Item> items = new List<Item>();
     readonly Dictionary<string, string> roomArea = new Dictionary<string, string>();
+    // texts.tsv: "<LANG>\t<key>" -> text, in every language the game has (names from the game's own localisation).
+    readonly Dictionary<string, string> texts = new Dictionary<string, string>();
     GUIStyle style;
     Dictionary<string, SavedItem> savedItems;
     GameMap map;
@@ -52,7 +49,7 @@ public class Silksong100Map : BaseUnityPlugin
             if (p.Length < 10) continue;
             items.Add(new Item {
                 cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
-                area = p.Length > 10 ? p[10] : "",
+                area = p.Length > 10 ? p[10] : "", id = items.Count.ToString(),
                 pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture))
             });
         }
@@ -61,7 +58,14 @@ public class Silksong100Map : BaseUnityPlugin
             string[] p = line.Split('\t');
             if (p.Length == 2) roomArea[p[0]] = p[1];
         }
-        Debug.Log("[Silksong100Map] loaded " + items.Count + " markers");
+        string tsv = Path.Combine(Path.GetDirectoryName(path), "texts.tsv");
+        if (File.Exists(tsv))
+            foreach (string line in File.ReadAllLines(tsv))
+            {
+                int a = line.IndexOf('\t'), b = a < 0 ? -1 : line.IndexOf('\t', a + 1);
+                if (b > 0) texts[line.Substring(0, b)] = line.Substring(b + 1);
+            }
+        Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + texts.Count + " texts");
     }
 
     void Update()
@@ -196,6 +200,17 @@ public class Silksong100Map : BaseUnityPlugin
         return f != null && f.FieldType == typeof(bool) && (bool)f.GetValue(pd);
     }
 
+    // Text in the game's current language (ES_MX -> ES, unknown -> EN), else the Spanish fallback from items.tsv.
+    string T(string key, string fallback)
+    {
+        string lang = "EN", s;
+        try { lang = TeamCherry.Localization.Language.CurrentLanguage().ToString(); } catch { }
+        if (texts.TryGetValue(lang + "\t" + key, out s)) return s;
+        int cut = lang.IndexOf('_');
+        if (cut > 0 && texts.TryGetValue(lang.Substring(0, cut) + "\t" + key, out s)) return s;
+        return texts.TryGetValue("EN\t" + key, out s) ? s : fallback;
+    }
+
     // F9: what is still missing in the area you are standing in, with the hints from the game data.
     void OnGUI()
     {
@@ -216,13 +231,13 @@ public class Silksong100Map : BaseUnityPlugin
             if (!Extra.Contains(it.cat) && it.area == area && !Collected(it)) pending.Add(it);
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), GUI.skin.box);
-        GUILayout.Label("<b>Silksong 100% — pendiente en " + area + " (" + pending.Count + ")</b>  [F9 cierra]", style);
+        GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>", style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)
         {
-            string cat;
-            GUILayout.Label("<b>" + (CatNames.TryGetValue(it.cat, out cat) ? cat : it.cat) + "</b> · " + it.name + "  <i>(" + it.keyScene + ")</i>" +
-                            (it.hint.Length > 0 ? "\n    " + it.hint : ""), style);
+            string hint = T("h" + it.id, it.hint);
+            GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) + "  <i>(" + it.keyScene + ")</i>" +
+                            (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
         GUILayout.EndScrollView();
         GUILayout.EndArea();
@@ -235,6 +250,7 @@ public class Silksong100Map : BaseUnityPlugin
         Transform t = map.transform;
         int hidden = 0, icons = 0;
         foreach (Item it in items) { if (it.marker && !it.marker.activeSelf) hidden++; if (it.marker && it.marker.transform.childCount > 0) icons++; }
+        Debug.Log("[Silksong100Map] lang=" + T("pending", "?"));
         Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " pos=" + t.position.ToString("F3") +
                   " lossy=" + t.lossyScale.ToString("F3") + " markers=" + root.transform.childCount + " withIcon=" + icons + " collected=" + hidden +
                   " savedItems=" + (savedItems == null ? 0 : savedItems.Count));
