@@ -157,6 +157,11 @@ for i in out:
     if any(re.search(r"(?i)defeated|killed", r) and r[0] != "!" for r in i["req"]):  # "after defeating X" already says it
         i["hint"] = [h for h in i["hint"] if h != "boss"]
 json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
+seen = {}
+for i in out:
+    n = seen[i["id"]] = seen.get(i["id"], 0) + 1
+    if n > 1: i["id"] += f"#{n}"
 json.dump(out, open(os.path.join(OUT, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # Mod data: positions local to the Game_Map_Hornet root (its prefab position is subtracted).
