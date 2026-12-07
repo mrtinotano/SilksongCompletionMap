@@ -11,14 +11,15 @@ items = json.load(open(os.path.join(D, "items.json"), encoding="utf-8"))
 shops = json.load(open(os.path.join(D, "shops.json"), encoding="utf-8"))
 want = {i["icon"] for i in items if i["icon"]} | {s["item"] for s in shops} | {s["shopItem"] for s in shops}
 SP = AA + "atlases_assets_assets/sprites/"
-env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)], SP + "_atlases/inventory.spriteatlas.bundle")
+env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)], SP + "_atlases/inventory.spriteatlas.bundle",
+           SP + "_atlases/prompts.spriteatlas.bundle")
 ABIL_SPRITES = {"Inv_0029_spell_core_outer_icons_0000_1_" + k: v for k, v in
                 {"sprint": "Ability Sprint", "wall_jump": "Ability Wall Jump", "harpoon_dash": "Ability Harpoon Dash", "super_jump": "Ability Super Jump"}.items()}
-ABIL_SPRITES.update({"Inv_0029_spell_core_outer_icons_0000_1": "Ability Needolin", "I_crimson_cloak": "Ability Faydown Cloak",
+ABIL_SPRITES.update({"Inv_0029_spell_core_outer_icons_0000_1": "Ability Needolin", "I_spine_cloak_down": "Ability Faydown Cloak",
                      "I_spine_cloak": "Ability Drifters Cloak", "Hornet_Inv_pane_icons_0003_needle_sharpened": "Ability Needle Strike",
-                     "Inv_0029_spell_core_outer_icons_eva_heal": "Melody Sylphsong", "Inv_0029_spell_core_outer_icons_0001_1": "Melody Elegy",
-                     "QI_Main_bell_beast": "Melody Beastling Call", "QI_Main__0001_architect": "Melody Architect",
-                     "QI_Main__0000_conductor": "Melody Conductor", "QI_Main__0002_librarian": "Melody Librarian"})
+                     "Inv_0029_spell_core_outer_icons_eva_heal": "Melody Sylphsong", "deep_melody_prompts": "Melody Elegy",
+                     "bellbeast_melody_prompts": "Melody Beastling Call", "melody_prompts_0000_architect": "Melody Architect",
+                     "melody_prompts_0001_conductor": "Melody Conductor", "melody_prompts_0002_librarian": "Melody Librarian"})
 ITEM = re.compile(r"^(ToolItem|Collectable|ToolCrest|PlayerDataCollectable|MateriumItem|ShopItem)")
 
 

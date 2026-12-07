@@ -1035,8 +1035,12 @@
 "pd": "UnlockedFastTravelTeleport",
 "icon": null,
 "check": "item",
-"req": [],
-"hint": [],
+"req": [
+"blackThreadWorld"
+],
+"hint": [
+"bellEater"
+],
 "nk": "UI/INV_NAME_SKILL_BELLBEAST_MELODY",
 "img": "Melody Beastling Call"
 },
@@ -2751,6 +2755,26 @@
 ],
 "nk": "UI/INV_NAME_PRISTINE_CORE",
 "img": "Pristine Core"
+},
+{
+"id": "cog_09:puzzle cylinders",
+"cat": "melody",
+"name": "Melodía de la Arquitecta",
+"scene": "Cog_09",
+"room": "Cog_09",
+"area": "Cog",
+"u": 0.4147,
+"v": 0.5865,
+"x": -391.446,
+"y": 78.68,
+"key": null,
+"pd": "HasMelodyArchitect",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "Quests/SQ_MELODY_ARCHITECT_NAME",
+"img": "Melody Architect"
 },
 {
 "id": "cog_10:Collectable Item Pickup",
@@ -7586,28 +7610,6 @@
 "hint": [],
 "nk": "UI/INV_NAME_PRISTINE_CORE",
 "img": "Pristine Core"
-},
-{
-"id": "under_17:Architect NPC",
-"cat": "melody",
-"name": "Melodía de la Arquitecta",
-"scene": "Under_17",
-"room": "Under_17",
-"area": "Under",
-"u": 0.4684,
-"v": 0.566,
-"x": -389.923,
-"y": 68.194,
-"key": null,
-"pd": "HasMelodyArchitect",
-"icon": null,
-"check": "item",
-"req": [
-"room:hasHarpoonDash"
-],
-"hint": [],
-"nk": "Quests/SQ_MELODY_ARCHITECT_NAME",
-"img": "Melody Architect"
 },
 {
 "id": "under_18:Shrine Weaver Ability",

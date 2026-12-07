@@ -145,7 +145,7 @@ ES	h44
 ES	n45	Farol de fuego fatuo
 ES	h45	Aparece al derrotar al jefe de la sala
 ES	n46	Reclamo de bestezuelas
-ES	h46	
+ES	h46	Derrota a la criatura que ataca la Vía Campana al viajar · Solo en el Acto 3
 ES	n47	Alijo de rosarios
 ES	h47	
 ES	n48	Alijo de rosarios
@@ -302,261 +302,261 @@ ES	n123	Fragmento de carrete
 ES	h123	
 ES	n124	Núcleo prístino
 ES	h124	Supera la arena de combate
-ES	n125	Manojo de fragmentos
+ES	n125	Melodía de los Arquitectos
 ES	h125	
-ES	n126	Banco
+ES	n126	Manojo de fragmentos
 ES	h126	
-ES	n127	Mapa del Núcleo Mecánico
+ES	n127	Banco
 ES	h127	
-ES	n128	Vía Campana
+ES	n128	Mapa del Núcleo Mecánico
 ES	h128	
-ES	n129	Relicario de memorias
+ES	n129	Vía Campana
 ES	h129	
-ES	n130	Banco
+ES	n130	Relicario de memorias
 ES	h130	
-ES	n131	Ristra de rosarios desgastada
+ES	n131	Banco
 ES	h131	
-ES	n132	Shakra
+ES	n132	Ristra de rosarios desgastada
 ES	h132	
-ES	n133	Fragmento de máscara
+ES	n133	Shakra
 ES	h133	
-ES	n134	Relicario de memorias
+ES	n134	Fragmento de máscara
 ES	h134	
-ES	n135	Pulga perdida
+ES	n135	Relicario de memorias
 ES	h135	
-ES	n136	Filamento voltaico
-ES	h136	Tras derrotar a Voltvyrm
-ES	n137	Metal artesano
-ES	h137	
-ES	n138	Dados de magnetita
+ES	n136	Pulga perdida
+ES	h136	
+ES	n137	Filamento voltaico
+ES	h137	Tras derrotar a Voltvyrm
+ES	n138	Metal artesano
 ES	h138	
-ES	n139	Recuerdo de héroe
+ES	n139	Dados de magnetita
 ES	h139	
-ES	n140	Pulga perdida
-ES	h140	Pulga dormida: despiértala
-ES	n141	Recuerdo de héroe
-ES	h141	
-ES	n142	Fragmento de bestia
+ES	n140	Recuerdo de héroe
+ES	h140	
+ES	n141	Pulga perdida
+ES	h141	Pulga dormida: despiértala
+ES	n142	Recuerdo de héroe
 ES	h142	
-ES	n143	Recuerdo gris
+ES	n143	Fragmento de bestia
 ES	h143	
-ES	n144	Shakra
+ES	n144	Recuerdo gris
 ES	h144	
-ES	n145	Nuez de corteza
+ES	n145	Shakra
 ES	h145	
-ES	n146	Recuerdo de héroe
+ES	n146	Nuez de corteza
 ES	h146	
-ES	n147	Banco
-ES	h147	Tras derrotar a Última Jueza
+ES	n147	Recuerdo de héroe
+ES	h147	
 ES	n148	Banco
-ES	h148	
-ES	n149	Cortaconcha
+ES	h148	Tras derrotar a Última Jueza
+ES	n149	Banco
 ES	h149	
-ES	n150	Corazón de corteza
+ES	n150	Cortaconcha
 ES	h150	
-ES	n151	Uñas pálidas
+ES	n151	Corazón de corteza
 ES	h151	
-ES	n152	Shakra
+ES	n152	Uñas pálidas
 ES	h152	
-ES	n153	Saquito de coraza
+ES	n153	Shakra
 ES	h153	
-ES	n154	Fragmento de máscara
+ES	n154	Saquito de coraza
 ES	h154	
-ES	n155	Ristra de rosarios desgastada
+ES	n155	Fragmento de máscara
 ES	h155	
-ES	n156	Dardo veloz
+ES	n156	Ristra de rosarios desgastada
 ES	h156	
-ES	n157	Banco
+ES	n157	Dardo veloz
 ES	h157	
-ES	n158	Relicario de memorias
+ES	n158	Banco
 ES	h158	
-ES	n159	Vía Campana
+ES	n159	Relicario de memorias
 ES	h159	
-ES	n160	Banco
+ES	n160	Vía Campana
 ES	h160	
-ES	n161	Manojo de fragmentos
+ES	n161	Banco
 ES	h161	
-ES	n162	Piedra de pedernal
+ES	n162	Manojo de fragmentos
 ES	h162	
-ES	n163	Metal artesano
-ES	h163	Dentro de un cofre · En esta sala se usa Garra elongada
-ES	n164	Campana protectora
-ES	h164	
-ES	n165	Fragmento de carrete
-ES	h165	En esta sala se usa Garra elongada
-ES	n166	Pulga perdida
-ES	h166	Pulga dormida: despiértala
-ES	n167	Banco
-ES	h167	
-ES	n168	Fragmento de máscara
+ES	n163	Piedra de pedernal
+ES	h163	
+ES	n164	Metal artesano
+ES	h164	Dentro de un cofre · En esta sala se usa Garra elongada
+ES	n165	Campana protectora
+ES	h165	
+ES	n166	Fragmento de carrete
+ES	h166	En esta sala se usa Garra elongada
+ES	n167	Pulga perdida
+ES	h167	Pulga dormida: despiértala
+ES	n168	Banco
 ES	h168	
-ES	n169	Banco
+ES	n169	Fragmento de máscara
 ES	h169	
-ES	n170	Fragmento de bestia
+ES	n170	Banco
 ES	h170	
-ES	n171	Relicario de memorias
+ES	n171	Fragmento de bestia
 ES	h171	
-ES	n172	Pulga perdida
-ES	h172	Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
-ES	n173	Ristra de rosarios desgastada
-ES	h173	
-ES	n174	Llave sencilla
-ES	h174	Antes de recoger la llave de la jaula de Camino del Pecador
-ES	n175	Manojo de fragmentos
-ES	h175	
-ES	n176	Pulga perdida
-ES	h176	Atrapada entre ramas: córtalas
-ES	n177	Vía Campana
-ES	h177	
-ES	n178	Shakra
+ES	n172	Relicario de memorias
+ES	h172	
+ES	n173	Pulga perdida
+ES	h173	Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)
+ES	n174	Ristra de rosarios desgastada
+ES	h174	
+ES	n175	Llave sencilla
+ES	h175	Antes de recoger la llave de la jaula de Camino del Pecador
+ES	n176	Manojo de fragmentos
+ES	h176	
+ES	n177	Pulga perdida
+ES	h177	Atrapada entre ramas: córtalas
+ES	n178	Vía Campana
 ES	h178	
-ES	n179	Banco
+ES	n179	Shakra
 ES	h179	
 ES	n180	Banco
 ES	h180	
-ES	n181	Pulga perdida
-ES	h181	Pulga dormida: despiértala
-ES	n182	Cilicio
-ES	h182	
-ES	n183	Gusasucio en escabeche
-ES	h183	Supera la arena de combate
-ES	n184	Banco
-ES	h184	
-ES	n185	Tachuelas
+ES	n181	Banco
+ES	h181	
+ES	n182	Pulga perdida
+ES	h182	Pulga dormida: despiértala
+ES	n183	Cilicio
+ES	h183	
+ES	n184	Gusasucio en escabeche
+ES	h184	Supera la arena de combate
+ES	n185	Banco
 ES	h185	
-ES	n186	Banco
+ES	n186	Tachuelas
 ES	h186	
-ES	n187	Shakra
+ES	n187	Banco
 ES	h187	
-ES	n188	Fragmento de carrete
+ES	n188	Shakra
 ES	h188	
-ES	n189	Manojo de fragmentos
+ES	n189	Fragmento de carrete
 ES	h189	
-ES	n190	Pulga perdida
-ES	h190	Pulga dormida: despiértala
-ES	n191	Alijo de rosarios
-ES	h191	
-ES	n192	Shakra
+ES	n190	Manojo de fragmentos
+ES	h190	
+ES	n191	Pulga perdida
+ES	h191	Pulga dormida: despiértala
+ES	n192	Alijo de rosarios
 ES	h192	
-ES	n193	Manojo de fragmentos
+ES	n193	Shakra
 ES	h193	
-ES	n194	Ristra de rosarios desgastada
+ES	n194	Manojo de fragmentos
 ES	h194	
-ES	n195	Pulga perdida
-ES	h195	Dentro de un barril: rómpelo
-ES	n196	Alfiler triple
-ES	h196	
-ES	n197	Ristra de rosarios desgastada
+ES	n195	Ristra de rosarios desgastada
+ES	h195	
+ES	n196	Pulga perdida
+ES	h196	Dentro de un barril: rómpelo
+ES	n197	Alfiler triple
 ES	h197	
-ES	n198	Relicario de memorias
+ES	n198	Ristra de rosarios desgastada
 ES	h198	
-ES	n199	Parca
+ES	n199	Relicario de memorias
 ES	h199	
-ES	n200	Pergamino óseo
+ES	n200	Parca
 ES	h200	
-ES	n201	Tormenta de hilos
+ES	n201	Pergamino óseo
 ES	h201	
-ES	n202	Banco
+ES	n202	Tormenta de hilos
 ES	h202	
-ES	n203	Relicario de memorias
+ES	n203	Banco
 ES	h203	
-ES	n204	Banco
-ES	h204	En esta sala se usa Garra elongada
-ES	n205	Fragmento de carrete
+ES	n204	Relicario de memorias
+ES	h204	
+ES	n205	Banco
 ES	h205	En esta sala se usa Garra elongada
-ES	n206	Collar de rosarios pálido
-ES	h206	Dentro de un cofre
-ES	n207	Cañón de rosarios
-ES	h207	
-ES	n208	Banco
+ES	n206	Fragmento de carrete
+ES	h206	En esta sala se usa Garra elongada
+ES	n207	Collar de rosarios pálido
+ES	h207	Dentro de un cofre
+ES	n208	Cañón de rosarios
 ES	h208	
-ES	n209	Material de fabricación
+ES	n209	Banco
 ES	h209	
-ES	n210	Cilindro de salmo
+ES	n210	Material de fabricación
 ES	h210	
-ES	n211	Arpa rúnica
+ES	n211	Cilindro de salmo
 ES	h211	
-ES	n212	Melodía de los Directores
+ES	n212	Arpa rúnica
 ES	h212	
-ES	n213	Ristra de rosarios desgastada
+ES	n213	Melodía de los Directores
 ES	h213	
-ES	n214	Reserva sedeña
-ES	h214	Tras derrotar a Segundo Centinela
-ES	n215	Pulga perdida
-ES	h215	Está en una jaula: rómpela
-ES	n216	Collar de rosarios pesado
-ES	h216	Supera la arena de combate
-ES	n217	Aceite pálido
-ES	h217	
-ES	n218	Alijo de rosarios
+ES	n214	Ristra de rosarios desgastada
+ES	h214	
+ES	n215	Reserva sedeña
+ES	h215	Tras derrotar a Segundo Centinela
+ES	n216	Pulga perdida
+ES	h216	Está en una jaula: rómpela
+ES	n217	Collar de rosarios pesado
+ES	h217	Supera la arena de combate
+ES	n218	Aceite pálido
 ES	h218	
-ES	n219	Fragmento de máscara
+ES	n219	Alijo de rosarios
 ES	h219	
-ES	n220	Alijo de rosarios
+ES	n220	Fragmento de máscara
 ES	h220	
 ES	n221	Alijo de rosarios
-ES	h221	En esta sala se usa Garra elongada
-ES	n222	Banco
-ES	h222	
-ES	n223	Relicario de memorias
+ES	h221	
+ES	n222	Alijo de rosarios
+ES	h222	En esta sala se usa Garra elongada
+ES	n223	Banco
 ES	h223	
-ES	n224	Cilindro de salmo
+ES	n224	Relicario de memorias
 ES	h224	
-ES	n225	Melodía de los Guardianes de las Bóvedas
+ES	n225	Cilindro de salmo
 ES	h225	
-ES	n226	Pulga perdida
-ES	h226	Pulga dormida: despiértala · En esta sala se usa Garra elongada
-ES	n227	Collar de rosarios pesado
-ES	h227	En esta sala se usa Garra elongada
-ES	n228	Cilindro de salmo
+ES	n226	Melodía de los Guardianes de las Bóvedas
+ES	h226	
+ES	n227	Pulga perdida
+ES	h227	Pulga dormida: despiértala · En esta sala se usa Garra elongada
+ES	n228	Collar de rosarios pesado
 ES	h228	En esta sala se usa Garra elongada
-ES	n229	Banco
-ES	h229	
-ES	n230	Cilindro sagrado
+ES	n229	Cilindro de salmo
+ES	h229	En esta sala se usa Garra elongada
+ES	n230	Banco
 ES	h230	
-ES	n231	Fragmento de carrete
-ES	h231	En esta sala se usa Garra elongada
-ES	n232	Manojo de fragmentos
-ES	h232	
-ES	n233	Garras espejo
-ES	h233	Aparece al derrotar al jefe de la sala
-ES	n234	Pluma
-ES	h234	
-ES	n235	Pieza de corazón de engranajes
+ES	n231	Cilindro sagrado
+ES	h231	
+ES	n232	Fragmento de carrete
+ES	h232	En esta sala se usa Garra elongada
+ES	n233	Manojo de fragmentos
+ES	h233	
+ES	n234	Garras espejo
+ES	h234	Aparece al derrotar al jefe de la sala
+ES	n235	Pluma
 ES	h235	
-ES	n236	Lanza sedeña
+ES	n236	Pieza de corazón de engranajes
 ES	h236	
-ES	n237	Ristra de rosarios desgastada
+ES	n237	Lanza sedeña
 ES	h237	
-ES	n238	Banco
+ES	n238	Ristra de rosarios desgastada
 ES	h238	
 ES	n239	Banco
 ES	h239	
 ES	n240	Banco
 ES	h240	
-ES	n241	Punto de cruz
-ES	h241	Aparece al derrotar al jefe de la sala
-ES	n242	Fragmento de carrete
-ES	h242	En esta sala se usa Garra elongada
-ES	n243	Banco
-ES	h243	
-ES	n244	Shakra
+ES	n241	Banco
+ES	h241	
+ES	n242	Punto de cruz
+ES	h242	Aparece al derrotar al jefe de la sala
+ES	n243	Fragmento de carrete
+ES	h243	En esta sala se usa Garra elongada
+ES	n244	Banco
 ES	h244	
-ES	n245	Fragmento de máscara
+ES	n245	Shakra
 ES	h245	
 ES	n246	Fragmento de máscara
 ES	h246	
-ES	n247	Banco
-ES	h247	En esta sala se usa Garra elongada
-ES	n248	Capa de fayforno
-ES	h248	
-ES	n249	Banco
+ES	n247	Fragmento de máscara
+ES	h247	
+ES	n248	Banco
+ES	h248	En esta sala se usa Garra elongada
+ES	n249	Capa de fayforno
 ES	h249	
-ES	n250	Recuerdo cuervón
-ES	h250	Supera la arena de combate
-ES	n251	Nido campana
-ES	h251	
-ES	n252	Banco
+ES	n250	Banco
+ES	h250	
+ES	n251	Recuerdo cuervón
+ES	h251	Supera la arena de combate
+ES	n252	Nido campana
 ES	h252	
 ES	n253	Banco
 ES	h253	
@@ -564,183 +564,183 @@ ES	n254	Banco
 ES	h254	
 ES	n255	Banco
 ES	h255	
-ES	n256	Manojo de fragmentos
+ES	n256	Banco
 ES	h256	
-ES	n257	Banco
+ES	n257	Manojo de fragmentos
 ES	h257	
 ES	n258	Banco
 ES	h258	
-ES	n259	Golpe concentrado
+ES	n259	Banco
 ES	h259	
-ES	n260	Ristra de rosarios desgastada
+ES	n260	Golpe concentrado
 ES	h260	
-ES	n261	Banco
+ES	n261	Ristra de rosarios desgastada
 ES	h261	
-ES	n262	Pulga perdida
-ES	h262	Atrapada entre ramas: córtalas
-ES	n263	Honda veloz
-ES	h263	
-ES	n264	Fragmento de máscara
+ES	n262	Banco
+ES	h262	
+ES	n263	Pulga perdida
+ES	h263	Atrapada entre ramas: córtalas
+ES	n264	Honda veloz
 ES	h264	
-ES	n265	Banco
-ES	h265	Tras una pared o suelo rompible
+ES	n265	Fragmento de máscara
+ES	h265	
 ES	n266	Banco
-ES	h266	
-ES	n267	Cogollo retorcido
+ES	h266	Tras una pared o suelo rompible
+ES	n267	Banco
 ES	h267	
-ES	n268	Relicario de memorias
+ES	n268	Cogollo retorcido
 ES	h268	
-ES	n269	Shakra
+ES	n269	Relicario de memorias
 ES	h269	
 ES	n270	Shakra
 ES	h270	
-ES	n271	Relicario de memorias
-ES	h271	Cuelga de un hilo: golpéalo para que caiga
-ES	n272	Pulga perdida
-ES	h272	
-ES	n273	Alma del buscador
+ES	n271	Shakra
+ES	h271	
+ES	n272	Relicario de memorias
+ES	h272	Cuelga de un hilo: golpéalo para que caiga
+ES	n273	Pulga perdida
 ES	h273	
-ES	n274	Herramienta estropeada
+ES	n274	Alma del buscador
 ES	h274	
-ES	n275	Shakra
+ES	n275	Herramienta estropeada
 ES	h275	
-ES	n276	Ristra de rosarios desgastada
+ES	n276	Shakra
 ES	h276	
-ES	n277	Vía Campana
+ES	n277	Ristra de rosarios desgastada
 ES	h277	
-ES	n278	Ristra de rosarios
+ES	n278	Vía Campana
 ES	h278	
-ES	n279	Banco
+ES	n279	Ristra de rosarios
 ES	h279	
-ES	n280	Pulga perdida
-ES	h280	Atrapada entre ramas: córtalas
-ES	n281	Vía Campana
-ES	h281	
-ES	n282	Banco
+ES	n280	Banco
+ES	h280	
+ES	n281	Pulga perdida
+ES	h281	Atrapada entre ramas: córtalas
+ES	n282	Vía Campana
 ES	h282	
-ES	n283	Agarre de pinza
+ES	n283	Banco
 ES	h283	
-ES	n284	Corazón de polen
+ES	n284	Agarre de pinza
 ES	h284	
-ES	n285	Manojo de fragmentos
+ES	n285	Corazón de polen
 ES	h285	
-ES	n286	Fragmento de máscara
+ES	n286	Manojo de fragmentos
 ES	h286	
-ES	n287	Shakra
+ES	n287	Fragmento de máscara
 ES	h287	
-ES	n288	Ristra de rosarios
+ES	n288	Shakra
 ES	h288	
-ES	n289	Efigie de Tejedora
+ES	n289	Ristra de rosarios
 ES	h289	
-ES	n290	Ristra de rosarios desgastada
-ES	h290	Está en una jaula: rómpela
-ES	n291	Manojo de fragmentos
+ES	n290	Efigie de Tejedora
+ES	h290	
+ES	n291	Ristra de rosarios desgastada
 ES	h291	Está en una jaula: rómpela
-ES	n292	Banco
-ES	h292	
-ES	n293	Pulga perdida
-ES	h293	Pulga dormida: despiértala
-ES	n294	Furia rúnica
-ES	h294	
-ES	n295	Efigie de Tejedora
+ES	n292	Manojo de fragmentos
+ES	h292	Está en una jaula: rómpela
+ES	n293	Banco
+ES	h293	
+ES	n294	Pulga perdida
+ES	h294	Pulga dormida: despiértala
+ES	n295	Furia rúnica
 ES	h295	
-ES	n296	Llave del Indolente
+ES	n296	Efigie de Tejedora
 ES	h296	
-ES	n297	Banco
+ES	n297	Llave del Indolente
 ES	h297	
 ES	n298	Banco
 ES	h298	
-ES	n299	Llave del Hereje
+ES	n299	Banco
 ES	h299	
-ES	n300	Llave del Apóstata
-ES	h300	Supera la arena de combate
-ES	n301	Ojo de la Madre Ponedora
-ES	h301	Antes de que aparezca Madre Ponedora
-ES	n302	Fragmento de máscara
-ES	h302	Está en una jaula: rómpela
-ES	n303	Ristra de rosarios desgastada
-ES	h303	
-ES	n304	Mapa de la Losa
+ES	n300	Llave del Hereje
+ES	h300	
+ES	n301	Llave del Apóstata
+ES	h301	Supera la arena de combate
+ES	n302	Ojo de la Madre Ponedora
+ES	h302	Antes de que aparezca Madre Ponedora
+ES	n303	Fragmento de máscara
+ES	h303	Está en una jaula: rómpela
+ES	n304	Ristra de rosarios desgastada
 ES	h304	
-ES	n305	Banco
+ES	n305	Mapa de la Losa
 ES	h305	
-ES	n306	Ristra de rosarios desgastada
+ES	n306	Banco
 ES	h306	
-ES	n307	Relicario de memorias
+ES	n307	Ristra de rosarios desgastada
 ES	h307	
-ES	n308	Banco
+ES	n308	Relicario de memorias
 ES	h308	
-ES	n309	Collar de rosarios pesado
+ES	n309	Banco
 ES	h309	
-ES	n310	Collar de rosarios
+ES	n310	Collar de rosarios pesado
 ES	h310	
-ES	n311	Fragmento de máscara
+ES	n311	Collar de rosarios
 ES	h311	
-ES	n312	Collar de rosarios
+ES	n312	Fragmento de máscara
 ES	h312	
-ES	n313	Banco
+ES	n313	Collar de rosarios
 ES	h313	
-ES	n314	Pulga perdida
-ES	h314	Pulga dormida: despiértala
+ES	n314	Banco
+ES	h314	
 ES	n315	Pulga perdida
-ES	h315	Está en una jaula: rómpela
-ES	n316	Banco
-ES	h316	
-ES	n317	Fragmento de carrete
+ES	h315	Pulga dormida: despiértala
+ES	n316	Pulga perdida
+ES	h316	Está en una jaula: rómpela
+ES	n317	Banco
 ES	h317	
-ES	n318	Pieza de corazón de engranajes
+ES	n318	Fragmento de carrete
 ES	h318	
-ES	n319	Banco
+ES	n319	Pieza de corazón de engranajes
 ES	h319	
-ES	n320	Llave blanca
+ES	n320	Banco
 ES	h320	
-ES	n321	Corazón de seda
-ES	h321	Aparece al derrotar al jefe de la sala
-ES	n322	Banco
-ES	h322	
+ES	n321	Llave blanca
+ES	h321	
+ES	n322	Corazón de seda
+ES	h322	Aparece al derrotar al jefe de la sala
 ES	n323	Banco
 ES	h323	
-ES	n324	Mapa de la Cuna
+ES	n324	Banco
 ES	h324	
-ES	n325	Ristra de rosarios desgastada
+ES	n325	Mapa de la Cuna
 ES	h325	
-ES	n326	Banco
+ES	n326	Ristra de rosarios desgastada
 ES	h326	
 ES	n327	Banco
 ES	h327	
-ES	n328	Chamana
+ES	n328	Banco
 ES	h328	
-ES	n329	Elegía de las profundidades
+ES	n329	Chamana
 ES	h329	
-ES	n330	Banco
+ES	n330	Elegía de las profundidades
 ES	h330	
-ES	n331	Manojo de fragmentos
+ES	n331	Banco
 ES	h331	
-ES	n332	Banco
+ES	n332	Manojo de fragmentos
 ES	h332	
-ES	n333	Ristra de rosarios desgastada
+ES	n333	Banco
 ES	h333	
-ES	n334	Cilindro de salmo
+ES	n334	Ristra de rosarios desgastada
 ES	h334	
-ES	n335	Relicario de memorias
+ES	n335	Cilindro de salmo
 ES	h335	
-ES	n336	Banco
+ES	n336	Relicario de memorias
 ES	h336	
-ES	n337	Fragmento de carrete
+ES	n337	Banco
 ES	h337	
-ES	n338	Ristra de rosarios desgastada
+ES	n338	Fragmento de carrete
 ES	h338	
-ES	n339	Taladro de excavador
+ES	n339	Ristra de rosarios desgastada
 ES	h339	
-ES	n340	Pergamino óseo
+ES	n340	Taladro de excavador
 ES	h340	
-ES	n341	Mapa de los Talleres Inferiores
+ES	n341	Pergamino óseo
 ES	h341	
-ES	n342	Banco
-ES	h342	En esta sala se usa Garra elongada
-ES	n343	Núcleo prístino
+ES	n342	Mapa de los Talleres Inferiores
+ES	h342	
+ES	n343	Banco
 ES	h343	En esta sala se usa Garra elongada
-ES	n344	Melodía de los Arquitectos
+ES	n344	Núcleo prístino
 ES	h344	En esta sala se usa Garra elongada
 ES	n345	Garra elongada
 ES	h345	
@@ -949,7 +949,7 @@ EN	h44
 EN	n45	Wispfire Lantern
 EN	h45	Appears after defeating the room's boss
 EN	n46	Beastling Call
-EN	h46	
+EN	h46	Defeat the creature that attacks the Bellway while you travel · Act 3 only
 EN	n47	Rosary cache
 EN	h47	
 EN	n48	Rosary cache
@@ -1106,261 +1106,261 @@ EN	n123	Spool Fragment
 EN	h123	
 EN	n124	Pristine Core
 EN	h124	Clear the battle arena
-EN	n125	Shard Bundle
+EN	n125	Architect’s Melody
 EN	h125	
-EN	n126	Bench
+EN	n126	Shard Bundle
 EN	h126	
-EN	n127	Cogwork Core Map
+EN	n127	Bench
 EN	h127	
-EN	n128	Bellway
+EN	n128	Cogwork Core Map
 EN	h128	
-EN	n129	Memory Locket
+EN	n129	Bellway
 EN	h129	
-EN	n130	Bench
+EN	n130	Memory Locket
 EN	h130	
-EN	n131	Frayed Rosary String
+EN	n131	Bench
 EN	h131	
-EN	n132	Shakra
+EN	n132	Frayed Rosary String
 EN	h132	
-EN	n133	Mask Shard
+EN	n133	Shakra
 EN	h133	
-EN	n134	Memory Locket
+EN	n134	Mask Shard
 EN	h134	
-EN	n135	Lost flea
+EN	n135	Memory Locket
 EN	h135	
-EN	n136	Volt Filament
-EN	h136	After defeating Voltvyrm
-EN	n137	Craftmetal
-EN	h137	
-EN	n138	Magnetite Dice
+EN	n136	Lost flea
+EN	h136	
+EN	n137	Volt Filament
+EN	h137	After defeating Voltvyrm
+EN	n138	Craftmetal
 EN	h138	
-EN	n139	Hero’s Memento
+EN	n139	Magnetite Dice
 EN	h139	
-EN	n140	Lost flea
-EN	h140	Sleeping flea: wake it up
-EN	n141	Hero’s Memento
-EN	h141	
-EN	n142	Beast Shard
+EN	n140	Hero’s Memento
+EN	h140	
+EN	n141	Lost flea
+EN	h141	Sleeping flea: wake it up
+EN	n142	Hero’s Memento
 EN	h142	
-EN	n143	Grey Memento
+EN	n143	Beast Shard
 EN	h143	
-EN	n144	Shakra
+EN	n144	Grey Memento
 EN	h144	
-EN	n145	Crustnut
+EN	n145	Shakra
 EN	h145	
-EN	n146	Hero’s Memento
+EN	n146	Crustnut
 EN	h146	
-EN	n147	Bench
-EN	h147	After defeating Last Judge
+EN	n147	Hero’s Memento
+EN	h147	
 EN	n148	Bench
-EN	h148	
-EN	n149	Conchcutter
+EN	h148	After defeating Last Judge
+EN	n149	Bench
 EN	h149	
-EN	n150	Encrusted Heart
+EN	n150	Conchcutter
 EN	h150	
-EN	n151	Pale Nails
+EN	n151	Encrusted Heart
 EN	h151	
-EN	n152	Shakra
+EN	n152	Pale Nails
 EN	h152	
-EN	n153	Shell Satchel
+EN	n153	Shakra
 EN	h153	
-EN	n154	Mask Shard
+EN	n154	Shell Satchel
 EN	h154	
-EN	n155	Frayed Rosary String
+EN	n155	Mask Shard
 EN	h155	
-EN	n156	Sharpdart
+EN	n156	Frayed Rosary String
 EN	h156	
-EN	n157	Bench
+EN	n157	Sharpdart
 EN	h157	
-EN	n158	Memory Locket
+EN	n158	Bench
 EN	h158	
-EN	n159	Bellway
+EN	n159	Memory Locket
 EN	h159	
-EN	n160	Bench
+EN	n160	Bellway
 EN	h160	
-EN	n161	Shard Bundle
+EN	n161	Bench
 EN	h161	
-EN	n162	Flintslate
+EN	n162	Shard Bundle
 EN	h162	
-EN	n163	Craftmetal
-EN	h163	Inside a chest · This room uses Clawline
-EN	n164	Warding Bell
-EN	h164	
-EN	n165	Spool Fragment
-EN	h165	This room uses Clawline
-EN	n166	Lost flea
-EN	h166	Sleeping flea: wake it up
-EN	n167	Bench
-EN	h167	
-EN	n168	Mask Shard
+EN	n163	Flintslate
+EN	h163	
+EN	n164	Craftmetal
+EN	h164	Inside a chest · This room uses Clawline
+EN	n165	Warding Bell
+EN	h165	
+EN	n166	Spool Fragment
+EN	h166	This room uses Clawline
+EN	n167	Lost flea
+EN	h167	Sleeping flea: wake it up
+EN	n168	Bench
 EN	h168	
-EN	n169	Bench
+EN	n169	Mask Shard
 EN	h169	
-EN	n170	Beast Shard
+EN	n170	Bench
 EN	h170	
-EN	n171	Memory Locket
+EN	n171	Beast Shard
 EN	h171	
-EN	n172	Lost flea
-EN	h172	Sleeping flea: wake it up (in Act 3, wrapped in black silk)
-EN	n173	Frayed Rosary String
-EN	h173	
-EN	n174	Simple Key
-EN	h174	Before picking up the cage key in Sinner’s Road
-EN	n175	Shard Bundle
-EN	h175	
-EN	n176	Lost flea
-EN	h176	Stuck in branches: cut them
-EN	n177	Bellway
-EN	h177	
-EN	n178	Shakra
+EN	n172	Memory Locket
+EN	h172	
+EN	n173	Lost flea
+EN	h173	Sleeping flea: wake it up (in Act 3, wrapped in black silk)
+EN	n174	Frayed Rosary String
+EN	h174	
+EN	n175	Simple Key
+EN	h175	Before picking up the cage key in Sinner’s Road
+EN	n176	Shard Bundle
+EN	h176	
+EN	n177	Lost flea
+EN	h177	Stuck in branches: cut them
+EN	n178	Bellway
 EN	h178	
-EN	n179	Bench
+EN	n179	Shakra
 EN	h179	
 EN	n180	Bench
 EN	h180	
-EN	n181	Lost flea
-EN	h181	Sleeping flea: wake it up
-EN	n182	Barbed Bracelet
-EN	h182	
-EN	n183	Pickled Muckmaggot
-EN	h183	Clear the battle arena
-EN	n184	Bench
-EN	h184	
-EN	n185	Tacks
+EN	n181	Bench
+EN	h181	
+EN	n182	Lost flea
+EN	h182	Sleeping flea: wake it up
+EN	n183	Barbed Bracelet
+EN	h183	
+EN	n184	Pickled Muckmaggot
+EN	h184	Clear the battle arena
+EN	n185	Bench
 EN	h185	
-EN	n186	Bench
+EN	n186	Tacks
 EN	h186	
-EN	n187	Shakra
+EN	n187	Bench
 EN	h187	
-EN	n188	Spool Fragment
+EN	n188	Shakra
 EN	h188	
-EN	n189	Shard Bundle
+EN	n189	Spool Fragment
 EN	h189	
-EN	n190	Lost flea
-EN	h190	Sleeping flea: wake it up
-EN	n191	Rosary cache
-EN	h191	
-EN	n192	Shakra
+EN	n190	Shard Bundle
+EN	h190	
+EN	n191	Lost flea
+EN	h191	Sleeping flea: wake it up
+EN	n192	Rosary cache
 EN	h192	
-EN	n193	Shard Bundle
+EN	n193	Shakra
 EN	h193	
-EN	n194	Frayed Rosary String
+EN	n194	Shard Bundle
 EN	h194	
-EN	n195	Lost flea
-EN	h195	Inside a barrel: break it
-EN	n196	Threefold Pin
-EN	h196	
-EN	n197	Frayed Rosary String
+EN	n195	Frayed Rosary String
+EN	h195	
+EN	n196	Lost flea
+EN	h196	Inside a barrel: break it
+EN	n197	Threefold Pin
 EN	h197	
-EN	n198	Memory Locket
+EN	n198	Frayed Rosary String
 EN	h198	
-EN	n199	Reaper
+EN	n199	Memory Locket
 EN	h199	
-EN	n200	Bone Scroll
+EN	n200	Reaper
 EN	h200	
-EN	n201	Thread Storm
+EN	n201	Bone Scroll
 EN	h201	
-EN	n202	Bench
+EN	n202	Thread Storm
 EN	h202	
-EN	n203	Memory Locket
+EN	n203	Bench
 EN	h203	
-EN	n204	Bench
-EN	h204	This room uses Clawline
-EN	n205	Spool Fragment
+EN	n204	Memory Locket
+EN	h204	
+EN	n205	Bench
 EN	h205	This room uses Clawline
-EN	n206	Pale Rosary Necklace
-EN	h206	Inside a chest
-EN	n207	Rosary Cannon
-EN	h207	
-EN	n208	Bench
+EN	n206	Spool Fragment
+EN	h206	This room uses Clawline
+EN	n207	Pale Rosary Necklace
+EN	h207	Inside a chest
+EN	n208	Rosary Cannon
 EN	h208	
-EN	n209	Crafting material
+EN	n209	Bench
 EN	h209	
-EN	n210	Psalm Cylinder
+EN	n210	Crafting material
 EN	h210	
-EN	n211	Rune Harp
+EN	n211	Psalm Cylinder
 EN	h211	
-EN	n212	Conductor’s Melody
+EN	n212	Rune Harp
 EN	h212	
-EN	n213	Frayed Rosary String
+EN	n213	Conductor’s Melody
 EN	h213	
-EN	n214	Reserve Bind
-EN	h214	After defeating Second Sentinel
-EN	n215	Lost flea
-EN	h215	Locked in a cage: break it
-EN	n216	Heavy Rosary Necklace
-EN	h216	Clear the battle arena
-EN	n217	Pale Oil
-EN	h217	
-EN	n218	Rosary cache
+EN	n214	Frayed Rosary String
+EN	h214	
+EN	n215	Reserve Bind
+EN	h215	After defeating Second Sentinel
+EN	n216	Lost flea
+EN	h216	Locked in a cage: break it
+EN	n217	Heavy Rosary Necklace
+EN	h217	Clear the battle arena
+EN	n218	Pale Oil
 EN	h218	
-EN	n219	Mask Shard
+EN	n219	Rosary cache
 EN	h219	
-EN	n220	Rosary cache
+EN	n220	Mask Shard
 EN	h220	
 EN	n221	Rosary cache
-EN	h221	This room uses Clawline
-EN	n222	Bench
-EN	h222	
-EN	n223	Memory Locket
+EN	h221	
+EN	n222	Rosary cache
+EN	h222	This room uses Clawline
+EN	n223	Bench
 EN	h223	
-EN	n224	Psalm Cylinder
+EN	n224	Memory Locket
 EN	h224	
-EN	n225	Vaultkeeper’s Melody
+EN	n225	Psalm Cylinder
 EN	h225	
-EN	n226	Lost flea
-EN	h226	Sleeping flea: wake it up · This room uses Clawline
-EN	n227	Heavy Rosary Necklace
-EN	h227	This room uses Clawline
-EN	n228	Psalm Cylinder
+EN	n226	Vaultkeeper’s Melody
+EN	h226	
+EN	n227	Lost flea
+EN	h227	Sleeping flea: wake it up · This room uses Clawline
+EN	n228	Heavy Rosary Necklace
 EN	h228	This room uses Clawline
-EN	n229	Bench
-EN	h229	
-EN	n230	Sacred Cylinder
+EN	n229	Psalm Cylinder
+EN	h229	This room uses Clawline
+EN	n230	Bench
 EN	h230	
-EN	n231	Spool Fragment
-EN	h231	This room uses Clawline
-EN	n232	Shard Bundle
-EN	h232	
-EN	n233	Claw Mirrors
-EN	h233	Appears after defeating the room's boss
-EN	n234	Quill
-EN	h234	
-EN	n235	Cogheart Piece
+EN	n231	Sacred Cylinder
+EN	h231	
+EN	n232	Spool Fragment
+EN	h232	This room uses Clawline
+EN	n233	Shard Bundle
+EN	h233	
+EN	n234	Claw Mirrors
+EN	h234	Appears after defeating the room's boss
+EN	n235	Quill
 EN	h235	
-EN	n236	Silkspear
+EN	n236	Cogheart Piece
 EN	h236	
-EN	n237	Frayed Rosary String
+EN	n237	Silkspear
 EN	h237	
-EN	n238	Bench
+EN	n238	Frayed Rosary String
 EN	h238	
 EN	n239	Bench
 EN	h239	
 EN	n240	Bench
 EN	h240	
-EN	n241	Cross Stitch
-EN	h241	Appears after defeating the room's boss
-EN	n242	Spool Fragment
-EN	h242	This room uses Clawline
-EN	n243	Bench
-EN	h243	
-EN	n244	Shakra
+EN	n241	Bench
+EN	h241	
+EN	n242	Cross Stitch
+EN	h242	Appears after defeating the room's boss
+EN	n243	Spool Fragment
+EN	h243	This room uses Clawline
+EN	n244	Bench
 EN	h244	
-EN	n245	Mask Shard
+EN	n245	Shakra
 EN	h245	
 EN	n246	Mask Shard
 EN	h246	
-EN	n247	Bench
-EN	h247	This room uses Clawline
-EN	n248	Faydown Cloak
-EN	h248	
-EN	n249	Bench
+EN	n247	Mask Shard
+EN	h247	
+EN	n248	Bench
+EN	h248	This room uses Clawline
+EN	n249	Faydown Cloak
 EN	h249	
-EN	n250	Craw Memento
-EN	h250	Clear the battle arena
-EN	n251	Crawbell
-EN	h251	
-EN	n252	Bench
+EN	n250	Bench
+EN	h250	
+EN	n251	Craw Memento
+EN	h251	Clear the battle arena
+EN	n252	Crawbell
 EN	h252	
 EN	n253	Bench
 EN	h253	
@@ -1368,183 +1368,183 @@ EN	n254	Bench
 EN	h254	
 EN	n255	Bench
 EN	h255	
-EN	n256	Shard Bundle
+EN	n256	Bench
 EN	h256	
-EN	n257	Bench
+EN	n257	Shard Bundle
 EN	h257	
 EN	n258	Bench
 EN	h258	
-EN	n259	Needle Strike
+EN	n259	Bench
 EN	h259	
-EN	n260	Frayed Rosary String
+EN	n260	Needle Strike
 EN	h260	
-EN	n261	Bench
+EN	n261	Frayed Rosary String
 EN	h261	
-EN	n262	Lost flea
-EN	h262	Stuck in branches: cut them
-EN	n263	Quick Sling
-EN	h263	
-EN	n264	Mask Shard
+EN	n262	Bench
+EN	h262	
+EN	n263	Lost flea
+EN	h263	Stuck in branches: cut them
+EN	n264	Quick Sling
 EN	h264	
-EN	n265	Bench
-EN	h265	Behind a breakable wall or floor
+EN	n265	Mask Shard
+EN	h265	
 EN	n266	Bench
-EN	h266	
-EN	n267	Twisted Bud
+EN	h266	Behind a breakable wall or floor
+EN	n267	Bench
 EN	h267	
-EN	n268	Memory Locket
+EN	n268	Twisted Bud
 EN	h268	
-EN	n269	Shakra
+EN	n269	Memory Locket
 EN	h269	
 EN	n270	Shakra
 EN	h270	
-EN	n271	Memory Locket
-EN	h271	Hangs from a thread: hit it to drop it
-EN	n272	Lost flea
-EN	h272	
-EN	n273	Seeker’s Soul
+EN	n271	Shakra
+EN	h271	
+EN	n272	Memory Locket
+EN	h272	Hangs from a thread: hit it to drop it
+EN	n273	Lost flea
 EN	h273	
-EN	n274	Ruined Tool
+EN	n274	Seeker’s Soul
 EN	h274	
-EN	n275	Shakra
+EN	n275	Ruined Tool
 EN	h275	
-EN	n276	Frayed Rosary String
+EN	n276	Shakra
 EN	h276	
-EN	n277	Bellway
+EN	n277	Frayed Rosary String
 EN	h277	
-EN	n278	Rosary String
+EN	n278	Bellway
 EN	h278	
-EN	n279	Bench
+EN	n279	Rosary String
 EN	h279	
-EN	n280	Lost flea
-EN	h280	Stuck in branches: cut them
-EN	n281	Bellway
-EN	h281	
-EN	n282	Bench
+EN	n280	Bench
+EN	h280	
+EN	n281	Lost flea
+EN	h281	Stuck in branches: cut them
+EN	n282	Bellway
 EN	h282	
-EN	n283	Cling Grip
+EN	n283	Bench
 EN	h283	
-EN	n284	Pollen Heart
+EN	n284	Cling Grip
 EN	h284	
-EN	n285	Shard Bundle
+EN	n285	Pollen Heart
 EN	h285	
-EN	n286	Mask Shard
+EN	n286	Shard Bundle
 EN	h286	
-EN	n287	Shakra
+EN	n287	Mask Shard
 EN	h287	
-EN	n288	Rosary String
+EN	n288	Shakra
 EN	h288	
-EN	n289	Weaver Effigy
+EN	n289	Rosary String
 EN	h289	
-EN	n290	Frayed Rosary String
-EN	h290	Locked in a cage: break it
-EN	n291	Shard Bundle
+EN	n290	Weaver Effigy
+EN	h290	
+EN	n291	Frayed Rosary String
 EN	h291	Locked in a cage: break it
-EN	n292	Bench
-EN	h292	
-EN	n293	Lost flea
-EN	h293	Sleeping flea: wake it up
-EN	n294	Rune Rage
-EN	h294	
-EN	n295	Weaver Effigy
+EN	n292	Shard Bundle
+EN	h292	Locked in a cage: break it
+EN	n293	Bench
+EN	h293	
+EN	n294	Lost flea
+EN	h294	Sleeping flea: wake it up
+EN	n295	Rune Rage
 EN	h295	
-EN	n296	Key of Indolent
+EN	n296	Weaver Effigy
 EN	h296	
-EN	n297	Bench
+EN	n297	Key of Indolent
 EN	h297	
 EN	n298	Bench
 EN	h298	
-EN	n299	Key of Heretic
+EN	n299	Bench
 EN	h299	
-EN	n300	Key of Apostate
-EN	h300	Clear the battle arena
-EN	n301	Broodmother’s Eye
-EN	h301	Before Broodmother appears
-EN	n302	Mask Shard
-EN	h302	Locked in a cage: break it
-EN	n303	Frayed Rosary String
-EN	h303	
-EN	n304	Slab Map
+EN	n300	Key of Heretic
+EN	h300	
+EN	n301	Key of Apostate
+EN	h301	Clear the battle arena
+EN	n302	Broodmother’s Eye
+EN	h302	Before Broodmother appears
+EN	n303	Mask Shard
+EN	h303	Locked in a cage: break it
+EN	n304	Frayed Rosary String
 EN	h304	
-EN	n305	Bench
+EN	n305	Slab Map
 EN	h305	
-EN	n306	Frayed Rosary String
+EN	n306	Bench
 EN	h306	
-EN	n307	Memory Locket
+EN	n307	Frayed Rosary String
 EN	h307	
-EN	n308	Bench
+EN	n308	Memory Locket
 EN	h308	
-EN	n309	Heavy Rosary Necklace
+EN	n309	Bench
 EN	h309	
-EN	n310	Rosary Necklace
+EN	n310	Heavy Rosary Necklace
 EN	h310	
-EN	n311	Mask Shard
+EN	n311	Rosary Necklace
 EN	h311	
-EN	n312	Rosary Necklace
+EN	n312	Mask Shard
 EN	h312	
-EN	n313	Bench
+EN	n313	Rosary Necklace
 EN	h313	
-EN	n314	Lost flea
-EN	h314	Sleeping flea: wake it up
+EN	n314	Bench
+EN	h314	
 EN	n315	Lost flea
-EN	h315	Locked in a cage: break it
-EN	n316	Bench
-EN	h316	
-EN	n317	Spool Fragment
+EN	h315	Sleeping flea: wake it up
+EN	n316	Lost flea
+EN	h316	Locked in a cage: break it
+EN	n317	Bench
 EN	h317	
-EN	n318	Cogheart Piece
+EN	n318	Spool Fragment
 EN	h318	
-EN	n319	Bench
+EN	n319	Cogheart Piece
 EN	h319	
-EN	n320	White Key
+EN	n320	Bench
 EN	h320	
-EN	n321	Silk Heart
-EN	h321	Appears after defeating the room's boss
-EN	n322	Bench
-EN	h322	
+EN	n321	White Key
+EN	h321	
+EN	n322	Silk Heart
+EN	h322	Appears after defeating the room's boss
 EN	n323	Bench
 EN	h323	
-EN	n324	Cradle Map
+EN	n324	Bench
 EN	h324	
-EN	n325	Frayed Rosary String
+EN	n325	Cradle Map
 EN	h325	
-EN	n326	Bench
+EN	n326	Frayed Rosary String
 EN	h326	
 EN	n327	Bench
 EN	h327	
-EN	n328	Shaman
+EN	n328	Bench
 EN	h328	
-EN	n329	Elegy of the Deep
+EN	n329	Shaman
 EN	h329	
-EN	n330	Bench
+EN	n330	Elegy of the Deep
 EN	h330	
-EN	n331	Shard Bundle
+EN	n331	Bench
 EN	h331	
-EN	n332	Bench
+EN	n332	Shard Bundle
 EN	h332	
-EN	n333	Frayed Rosary String
+EN	n333	Bench
 EN	h333	
-EN	n334	Psalm Cylinder
+EN	n334	Frayed Rosary String
 EN	h334	
-EN	n335	Memory Locket
+EN	n335	Psalm Cylinder
 EN	h335	
-EN	n336	Bench
+EN	n336	Memory Locket
 EN	h336	
-EN	n337	Spool Fragment
+EN	n337	Bench
 EN	h337	
-EN	n338	Frayed Rosary String
+EN	n338	Spool Fragment
 EN	h338	
-EN	n339	Delver’s Drill
+EN	n339	Frayed Rosary String
 EN	h339	
-EN	n340	Bone Scroll
+EN	n340	Delver’s Drill
 EN	h340	
-EN	n341	Underworks Map
+EN	n341	Bone Scroll
 EN	h341	
-EN	n342	Bench
-EN	h342	This room uses Clawline
-EN	n343	Pristine Core
+EN	n342	Underworks Map
+EN	h342	
+EN	n343	Bench
 EN	h343	This room uses Clawline
-EN	n344	Architect’s Melody
+EN	n344	Pristine Core
 EN	h344	This room uses Clawline
 EN	n345	Clawline
 EN	h345	
@@ -1753,7 +1753,7 @@ FR	h44
 FR	n45	Lanterne de flambrume
 FR	h45	Apparaît après avoir vaincu le boss de la salle
 FR	n46	Mélodie des Bestiots
-FR	h46	
+FR	h46	Bats la créature qui attaque la Voie des cloches pendant le trajet · Seulement à l'acte 3
 FR	n47	Cache de chapelets
 FR	h47	
 FR	n48	Cache de chapelets
@@ -1910,261 +1910,261 @@ FR	n123	Fragment de bobine
 FR	h123	
 FR	n124	Noyau intact
 FR	h124	Terminez l'arène de combat
-FR	n125	Paquet de fragments de carapace
+FR	n125	Mélodie des Architectes
 FR	h125	
-FR	n126	Banc
+FR	n126	Paquet de fragments de carapace
 FR	h126	
-FR	n127	Carte du Noyau Mécanique
+FR	n127	Banc
 FR	h127	
-FR	n128	Clochevoies
+FR	n128	Carte du Noyau Mécanique
 FR	h128	
-FR	n129	Médaillon de souvenir
+FR	n129	Clochevoies
 FR	h129	
-FR	n130	Banc
+FR	n130	Médaillon de souvenir
 FR	h130	
-FR	n131	Chapelet usé
+FR	n131	Banc
 FR	h131	
-FR	n132	Shakra
+FR	n132	Chapelet usé
 FR	h132	
-FR	n133	Fragment de masque
+FR	n133	Shakra
 FR	h133	
-FR	n134	Médaillon de souvenir
+FR	n134	Fragment de masque
 FR	h134	
-FR	n135	Puce perdue
+FR	n135	Médaillon de souvenir
 FR	h135	
-FR	n136	Voltine
-FR	h136	Après avoir vaincu Foudrelon
-FR	n137	Métal artisanal
-FR	h137	
-FR	n138	Dés de magnétite
+FR	n136	Puce perdue
+FR	h136	
+FR	n137	Voltine
+FR	h137	Après avoir vaincu Foudrelon
+FR	n138	Métal artisanal
 FR	h138	
-FR	n139	Souvenir du héros
+FR	n139	Dés de magnétite
 FR	h139	
-FR	n140	Puce perdue
-FR	h140	Puce endormie : réveillez-la
-FR	n141	Souvenir du héros
-FR	h141	
-FR	n142	Fragment de bête
+FR	n140	Souvenir du héros
+FR	h140	
+FR	n141	Puce perdue
+FR	h141	Puce endormie : réveillez-la
+FR	n142	Souvenir du héros
 FR	h142	
-FR	n143	Souvenir gris
+FR	n143	Fragment de bête
 FR	h143	
-FR	n144	Shakra
+FR	n144	Souvenir gris
 FR	h144	
-FR	n145	Écornoix
+FR	n145	Shakra
 FR	h145	
-FR	n146	Souvenir du héros
+FR	n146	Écornoix
 FR	h146	
-FR	n147	Banc
-FR	h147	Après avoir vaincu Dernière Juge
+FR	n147	Souvenir du héros
+FR	h147	
 FR	n148	Banc
-FR	h148	
-FR	n149	Coquilleur
+FR	h148	Après avoir vaincu Dernière Juge
+FR	n149	Banc
 FR	h149	
-FR	n150	Cœur de corail
+FR	n150	Coquilleur
 FR	h150	
-FR	n151	Griffes pâles
+FR	n151	Cœur de corail
 FR	h151	
-FR	n152	Shakra
+FR	n152	Griffes pâles
 FR	h152	
-FR	n153	Sacoche en carapace
+FR	n153	Shakra
 FR	h153	
-FR	n154	Fragment de masque
+FR	n154	Sacoche en carapace
 FR	h154	
-FR	n155	Chapelet usé
+FR	n155	Fragment de masque
 FR	h155	
-FR	n156	Dard aiguisé
+FR	n156	Chapelet usé
 FR	h156	
-FR	n157	Banc
+FR	n157	Dard aiguisé
 FR	h157	
-FR	n158	Médaillon de souvenir
+FR	n158	Banc
 FR	h158	
-FR	n159	Clochevoies
+FR	n159	Médaillon de souvenir
 FR	h159	
-FR	n160	Banc
+FR	n160	Clochevoies
 FR	h160	
-FR	n161	Paquet de fragments de carapace
+FR	n161	Banc
 FR	h161	
-FR	n162	Silexium
+FR	n162	Paquet de fragments de carapace
 FR	h162	
-FR	n163	Métal artisanal
-FR	h163	Dans un coffre · Cette salle utilise Serrefil
-FR	n164	Cloche de protection
-FR	h164	
-FR	n165	Fragment de bobine
-FR	h165	Cette salle utilise Serrefil
-FR	n166	Puce perdue
-FR	h166	Puce endormie : réveillez-la
-FR	n167	Banc
-FR	h167	
-FR	n168	Fragment de masque
+FR	n163	Silexium
+FR	h163	
+FR	n164	Métal artisanal
+FR	h164	Dans un coffre · Cette salle utilise Serrefil
+FR	n165	Cloche de protection
+FR	h165	
+FR	n166	Fragment de bobine
+FR	h166	Cette salle utilise Serrefil
+FR	n167	Puce perdue
+FR	h167	Puce endormie : réveillez-la
+FR	n168	Banc
 FR	h168	
-FR	n169	Banc
+FR	n169	Fragment de masque
 FR	h169	
-FR	n170	Fragment de bête
+FR	n170	Banc
 FR	h170	
-FR	n171	Médaillon de souvenir
+FR	n171	Fragment de bête
 FR	h171	
-FR	n172	Puce perdue
-FR	h172	Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
-FR	n173	Chapelet usé
-FR	h173	
-FR	n174	Clé simple
-FR	h174	Avant de ramasser la clé de la cage de Chemin du Pécheur
-FR	n175	Paquet de fragments de carapace
-FR	h175	
-FR	n176	Puce perdue
-FR	h176	Coincée dans des branches : coupez-les
-FR	n177	Clochevoies
-FR	h177	
-FR	n178	Shakra
+FR	n172	Médaillon de souvenir
+FR	h172	
+FR	n173	Puce perdue
+FR	h173	Puce endormie : réveillez-la (à l'acte 3, enveloppée de soie noire)
+FR	n174	Chapelet usé
+FR	h174	
+FR	n175	Clé simple
+FR	h175	Avant de ramasser la clé de la cage de Chemin du Pécheur
+FR	n176	Paquet de fragments de carapace
+FR	h176	
+FR	n177	Puce perdue
+FR	h177	Coincée dans des branches : coupez-les
+FR	n178	Clochevoies
 FR	h178	
-FR	n179	Banc
+FR	n179	Shakra
 FR	h179	
 FR	n180	Banc
 FR	h180	
-FR	n181	Puce perdue
-FR	h181	Puce endormie : réveillez-la
-FR	n182	Bracelet épineux
-FR	h182	
-FR	n183	Bouefrasse marinée
-FR	h183	Terminez l'arène de combat
-FR	n184	Banc
-FR	h184	
-FR	n185	Pointes d’acier
+FR	n181	Banc
+FR	h181	
+FR	n182	Puce perdue
+FR	h182	Puce endormie : réveillez-la
+FR	n183	Bracelet épineux
+FR	h183	
+FR	n184	Bouefrasse marinée
+FR	h184	Terminez l'arène de combat
+FR	n185	Banc
 FR	h185	
-FR	n186	Banc
+FR	n186	Pointes d’acier
 FR	h186	
-FR	n187	Shakra
+FR	n187	Banc
 FR	h187	
-FR	n188	Fragment de bobine
+FR	n188	Shakra
 FR	h188	
-FR	n189	Paquet de fragments de carapace
+FR	n189	Fragment de bobine
 FR	h189	
-FR	n190	Puce perdue
-FR	h190	Puce endormie : réveillez-la
-FR	n191	Cache de chapelets
-FR	h191	
-FR	n192	Shakra
+FR	n190	Paquet de fragments de carapace
+FR	h190	
+FR	n191	Puce perdue
+FR	h191	Puce endormie : réveillez-la
+FR	n192	Cache de chapelets
 FR	h192	
-FR	n193	Paquet de fragments de carapace
+FR	n193	Shakra
 FR	h193	
-FR	n194	Chapelet usé
+FR	n194	Paquet de fragments de carapace
 FR	h194	
-FR	n195	Puce perdue
-FR	h195	Dans un tonneau : cassez-le
-FR	n196	Lame trifoldée
-FR	h196	
-FR	n197	Chapelet usé
+FR	n195	Chapelet usé
+FR	h195	
+FR	n196	Puce perdue
+FR	h196	Dans un tonneau : cassez-le
+FR	n197	Lame trifoldée
 FR	h197	
-FR	n198	Médaillon de souvenir
+FR	n198	Chapelet usé
 FR	h198	
-FR	n199	Faucheur
+FR	n199	Médaillon de souvenir
 FR	h199	
-FR	n200	Manuscrit d’os
+FR	n200	Faucheur
 FR	h200	
-FR	n201	Tisse-tempête
+FR	n201	Manuscrit d’os
 FR	h201	
-FR	n202	Banc
+FR	n202	Tisse-tempête
 FR	h202	
-FR	n203	Médaillon de souvenir
+FR	n203	Banc
 FR	h203	
-FR	n204	Banc
-FR	h204	Cette salle utilise Serrefil
-FR	n205	Fragment de bobine
+FR	n204	Médaillon de souvenir
+FR	h204	
+FR	n205	Banc
 FR	h205	Cette salle utilise Serrefil
-FR	n206	Pâle collier de perles
-FR	h206	Dans un coffre
-FR	n207	Chapletier
-FR	h207	
-FR	n208	Banc
+FR	n206	Fragment de bobine
+FR	h206	Cette salle utilise Serrefil
+FR	n207	Pâle collier de perles
+FR	h207	Dans un coffre
+FR	n208	Chapletier
 FR	h208	
-FR	n209	Matériau d'artisanat
+FR	n209	Banc
 FR	h209	
-FR	n210	Cylindre de psaume
+FR	n210	Matériau d'artisanat
 FR	h210	
-FR	n211	Harpe runique
+FR	n211	Cylindre de psaume
 FR	h211	
-FR	n212	Mélodie Maestrels
+FR	n212	Harpe runique
 FR	h212	
-FR	n213	Chapelet usé
+FR	n213	Mélodie Maestrels
 FR	h213	
-FR	n214	Réserve de soie
-FR	h214	Après avoir vaincu Seconde Sentinelle
-FR	n215	Puce perdue
-FR	h215	Enfermé dans une cage : brisez-la
-FR	n216	Lourd collier de perles
-FR	h216	Terminez l'arène de combat
-FR	n217	Huile Pâle
-FR	h217	
-FR	n218	Cache de chapelets
+FR	n214	Chapelet usé
+FR	h214	
+FR	n215	Réserve de soie
+FR	h215	Après avoir vaincu Seconde Sentinelle
+FR	n216	Puce perdue
+FR	h216	Enfermé dans une cage : brisez-la
+FR	n217	Lourd collier de perles
+FR	h217	Terminez l'arène de combat
+FR	n218	Huile Pâle
 FR	h218	
-FR	n219	Fragment de masque
+FR	n219	Cache de chapelets
 FR	h219	
-FR	n220	Cache de chapelets
+FR	n220	Fragment de masque
 FR	h220	
 FR	n221	Cache de chapelets
-FR	h221	Cette salle utilise Serrefil
-FR	n222	Banc
-FR	h222	
-FR	n223	Médaillon de souvenir
+FR	h221	
+FR	n222	Cache de chapelets
+FR	h222	Cette salle utilise Serrefil
+FR	n223	Banc
 FR	h223	
-FR	n224	Cylindre de psaume
+FR	n224	Médaillon de souvenir
 FR	h224	
-FR	n225	Mélodie Archivistes
+FR	n225	Cylindre de psaume
 FR	h225	
-FR	n226	Puce perdue
-FR	h226	Puce endormie : réveillez-la · Cette salle utilise Serrefil
-FR	n227	Lourd collier de perles
-FR	h227	Cette salle utilise Serrefil
-FR	n228	Cylindre de psaume
+FR	n226	Mélodie Archivistes
+FR	h226	
+FR	n227	Puce perdue
+FR	h227	Puce endormie : réveillez-la · Cette salle utilise Serrefil
+FR	n228	Lourd collier de perles
 FR	h228	Cette salle utilise Serrefil
-FR	n229	Banc
-FR	h229	
-FR	n230	Cylindre sacré
+FR	n229	Cylindre de psaume
+FR	h229	Cette salle utilise Serrefil
+FR	n230	Banc
 FR	h230	
-FR	n231	Fragment de bobine
-FR	h231	Cette salle utilise Serrefil
-FR	n232	Paquet de fragments de carapace
-FR	h232	
-FR	n233	Mirosserres
-FR	h233	Apparaît après avoir vaincu le boss de la salle
-FR	n234	Plume
-FR	h234	
-FR	n235	Composant mécanique
+FR	n231	Cylindre sacré
+FR	h231	
+FR	n232	Fragment de bobine
+FR	h232	Cette salle utilise Serrefil
+FR	n233	Paquet de fragments de carapace
+FR	h233	
+FR	n234	Mirosserres
+FR	h234	Apparaît après avoir vaincu le boss de la salle
+FR	n235	Plume
 FR	h235	
-FR	n236	Lance soyeuse
+FR	n236	Composant mécanique
 FR	h236	
-FR	n237	Chapelet usé
+FR	n237	Lance soyeuse
 FR	h237	
-FR	n238	Banc
+FR	n238	Chapelet usé
 FR	h238	
 FR	n239	Banc
 FR	h239	
 FR	n240	Banc
 FR	h240	
-FR	n241	Point de croix
-FR	h241	Apparaît après avoir vaincu le boss de la salle
-FR	n242	Fragment de bobine
-FR	h242	Cette salle utilise Serrefil
-FR	n243	Banc
-FR	h243	
-FR	n244	Shakra
+FR	n241	Banc
+FR	h241	
+FR	n242	Point de croix
+FR	h242	Apparaît après avoir vaincu le boss de la salle
+FR	n243	Fragment de bobine
+FR	h243	Cette salle utilise Serrefil
+FR	n244	Banc
 FR	h244	
-FR	n245	Fragment de masque
+FR	n245	Shakra
 FR	h245	
 FR	n246	Fragment de masque
 FR	h246	
-FR	n247	Banc
-FR	h247	Cette salle utilise Serrefil
-FR	n248	Cape de plumes
-FR	h248	
-FR	n249	Banc
+FR	n247	Fragment de masque
+FR	h247	
+FR	n248	Banc
+FR	h248	Cette salle utilise Serrefil
+FR	n249	Cape de plumes
 FR	h249	
-FR	n250	Souvenir de corbotère
-FR	h250	Terminez l'arène de combat
-FR	n251	Clochetoit de corbotère
-FR	h251	
-FR	n252	Banc
+FR	n250	Banc
+FR	h250	
+FR	n251	Souvenir de corbotère
+FR	h251	Terminez l'arène de combat
+FR	n252	Clochetoit de corbotère
 FR	h252	
 FR	n253	Banc
 FR	h253	
@@ -2172,183 +2172,183 @@ FR	n254	Banc
 FR	h254	
 FR	n255	Banc
 FR	h255	
-FR	n256	Paquet de fragments de carapace
+FR	n256	Banc
 FR	h256	
-FR	n257	Banc
+FR	n257	Paquet de fragments de carapace
 FR	h257	
 FR	n258	Banc
 FR	h258	
-FR	n259	Attaque de précision
+FR	n259	Banc
 FR	h259	
-FR	n260	Chapelet usé
+FR	n260	Attaque de précision
 FR	h260	
-FR	n261	Banc
+FR	n261	Chapelet usé
 FR	h261	
-FR	n262	Puce perdue
-FR	h262	Coincée dans des branches : coupez-les
-FR	n263	Jet-éclair
-FR	h263	
-FR	n264	Fragment de masque
+FR	n262	Banc
+FR	h262	
+FR	n263	Puce perdue
+FR	h263	Coincée dans des branches : coupez-les
+FR	n264	Jet-éclair
 FR	h264	
-FR	n265	Banc
-FR	h265	Derrière un mur ou un sol destructible
+FR	n265	Fragment de masque
+FR	h265	
 FR	n266	Banc
-FR	h266	
-FR	n267	Mandrago
+FR	h266	Derrière un mur ou un sol destructible
+FR	n267	Banc
 FR	h267	
-FR	n268	Médaillon de souvenir
+FR	n268	Mandrago
 FR	h268	
-FR	n269	Shakra
+FR	n269	Médaillon de souvenir
 FR	h269	
 FR	n270	Shakra
 FR	h270	
-FR	n271	Médaillon de souvenir
-FR	h271	Suspendu à un fil : frappez-le pour le faire tomber
-FR	n272	Puce perdue
-FR	h272	
-FR	n273	L’âme du chercheur
+FR	n271	Shakra
+FR	h271	
+FR	n272	Médaillon de souvenir
+FR	h272	Suspendu à un fil : frappez-le pour le faire tomber
+FR	n273	Puce perdue
 FR	h273	
-FR	n274	Outil endommagé
+FR	n274	L’âme du chercheur
 FR	h274	
-FR	n275	Shakra
+FR	n275	Outil endommagé
 FR	h275	
-FR	n276	Chapelet usé
+FR	n276	Shakra
 FR	h276	
-FR	n277	Clochevoies
+FR	n277	Chapelet usé
 FR	h277	
-FR	n278	Chapelet
+FR	n278	Clochevoies
 FR	h278	
-FR	n279	Banc
+FR	n279	Chapelet
 FR	h279	
-FR	n280	Puce perdue
-FR	h280	Coincée dans des branches : coupez-les
-FR	n281	Clochevoies
-FR	h281	
-FR	n282	Banc
+FR	n280	Banc
+FR	h280	
+FR	n281	Puce perdue
+FR	h281	Coincée dans des branches : coupez-les
+FR	n282	Clochevoies
 FR	h282	
-FR	n283	Prise ferme
+FR	n283	Banc
 FR	h283	
-FR	n284	Cœur fleurissant
+FR	n284	Prise ferme
 FR	h284	
-FR	n285	Paquet de fragments de carapace
+FR	n285	Cœur fleurissant
 FR	h285	
-FR	n286	Fragment de masque
+FR	n286	Paquet de fragments de carapace
 FR	h286	
-FR	n287	Shakra
+FR	n287	Fragment de masque
 FR	h287	
-FR	n288	Chapelet
+FR	n288	Shakra
 FR	h288	
-FR	n289	Effigie de tisserande
+FR	n289	Chapelet
 FR	h289	
-FR	n290	Chapelet usé
-FR	h290	Enfermé dans une cage : brisez-la
-FR	n291	Paquet de fragments de carapace
+FR	n290	Effigie de tisserande
+FR	h290	
+FR	n291	Chapelet usé
 FR	h291	Enfermé dans une cage : brisez-la
-FR	n292	Banc
-FR	h292	
-FR	n293	Puce perdue
-FR	h293	Puce endormie : réveillez-la
-FR	n294	Furie runique
-FR	h294	
-FR	n295	Effigie de tisserande
+FR	n292	Paquet de fragments de carapace
+FR	h292	Enfermé dans une cage : brisez-la
+FR	n293	Banc
+FR	h293	
+FR	n294	Puce perdue
+FR	h294	Puce endormie : réveillez-la
+FR	n295	Furie runique
 FR	h295	
-FR	n296	Clé de l’Indolent
+FR	n296	Effigie de tisserande
 FR	h296	
-FR	n297	Banc
+FR	n297	Clé de l’Indolent
 FR	h297	
 FR	n298	Banc
 FR	h298	
-FR	n299	Clé de l’Hérétique
+FR	n299	Banc
 FR	h299	
-FR	n300	Clé de l’Apostat
-FR	h300	Terminez l'arène de combat
-FR	n301	Œil de la mère nourricière
-FR	h301	Avant l'apparition de Mère Nourricière
-FR	n302	Fragment de masque
-FR	h302	Enfermé dans une cage : brisez-la
-FR	n303	Chapelet usé
-FR	h303	
-FR	n304	Carte du Bloc
+FR	n300	Clé de l’Hérétique
+FR	h300	
+FR	n301	Clé de l’Apostat
+FR	h301	Terminez l'arène de combat
+FR	n302	Œil de la mère nourricière
+FR	h302	Avant l'apparition de Mère Nourricière
+FR	n303	Fragment de masque
+FR	h303	Enfermé dans une cage : brisez-la
+FR	n304	Chapelet usé
 FR	h304	
-FR	n305	Banc
+FR	n305	Carte du Bloc
 FR	h305	
-FR	n306	Chapelet usé
+FR	n306	Banc
 FR	h306	
-FR	n307	Médaillon de souvenir
+FR	n307	Chapelet usé
 FR	h307	
-FR	n308	Banc
+FR	n308	Médaillon de souvenir
 FR	h308	
-FR	n309	Lourd collier de perles
+FR	n309	Banc
 FR	h309	
-FR	n310	Collier de perles
+FR	n310	Lourd collier de perles
 FR	h310	
-FR	n311	Fragment de masque
+FR	n311	Collier de perles
 FR	h311	
-FR	n312	Collier de perles
+FR	n312	Fragment de masque
 FR	h312	
-FR	n313	Banc
+FR	n313	Collier de perles
 FR	h313	
-FR	n314	Puce perdue
-FR	h314	Puce endormie : réveillez-la
+FR	n314	Banc
+FR	h314	
 FR	n315	Puce perdue
-FR	h315	Enfermé dans une cage : brisez-la
-FR	n316	Banc
-FR	h316	
-FR	n317	Fragment de bobine
+FR	h315	Puce endormie : réveillez-la
+FR	n316	Puce perdue
+FR	h316	Enfermé dans une cage : brisez-la
+FR	n317	Banc
 FR	h317	
-FR	n318	Composant mécanique
+FR	n318	Fragment de bobine
 FR	h318	
-FR	n319	Banc
+FR	n319	Composant mécanique
 FR	h319	
-FR	n320	Clé blanche
+FR	n320	Banc
 FR	h320	
-FR	n321	Cœur de Soie
-FR	h321	Apparaît après avoir vaincu le boss de la salle
-FR	n322	Banc
-FR	h322	
+FR	n321	Clé blanche
+FR	h321	
+FR	n322	Cœur de Soie
+FR	h322	Apparaît après avoir vaincu le boss de la salle
 FR	n323	Banc
 FR	h323	
-FR	n324	Carte du Berceau
+FR	n324	Banc
 FR	h324	
-FR	n325	Chapelet usé
+FR	n325	Carte du Berceau
 FR	h325	
-FR	n326	Banc
+FR	n326	Chapelet usé
 FR	h326	
 FR	n327	Banc
 FR	h327	
-FR	n328	Chaman
+FR	n328	Banc
 FR	h328	
-FR	n329	Élégie des Profondeurs
+FR	n329	Chaman
 FR	h329	
-FR	n330	Banc
+FR	n330	Élégie des Profondeurs
 FR	h330	
-FR	n331	Paquet de fragments de carapace
+FR	n331	Banc
 FR	h331	
-FR	n332	Banc
+FR	n332	Paquet de fragments de carapace
 FR	h332	
-FR	n333	Chapelet usé
+FR	n333	Banc
 FR	h333	
-FR	n334	Cylindre de psaume
+FR	n334	Chapelet usé
 FR	h334	
-FR	n335	Médaillon de souvenir
+FR	n335	Cylindre de psaume
 FR	h335	
-FR	n336	Banc
+FR	n336	Médaillon de souvenir
 FR	h336	
-FR	n337	Fragment de bobine
+FR	n337	Banc
 FR	h337	
-FR	n338	Chapelet usé
+FR	n338	Fragment de bobine
 FR	h338	
-FR	n339	Foreuse du mineur
+FR	n339	Chapelet usé
 FR	h339	
-FR	n340	Manuscrit d’os
+FR	n340	Foreuse du mineur
 FR	h340	
-FR	n341	Carte de la Fonderie
+FR	n341	Manuscrit d’os
 FR	h341	
-FR	n342	Banc
-FR	h342	Cette salle utilise Serrefil
-FR	n343	Noyau intact
+FR	n342	Carte de la Fonderie
+FR	h342	
+FR	n343	Banc
 FR	h343	Cette salle utilise Serrefil
-FR	n344	Mélodie des Architectes
+FR	n344	Noyau intact
 FR	h344	Cette salle utilise Serrefil
 FR	n345	Serrefil
 FR	h345	
@@ -2557,7 +2557,7 @@ DE	h44
 DE	n45	Irrwisch-Laterne
 DE	h45	Erscheint nach dem Sieg über den Boss des Raums
 DE	n46	Biestlingsruf
-DE	h46	
+DE	h46	Besiege die Kreatur, die den Glockenweg während der Fahrt angreift · Nur in Akt 3
 DE	n47	Rosenkranz-Versteck
 DE	h47	
 DE	n48	Rosenkranz-Versteck
@@ -2714,261 +2714,261 @@ DE	n123	Spulenfragment
 DE	h123	
 DE	n124	Makelloser Kern
 DE	h124	Bestehe die Kampfarena
-DE	n125	Splitterbündel
+DE	n125	Melodie der Architekten
 DE	h125	
-DE	n126	Bank
+DE	n126	Splitterbündel
 DE	h126	
-DE	n127	Karte des Räderwerk-Kerns
+DE	n127	Bank
 DE	h127	
-DE	n128	Glockenweg
+DE	n128	Karte des Räderwerk-Kerns
 DE	h128	
-DE	n129	Erinnerungsmedaillon
+DE	n129	Glockenweg
 DE	h129	
-DE	n130	Bank
+DE	n130	Erinnerungsmedaillon
 DE	h130	
-DE	n131	Ausgefranste Rosenkranzschnur
+DE	n131	Bank
 DE	h131	
-DE	n132	Shakra
+DE	n132	Ausgefranste Rosenkranzschnur
 DE	h132	
-DE	n133	Maskenscherbe
+DE	n133	Shakra
 DE	h133	
-DE	n134	Erinnerungsmedaillon
+DE	n134	Maskenscherbe
 DE	h134	
-DE	n135	Verlorener Floh
+DE	n135	Erinnerungsmedaillon
 DE	h135	
-DE	n136	Voltfaser
-DE	h136	Nach dem Sieg über Voltvyrm
-DE	n137	Fertigungsmetall
-DE	h137	
-DE	n138	Magnetit-Würfel
+DE	n136	Verlorener Floh
+DE	h136	
+DE	n137	Voltfaser
+DE	h137	Nach dem Sieg über Voltvyrm
+DE	n138	Fertigungsmetall
 DE	h138	
-DE	n139	Helden-Memento
+DE	n139	Magnetit-Würfel
 DE	h139	
-DE	n140	Verlorener Floh
-DE	h140	Schlafender Floh: weck ihn auf
-DE	n141	Helden-Memento
-DE	h141	
-DE	n142	Biestsplitter
+DE	n140	Helden-Memento
+DE	h140	
+DE	n141	Verlorener Floh
+DE	h141	Schlafender Floh: weck ihn auf
+DE	n142	Helden-Memento
 DE	h142	
-DE	n143	Graues Memento
+DE	n143	Biestsplitter
 DE	h143	
-DE	n144	Shakra
+DE	n144	Graues Memento
 DE	h144	
-DE	n145	Krustennuss
+DE	n145	Shakra
 DE	h145	
-DE	n146	Helden-Memento
+DE	n146	Krustennuss
 DE	h146	
-DE	n147	Bank
-DE	h147	Nach dem Sieg über Letzter Richter
+DE	n147	Helden-Memento
+DE	h147	
 DE	n148	Bank
-DE	h148	
-DE	n149	Muschelschneider
+DE	h148	Nach dem Sieg über Letzter Richter
+DE	n149	Bank
 DE	h149	
-DE	n150	Verkrustetes Herz
+DE	n150	Muschelschneider
 DE	h150	
-DE	n151	Bleiche Nägel
+DE	n151	Verkrustetes Herz
 DE	h151	
-DE	n152	Shakra
+DE	n152	Bleiche Nägel
 DE	h152	
-DE	n153	Panzerbeutel
+DE	n153	Shakra
 DE	h153	
-DE	n154	Maskenscherbe
+DE	n154	Panzerbeutel
 DE	h154	
-DE	n155	Ausgefranste Rosenkranzschnur
+DE	n155	Maskenscherbe
 DE	h155	
-DE	n156	Scharfpfeil
+DE	n156	Ausgefranste Rosenkranzschnur
 DE	h156	
-DE	n157	Bank
+DE	n157	Scharfpfeil
 DE	h157	
-DE	n158	Erinnerungsmedaillon
+DE	n158	Bank
 DE	h158	
-DE	n159	Glockenweg
+DE	n159	Erinnerungsmedaillon
 DE	h159	
-DE	n160	Bank
+DE	n160	Glockenweg
 DE	h160	
-DE	n161	Splitterbündel
+DE	n161	Bank
 DE	h161	
-DE	n162	Feuerwetzstein
+DE	n162	Splitterbündel
 DE	h162	
-DE	n163	Fertigungsmetall
-DE	h163	In einer Truhe · Dieser Raum erfordert Greifschnur
-DE	n164	Abwehrglocke
-DE	h164	
-DE	n165	Spulenfragment
-DE	h165	Dieser Raum erfordert Greifschnur
-DE	n166	Verlorener Floh
-DE	h166	Schlafender Floh: weck ihn auf
-DE	n167	Bank
-DE	h167	
-DE	n168	Maskenscherbe
+DE	n163	Feuerwetzstein
+DE	h163	
+DE	n164	Fertigungsmetall
+DE	h164	In einer Truhe · Dieser Raum erfordert Greifschnur
+DE	n165	Abwehrglocke
+DE	h165	
+DE	n166	Spulenfragment
+DE	h166	Dieser Raum erfordert Greifschnur
+DE	n167	Verlorener Floh
+DE	h167	Schlafender Floh: weck ihn auf
+DE	n168	Bank
 DE	h168	
-DE	n169	Bank
+DE	n169	Maskenscherbe
 DE	h169	
-DE	n170	Biestsplitter
+DE	n170	Bank
 DE	h170	
-DE	n171	Erinnerungsmedaillon
+DE	n171	Biestsplitter
 DE	h171	
-DE	n172	Verlorener Floh
-DE	h172	Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
-DE	n173	Ausgefranste Rosenkranzschnur
-DE	h173	
-DE	n174	Einfacher Schlüssel
-DE	h174	Bevor du den Käfigschlüssel in Sündenstraße aufhebst
-DE	n175	Splitterbündel
-DE	h175	
-DE	n176	Verlorener Floh
-DE	h176	In Ästen gefangen: schneide sie durch
-DE	n177	Glockenweg
-DE	h177	
-DE	n178	Shakra
+DE	n172	Erinnerungsmedaillon
+DE	h172	
+DE	n173	Verlorener Floh
+DE	h173	Schlafender Floh: weck ihn auf (in Akt 3 in schwarze Seide gehüllt)
+DE	n174	Ausgefranste Rosenkranzschnur
+DE	h174	
+DE	n175	Einfacher Schlüssel
+DE	h175	Bevor du den Käfigschlüssel in Sündenstraße aufhebst
+DE	n176	Splitterbündel
+DE	h176	
+DE	n177	Verlorener Floh
+DE	h177	In Ästen gefangen: schneide sie durch
+DE	n178	Glockenweg
 DE	h178	
-DE	n179	Bank
+DE	n179	Shakra
 DE	h179	
 DE	n180	Bank
 DE	h180	
-DE	n181	Verlorener Floh
-DE	h181	Schlafender Floh: weck ihn auf
-DE	n182	Stachelarmreif
-DE	h182	
-DE	n183	Eingelegte Mistmade
-DE	h183	Bestehe die Kampfarena
-DE	n184	Bank
-DE	h184	
-DE	n185	Reißzwecken
+DE	n181	Bank
+DE	h181	
+DE	n182	Verlorener Floh
+DE	h182	Schlafender Floh: weck ihn auf
+DE	n183	Stachelarmreif
+DE	h183	
+DE	n184	Eingelegte Mistmade
+DE	h184	Bestehe die Kampfarena
+DE	n185	Bank
 DE	h185	
-DE	n186	Bank
+DE	n186	Reißzwecken
 DE	h186	
-DE	n187	Shakra
+DE	n187	Bank
 DE	h187	
-DE	n188	Spulenfragment
+DE	n188	Shakra
 DE	h188	
-DE	n189	Splitterbündel
+DE	n189	Spulenfragment
 DE	h189	
-DE	n190	Verlorener Floh
-DE	h190	Schlafender Floh: weck ihn auf
-DE	n191	Rosenkranz-Versteck
-DE	h191	
-DE	n192	Shakra
+DE	n190	Splitterbündel
+DE	h190	
+DE	n191	Verlorener Floh
+DE	h191	Schlafender Floh: weck ihn auf
+DE	n192	Rosenkranz-Versteck
 DE	h192	
-DE	n193	Splitterbündel
+DE	n193	Shakra
 DE	h193	
-DE	n194	Ausgefranste Rosenkranzschnur
+DE	n194	Splitterbündel
 DE	h194	
-DE	n195	Verlorener Floh
-DE	h195	In einem Fass: zerbrich es
-DE	n196	Dreifach-Nadel
-DE	h196	
-DE	n197	Ausgefranste Rosenkranzschnur
+DE	n195	Ausgefranste Rosenkranzschnur
+DE	h195	
+DE	n196	Verlorener Floh
+DE	h196	In einem Fass: zerbrich es
+DE	n197	Dreifach-Nadel
 DE	h197	
-DE	n198	Erinnerungsmedaillon
+DE	n198	Ausgefranste Rosenkranzschnur
 DE	h198	
-DE	n199	Schnitter
+DE	n199	Erinnerungsmedaillon
 DE	h199	
-DE	n200	Knochenschriftrolle
+DE	n200	Schnitter
 DE	h200	
-DE	n201	Fadensturm
+DE	n201	Knochenschriftrolle
 DE	h201	
-DE	n202	Bank
+DE	n202	Fadensturm
 DE	h202	
-DE	n203	Erinnerungsmedaillon
+DE	n203	Bank
 DE	h203	
-DE	n204	Bank
-DE	h204	Dieser Raum erfordert Greifschnur
-DE	n205	Spulenfragment
+DE	n204	Erinnerungsmedaillon
+DE	h204	
+DE	n205	Bank
 DE	h205	Dieser Raum erfordert Greifschnur
-DE	n206	Bleicher Rosenkranz
-DE	h206	In einer Truhe
-DE	n207	Rosenkranz-Kanone
-DE	h207	
-DE	n208	Bank
+DE	n206	Spulenfragment
+DE	h206	Dieser Raum erfordert Greifschnur
+DE	n207	Bleicher Rosenkranz
+DE	h207	In einer Truhe
+DE	n208	Rosenkranz-Kanone
 DE	h208	
-DE	n209	Handwerksmaterial
+DE	n209	Bank
 DE	h209	
-DE	n210	Psalmenwalze
+DE	n210	Handwerksmaterial
 DE	h210	
-DE	n211	Runenharfe
+DE	n211	Psalmenwalze
 DE	h211	
-DE	n212	Melodie der Dirigenten
+DE	n212	Runenharfe
 DE	h212	
-DE	n213	Ausgefranste Rosenkranzschnur
+DE	n213	Melodie der Dirigenten
 DE	h213	
-DE	n214	Reservebinde
-DE	h214	Nach dem Sieg über Zweiter Wächter
-DE	n215	Verlorener Floh
-DE	h215	In einem Käfig: zerbrich ihn
-DE	n216	Schwerer Rosenkranz
-DE	h216	Bestehe die Kampfarena
-DE	n217	Bleiches Öl
-DE	h217	
-DE	n218	Rosenkranz-Versteck
+DE	n214	Ausgefranste Rosenkranzschnur
+DE	h214	
+DE	n215	Reservebinde
+DE	h215	Nach dem Sieg über Zweiter Wächter
+DE	n216	Verlorener Floh
+DE	h216	In einem Käfig: zerbrich ihn
+DE	n217	Schwerer Rosenkranz
+DE	h217	Bestehe die Kampfarena
+DE	n218	Bleiches Öl
 DE	h218	
-DE	n219	Maskenscherbe
+DE	n219	Rosenkranz-Versteck
 DE	h219	
-DE	n220	Rosenkranz-Versteck
+DE	n220	Maskenscherbe
 DE	h220	
 DE	n221	Rosenkranz-Versteck
-DE	h221	Dieser Raum erfordert Greifschnur
-DE	n222	Bank
-DE	h222	
-DE	n223	Erinnerungsmedaillon
+DE	h221	
+DE	n222	Rosenkranz-Versteck
+DE	h222	Dieser Raum erfordert Greifschnur
+DE	n223	Bank
 DE	h223	
-DE	n224	Psalmenwalze
+DE	n224	Erinnerungsmedaillon
 DE	h224	
-DE	n225	Melodie der Glaubenshüter
+DE	n225	Psalmenwalze
 DE	h225	
-DE	n226	Verlorener Floh
-DE	h226	Schlafender Floh: weck ihn auf · Dieser Raum erfordert Greifschnur
-DE	n227	Schwerer Rosenkranz
-DE	h227	Dieser Raum erfordert Greifschnur
-DE	n228	Psalmenwalze
+DE	n226	Melodie der Glaubenshüter
+DE	h226	
+DE	n227	Verlorener Floh
+DE	h227	Schlafender Floh: weck ihn auf · Dieser Raum erfordert Greifschnur
+DE	n228	Schwerer Rosenkranz
 DE	h228	Dieser Raum erfordert Greifschnur
-DE	n229	Bank
-DE	h229	
-DE	n230	Heilige Walze
+DE	n229	Psalmenwalze
+DE	h229	Dieser Raum erfordert Greifschnur
+DE	n230	Bank
 DE	h230	
-DE	n231	Spulenfragment
-DE	h231	Dieser Raum erfordert Greifschnur
-DE	n232	Splitterbündel
-DE	h232	
-DE	n233	Krallenspiegel
-DE	h233	Erscheint nach dem Sieg über den Boss des Raums
-DE	n234	Federkiel
-DE	h234	
-DE	n235	Teil eines Räderherzens
+DE	n231	Heilige Walze
+DE	h231	
+DE	n232	Spulenfragment
+DE	h232	Dieser Raum erfordert Greifschnur
+DE	n233	Splitterbündel
+DE	h233	
+DE	n234	Krallenspiegel
+DE	h234	Erscheint nach dem Sieg über den Boss des Raums
+DE	n235	Federkiel
 DE	h235	
-DE	n236	Seidenspeer
+DE	n236	Teil eines Räderherzens
 DE	h236	
-DE	n237	Ausgefranste Rosenkranzschnur
+DE	n237	Seidenspeer
 DE	h237	
-DE	n238	Bank
+DE	n238	Ausgefranste Rosenkranzschnur
 DE	h238	
 DE	n239	Bank
 DE	h239	
 DE	n240	Bank
 DE	h240	
-DE	n241	Kreuzstich
-DE	h241	Erscheint nach dem Sieg über den Boss des Raums
-DE	n242	Spulenfragment
-DE	h242	Dieser Raum erfordert Greifschnur
-DE	n243	Bank
-DE	h243	
-DE	n244	Shakra
+DE	n241	Bank
+DE	h241	
+DE	n242	Kreuzstich
+DE	h242	Erscheint nach dem Sieg über den Boss des Raums
+DE	n243	Spulenfragment
+DE	h243	Dieser Raum erfordert Greifschnur
+DE	n244	Bank
 DE	h244	
-DE	n245	Maskenscherbe
+DE	n245	Shakra
 DE	h245	
 DE	n246	Maskenscherbe
 DE	h246	
-DE	n247	Bank
-DE	h247	Dieser Raum erfordert Greifschnur
-DE	n248	Feidaunen-Umhang
-DE	h248	
-DE	n249	Bank
+DE	n247	Maskenscherbe
+DE	h247	
+DE	n248	Bank
+DE	h248	Dieser Raum erfordert Greifschnur
+DE	n249	Feidaunen-Umhang
 DE	h249	
-DE	n250	Krähfer-Memento
-DE	h250	Bestehe die Kampfarena
-DE	n251	Krähferglocke
-DE	h251	
-DE	n252	Bank
+DE	n250	Bank
+DE	h250	
+DE	n251	Krähfer-Memento
+DE	h251	Bestehe die Kampfarena
+DE	n252	Krähferglocke
 DE	h252	
 DE	n253	Bank
 DE	h253	
@@ -2976,183 +2976,183 @@ DE	n254	Bank
 DE	h254	
 DE	n255	Bank
 DE	h255	
-DE	n256	Splitterbündel
+DE	n256	Bank
 DE	h256	
-DE	n257	Bank
+DE	n257	Splitterbündel
 DE	h257	
 DE	n258	Bank
 DE	h258	
-DE	n259	Nadelstreich
+DE	n259	Bank
 DE	h259	
-DE	n260	Ausgefranste Rosenkranzschnur
+DE	n260	Nadelstreich
 DE	h260	
-DE	n261	Bank
+DE	n261	Ausgefranste Rosenkranzschnur
 DE	h261	
-DE	n262	Verlorener Floh
-DE	h262	In Ästen gefangen: schneide sie durch
-DE	n263	Schnellschleuder
-DE	h263	
-DE	n264	Maskenscherbe
+DE	n262	Bank
+DE	h262	
+DE	n263	Verlorener Floh
+DE	h263	In Ästen gefangen: schneide sie durch
+DE	n264	Schnellschleuder
 DE	h264	
-DE	n265	Bank
-DE	h265	Hinter einer zerbrechlichen Wand oder einem Boden
+DE	n265	Maskenscherbe
+DE	h265	
 DE	n266	Bank
-DE	h266	
-DE	n267	Verdrehte Knospe
+DE	h266	Hinter einer zerbrechlichen Wand oder einem Boden
+DE	n267	Bank
 DE	h267	
-DE	n268	Erinnerungsmedaillon
+DE	n268	Verdrehte Knospe
 DE	h268	
-DE	n269	Shakra
+DE	n269	Erinnerungsmedaillon
 DE	h269	
 DE	n270	Shakra
 DE	h270	
-DE	n271	Erinnerungsmedaillon
-DE	h271	Hängt an einem Faden: schlag zu, damit es fällt
-DE	n272	Verlorener Floh
-DE	h272	
-DE	n273	Sucherseele
+DE	n271	Shakra
+DE	h271	
+DE	n272	Erinnerungsmedaillon
+DE	h272	Hängt an einem Faden: schlag zu, damit es fällt
+DE	n273	Verlorener Floh
 DE	h273	
-DE	n274	Ramponiertes Werkzeug
+DE	n274	Sucherseele
 DE	h274	
-DE	n275	Shakra
+DE	n275	Ramponiertes Werkzeug
 DE	h275	
-DE	n276	Ausgefranste Rosenkranzschnur
+DE	n276	Shakra
 DE	h276	
-DE	n277	Glockenweg
+DE	n277	Ausgefranste Rosenkranzschnur
 DE	h277	
-DE	n278	Rosenkranzschnur
+DE	n278	Glockenweg
 DE	h278	
-DE	n279	Bank
+DE	n279	Rosenkranzschnur
 DE	h279	
-DE	n280	Verlorener Floh
-DE	h280	In Ästen gefangen: schneide sie durch
-DE	n281	Glockenweg
-DE	h281	
-DE	n282	Bank
+DE	n280	Bank
+DE	h280	
+DE	n281	Verlorener Floh
+DE	h281	In Ästen gefangen: schneide sie durch
+DE	n282	Glockenweg
 DE	h282	
-DE	n283	Klammergriff
+DE	n283	Bank
 DE	h283	
-DE	n284	Pollenherz
+DE	n284	Klammergriff
 DE	h284	
-DE	n285	Splitterbündel
+DE	n285	Pollenherz
 DE	h285	
-DE	n286	Maskenscherbe
+DE	n286	Splitterbündel
 DE	h286	
-DE	n287	Shakra
+DE	n287	Maskenscherbe
 DE	h287	
-DE	n288	Rosenkranzschnur
+DE	n288	Shakra
 DE	h288	
-DE	n289	Weberabbild
+DE	n289	Rosenkranzschnur
 DE	h289	
-DE	n290	Ausgefranste Rosenkranzschnur
-DE	h290	In einem Käfig: zerbrich ihn
-DE	n291	Splitterbündel
+DE	n290	Weberabbild
+DE	h290	
+DE	n291	Ausgefranste Rosenkranzschnur
 DE	h291	In einem Käfig: zerbrich ihn
-DE	n292	Bank
-DE	h292	
-DE	n293	Verlorener Floh
-DE	h293	Schlafender Floh: weck ihn auf
-DE	n294	Runenzorn
-DE	h294	
-DE	n295	Weberabbild
+DE	n292	Splitterbündel
+DE	h292	In einem Käfig: zerbrich ihn
+DE	n293	Bank
+DE	h293	
+DE	n294	Verlorener Floh
+DE	h294	Schlafender Floh: weck ihn auf
+DE	n295	Runenzorn
 DE	h295	
-DE	n296	Schlüssel des Trägen
+DE	n296	Weberabbild
 DE	h296	
-DE	n297	Bank
+DE	n297	Schlüssel des Trägen
 DE	h297	
 DE	n298	Bank
 DE	h298	
-DE	n299	Schlüssel des Ketzers
+DE	n299	Bank
 DE	h299	
-DE	n300	Schlüssel des Abtrünnigen
-DE	h300	Bestehe die Kampfarena
-DE	n301	Auge der Brutmutter
-DE	h301	Bevor Brutmutter erscheint
-DE	n302	Maskenscherbe
-DE	h302	In einem Käfig: zerbrich ihn
-DE	n303	Ausgefranste Rosenkranzschnur
-DE	h303	
-DE	n304	Karte des Brockens
+DE	n300	Schlüssel des Ketzers
+DE	h300	
+DE	n301	Schlüssel des Abtrünnigen
+DE	h301	Bestehe die Kampfarena
+DE	n302	Auge der Brutmutter
+DE	h302	Bevor Brutmutter erscheint
+DE	n303	Maskenscherbe
+DE	h303	In einem Käfig: zerbrich ihn
+DE	n304	Ausgefranste Rosenkranzschnur
 DE	h304	
-DE	n305	Bank
+DE	n305	Karte des Brockens
 DE	h305	
-DE	n306	Ausgefranste Rosenkranzschnur
+DE	n306	Bank
 DE	h306	
-DE	n307	Erinnerungsmedaillon
+DE	n307	Ausgefranste Rosenkranzschnur
 DE	h307	
-DE	n308	Bank
+DE	n308	Erinnerungsmedaillon
 DE	h308	
-DE	n309	Schwerer Rosenkranz
+DE	n309	Bank
 DE	h309	
-DE	n310	Rosenkranz
+DE	n310	Schwerer Rosenkranz
 DE	h310	
-DE	n311	Maskenscherbe
+DE	n311	Rosenkranz
 DE	h311	
-DE	n312	Rosenkranz
+DE	n312	Maskenscherbe
 DE	h312	
-DE	n313	Bank
+DE	n313	Rosenkranz
 DE	h313	
-DE	n314	Verlorener Floh
-DE	h314	Schlafender Floh: weck ihn auf
+DE	n314	Bank
+DE	h314	
 DE	n315	Verlorener Floh
-DE	h315	In einem Käfig: zerbrich ihn
-DE	n316	Bank
-DE	h316	
-DE	n317	Spulenfragment
+DE	h315	Schlafender Floh: weck ihn auf
+DE	n316	Verlorener Floh
+DE	h316	In einem Käfig: zerbrich ihn
+DE	n317	Bank
 DE	h317	
-DE	n318	Teil eines Räderherzens
+DE	n318	Spulenfragment
 DE	h318	
-DE	n319	Bank
+DE	n319	Teil eines Räderherzens
 DE	h319	
-DE	n320	Weißer Schlüssel
+DE	n320	Bank
 DE	h320	
-DE	n321	Seidenherz
-DE	h321	Erscheint nach dem Sieg über den Boss des Raums
-DE	n322	Bank
-DE	h322	
+DE	n321	Weißer Schlüssel
+DE	h321	
+DE	n322	Seidenherz
+DE	h322	Erscheint nach dem Sieg über den Boss des Raums
 DE	n323	Bank
 DE	h323	
-DE	n324	Karte der Wiege
+DE	n324	Bank
 DE	h324	
-DE	n325	Ausgefranste Rosenkranzschnur
+DE	n325	Karte der Wiege
 DE	h325	
-DE	n326	Bank
+DE	n326	Ausgefranste Rosenkranzschnur
 DE	h326	
 DE	n327	Bank
 DE	h327	
-DE	n328	Schamane
+DE	n328	Bank
 DE	h328	
-DE	n329	Klagelied der Tiefe
+DE	n329	Schamane
 DE	h329	
-DE	n330	Bank
+DE	n330	Klagelied der Tiefe
 DE	h330	
-DE	n331	Splitterbündel
+DE	n331	Bank
 DE	h331	
-DE	n332	Bank
+DE	n332	Splitterbündel
 DE	h332	
-DE	n333	Ausgefranste Rosenkranzschnur
+DE	n333	Bank
 DE	h333	
-DE	n334	Psalmenwalze
+DE	n334	Ausgefranste Rosenkranzschnur
 DE	h334	
-DE	n335	Erinnerungsmedaillon
+DE	n335	Psalmenwalze
 DE	h335	
-DE	n336	Bank
+DE	n336	Erinnerungsmedaillon
 DE	h336	
-DE	n337	Spulenfragment
+DE	n337	Bank
 DE	h337	
-DE	n338	Ausgefranste Rosenkranzschnur
+DE	n338	Spulenfragment
 DE	h338	
-DE	n339	Forschungsbohrer
+DE	n339	Ausgefranste Rosenkranzschnur
 DE	h339	
-DE	n340	Knochenschriftrolle
+DE	n340	Forschungsbohrer
 DE	h340	
-DE	n341	Karte des Unterwerks
+DE	n341	Knochenschriftrolle
 DE	h341	
-DE	n342	Bank
-DE	h342	Dieser Raum erfordert Greifschnur
-DE	n343	Makelloser Kern
+DE	n342	Karte des Unterwerks
+DE	h342	
+DE	n343	Bank
 DE	h343	Dieser Raum erfordert Greifschnur
-DE	n344	Melodie der Architekten
+DE	n344	Makelloser Kern
 DE	h344	Dieser Raum erfordert Greifschnur
 DE	n345	Greifschnur
 DE	h345	
@@ -3361,7 +3361,7 @@ IT	h44
 IT	n45	Lanterna fatua
 IT	h45	Appare dopo aver sconfitto il boss della stanza
 IT	n46	Richiamo delle Bestiole
-IT	h46	
+IT	h46	Sconfiggi la creatura che attacca la Via delle Campane durante il viaggio · Solo nell'Atto 3
 IT	n47	Scorta di rosari
 IT	h47	
 IT	n48	Scorta di rosari
@@ -3518,261 +3518,261 @@ IT	n123	Frammento di spola
 IT	h123	
 IT	n124	Nucleo intatto
 IT	h124	Supera l'arena di combattimento
-IT	n125	Fascio di schegge
+IT	n125	Melodia degli Artefici
 IT	h125	
-IT	n126	Panchina
+IT	n126	Fascio di schegge
 IT	h126	
-IT	n127	Mappa del Nucleo Meccanico
+IT	n127	Panchina
 IT	h127	
-IT	n128	Viacampana
+IT	n128	Mappa del Nucleo Meccanico
 IT	h128	
-IT	n129	Medaglione del ricordo
+IT	n129	Viacampana
 IT	h129	
-IT	n130	Panchina
+IT	n130	Medaglione del ricordo
 IT	h130	
-IT	n131	Filo di grani rovinato
+IT	n131	Panchina
 IT	h131	
-IT	n132	Shakra
+IT	n132	Filo di grani rovinato
 IT	h132	
-IT	n133	Frammento di maschera
+IT	n133	Shakra
 IT	h133	
-IT	n134	Medaglione del ricordo
+IT	n134	Frammento di maschera
 IT	h134	
-IT	n135	Pulce smarrita
+IT	n135	Medaglione del ricordo
 IT	h135	
-IT	n136	Voltfilamento
-IT	h136	Dopo aver sconfitto Voltverme
-IT	n137	Metallo artigiano
-IT	h137	
-IT	n138	Dadi di magnetite
+IT	n136	Pulce smarrita
+IT	h136	
+IT	n137	Voltfilamento
+IT	h137	Dopo aver sconfitto Voltverme
+IT	n138	Metallo artigiano
 IT	h138	
-IT	n139	Cimelio dell’eroe
+IT	n139	Dadi di magnetite
 IT	h139	
-IT	n140	Pulce smarrita
-IT	h140	Pulce addormentata: svegliala
-IT	n141	Cimelio dell’eroe
-IT	h141	
-IT	n142	Scheggia di bestia
+IT	n140	Cimelio dell’eroe
+IT	h140	
+IT	n141	Pulce smarrita
+IT	h141	Pulce addormentata: svegliala
+IT	n142	Cimelio dell’eroe
 IT	h142	
-IT	n143	Cimelio plumbeo
+IT	n143	Scheggia di bestia
 IT	h143	
-IT	n144	Shakra
+IT	n144	Cimelio plumbeo
 IT	h144	
-IT	n145	Noce corallina
+IT	n145	Shakra
 IT	h145	
-IT	n146	Cimelio dell’eroe
+IT	n146	Noce corallina
 IT	h146	
-IT	n147	Panchina
-IT	h147	Dopo aver sconfitto Ultima Giudice
+IT	n147	Cimelio dell’eroe
+IT	h147	
 IT	n148	Panchina
-IT	h148	
-IT	n149	Tagliaconchiglia
+IT	h148	Dopo aver sconfitto Ultima Giudice
+IT	n149	Panchina
 IT	h149	
-IT	n150	Cuor di corallo
+IT	n150	Tagliaconchiglia
 IT	h150	
-IT	n151	Artigli Pallidi
+IT	n151	Cuor di corallo
 IT	h151	
-IT	n152	Shakra
+IT	n152	Artigli Pallidi
 IT	h152	
-IT	n153	Borsa di carapace
+IT	n153	Shakra
 IT	h153	
-IT	n154	Frammento di maschera
+IT	n154	Borsa di carapace
 IT	h154	
-IT	n155	Filo di grani rovinato
+IT	n155	Frammento di maschera
 IT	h155	
-IT	n156	Dardo Affilato
+IT	n156	Filo di grani rovinato
 IT	h156	
-IT	n157	Panchina
+IT	n157	Dardo Affilato
 IT	h157	
-IT	n158	Medaglione del ricordo
+IT	n158	Panchina
 IT	h158	
-IT	n159	Viacampana
+IT	n159	Medaglione del ricordo
 IT	h159	
-IT	n160	Panchina
+IT	n160	Viacampana
 IT	h160	
-IT	n161	Fascio di schegge
+IT	n161	Panchina
 IT	h161	
-IT	n162	Lastra focaia
+IT	n162	Fascio di schegge
 IT	h162	
-IT	n163	Metallo artigiano
-IT	h163	Dentro uno scrigno · In questa stanza si usa Pescartiglio
-IT	n164	Campana difensiva
-IT	h164	
-IT	n165	Frammento di spola
-IT	h165	In questa stanza si usa Pescartiglio
-IT	n166	Pulce smarrita
-IT	h166	Pulce addormentata: svegliala
-IT	n167	Panchina
-IT	h167	
-IT	n168	Frammento di maschera
+IT	n163	Lastra focaia
+IT	h163	
+IT	n164	Metallo artigiano
+IT	h164	Dentro uno scrigno · In questa stanza si usa Pescartiglio
+IT	n165	Campana difensiva
+IT	h165	
+IT	n166	Frammento di spola
+IT	h166	In questa stanza si usa Pescartiglio
+IT	n167	Pulce smarrita
+IT	h167	Pulce addormentata: svegliala
+IT	n168	Panchina
 IT	h168	
-IT	n169	Panchina
+IT	n169	Frammento di maschera
 IT	h169	
-IT	n170	Scheggia di bestia
+IT	n170	Panchina
 IT	h170	
-IT	n171	Medaglione del ricordo
+IT	n171	Scheggia di bestia
 IT	h171	
-IT	n172	Pulce smarrita
-IT	h172	Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
-IT	n173	Filo di grani rovinato
-IT	h173	
-IT	n174	Chiave semplice
-IT	h174	Prima di raccogliere la chiave della gabbia di Via del Peccato
-IT	n175	Fascio di schegge
-IT	h175	
-IT	n176	Pulce smarrita
-IT	h176	Intrappolata tra i rami: tagliali
-IT	n177	Viacampana
-IT	h177	
-IT	n178	Shakra
+IT	n172	Medaglione del ricordo
+IT	h172	
+IT	n173	Pulce smarrita
+IT	h173	Pulce addormentata: svegliala (nell'Atto 3, avvolta nella seta nera)
+IT	n174	Filo di grani rovinato
+IT	h174	
+IT	n175	Chiave semplice
+IT	h175	Prima di raccogliere la chiave della gabbia di Via del Peccato
+IT	n176	Fascio di schegge
+IT	h176	
+IT	n177	Pulce smarrita
+IT	h177	Intrappolata tra i rami: tagliali
+IT	n178	Viacampana
 IT	h178	
-IT	n179	Panchina
+IT	n179	Shakra
 IT	h179	
 IT	n180	Panchina
 IT	h180	
-IT	n181	Pulce smarrita
-IT	h181	Pulce addormentata: svegliala
-IT	n182	Bracciale spinato
-IT	h182	
-IT	n183	Bacofango sottaceto
-IT	h183	Supera l'arena di combattimento
-IT	n184	Panchina
-IT	h184	
-IT	n185	Puntine
+IT	n181	Panchina
+IT	h181	
+IT	n182	Pulce smarrita
+IT	h182	Pulce addormentata: svegliala
+IT	n183	Bracciale spinato
+IT	h183	
+IT	n184	Bacofango sottaceto
+IT	h184	Supera l'arena di combattimento
+IT	n185	Panchina
 IT	h185	
-IT	n186	Panchina
+IT	n186	Puntine
 IT	h186	
-IT	n187	Shakra
+IT	n187	Panchina
 IT	h187	
-IT	n188	Frammento di spola
+IT	n188	Shakra
 IT	h188	
-IT	n189	Fascio di schegge
+IT	n189	Frammento di spola
 IT	h189	
-IT	n190	Pulce smarrita
-IT	h190	Pulce addormentata: svegliala
-IT	n191	Scorta di rosari
-IT	h191	
-IT	n192	Shakra
+IT	n190	Fascio di schegge
+IT	h190	
+IT	n191	Pulce smarrita
+IT	h191	Pulce addormentata: svegliala
+IT	n192	Scorta di rosari
 IT	h192	
-IT	n193	Fascio di schegge
+IT	n193	Shakra
 IT	h193	
-IT	n194	Filo di grani rovinato
+IT	n194	Fascio di schegge
 IT	h194	
-IT	n195	Pulce smarrita
-IT	h195	Dentro un barile: rompilo
-IT	n196	Spillo triplo
-IT	h196	
-IT	n197	Filo di grani rovinato
+IT	n195	Filo di grani rovinato
+IT	h195	
+IT	n196	Pulce smarrita
+IT	h196	Dentro un barile: rompilo
+IT	n197	Spillo triplo
 IT	h197	
-IT	n198	Medaglione del ricordo
+IT	n198	Filo di grani rovinato
 IT	h198	
-IT	n199	Agreste
+IT	n199	Medaglione del ricordo
 IT	h199	
-IT	n200	Rotolo d’ossa
+IT	n200	Agreste
 IT	h200	
-IT	n201	Tempesta di Fili
+IT	n201	Rotolo d’ossa
 IT	h201	
-IT	n202	Panchina
+IT	n202	Tempesta di Fili
 IT	h202	
-IT	n203	Medaglione del ricordo
+IT	n203	Panchina
 IT	h203	
-IT	n204	Panchina
-IT	h204	In questa stanza si usa Pescartiglio
-IT	n205	Frammento di spola
+IT	n204	Medaglione del ricordo
+IT	h204	
+IT	n205	Panchina
 IT	h205	In questa stanza si usa Pescartiglio
-IT	n206	Collana di grani pallida
-IT	h206	Dentro uno scrigno
-IT	n207	Cannone di grani
-IT	h207	
-IT	n208	Panchina
+IT	n206	Frammento di spola
+IT	h206	In questa stanza si usa Pescartiglio
+IT	n207	Collana di grani pallida
+IT	h207	Dentro uno scrigno
+IT	n208	Cannone di grani
 IT	h208	
-IT	n209	Materiale da forgia
+IT	n209	Panchina
 IT	h209	
-IT	n210	Cilindro dei salmi
+IT	n210	Materiale da forgia
 IT	h210	
-IT	n211	Arpa runica
+IT	n211	Cilindro dei salmi
 IT	h211	
-IT	n212	Melodia dei Direttori
+IT	n212	Arpa runica
 IT	h212	
-IT	n213	Filo di grani rovinato
+IT	n213	Melodia dei Direttori
 IT	h213	
-IT	n214	Legatura di riserva
-IT	h214	Dopo aver sconfitto Seconda Sentinella
-IT	n215	Pulce smarrita
-IT	h215	Chiuso in una gabbia: rompila
-IT	n216	Collana di grani pesante
-IT	h216	Supera l'arena di combattimento
-IT	n217	Olio pallido
-IT	h217	
-IT	n218	Scorta di rosari
+IT	n214	Filo di grani rovinato
+IT	h214	
+IT	n215	Legatura di riserva
+IT	h215	Dopo aver sconfitto Seconda Sentinella
+IT	n216	Pulce smarrita
+IT	h216	Chiuso in una gabbia: rompila
+IT	n217	Collana di grani pesante
+IT	h217	Supera l'arena di combattimento
+IT	n218	Olio pallido
 IT	h218	
-IT	n219	Frammento di maschera
+IT	n219	Scorta di rosari
 IT	h219	
-IT	n220	Scorta di rosari
+IT	n220	Frammento di maschera
 IT	h220	
 IT	n221	Scorta di rosari
-IT	h221	In questa stanza si usa Pescartiglio
-IT	n222	Panchina
-IT	h222	
-IT	n223	Medaglione del ricordo
+IT	h221	
+IT	n222	Scorta di rosari
+IT	h222	In questa stanza si usa Pescartiglio
+IT	n223	Panchina
 IT	h223	
-IT	n224	Cilindro dei salmi
+IT	n224	Medaglione del ricordo
 IT	h224	
-IT	n225	Melodia degli Archivisti
+IT	n225	Cilindro dei salmi
 IT	h225	
-IT	n226	Pulce smarrita
-IT	h226	Pulce addormentata: svegliala · In questa stanza si usa Pescartiglio
-IT	n227	Collana di grani pesante
-IT	h227	In questa stanza si usa Pescartiglio
-IT	n228	Cilindro dei salmi
+IT	n226	Melodia degli Archivisti
+IT	h226	
+IT	n227	Pulce smarrita
+IT	h227	Pulce addormentata: svegliala · In questa stanza si usa Pescartiglio
+IT	n228	Collana di grani pesante
 IT	h228	In questa stanza si usa Pescartiglio
-IT	n229	Panchina
-IT	h229	
-IT	n230	Cilindro sacro
+IT	n229	Cilindro dei salmi
+IT	h229	In questa stanza si usa Pescartiglio
+IT	n230	Panchina
 IT	h230	
-IT	n231	Frammento di spola
-IT	h231	In questa stanza si usa Pescartiglio
-IT	n232	Fascio di schegge
-IT	h232	
-IT	n233	Specchi artiglio
-IT	h233	Appare dopo aver sconfitto il boss della stanza
-IT	n234	Piuma
-IT	h234	
-IT	n235	Pezzo di cuore meccanico
+IT	n231	Cilindro sacro
+IT	h231	
+IT	n232	Frammento di spola
+IT	h232	In questa stanza si usa Pescartiglio
+IT	n233	Fascio di schegge
+IT	h233	
+IT	n234	Specchi artiglio
+IT	h234	Appare dopo aver sconfitto il boss della stanza
+IT	n235	Piuma
 IT	h235	
-IT	n236	Lancia Serica
+IT	n236	Pezzo di cuore meccanico
 IT	h236	
-IT	n237	Filo di grani rovinato
+IT	n237	Lancia Serica
 IT	h237	
-IT	n238	Panchina
+IT	n238	Filo di grani rovinato
 IT	h238	
 IT	n239	Panchina
 IT	h239	
 IT	n240	Panchina
 IT	h240	
-IT	n241	Punto Croce
-IT	h241	Appare dopo aver sconfitto il boss della stanza
-IT	n242	Frammento di spola
-IT	h242	In questa stanza si usa Pescartiglio
-IT	n243	Panchina
-IT	h243	
-IT	n244	Shakra
+IT	n241	Panchina
+IT	h241	
+IT	n242	Punto Croce
+IT	h242	Appare dopo aver sconfitto il boss della stanza
+IT	n243	Frammento di spola
+IT	h243	In questa stanza si usa Pescartiglio
+IT	n244	Panchina
 IT	h244	
-IT	n245	Frammento di maschera
+IT	n245	Shakra
 IT	h245	
 IT	n246	Frammento di maschera
 IT	h246	
-IT	n247	Panchina
-IT	h247	In questa stanza si usa Pescartiglio
-IT	n248	Mantello fatato
-IT	h248	
-IT	n249	Panchina
+IT	n247	Frammento di maschera
+IT	h247	
+IT	n248	Panchina
+IT	h248	In questa stanza si usa Pescartiglio
+IT	n249	Mantello fatato
 IT	h249	
-IT	n250	Cimelio dei Corvidi
-IT	h250	Supera l'arena di combattimento
-IT	n251	Campana per Corvidi
-IT	h251	
-IT	n252	Panchina
+IT	n250	Panchina
+IT	h250	
+IT	n251	Cimelio dei Corvidi
+IT	h251	Supera l'arena di combattimento
+IT	n252	Campana per Corvidi
 IT	h252	
 IT	n253	Panchina
 IT	h253	
@@ -3780,183 +3780,183 @@ IT	n254	Panchina
 IT	h254	
 IT	n255	Panchina
 IT	h255	
-IT	n256	Fascio di schegge
+IT	n256	Panchina
 IT	h256	
-IT	n257	Panchina
+IT	n257	Fascio di schegge
 IT	h257	
 IT	n258	Panchina
 IT	h258	
-IT	n259	Attacco Concentrato
+IT	n259	Panchina
 IT	h259	
-IT	n260	Filo di grani rovinato
+IT	n260	Attacco Concentrato
 IT	h260	
-IT	n261	Panchina
+IT	n261	Filo di grani rovinato
 IT	h261	
-IT	n262	Pulce smarrita
-IT	h262	Intrappolata tra i rami: tagliali
-IT	n263	Fionda rapida
-IT	h263	
-IT	n264	Frammento di maschera
+IT	n262	Panchina
+IT	h262	
+IT	n263	Pulce smarrita
+IT	h263	Intrappolata tra i rami: tagliali
+IT	n264	Fionda rapida
 IT	h264	
-IT	n265	Panchina
-IT	h265	Dietro un muro o un pavimento distruttibile
+IT	n265	Frammento di maschera
+IT	h265	
 IT	n266	Panchina
-IT	h266	
-IT	n267	Bocciotorto
+IT	h266	Dietro un muro o un pavimento distruttibile
+IT	n267	Panchina
 IT	h267	
-IT	n268	Medaglione del ricordo
+IT	n268	Bocciotorto
 IT	h268	
-IT	n269	Shakra
+IT	n269	Medaglione del ricordo
 IT	h269	
 IT	n270	Shakra
 IT	h270	
-IT	n271	Medaglione del ricordo
-IT	h271	Appeso a un filo: colpiscilo per farlo cadere
-IT	n272	Pulce smarrita
-IT	h272	
-IT	n273	Anima del cercatore
+IT	n271	Shakra
+IT	h271	
+IT	n272	Medaglione del ricordo
+IT	h272	Appeso a un filo: colpiscilo per farlo cadere
+IT	n273	Pulce smarrita
 IT	h273	
-IT	n274	Strumento rovinato
+IT	n274	Anima del cercatore
 IT	h274	
-IT	n275	Shakra
+IT	n275	Strumento rovinato
 IT	h275	
-IT	n276	Filo di grani rovinato
+IT	n276	Shakra
 IT	h276	
-IT	n277	Viacampana
+IT	n277	Filo di grani rovinato
 IT	h277	
-IT	n278	Filo di grani
+IT	n278	Viacampana
 IT	h278	
-IT	n279	Panchina
+IT	n279	Filo di grani
 IT	h279	
-IT	n280	Pulce smarrita
-IT	h280	Intrappolata tra i rami: tagliali
-IT	n281	Viacampana
-IT	h281	
-IT	n282	Panchina
+IT	n280	Panchina
+IT	h280	
+IT	n281	Pulce smarrita
+IT	h281	Intrappolata tra i rami: tagliali
+IT	n282	Viacampana
 IT	h282	
-IT	n283	Presa Avvinghiante
+IT	n283	Panchina
 IT	h283	
-IT	n284	Cuore di polline
+IT	n284	Presa Avvinghiante
 IT	h284	
-IT	n285	Fascio di schegge
+IT	n285	Cuore di polline
 IT	h285	
-IT	n286	Frammento di maschera
+IT	n286	Fascio di schegge
 IT	h286	
-IT	n287	Shakra
+IT	n287	Frammento di maschera
 IT	h287	
-IT	n288	Filo di grani
+IT	n288	Shakra
 IT	h288	
-IT	n289	Effigie di Tessitrice
+IT	n289	Filo di grani
 IT	h289	
-IT	n290	Filo di grani rovinato
-IT	h290	Chiuso in una gabbia: rompila
-IT	n291	Fascio di schegge
+IT	n290	Effigie di Tessitrice
+IT	h290	
+IT	n291	Filo di grani rovinato
 IT	h291	Chiuso in una gabbia: rompila
-IT	n292	Panchina
-IT	h292	
-IT	n293	Pulce smarrita
-IT	h293	Pulce addormentata: svegliala
-IT	n294	Collera Runica
-IT	h294	
-IT	n295	Effigie di Tessitrice
+IT	n292	Fascio di schegge
+IT	h292	Chiuso in una gabbia: rompila
+IT	n293	Panchina
+IT	h293	
+IT	n294	Pulce smarrita
+IT	h294	Pulce addormentata: svegliala
+IT	n295	Collera Runica
 IT	h295	
-IT	n296	Chiave dell’Indolente
+IT	n296	Effigie di Tessitrice
 IT	h296	
-IT	n297	Panchina
+IT	n297	Chiave dell’Indolente
 IT	h297	
 IT	n298	Panchina
 IT	h298	
-IT	n299	Chiave dell’Eretico
+IT	n299	Panchina
 IT	h299	
-IT	n300	Chiave dell’Apostata
-IT	h300	Supera l'arena di combattimento
-IT	n301	Occhio di Madre Nutrice
-IT	h301	Prima che appaia Madre Nutrice
-IT	n302	Frammento di maschera
-IT	h302	Chiuso in una gabbia: rompila
-IT	n303	Filo di grani rovinato
-IT	h303	
-IT	n304	Mappa della Lastra
+IT	n300	Chiave dell’Eretico
+IT	h300	
+IT	n301	Chiave dell’Apostata
+IT	h301	Supera l'arena di combattimento
+IT	n302	Occhio di Madre Nutrice
+IT	h302	Prima che appaia Madre Nutrice
+IT	n303	Frammento di maschera
+IT	h303	Chiuso in una gabbia: rompila
+IT	n304	Filo di grani rovinato
 IT	h304	
-IT	n305	Panchina
+IT	n305	Mappa della Lastra
 IT	h305	
-IT	n306	Filo di grani rovinato
+IT	n306	Panchina
 IT	h306	
-IT	n307	Medaglione del ricordo
+IT	n307	Filo di grani rovinato
 IT	h307	
-IT	n308	Panchina
+IT	n308	Medaglione del ricordo
 IT	h308	
-IT	n309	Collana di grani pesante
+IT	n309	Panchina
 IT	h309	
-IT	n310	Collana di grani
+IT	n310	Collana di grani pesante
 IT	h310	
-IT	n311	Frammento di maschera
+IT	n311	Collana di grani
 IT	h311	
-IT	n312	Collana di grani
+IT	n312	Frammento di maschera
 IT	h312	
-IT	n313	Panchina
+IT	n313	Collana di grani
 IT	h313	
-IT	n314	Pulce smarrita
-IT	h314	Pulce addormentata: svegliala
+IT	n314	Panchina
+IT	h314	
 IT	n315	Pulce smarrita
-IT	h315	Chiuso in una gabbia: rompila
-IT	n316	Panchina
-IT	h316	
-IT	n317	Frammento di spola
+IT	h315	Pulce addormentata: svegliala
+IT	n316	Pulce smarrita
+IT	h316	Chiuso in una gabbia: rompila
+IT	n317	Panchina
 IT	h317	
-IT	n318	Pezzo di cuore meccanico
+IT	n318	Frammento di spola
 IT	h318	
-IT	n319	Panchina
+IT	n319	Pezzo di cuore meccanico
 IT	h319	
-IT	n320	Chiave bianca
+IT	n320	Panchina
 IT	h320	
-IT	n321	Cuor di Seta
-IT	h321	Appare dopo aver sconfitto il boss della stanza
-IT	n322	Panchina
-IT	h322	
+IT	n321	Chiave bianca
+IT	h321	
+IT	n322	Cuor di Seta
+IT	h322	Appare dopo aver sconfitto il boss della stanza
 IT	n323	Panchina
 IT	h323	
-IT	n324	Mappa della Culla
+IT	n324	Panchina
 IT	h324	
-IT	n325	Filo di grani rovinato
+IT	n325	Mappa della Culla
 IT	h325	
-IT	n326	Panchina
+IT	n326	Filo di grani rovinato
 IT	h326	
 IT	n327	Panchina
 IT	h327	
-IT	n328	Augure
+IT	n328	Panchina
 IT	h328	
-IT	n329	Elegia del Profondo
+IT	n329	Augure
 IT	h329	
-IT	n330	Panchina
+IT	n330	Elegia del Profondo
 IT	h330	
-IT	n331	Fascio di schegge
+IT	n331	Panchina
 IT	h331	
-IT	n332	Panchina
+IT	n332	Fascio di schegge
 IT	h332	
-IT	n333	Filo di grani rovinato
+IT	n333	Panchina
 IT	h333	
-IT	n334	Cilindro dei salmi
+IT	n334	Filo di grani rovinato
 IT	h334	
-IT	n335	Medaglione del ricordo
+IT	n335	Cilindro dei salmi
 IT	h335	
-IT	n336	Panchina
+IT	n336	Medaglione del ricordo
 IT	h336	
-IT	n337	Frammento di spola
+IT	n337	Panchina
 IT	h337	
-IT	n338	Filo di grani rovinato
+IT	n338	Frammento di spola
 IT	h338	
-IT	n339	Trapano da scavo
+IT	n339	Filo di grani rovinato
 IT	h339	
-IT	n340	Rotolo d’ossa
+IT	n340	Trapano da scavo
 IT	h340	
-IT	n341	Mappa delle Fonderie
+IT	n341	Rotolo d’ossa
 IT	h341	
-IT	n342	Panchina
-IT	h342	In questa stanza si usa Pescartiglio
-IT	n343	Nucleo intatto
+IT	n342	Mappa delle Fonderie
+IT	h342	
+IT	n343	Panchina
 IT	h343	In questa stanza si usa Pescartiglio
-IT	n344	Melodia degli Artefici
+IT	n344	Nucleo intatto
 IT	h344	In questa stanza si usa Pescartiglio
 IT	n345	Pescartiglio
 IT	h345	
@@ -4165,7 +4165,7 @@ PT	h44
 PT	n45	Lanterna de Lumefogo
 PT	h45	Aparece ao derrotar o chefe da sala
 PT	n46	Chamado dos Bestiotes
-PT	h46	
+PT	h46	Derrota a criatura que ataca a Via dos Sinos durante a viagem · Só no Ato 3
 PT	n47	Esconderijo de rosários
 PT	h47	
 PT	n48	Esconderijo de rosários
@@ -4322,261 +4322,261 @@ PT	n123	Fragmento de Carretel
 PT	h123	
 PT	n124	Núcleo Imaculado
 PT	h124	Vença a arena de combate
-PT	n125	Feixe de Fragmentos
+PT	n125	Melodia do Arquiteto
 PT	h125	
-PT	n126	Banco
+PT	n126	Feixe de Fragmentos
 PT	h126	
-PT	n127	Mapa do Mecanismo Vital
+PT	n127	Banco
 PT	h127	
-PT	n128	Via Campanária
+PT	n128	Mapa do Mecanismo Vital
 PT	h128	
-PT	n129	Medalhão Memorial
+PT	n129	Via Campanária
 PT	h129	
-PT	n130	Banco
+PT	n130	Medalhão Memorial
 PT	h130	
-PT	n131	Cordão de Rosários Desgastado
+PT	n131	Banco
 PT	h131	
-PT	n132	Shakra
+PT	n132	Cordão de Rosários Desgastado
 PT	h132	
-PT	n133	Fragmento de Máscara
+PT	n133	Shakra
 PT	h133	
-PT	n134	Medalhão Memorial
+PT	n134	Fragmento de Máscara
 PT	h134	
-PT	n135	Pulga perdida
+PT	n135	Medalhão Memorial
 PT	h135	
-PT	n136	Filamento Voltaico
-PT	h136	Depois de derrotar Voltvyrm
-PT	n137	Metal Artesanal
-PT	h137	
-PT	n138	Dados de Magnetita
+PT	n136	Pulga perdida
+PT	h136	
+PT	n137	Filamento Voltaico
+PT	h137	Depois de derrotar Voltvyrm
+PT	n138	Metal Artesanal
 PT	h138	
-PT	n139	Memento Heroico
+PT	n139	Dados de Magnetita
 PT	h139	
-PT	n140	Pulga perdida
-PT	h140	Pulga adormecida: acorde-a
-PT	n141	Memento Heroico
-PT	h141	
-PT	n142	Fragmento de Besta
+PT	n140	Memento Heroico
+PT	h140	
+PT	n141	Pulga perdida
+PT	h141	Pulga adormecida: acorde-a
+PT	n142	Memento Heroico
 PT	h142	
-PT	n143	Memento Cinza
+PT	n143	Fragmento de Besta
 PT	h143	
-PT	n144	Shakra
+PT	n144	Memento Cinza
 PT	h144	
-PT	n145	Crostanha
+PT	n145	Shakra
 PT	h145	
-PT	n146	Memento Heroico
+PT	n146	Crostanha
 PT	h146	
-PT	n147	Banco
-PT	h147	Depois de derrotar Última Juíza
+PT	n147	Memento Heroico
+PT	h147	
 PT	n148	Banco
-PT	h148	
-PT	n149	Corta-concha
+PT	h148	Depois de derrotar Última Juíza
+PT	n149	Banco
 PT	h149	
-PT	n150	Coração Encrustado
+PT	n150	Corta-concha
 PT	h150	
-PT	n151	Ferrões Pálidos
+PT	n151	Coração Encrustado
 PT	h151	
-PT	n152	Shakra
+PT	n152	Ferrões Pálidos
 PT	h152	
-PT	n153	Mochila de Carapaça
+PT	n153	Shakra
 PT	h153	
-PT	n154	Fragmento de Máscara
+PT	n154	Mochila de Carapaça
 PT	h154	
-PT	n155	Cordão de Rosários Desgastado
+PT	n155	Fragmento de Máscara
 PT	h155	
-PT	n156	Dardo Afiado
+PT	n156	Cordão de Rosários Desgastado
 PT	h156	
-PT	n157	Banco
+PT	n157	Dardo Afiado
 PT	h157	
-PT	n158	Medalhão Memorial
+PT	n158	Banco
 PT	h158	
-PT	n159	Via Campanária
+PT	n159	Medalhão Memorial
 PT	h159	
-PT	n160	Banco
+PT	n160	Via Campanária
 PT	h160	
-PT	n161	Feixe de Fragmentos
+PT	n161	Banco
 PT	h161	
-PT	n162	Placa Ígnea
+PT	n162	Feixe de Fragmentos
 PT	h162	
-PT	n163	Metal Artesanal
-PT	h163	Dentro de um baú · Nesta sala se usa Garra de Seda
-PT	n164	Sino Protetor
-PT	h164	
-PT	n165	Fragmento de Carretel
-PT	h165	Nesta sala se usa Garra de Seda
-PT	n166	Pulga perdida
-PT	h166	Pulga adormecida: acorde-a
-PT	n167	Banco
-PT	h167	
-PT	n168	Fragmento de Máscara
+PT	n163	Placa Ígnea
+PT	h163	
+PT	n164	Metal Artesanal
+PT	h164	Dentro de um baú · Nesta sala se usa Garra de Seda
+PT	n165	Sino Protetor
+PT	h165	
+PT	n166	Fragmento de Carretel
+PT	h166	Nesta sala se usa Garra de Seda
+PT	n167	Pulga perdida
+PT	h167	Pulga adormecida: acorde-a
+PT	n168	Banco
 PT	h168	
-PT	n169	Banco
+PT	n169	Fragmento de Máscara
 PT	h169	
-PT	n170	Fragmento de Besta
+PT	n170	Banco
 PT	h170	
-PT	n171	Medalhão Memorial
+PT	n171	Fragmento de Besta
 PT	h171	
-PT	n172	Pulga perdida
-PT	h172	Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
-PT	n173	Cordão de Rosários Desgastado
-PT	h173	
-PT	n174	Chave Simples
-PT	h174	Antes de pegar a chave da jaula de Caminho dos Pecadores
-PT	n175	Feixe de Fragmentos
-PT	h175	
-PT	n176	Pulga perdida
-PT	h176	Presa entre galhos: corte-os
-PT	n177	Via Campanária
-PT	h177	
-PT	n178	Shakra
+PT	n172	Medalhão Memorial
+PT	h172	
+PT	n173	Pulga perdida
+PT	h173	Pulga adormecida: acorde-a (no Ato 3, envolta em seda negra)
+PT	n174	Cordão de Rosários Desgastado
+PT	h174	
+PT	n175	Chave Simples
+PT	h175	Antes de pegar a chave da jaula de Caminho dos Pecadores
+PT	n176	Feixe de Fragmentos
+PT	h176	
+PT	n177	Pulga perdida
+PT	h177	Presa entre galhos: corte-os
+PT	n178	Via Campanária
 PT	h178	
-PT	n179	Banco
+PT	n179	Shakra
 PT	h179	
 PT	n180	Banco
 PT	h180	
-PT	n181	Pulga perdida
-PT	h181	Pulga adormecida: acorde-a
-PT	n182	Bracelete Farpado
-PT	h182	
-PT	n183	Larva-do-Lodo em Conserva
-PT	h183	Vença a arena de combate
-PT	n184	Banco
-PT	h184	
-PT	n185	Tachinhas
+PT	n181	Banco
+PT	h181	
+PT	n182	Pulga perdida
+PT	h182	Pulga adormecida: acorde-a
+PT	n183	Bracelete Farpado
+PT	h183	
+PT	n184	Larva-do-Lodo em Conserva
+PT	h184	Vença a arena de combate
+PT	n185	Banco
 PT	h185	
-PT	n186	Banco
+PT	n186	Tachinhas
 PT	h186	
-PT	n187	Shakra
+PT	n187	Banco
 PT	h187	
-PT	n188	Fragmento de Carretel
+PT	n188	Shakra
 PT	h188	
-PT	n189	Feixe de Fragmentos
+PT	n189	Fragmento de Carretel
 PT	h189	
-PT	n190	Pulga perdida
-PT	h190	Pulga adormecida: acorde-a
-PT	n191	Esconderijo de rosários
-PT	h191	
-PT	n192	Shakra
+PT	n190	Feixe de Fragmentos
+PT	h190	
+PT	n191	Pulga perdida
+PT	h191	Pulga adormecida: acorde-a
+PT	n192	Esconderijo de rosários
 PT	h192	
-PT	n193	Feixe de Fragmentos
+PT	n193	Shakra
 PT	h193	
-PT	n194	Cordão de Rosários Desgastado
+PT	n194	Feixe de Fragmentos
 PT	h194	
-PT	n195	Pulga perdida
-PT	h195	Dentro de um barril: quebre-o
-PT	n196	Pino Tríplice
-PT	h196	
-PT	n197	Cordão de Rosários Desgastado
+PT	n195	Cordão de Rosários Desgastado
+PT	h195	
+PT	n196	Pulga perdida
+PT	h196	Dentro de um barril: quebre-o
+PT	n197	Pino Tríplice
 PT	h197	
-PT	n198	Medalhão Memorial
+PT	n198	Cordão de Rosários Desgastado
 PT	h198	
-PT	n199	Ceifador
+PT	n199	Medalhão Memorial
 PT	h199	
-PT	n200	Pergaminho de Osso
+PT	n200	Ceifador
 PT	h200	
-PT	n201	Turbilhão de Fios
+PT	n201	Pergaminho de Osso
 PT	h201	
-PT	n202	Banco
+PT	n202	Turbilhão de Fios
 PT	h202	
-PT	n203	Medalhão Memorial
+PT	n203	Banco
 PT	h203	
-PT	n204	Banco
-PT	h204	Nesta sala se usa Garra de Seda
-PT	n205	Fragmento de Carretel
+PT	n204	Medalhão Memorial
+PT	h204	
+PT	n205	Banco
 PT	h205	Nesta sala se usa Garra de Seda
-PT	n206	Colar de Rosários Pálido
-PT	h206	Dentro de um baú
-PT	n207	Canhão de Rosários
-PT	h207	
-PT	n208	Banco
+PT	n206	Fragmento de Carretel
+PT	h206	Nesta sala se usa Garra de Seda
+PT	n207	Colar de Rosários Pálido
+PT	h207	Dentro de um baú
+PT	n208	Canhão de Rosários
 PT	h208	
-PT	n209	Material de criação
+PT	n209	Banco
 PT	h209	
-PT	n210	Cilindro dos Salmos
+PT	n210	Material de criação
 PT	h210	
-PT	n211	Harpa Rúnica
+PT	n211	Cilindro dos Salmos
 PT	h211	
-PT	n212	Melodia do Condutor
+PT	n212	Harpa Rúnica
 PT	h212	
-PT	n213	Cordão de Rosários Desgastado
+PT	n213	Melodia do Condutor
 PT	h213	
-PT	n214	Vínculo Reserva
-PT	h214	Depois de derrotar Segundo Sentinela
-PT	n215	Pulga perdida
-PT	h215	Preso numa jaula: quebre-a
-PT	n216	Colar de Rosários Pesado
-PT	h216	Vença a arena de combate
-PT	n217	Óleo Pálido
-PT	h217	
-PT	n218	Esconderijo de rosários
+PT	n214	Cordão de Rosários Desgastado
+PT	h214	
+PT	n215	Vínculo Reserva
+PT	h215	Depois de derrotar Segundo Sentinela
+PT	n216	Pulga perdida
+PT	h216	Preso numa jaula: quebre-a
+PT	n217	Colar de Rosários Pesado
+PT	h217	Vença a arena de combate
+PT	n218	Óleo Pálido
 PT	h218	
-PT	n219	Fragmento de Máscara
+PT	n219	Esconderijo de rosários
 PT	h219	
-PT	n220	Esconderijo de rosários
+PT	n220	Fragmento de Máscara
 PT	h220	
 PT	n221	Esconderijo de rosários
-PT	h221	Nesta sala se usa Garra de Seda
-PT	n222	Banco
-PT	h222	
-PT	n223	Medalhão Memorial
+PT	h221	
+PT	n222	Esconderijo de rosários
+PT	h222	Nesta sala se usa Garra de Seda
+PT	n223	Banco
 PT	h223	
-PT	n224	Cilindro dos Salmos
+PT	n224	Medalhão Memorial
 PT	h224	
-PT	n225	Melodia do Sentinela das Câmaras
+PT	n225	Cilindro dos Salmos
 PT	h225	
-PT	n226	Pulga perdida
-PT	h226	Pulga adormecida: acorde-a · Nesta sala se usa Garra de Seda
-PT	n227	Colar de Rosários Pesado
-PT	h227	Nesta sala se usa Garra de Seda
-PT	n228	Cilindro dos Salmos
+PT	n226	Melodia do Sentinela das Câmaras
+PT	h226	
+PT	n227	Pulga perdida
+PT	h227	Pulga adormecida: acorde-a · Nesta sala se usa Garra de Seda
+PT	n228	Colar de Rosários Pesado
 PT	h228	Nesta sala se usa Garra de Seda
-PT	n229	Banco
-PT	h229	
-PT	n230	Cilindro Sagrado
+PT	n229	Cilindro dos Salmos
+PT	h229	Nesta sala se usa Garra de Seda
+PT	n230	Banco
 PT	h230	
-PT	n231	Fragmento de Carretel
-PT	h231	Nesta sala se usa Garra de Seda
-PT	n232	Feixe de Fragmentos
-PT	h232	
-PT	n233	Espelhos de Garra
-PT	h233	Aparece ao derrotar o chefe da sala
-PT	n234	Pena
-PT	h234	
-PT	n235	Peça de Coração Mecânico
+PT	n231	Cilindro Sagrado
+PT	h231	
+PT	n232	Fragmento de Carretel
+PT	h232	Nesta sala se usa Garra de Seda
+PT	n233	Feixe de Fragmentos
+PT	h233	
+PT	n234	Espelhos de Garra
+PT	h234	Aparece ao derrotar o chefe da sala
+PT	n235	Pena
 PT	h235	
-PT	n236	Lança de Seda
+PT	n236	Peça de Coração Mecânico
 PT	h236	
-PT	n237	Cordão de Rosários Desgastado
+PT	n237	Lança de Seda
 PT	h237	
-PT	n238	Banco
+PT	n238	Cordão de Rosários Desgastado
 PT	h238	
 PT	n239	Banco
 PT	h239	
 PT	n240	Banco
 PT	h240	
-PT	n241	Ponto Cruz
-PT	h241	Aparece ao derrotar o chefe da sala
-PT	n242	Fragmento de Carretel
-PT	h242	Nesta sala se usa Garra de Seda
-PT	n243	Banco
-PT	h243	
-PT	n244	Shakra
+PT	n241	Banco
+PT	h241	
+PT	n242	Ponto Cruz
+PT	h242	Aparece ao derrotar o chefe da sala
+PT	n243	Fragmento de Carretel
+PT	h243	Nesta sala se usa Garra de Seda
+PT	n244	Banco
 PT	h244	
-PT	n245	Fragmento de Máscara
+PT	n245	Shakra
 PT	h245	
 PT	n246	Fragmento de Máscara
 PT	h246	
-PT	n247	Banco
-PT	h247	Nesta sala se usa Garra de Seda
-PT	n248	Manto de Plumídio
-PT	h248	
-PT	n249	Banco
+PT	n247	Fragmento de Máscara
+PT	h247	
+PT	n248	Banco
+PT	h248	Nesta sala se usa Garra de Seda
+PT	n249	Manto de Plumídio
 PT	h249	
-PT	n250	Memento de Corbo
-PT	h250	Vença a arena de combate
-PT	n251	Campânula de Corbos
-PT	h251	
-PT	n252	Banco
+PT	n250	Banco
+PT	h250	
+PT	n251	Memento de Corbo
+PT	h251	Vença a arena de combate
+PT	n252	Campânula de Corbos
 PT	h252	
 PT	n253	Banco
 PT	h253	
@@ -4584,183 +4584,183 @@ PT	n254	Banco
 PT	h254	
 PT	n255	Banco
 PT	h255	
-PT	n256	Feixe de Fragmentos
+PT	n256	Banco
 PT	h256	
-PT	n257	Banco
+PT	n257	Feixe de Fragmentos
 PT	h257	
 PT	n258	Banco
 PT	h258	
-PT	n259	Ataque de Foco
+PT	n259	Banco
 PT	h259	
-PT	n260	Cordão de Rosários Desgastado
+PT	n260	Ataque de Foco
 PT	h260	
-PT	n261	Banco
+PT	n261	Cordão de Rosários Desgastado
 PT	h261	
-PT	n262	Pulga perdida
-PT	h262	Presa entre galhos: corte-os
-PT	n263	Sela Rápida
-PT	h263	
-PT	n264	Fragmento de Máscara
+PT	n262	Banco
+PT	h262	
+PT	n263	Pulga perdida
+PT	h263	Presa entre galhos: corte-os
+PT	n264	Sela Rápida
 PT	h264	
-PT	n265	Banco
-PT	h265	Atrás de uma parede ou chão quebrável
+PT	n265	Fragmento de Máscara
+PT	h265	
 PT	n266	Banco
-PT	h266	
-PT	n267	Broto Retorcido
+PT	h266	Atrás de uma parede ou chão quebrável
+PT	n267	Banco
 PT	h267	
-PT	n268	Medalhão Memorial
+PT	n268	Broto Retorcido
 PT	h268	
-PT	n269	Shakra
+PT	n269	Medalhão Memorial
 PT	h269	
 PT	n270	Shakra
 PT	h270	
-PT	n271	Medalhão Memorial
-PT	h271	Pendurado por um fio: golpeie para derrubar
-PT	n272	Pulga perdida
-PT	h272	
-PT	n273	Alma de Colecionador
+PT	n271	Shakra
+PT	h271	
+PT	n272	Medalhão Memorial
+PT	h272	Pendurado por um fio: golpeie para derrubar
+PT	n273	Pulga perdida
 PT	h273	
-PT	n274	Ferramenta Arruinada
+PT	n274	Alma de Colecionador
 PT	h274	
-PT	n275	Shakra
+PT	n275	Ferramenta Arruinada
 PT	h275	
-PT	n276	Cordão de Rosários Desgastado
+PT	n276	Shakra
 PT	h276	
-PT	n277	Via Campanária
+PT	n277	Cordão de Rosários Desgastado
 PT	h277	
-PT	n278	Cordão de Rosários
+PT	n278	Via Campanária
 PT	h278	
-PT	n279	Banco
+PT	n279	Cordão de Rosários
 PT	h279	
-PT	n280	Pulga perdida
-PT	h280	Presa entre galhos: corte-os
-PT	n281	Via Campanária
-PT	h281	
-PT	n282	Banco
+PT	n280	Banco
+PT	h280	
+PT	n281	Pulga perdida
+PT	h281	Presa entre galhos: corte-os
+PT	n282	Via Campanária
 PT	h282	
-PT	n283	Garra Aderente
+PT	n283	Banco
 PT	h283	
-PT	n284	Coração de Pólen
+PT	n284	Garra Aderente
 PT	h284	
-PT	n285	Feixe de Fragmentos
+PT	n285	Coração de Pólen
 PT	h285	
-PT	n286	Fragmento de Máscara
+PT	n286	Feixe de Fragmentos
 PT	h286	
-PT	n287	Shakra
+PT	n287	Fragmento de Máscara
 PT	h287	
-PT	n288	Cordão de Rosários
+PT	n288	Shakra
 PT	h288	
-PT	n289	Efígie de Tecelã
+PT	n289	Cordão de Rosários
 PT	h289	
-PT	n290	Cordão de Rosários Desgastado
-PT	h290	Preso numa jaula: quebre-a
-PT	n291	Feixe de Fragmentos
+PT	n290	Efígie de Tecelã
+PT	h290	
+PT	n291	Cordão de Rosários Desgastado
 PT	h291	Preso numa jaula: quebre-a
-PT	n292	Banco
-PT	h292	
-PT	n293	Pulga perdida
-PT	h293	Pulga adormecida: acorde-a
-PT	n294	Fúria de Runas
-PT	h294	
-PT	n295	Efígie de Tecelã
+PT	n292	Feixe de Fragmentos
+PT	h292	Preso numa jaula: quebre-a
+PT	n293	Banco
+PT	h293	
+PT	n294	Pulga perdida
+PT	h294	Pulga adormecida: acorde-a
+PT	n295	Fúria de Runas
 PT	h295	
-PT	n296	Chave de Indolente
+PT	n296	Efígie de Tecelã
 PT	h296	
-PT	n297	Banco
+PT	n297	Chave de Indolente
 PT	h297	
 PT	n298	Banco
 PT	h298	
-PT	n299	Chave de Herege
+PT	n299	Banco
 PT	h299	
-PT	n300	Chave de Apóstata
-PT	h300	Vença a arena de combate
-PT	n301	Olho da Progenitora
-PT	h301	Antes de Progenitora aparecer
-PT	n302	Fragmento de Máscara
-PT	h302	Preso numa jaula: quebre-a
-PT	n303	Cordão de Rosários Desgastado
-PT	h303	
-PT	n304	Mapa do Rochedo
+PT	n300	Chave de Herege
+PT	h300	
+PT	n301	Chave de Apóstata
+PT	h301	Vença a arena de combate
+PT	n302	Olho da Progenitora
+PT	h302	Antes de Progenitora aparecer
+PT	n303	Fragmento de Máscara
+PT	h303	Preso numa jaula: quebre-a
+PT	n304	Cordão de Rosários Desgastado
 PT	h304	
-PT	n305	Banco
+PT	n305	Mapa do Rochedo
 PT	h305	
-PT	n306	Cordão de Rosários Desgastado
+PT	n306	Banco
 PT	h306	
-PT	n307	Medalhão Memorial
+PT	n307	Cordão de Rosários Desgastado
 PT	h307	
-PT	n308	Banco
+PT	n308	Medalhão Memorial
 PT	h308	
-PT	n309	Colar de Rosários Pesado
+PT	n309	Banco
 PT	h309	
-PT	n310	Colar de Rosários
+PT	n310	Colar de Rosários Pesado
 PT	h310	
-PT	n311	Fragmento de Máscara
+PT	n311	Colar de Rosários
 PT	h311	
-PT	n312	Colar de Rosários
+PT	n312	Fragmento de Máscara
 PT	h312	
-PT	n313	Banco
+PT	n313	Colar de Rosários
 PT	h313	
-PT	n314	Pulga perdida
-PT	h314	Pulga adormecida: acorde-a
+PT	n314	Banco
+PT	h314	
 PT	n315	Pulga perdida
-PT	h315	Preso numa jaula: quebre-a
-PT	n316	Banco
-PT	h316	
-PT	n317	Fragmento de Carretel
+PT	h315	Pulga adormecida: acorde-a
+PT	n316	Pulga perdida
+PT	h316	Preso numa jaula: quebre-a
+PT	n317	Banco
 PT	h317	
-PT	n318	Peça de Coração Mecânico
+PT	n318	Fragmento de Carretel
 PT	h318	
-PT	n319	Banco
+PT	n319	Peça de Coração Mecânico
 PT	h319	
-PT	n320	Chave Branca
+PT	n320	Banco
 PT	h320	
-PT	n321	Coração de Seda
-PT	h321	Aparece ao derrotar o chefe da sala
-PT	n322	Banco
-PT	h322	
+PT	n321	Chave Branca
+PT	h321	
+PT	n322	Coração de Seda
+PT	h322	Aparece ao derrotar o chefe da sala
 PT	n323	Banco
 PT	h323	
-PT	n324	Mapa do Berço
+PT	n324	Banco
 PT	h324	
-PT	n325	Cordão de Rosários Desgastado
+PT	n325	Mapa do Berço
 PT	h325	
-PT	n326	Banco
+PT	n326	Cordão de Rosários Desgastado
 PT	h326	
 PT	n327	Banco
 PT	h327	
-PT	n328	Xamã
+PT	n328	Banco
 PT	h328	
-PT	n329	Elegia das Profundezas
+PT	n329	Xamã
 PT	h329	
-PT	n330	Banco
+PT	n330	Elegia das Profundezas
 PT	h330	
-PT	n331	Feixe de Fragmentos
+PT	n331	Banco
 PT	h331	
-PT	n332	Banco
+PT	n332	Feixe de Fragmentos
 PT	h332	
-PT	n333	Cordão de Rosários Desgastado
+PT	n333	Banco
 PT	h333	
-PT	n334	Cilindro dos Salmos
+PT	n334	Cordão de Rosários Desgastado
 PT	h334	
-PT	n335	Medalhão Memorial
+PT	n335	Cilindro dos Salmos
 PT	h335	
-PT	n336	Banco
+PT	n336	Medalhão Memorial
 PT	h336	
-PT	n337	Fragmento de Carretel
+PT	n337	Banco
 PT	h337	
-PT	n338	Cordão de Rosários Desgastado
+PT	n338	Fragmento de Carretel
 PT	h338	
-PT	n339	Broca do Cavador
+PT	n339	Cordão de Rosários Desgastado
 PT	h339	
-PT	n340	Pergaminho de Osso
+PT	n340	Broca do Cavador
 PT	h340	
-PT	n341	Mapa das Claustroforjas
+PT	n341	Pergaminho de Osso
 PT	h341	
-PT	n342	Banco
-PT	h342	Nesta sala se usa Garra de Seda
-PT	n343	Núcleo Imaculado
+PT	n342	Mapa das Claustroforjas
+PT	h342	
+PT	n343	Banco
 PT	h343	Nesta sala se usa Garra de Seda
-PT	n344	Melodia do Arquiteto
+PT	n344	Núcleo Imaculado
 PT	h344	Nesta sala se usa Garra de Seda
 PT	n345	Garra de Seda
 PT	h345	
@@ -4969,7 +4969,7 @@ RU	h44
 RU	n45	Трутовый фонарь
 RU	h45	Появляется после победы над боссом комнаты
 RU	n46	Звериный зов
-RU	h46	
+RU	h46	Победи существо, нападающее на Колокольный путь в поездке · Только в акте 3
 RU	n47	Тайник с чётками
 RU	h47	
 RU	n48	Тайник с чётками
@@ -5126,261 +5126,261 @@ RU	n123	Обломок катушки
 RU	h123	
 RU	n124	Целое нутро
 RU	h124	Пройдите боевую арену
-RU	n125	Набор осколков
+RU	n125	Мелодия Архитектора
 RU	h125	
-RU	n126	Скамейка
+RU	n126	Набор осколков
 RU	h126	
-RU	n127	Карта Главного механизма
+RU	n127	Скамейка
 RU	h127	
-RU	n128	Звонкий путь
+RU	n128	Карта Главного механизма
 RU	h128	
-RU	n129	Медальон на память
+RU	n129	Звонкий путь
 RU	h129	
-RU	n130	Скамейка
+RU	n130	Медальон на память
 RU	h130	
-RU	n131	Ветхие чётки
+RU	n131	Скамейка
 RU	h131	
-RU	n132	Шакра
+RU	n132	Ветхие чётки
 RU	h132	
-RU	n133	Обломок маски
+RU	n133	Шакра
 RU	h133	
-RU	n134	Медальон на память
+RU	n134	Обломок маски
 RU	h134	
-RU	n135	Потерянная блоха
+RU	n135	Медальон на память
 RU	h135	
-RU	n136	Вольт-жила
-RU	h136	После победы над: Червевольт
-RU	n137	Ремесленный металл
-RU	h137	
-RU	n138	Магнетитовые кубики
+RU	n136	Потерянная блоха
+RU	h136	
+RU	n137	Вольт-жила
+RU	h137	После победы над: Червевольт
+RU	n138	Ремесленный металл
 RU	h138	
-RU	n139	Сувенир от Героя
+RU	n139	Магнетитовые кубики
 RU	h139	
-RU	n140	Потерянная блоха
-RU	h140	Спящая блоха: разбудите её
-RU	n141	Сувенир от Героя
-RU	h141	
-RU	n142	Осколок зверя
+RU	n140	Сувенир от Героя
+RU	h140	
+RU	n141	Потерянная блоха
+RU	h141	Спящая блоха: разбудите её
+RU	n142	Сувенир от Героя
 RU	h142	
-RU	n143	Серый сувенир
+RU	n143	Осколок зверя
 RU	h143	
-RU	n144	Шакра
+RU	n144	Серый сувенир
 RU	h144	
-RU	n145	Твердорех
+RU	n145	Шакра
 RU	h145	
-RU	n146	Сувенир от Героя
+RU	n146	Твердорех
 RU	h146	
-RU	n147	Скамейка
-RU	h147	После победы над: Последняя судья
+RU	n147	Сувенир от Героя
+RU	h147	
 RU	n148	Скамейка
-RU	h148	
-RU	n149	Ракушечный резак
+RU	h148	После победы над: Последняя судья
+RU	n149	Скамейка
 RU	h149	
-RU	n150	Коралловое сердце
+RU	n150	Ракушечный резак
 RU	h150	
-RU	n151	Бледные коготки
+RU	n151	Коралловое сердце
 RU	h151	
-RU	n152	Шакра
+RU	n152	Бледные коготки
 RU	h152	
-RU	n153	Панцирная сумка
+RU	n153	Шакра
 RU	h153	
-RU	n154	Обломок маски
+RU	n154	Панцирная сумка
 RU	h154	
-RU	n155	Ветхие чётки
+RU	n155	Обломок маски
 RU	h155	
-RU	n156	Острожал
+RU	n156	Ветхие чётки
 RU	h156	
-RU	n157	Скамейка
+RU	n157	Острожал
 RU	h157	
-RU	n158	Медальон на память
+RU	n158	Скамейка
 RU	h158	
-RU	n159	Звонкий путь
+RU	n159	Медальон на память
 RU	h159	
-RU	n160	Скамейка
+RU	n160	Звонкий путь
 RU	h160	
-RU	n161	Набор осколков
+RU	n161	Скамейка
 RU	h161	
-RU	n162	Кремнёвая пластина
+RU	n162	Набор осколков
 RU	h162	
-RU	n163	Ремесленный металл
-RU	h163	В сундуке · В этой комнате нужно: Цепкая нить
-RU	n164	Охранный колокольчик
-RU	h164	
-RU	n165	Обломок катушки
-RU	h165	В этой комнате нужно: Цепкая нить
-RU	n166	Потерянная блоха
-RU	h166	Спящая блоха: разбудите её
-RU	n167	Скамейка
-RU	h167	
-RU	n168	Обломок маски
+RU	n163	Кремнёвая пластина
+RU	h163	
+RU	n164	Ремесленный металл
+RU	h164	В сундуке · В этой комнате нужно: Цепкая нить
+RU	n165	Охранный колокольчик
+RU	h165	
+RU	n166	Обломок катушки
+RU	h166	В этой комнате нужно: Цепкая нить
+RU	n167	Потерянная блоха
+RU	h167	Спящая блоха: разбудите её
+RU	n168	Скамейка
 RU	h168	
-RU	n169	Скамейка
+RU	n169	Обломок маски
 RU	h169	
-RU	n170	Осколок зверя
+RU	n170	Скамейка
 RU	h170	
-RU	n171	Медальон на память
+RU	n171	Осколок зверя
 RU	h171	
-RU	n172	Потерянная блоха
-RU	h172	Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
-RU	n173	Ветхие чётки
-RU	h173	
-RU	n174	Простой ключ
-RU	h174	До того как подобрать ключ от клетки (Дорога грешников)
-RU	n175	Набор осколков
-RU	h175	
-RU	n176	Потерянная блоха
-RU	h176	Застряла в ветвях: разрубите их
-RU	n177	Звонкий путь
-RU	h177	
-RU	n178	Шакра
+RU	n172	Медальон на память
+RU	h172	
+RU	n173	Потерянная блоха
+RU	h173	Спящая блоха: разбудите её (в третьем акте окутана чёрным шёлком)
+RU	n174	Ветхие чётки
+RU	h174	
+RU	n175	Простой ключ
+RU	h175	До того как подобрать ключ от клетки (Дорога грешников)
+RU	n176	Набор осколков
+RU	h176	
+RU	n177	Потерянная блоха
+RU	h177	Застряла в ветвях: разрубите их
+RU	n178	Звонкий путь
 RU	h178	
-RU	n179	Скамейка
+RU	n179	Шакра
 RU	h179	
 RU	n180	Скамейка
 RU	h180	
-RU	n181	Потерянная блоха
-RU	h181	Спящая блоха: разбудите её
-RU	n182	Колючий браслет
-RU	h182	
-RU	n183	Маринованная навозная личинка
-RU	h183	Пройдите боевую арену
-RU	n184	Скамейка
-RU	h184	
-RU	n185	Колючки
+RU	n181	Скамейка
+RU	h181	
+RU	n182	Потерянная блоха
+RU	h182	Спящая блоха: разбудите её
+RU	n183	Колючий браслет
+RU	h183	
+RU	n184	Маринованная навозная личинка
+RU	h184	Пройдите боевую арену
+RU	n185	Скамейка
 RU	h185	
-RU	n186	Скамейка
+RU	n186	Колючки
 RU	h186	
-RU	n187	Шакра
+RU	n187	Скамейка
 RU	h187	
-RU	n188	Обломок катушки
+RU	n188	Шакра
 RU	h188	
-RU	n189	Набор осколков
+RU	n189	Обломок катушки
 RU	h189	
-RU	n190	Потерянная блоха
-RU	h190	Спящая блоха: разбудите её
-RU	n191	Тайник с чётками
-RU	h191	
-RU	n192	Шакра
+RU	n190	Набор осколков
+RU	h190	
+RU	n191	Потерянная блоха
+RU	h191	Спящая блоха: разбудите её
+RU	n192	Тайник с чётками
 RU	h192	
-RU	n193	Набор осколков
+RU	n193	Шакра
 RU	h193	
-RU	n194	Ветхие чётки
+RU	n194	Набор осколков
 RU	h194	
-RU	n195	Потерянная блоха
-RU	h195	В бочке: разбейте её
-RU	n196	Тройная булавка
-RU	h196	
-RU	n197	Ветхие чётки
+RU	n195	Ветхие чётки
+RU	h195	
+RU	n196	Потерянная блоха
+RU	h196	В бочке: разбейте её
+RU	n197	Тройная булавка
 RU	h197	
-RU	n198	Медальон на память
+RU	n198	Ветхие чётки
 RU	h198	
-RU	n199	Жнец
+RU	n199	Медальон на память
 RU	h199	
-RU	n200	Костяной свиток
+RU	n200	Жнец
 RU	h200	
-RU	n201	Буйство нитей
+RU	n201	Костяной свиток
 RU	h201	
-RU	n202	Скамейка
+RU	n202	Буйство нитей
 RU	h202	
-RU	n203	Медальон на память
+RU	n203	Скамейка
 RU	h203	
-RU	n204	Скамейка
-RU	h204	В этой комнате нужно: Цепкая нить
-RU	n205	Обломок катушки
+RU	n204	Медальон на память
+RU	h204	
+RU	n205	Скамейка
 RU	h205	В этой комнате нужно: Цепкая нить
-RU	n206	Бледные чётки-ожерелье
-RU	h206	В сундуке
-RU	n207	Бусинная пушка
-RU	h207	
-RU	n208	Скамейка
+RU	n206	Обломок катушки
+RU	h206	В этой комнате нужно: Цепкая нить
+RU	n207	Бледные чётки-ожерелье
+RU	h207	В сундуке
+RU	n208	Бусинная пушка
 RU	h208	
-RU	n209	Ремесленный материал
+RU	n209	Скамейка
 RU	h209	
-RU	n210	Псалмовый цилиндр
+RU	n210	Ремесленный материал
 RU	h210	
-RU	n211	Рунная арфа
+RU	n211	Псалмовый цилиндр
 RU	h211	
-RU	n212	Мелодия Дирижёра
+RU	n212	Рунная арфа
 RU	h212	
-RU	n213	Ветхие чётки
+RU	n213	Мелодия Дирижёра
 RU	h213	
-RU	n214	Резерв для связывания
-RU	h214	После победы над: Второй Страж
-RU	n215	Потерянная блоха
-RU	h215	Заперто в клетке: сломайте её
-RU	n216	Тяжёлые чётки-ожерелье
-RU	h216	Пройдите боевую арену
-RU	n217	Бледное масло
-RU	h217	
-RU	n218	Тайник с чётками
+RU	n214	Ветхие чётки
+RU	h214	
+RU	n215	Резерв для связывания
+RU	h215	После победы над: Второй Страж
+RU	n216	Потерянная блоха
+RU	h216	Заперто в клетке: сломайте её
+RU	n217	Тяжёлые чётки-ожерелье
+RU	h217	Пройдите боевую арену
+RU	n218	Бледное масло
 RU	h218	
-RU	n219	Обломок маски
+RU	n219	Тайник с чётками
 RU	h219	
-RU	n220	Тайник с чётками
+RU	n220	Обломок маски
 RU	h220	
 RU	n221	Тайник с чётками
-RU	h221	В этой комнате нужно: Цепкая нить
-RU	n222	Скамейка
-RU	h222	
-RU	n223	Медальон на память
+RU	h221	
+RU	n222	Тайник с чётками
+RU	h222	В этой комнате нужно: Цепкая нить
+RU	n223	Скамейка
 RU	h223	
-RU	n224	Псалмовый цилиндр
+RU	n224	Медальон на память
 RU	h224	
-RU	n225	Мелодия Смотрителей Катакомб
+RU	n225	Псалмовый цилиндр
 RU	h225	
-RU	n226	Потерянная блоха
-RU	h226	Спящая блоха: разбудите её · В этой комнате нужно: Цепкая нить
-RU	n227	Тяжёлые чётки-ожерелье
-RU	h227	В этой комнате нужно: Цепкая нить
-RU	n228	Псалмовый цилиндр
+RU	n226	Мелодия Смотрителей Катакомб
+RU	h226	
+RU	n227	Потерянная блоха
+RU	h227	Спящая блоха: разбудите её · В этой комнате нужно: Цепкая нить
+RU	n228	Тяжёлые чётки-ожерелье
 RU	h228	В этой комнате нужно: Цепкая нить
-RU	n229	Скамейка
-RU	h229	
-RU	n230	Священный цилиндр
+RU	n229	Псалмовый цилиндр
+RU	h229	В этой комнате нужно: Цепкая нить
+RU	n230	Скамейка
 RU	h230	
-RU	n231	Обломок катушки
-RU	h231	В этой комнате нужно: Цепкая нить
-RU	n232	Набор осколков
-RU	h232	
-RU	n233	Когтистые зеркала
-RU	h233	Появляется после победы над боссом комнаты
-RU	n234	Перо
-RU	h234	
-RU	n235	Часть заводного сердца
+RU	n231	Священный цилиндр
+RU	h231	
+RU	n232	Обломок катушки
+RU	h232	В этой комнате нужно: Цепкая нить
+RU	n233	Набор осколков
+RU	h233	
+RU	n234	Когтистые зеркала
+RU	h234	Появляется после победы над боссом комнаты
+RU	n235	Перо
 RU	h235	
-RU	n236	Шёлковое копьё
+RU	n236	Часть заводного сердца
 RU	h236	
-RU	n237	Ветхие чётки
+RU	n237	Шёлковое копьё
 RU	h237	
-RU	n238	Скамейка
+RU	n238	Ветхие чётки
 RU	h238	
 RU	n239	Скамейка
 RU	h239	
 RU	n240	Скамейка
 RU	h240	
-RU	n241	Поперечный стежок
-RU	h241	Появляется после победы над боссом комнаты
-RU	n242	Обломок катушки
-RU	h242	В этой комнате нужно: Цепкая нить
-RU	n243	Скамейка
-RU	h243	
-RU	n244	Шакра
+RU	n241	Скамейка
+RU	h241	
+RU	n242	Поперечный стежок
+RU	h242	Появляется после победы над боссом комнаты
+RU	n243	Обломок катушки
+RU	h243	В этой комнате нужно: Цепкая нить
+RU	n244	Скамейка
 RU	h244	
-RU	n245	Обломок маски
+RU	n245	Шакра
 RU	h245	
 RU	n246	Обломок маски
 RU	h246	
-RU	n247	Скамейка
-RU	h247	В этой комнате нужно: Цепкая нить
-RU	n248	Плащ из пуха фейфорнов
-RU	h248	
-RU	n249	Скамейка
+RU	n247	Обломок маски
+RU	h247	
+RU	n248	Скамейка
+RU	h248	В этой комнате нужно: Цепкая нить
+RU	n249	Плащ из пуха фейфорнов
 RU	h249	
-RU	n250	Сувенир от каров
-RU	h250	Пройдите боевую арену
-RU	n251	Карозвон
-RU	h251	
-RU	n252	Скамейка
+RU	n250	Скамейка
+RU	h250	
+RU	n251	Сувенир от каров
+RU	h251	Пройдите боевую арену
+RU	n252	Карозвон
 RU	h252	
 RU	n253	Скамейка
 RU	h253	
@@ -5388,183 +5388,183 @@ RU	n254	Скамейка
 RU	h254	
 RU	n255	Скамейка
 RU	h255	
-RU	n256	Набор осколков
+RU	n256	Скамейка
 RU	h256	
-RU	n257	Скамейка
+RU	n257	Набор осколков
 RU	h257	
 RU	n258	Скамейка
 RU	h258	
-RU	n259	Сфокусированный удар
+RU	n259	Скамейка
 RU	h259	
-RU	n260	Ветхие чётки
+RU	n260	Сфокусированный удар
 RU	h260	
-RU	n261	Скамейка
+RU	n261	Ветхие чётки
 RU	h261	
-RU	n262	Потерянная блоха
-RU	h262	Застряла в ветвях: разрубите их
-RU	n263	Быстрая праща
-RU	h263	
-RU	n264	Обломок маски
+RU	n262	Скамейка
+RU	h262	
+RU	n263	Потерянная блоха
+RU	h263	Застряла в ветвях: разрубите их
+RU	n264	Быстрая праща
 RU	h264	
-RU	n265	Скамейка
-RU	h265	За разрушаемой стеной или полом
+RU	n265	Обломок маски
+RU	h265	
 RU	n266	Скамейка
-RU	h266	
-RU	n267	Искривлённый бутон
+RU	h266	За разрушаемой стеной или полом
+RU	n267	Скамейка
 RU	h267	
-RU	n268	Медальон на память
+RU	n268	Искривлённый бутон
 RU	h268	
-RU	n269	Шакра
+RU	n269	Медальон на память
 RU	h269	
 RU	n270	Шакра
 RU	h270	
-RU	n271	Медальон на память
-RU	h271	Висит на нити: ударьте, чтобы упало
-RU	n272	Потерянная блоха
-RU	h272	
-RU	n273	Душа искателя
+RU	n271	Шакра
+RU	h271	
+RU	n272	Медальон на память
+RU	h272	Висит на нити: ударьте, чтобы упало
+RU	n273	Потерянная блоха
 RU	h273	
-RU	n274	Испорченный инструмент
+RU	n274	Душа искателя
 RU	h274	
-RU	n275	Шакра
+RU	n275	Испорченный инструмент
 RU	h275	
-RU	n276	Ветхие чётки
+RU	n276	Шакра
 RU	h276	
-RU	n277	Звонкий путь
+RU	n277	Ветхие чётки
 RU	h277	
-RU	n278	Чётки
+RU	n278	Звонкий путь
 RU	h278	
-RU	n279	Скамейка
+RU	n279	Чётки
 RU	h279	
-RU	n280	Потерянная блоха
-RU	h280	Застряла в ветвях: разрубите их
-RU	n281	Звонкий путь
-RU	h281	
-RU	n282	Скамейка
+RU	n280	Скамейка
+RU	h280	
+RU	n281	Потерянная блоха
+RU	h281	Застряла в ветвях: разрубите их
+RU	n282	Звонкий путь
 RU	h282	
-RU	n283	Цепкий захват
+RU	n283	Скамейка
 RU	h283	
-RU	n284	Сердце из пыльцы
+RU	n284	Цепкий захват
 RU	h284	
-RU	n285	Набор осколков
+RU	n285	Сердце из пыльцы
 RU	h285	
-RU	n286	Обломок маски
+RU	n286	Набор осколков
 RU	h286	
-RU	n287	Шакра
+RU	n287	Обломок маски
 RU	h287	
-RU	n288	Чётки
+RU	n288	Шакра
 RU	h288	
-RU	n289	Фигурка Ткача
+RU	n289	Чётки
 RU	h289	
-RU	n290	Ветхие чётки
-RU	h290	Заперто в клетке: сломайте её
-RU	n291	Набор осколков
+RU	n290	Фигурка Ткача
+RU	h290	
+RU	n291	Ветхие чётки
 RU	h291	Заперто в клетке: сломайте её
-RU	n292	Скамейка
-RU	h292	
-RU	n293	Потерянная блоха
-RU	h293	Спящая блоха: разбудите её
-RU	n294	Ярость рун
-RU	h294	
-RU	n295	Фигурка Ткача
+RU	n292	Набор осколков
+RU	h292	Заперто в клетке: сломайте её
+RU	n293	Скамейка
+RU	h293	
+RU	n294	Потерянная блоха
+RU	h294	Спящая блоха: разбудите её
+RU	n295	Ярость рун
 RU	h295	
-RU	n296	Ключ «Лентяй»
+RU	n296	Фигурка Ткача
 RU	h296	
-RU	n297	Скамейка
+RU	n297	Ключ «Лентяй»
 RU	h297	
 RU	n298	Скамейка
 RU	h298	
-RU	n299	Ключ «Еретик»
+RU	n299	Скамейка
 RU	h299	
-RU	n300	Ключ «Отступник»
-RU	h300	Пройдите боевую арену
-RU	n301	Глаз Матери рода
-RU	h301	До появления: Матерь рода
-RU	n302	Обломок маски
-RU	h302	Заперто в клетке: сломайте её
-RU	n303	Ветхие чётки
-RU	h303	
-RU	n304	Карта Плиты
+RU	n300	Ключ «Еретик»
+RU	h300	
+RU	n301	Ключ «Отступник»
+RU	h301	Пройдите боевую арену
+RU	n302	Глаз Матери рода
+RU	h302	До появления: Матерь рода
+RU	n303	Обломок маски
+RU	h303	Заперто в клетке: сломайте её
+RU	n304	Ветхие чётки
 RU	h304	
-RU	n305	Скамейка
+RU	n305	Карта Плиты
 RU	h305	
-RU	n306	Ветхие чётки
+RU	n306	Скамейка
 RU	h306	
-RU	n307	Медальон на память
+RU	n307	Ветхие чётки
 RU	h307	
-RU	n308	Скамейка
+RU	n308	Медальон на память
 RU	h308	
-RU	n309	Тяжёлые чётки-ожерелье
+RU	n309	Скамейка
 RU	h309	
-RU	n310	Чётки-ожерелье
+RU	n310	Тяжёлые чётки-ожерелье
 RU	h310	
-RU	n311	Обломок маски
+RU	n311	Чётки-ожерелье
 RU	h311	
-RU	n312	Чётки-ожерелье
+RU	n312	Обломок маски
 RU	h312	
-RU	n313	Скамейка
+RU	n313	Чётки-ожерелье
 RU	h313	
-RU	n314	Потерянная блоха
-RU	h314	Спящая блоха: разбудите её
+RU	n314	Скамейка
+RU	h314	
 RU	n315	Потерянная блоха
-RU	h315	Заперто в клетке: сломайте её
-RU	n316	Скамейка
-RU	h316	
-RU	n317	Обломок катушки
+RU	h315	Спящая блоха: разбудите её
+RU	n316	Потерянная блоха
+RU	h316	Заперто в клетке: сломайте её
+RU	n317	Скамейка
 RU	h317	
-RU	n318	Часть заводного сердца
+RU	n318	Обломок катушки
 RU	h318	
-RU	n319	Скамейка
+RU	n319	Часть заводного сердца
 RU	h319	
-RU	n320	Белый ключ
+RU	n320	Скамейка
 RU	h320	
-RU	n321	Шёлковое сердце
-RU	h321	Появляется после победы над боссом комнаты
-RU	n322	Скамейка
-RU	h322	
+RU	n321	Белый ключ
+RU	h321	
+RU	n322	Шёлковое сердце
+RU	h322	Появляется после победы над боссом комнаты
 RU	n323	Скамейка
 RU	h323	
-RU	n324	Карта Колыбели
+RU	n324	Скамейка
 RU	h324	
-RU	n325	Ветхие чётки
+RU	n325	Карта Колыбели
 RU	h325	
-RU	n326	Скамейка
+RU	n326	Ветхие чётки
 RU	h326	
 RU	n327	Скамейка
 RU	h327	
-RU	n328	Шаманка
+RU	n328	Скамейка
 RU	h328	
-RU	n329	Элегия глубин
+RU	n329	Шаманка
 RU	h329	
-RU	n330	Скамейка
+RU	n330	Элегия глубин
 RU	h330	
-RU	n331	Набор осколков
+RU	n331	Скамейка
 RU	h331	
-RU	n332	Скамейка
+RU	n332	Набор осколков
 RU	h332	
-RU	n333	Ветхие чётки
+RU	n333	Скамейка
 RU	h333	
-RU	n334	Псалмовый цилиндр
+RU	n334	Ветхие чётки
 RU	h334	
-RU	n335	Медальон на память
+RU	n335	Псалмовый цилиндр
 RU	h335	
-RU	n336	Скамейка
+RU	n336	Медальон на память
 RU	h336	
-RU	n337	Обломок катушки
+RU	n337	Скамейка
 RU	h337	
-RU	n338	Ветхие чётки
+RU	n338	Обломок катушки
 RU	h338	
-RU	n339	Бур копателя
+RU	n339	Ветхие чётки
 RU	h339	
-RU	n340	Костяной свиток
+RU	n340	Бур копателя
 RU	h340	
-RU	n341	Карта Нижних цехов
+RU	n341	Костяной свиток
 RU	h341	
-RU	n342	Скамейка
-RU	h342	В этой комнате нужно: Цепкая нить
-RU	n343	Целое нутро
+RU	n342	Карта Нижних цехов
+RU	h342	
+RU	n343	Скамейка
 RU	h343	В этой комнате нужно: Цепкая нить
-RU	n344	Мелодия Архитектора
+RU	n344	Целое нутро
 RU	h344	В этой комнате нужно: Цепкая нить
 RU	n345	Цепкая нить
 RU	h345	
@@ -5773,7 +5773,7 @@ JA	h44
 JA	n45	ウィスプの火の ランタン
 JA	h45	部屋のボスを倒すと現れる
 JA	n46	獣の呼び声
-JA	h46	
+JA	h46	ベルウェイ移動中に襲ってくる怪物を倒す · 第3幕のみ
 JA	n47	ロザリオの隠し場所
 JA	h47	
 JA	n48	ロザリオの隠し場所
@@ -5930,261 +5930,261 @@ JA	n123	糸巻の破片
 JA	h123	
 JA	n124	無傷の核
 JA	h124	戦闘アリーナを突破する
-JA	n125	破片の束
+JA	n125	設計者の メロディ
 JA	h125	
-JA	n126	ベンチ
+JA	n126	破片の束
 JA	h126	
-JA	n127	"カラクリの中枢"の地図
+JA	n127	ベンチ
 JA	h127	
-JA	n128	鐘の道
+JA	n128	"カラクリの中枢"の地図
 JA	h128	
-JA	n129	記憶のロケット
+JA	n129	鐘の道
 JA	h129	
-JA	n130	ベンチ
+JA	n130	記憶のロケット
 JA	h130	
-JA	n131	傷んだ ロザリーの紐
+JA	n131	ベンチ
 JA	h131	
-JA	n132	シャクラ
+JA	n132	傷んだ ロザリーの紐
 JA	h132	
-JA	n133	仮面の破片
+JA	n133	シャクラ
 JA	h133	
-JA	n134	記憶のロケット
+JA	n134	仮面の破片
 JA	h134	
-JA	n135	迷子のノミ
+JA	n135	記憶のロケット
 JA	h135	
-JA	n136	電撃の繊維
-JA	h136	パチパチニア を倒した後
-JA	n137	素材金属
-JA	h137	
-JA	n138	サイコロ
+JA	n136	迷子のノミ
+JA	h136	
+JA	n137	電撃の繊維
+JA	h137	パチパチニア を倒した後
+JA	n138	素材金属
 JA	h138	
-JA	n139	英雄のメメント
+JA	n139	サイコロ
 JA	h139	
-JA	n140	迷子のノミ
-JA	h140	眠っているノミ：起こす
-JA	n141	英雄のメメント
-JA	h141	
-JA	n142	野獣の破片
+JA	n140	英雄のメメント
+JA	h140	
+JA	n141	迷子のノミ
+JA	h141	眠っているノミ：起こす
+JA	n142	英雄のメメント
 JA	h142	
-JA	n143	灰色のメメント
+JA	n143	野獣の破片
 JA	h143	
-JA	n144	シャクラ
+JA	n144	灰色のメメント
 JA	h144	
-JA	n145	珊瑚殻の実
+JA	n145	シャクラ
 JA	h145	
-JA	n146	英雄のメメント
+JA	n146	珊瑚殻の実
 JA	h146	
-JA	n147	ベンチ
-JA	h147	最後の審判者 を倒した後
+JA	n147	英雄のメメント
+JA	h147	
 JA	n148	ベンチ
-JA	h148	
-JA	n149	ホラガイの刃
+JA	h148	最後の審判者 を倒した後
+JA	n149	ベンチ
 JA	h149	
-JA	n150	珊瑚殻の心臓
+JA	n150	ホラガイの刃
 JA	h150	
-JA	n151	蒼白の爪
+JA	n151	珊瑚殻の心臓
 JA	h151	
-JA	n152	シャクラ
+JA	n152	蒼白の爪
 JA	h152	
-JA	n153	殻のサチェル
+JA	n153	シャクラ
 JA	h153	
-JA	n154	仮面の破片
+JA	n154	殻のサチェル
 JA	h154	
-JA	n155	傷んだ ロザリーの紐
+JA	n155	仮面の破片
 JA	h155	
-JA	n156	シャープダート
+JA	n156	傷んだ ロザリーの紐
 JA	h156	
-JA	n157	ベンチ
+JA	n157	シャープダート
 JA	h157	
-JA	n158	記憶のロケット
+JA	n158	ベンチ
 JA	h158	
-JA	n159	鐘の道
+JA	n159	記憶のロケット
 JA	h159	
-JA	n160	ベンチ
+JA	n160	鐘の道
 JA	h160	
-JA	n161	破片の束
+JA	n161	ベンチ
 JA	h161	
-JA	n162	発火棘
+JA	n162	破片の束
 JA	h162	
-JA	n163	素材金属
-JA	h163	宝箱の中 · この部屋では シルクの銛 を使う
-JA	n164	護りの鐘
-JA	h164	
-JA	n165	糸巻の破片
-JA	h165	この部屋では シルクの銛 を使う
-JA	n166	迷子のノミ
-JA	h166	眠っているノミ：起こす
-JA	n167	ベンチ
-JA	h167	
-JA	n168	仮面の破片
+JA	n163	発火棘
+JA	h163	
+JA	n164	素材金属
+JA	h164	宝箱の中 · この部屋では シルクの銛 を使う
+JA	n165	護りの鐘
+JA	h165	
+JA	n166	糸巻の破片
+JA	h166	この部屋では シルクの銛 を使う
+JA	n167	迷子のノミ
+JA	h167	眠っているノミ：起こす
+JA	n168	ベンチ
 JA	h168	
-JA	n169	ベンチ
+JA	n169	仮面の破片
 JA	h169	
-JA	n170	野獣の破片
+JA	n170	ベンチ
 JA	h170	
-JA	n171	記憶のロケット
+JA	n171	野獣の破片
 JA	h171	
-JA	n172	迷子のノミ
-JA	h172	眠っているノミ：起こす（第3幕では黒い絹に包まれている）
-JA	n173	傷んだ ロザリーの紐
-JA	h173	
-JA	n174	単純な鍵
-JA	h174	罪深き者の道 の檻の鍵を拾う前
-JA	n175	破片の束
-JA	h175	
-JA	n176	迷子のノミ
-JA	h176	枝に挟まっている：枝を切る
-JA	n177	鐘の道
-JA	h177	
-JA	n178	シャクラ
+JA	n172	記憶のロケット
+JA	h172	
+JA	n173	迷子のノミ
+JA	h173	眠っているノミ：起こす（第3幕では黒い絹に包まれている）
+JA	n174	傷んだ ロザリーの紐
+JA	h174	
+JA	n175	単純な鍵
+JA	h175	罪深き者の道 の檻の鍵を拾う前
+JA	n176	破片の束
+JA	h176	
+JA	n177	迷子のノミ
+JA	h177	枝に挟まっている：枝を切る
+JA	n178	鐘の道
 JA	h178	
-JA	n179	ベンチ
+JA	n179	シャクラ
 JA	h179	
 JA	n180	ベンチ
 JA	h180	
-JA	n181	迷子のノミ
-JA	h181	眠っているノミ：起こす
-JA	n182	トゲの腕輪
-JA	h182	
-JA	n183	ドロウジの漬け物
-JA	h183	戦闘アリーナを突破する
-JA	n184	ベンチ
-JA	h184	
-JA	n185	足止めの鋲
+JA	n181	ベンチ
+JA	h181	
+JA	n182	迷子のノミ
+JA	h182	眠っているノミ：起こす
+JA	n183	トゲの腕輪
+JA	h183	
+JA	n184	ドロウジの漬け物
+JA	h184	戦闘アリーナを突破する
+JA	n185	ベンチ
 JA	h185	
-JA	n186	ベンチ
+JA	n186	足止めの鋲
 JA	h186	
-JA	n187	シャクラ
+JA	n187	ベンチ
 JA	h187	
-JA	n188	糸巻の破片
+JA	n188	シャクラ
 JA	h188	
-JA	n189	破片の束
+JA	n189	糸巻の破片
 JA	h189	
-JA	n190	迷子のノミ
-JA	h190	眠っているノミ：起こす
-JA	n191	ロザリオの隠し場所
-JA	h191	
-JA	n192	シャクラ
+JA	n190	破片の束
+JA	h190	
+JA	n191	迷子のノミ
+JA	h191	眠っているノミ：起こす
+JA	n192	ロザリオの隠し場所
 JA	h192	
-JA	n193	破片の束
+JA	n193	シャクラ
 JA	h193	
-JA	n194	傷んだ ロザリーの紐
+JA	n194	破片の束
 JA	h194	
-JA	n195	迷子のノミ
-JA	h195	樽の中：樽を壊す
-JA	n196	三連ピン
-JA	h196	
-JA	n197	傷んだ ロザリーの紐
+JA	n195	傷んだ ロザリーの紐
+JA	h195	
+JA	n196	迷子のノミ
+JA	h196	樽の中：樽を壊す
+JA	n197	三連ピン
 JA	h197	
-JA	n198	記憶のロケット
+JA	n198	傷んだ ロザリーの紐
 JA	h198	
-JA	n199	収奪者
+JA	n199	記憶のロケット
 JA	h199	
-JA	n200	骨の巻物
+JA	n200	収奪者
 JA	h200	
-JA	n201	シルクの嵐
+JA	n201	骨の巻物
 JA	h201	
-JA	n202	ベンチ
+JA	n202	シルクの嵐
 JA	h202	
-JA	n203	記憶のロケット
+JA	n203	ベンチ
 JA	h203	
-JA	n204	ベンチ
-JA	h204	この部屋では シルクの銛 を使う
-JA	n205	糸巻の破片
+JA	n204	記憶のロケット
+JA	h204	
+JA	n205	ベンチ
 JA	h205	この部屋では シルクの銛 を使う
-JA	n206	蒼白のロザリーの首飾り
-JA	h206	宝箱の中
-JA	n207	ロザリー砲
-JA	h207	
-JA	n208	ベンチ
+JA	n206	糸巻の破片
+JA	h206	この部屋では シルクの銛 を使う
+JA	n207	蒼白のロザリーの首飾り
+JA	h207	宝箱の中
+JA	n208	ロザリー砲
 JA	h208	
-JA	n209	クラフト素材
+JA	n209	ベンチ
 JA	h209	
-JA	n210	聖歌のシリンダー
+JA	n210	クラフト素材
 JA	h210	
-JA	n211	ルーンのハープ
+JA	n211	聖歌のシリンダー
 JA	h211	
-JA	n212	指揮者の メロディ
+JA	n212	ルーンのハープ
 JA	h212	
-JA	n213	傷んだ ロザリーの紐
+JA	n213	指揮者の メロディ
 JA	h213	
-JA	n214	予備のシルク
-JA	h214	第二の歩哨 を倒した後
-JA	n215	迷子のノミ
-JA	h215	檻の中：檻を壊す
-JA	n216	重いロザリーの 首飾り
-JA	h216	戦闘アリーナを突破する
-JA	n217	蒼白の油
-JA	h217	
-JA	n218	ロザリオの隠し場所
+JA	n214	傷んだ ロザリーの紐
+JA	h214	
+JA	n215	予備のシルク
+JA	h215	第二の歩哨 を倒した後
+JA	n216	迷子のノミ
+JA	h216	檻の中：檻を壊す
+JA	n217	重いロザリーの 首飾り
+JA	h217	戦闘アリーナを突破する
+JA	n218	蒼白の油
 JA	h218	
-JA	n219	仮面の破片
+JA	n219	ロザリオの隠し場所
 JA	h219	
-JA	n220	ロザリオの隠し場所
+JA	n220	仮面の破片
 JA	h220	
 JA	n221	ロザリオの隠し場所
-JA	h221	この部屋では シルクの銛 を使う
-JA	n222	ベンチ
-JA	h222	
-JA	n223	記憶のロケット
+JA	h221	
+JA	n222	ロザリオの隠し場所
+JA	h222	この部屋では シルクの銛 を使う
+JA	n223	ベンチ
 JA	h223	
-JA	n224	聖歌のシリンダー
+JA	n224	記憶のロケット
 JA	h224	
-JA	n225	管理者の メロディ
+JA	n225	聖歌のシリンダー
 JA	h225	
-JA	n226	迷子のノミ
-JA	h226	眠っているノミ：起こす · この部屋では シルクの銛 を使う
-JA	n227	重いロザリーの 首飾り
-JA	h227	この部屋では シルクの銛 を使う
-JA	n228	聖歌のシリンダー
+JA	n226	管理者の メロディ
+JA	h226	
+JA	n227	迷子のノミ
+JA	h227	眠っているノミ：起こす · この部屋では シルクの銛 を使う
+JA	n228	重いロザリーの 首飾り
 JA	h228	この部屋では シルクの銛 を使う
-JA	n229	ベンチ
-JA	h229	
-JA	n230	聖なるシリンダー
+JA	n229	聖歌のシリンダー
+JA	h229	この部屋では シルクの銛 を使う
+JA	n230	ベンチ
 JA	h230	
-JA	n231	糸巻の破片
-JA	h231	この部屋では シルクの銛 を使う
-JA	n232	破片の束
-JA	h232	
-JA	n233	２つの爪鏡
-JA	h233	部屋のボスを倒すと現れる
-JA	n234	羽ペン
-JA	h234	
-JA	n235	カラクリの心臓のかけら
+JA	n231	聖なるシリンダー
+JA	h231	
+JA	n232	糸巻の破片
+JA	h232	この部屋では シルクの銛 を使う
+JA	n233	破片の束
+JA	h233	
+JA	n234	２つの爪鏡
+JA	h234	部屋のボスを倒すと現れる
+JA	n235	羽ペン
 JA	h235	
-JA	n236	シルクの槍
+JA	n236	カラクリの心臓のかけら
 JA	h236	
-JA	n237	傷んだ ロザリーの紐
+JA	n237	シルクの槍
 JA	h237	
-JA	n238	ベンチ
+JA	n238	傷んだ ロザリーの紐
 JA	h238	
 JA	n239	ベンチ
 JA	h239	
 JA	n240	ベンチ
 JA	h240	
-JA	n241	クロススティッチ
-JA	h241	部屋のボスを倒すと現れる
-JA	n242	糸巻の破片
-JA	h242	この部屋では シルクの銛 を使う
-JA	n243	ベンチ
-JA	h243	
-JA	n244	シャクラ
+JA	n241	ベンチ
+JA	h241	
+JA	n242	クロススティッチ
+JA	h242	部屋のボスを倒すと現れる
+JA	n243	糸巻の破片
+JA	h243	この部屋では シルクの銛 を使う
+JA	n244	ベンチ
 JA	h244	
-JA	n245	仮面の破片
+JA	n245	シャクラ
 JA	h245	
 JA	n246	仮面の破片
 JA	h246	
-JA	n247	ベンチ
-JA	h247	この部屋では シルクの銛 を使う
-JA	n248	フェイのクローク
-JA	h248	
-JA	n249	ベンチ
+JA	n247	仮面の破片
+JA	h247	
+JA	n248	ベンチ
+JA	h248	この部屋では シルクの銛 を使う
+JA	n249	フェイのクローク
 JA	h249	
-JA	n250	ボロガワの メメント
-JA	h250	戦闘アリーナを突破する
-JA	n251	ボロガワの鐘
-JA	h251	
-JA	n252	ベンチ
+JA	n250	ベンチ
+JA	h250	
+JA	n251	ボロガワの メメント
+JA	h251	戦闘アリーナを突破する
+JA	n252	ボロガワの鐘
 JA	h252	
 JA	n253	ベンチ
 JA	h253	
@@ -6192,183 +6192,183 @@ JA	n254	ベンチ
 JA	h254	
 JA	n255	ベンチ
 JA	h255	
-JA	n256	破片の束
+JA	n256	ベンチ
 JA	h256	
-JA	n257	ベンチ
+JA	n257	破片の束
 JA	h257	
 JA	n258	ベンチ
 JA	h258	
-JA	n259	強針撃
+JA	n259	ベンチ
 JA	h259	
-JA	n260	傷んだ ロザリーの紐
+JA	n260	強針撃
 JA	h260	
-JA	n261	ベンチ
+JA	n261	傷んだ ロザリーの紐
 JA	h261	
-JA	n262	迷子のノミ
-JA	h262	枝に挟まっている：枝を切る
-JA	n263	スリング
-JA	h263	
-JA	n264	仮面の破片
+JA	n262	ベンチ
+JA	h262	
+JA	n263	迷子のノミ
+JA	h263	枝に挟まっている：枝を切る
+JA	n264	スリング
 JA	h264	
-JA	n265	ベンチ
-JA	h265	壊せる壁や床の向こう
+JA	n265	仮面の破片
+JA	h265	
 JA	n266	ベンチ
-JA	h266	
-JA	n267	ねじれた芽
+JA	h266	壊せる壁や床の向こう
+JA	n267	ベンチ
 JA	h267	
-JA	n268	記憶のロケット
+JA	n268	ねじれた芽
 JA	h268	
-JA	n269	シャクラ
+JA	n269	記憶のロケット
 JA	h269	
 JA	n270	シャクラ
 JA	h270	
-JA	n271	記憶のロケット
-JA	h271	糸に吊るされている：叩いて落とす
-JA	n272	迷子のノミ
-JA	h272	
-JA	n273	求者の魂
+JA	n271	シャクラ
+JA	h271	
+JA	n272	記憶のロケット
+JA	h272	糸に吊るされている：叩いて落とす
+JA	n273	迷子のノミ
 JA	h273	
-JA	n274	壊れた道具
+JA	n274	求者の魂
 JA	h274	
-JA	n275	シャクラ
+JA	n275	壊れた道具
 JA	h275	
-JA	n276	傷んだ ロザリーの紐
+JA	n276	シャクラ
 JA	h276	
-JA	n277	鐘の道
+JA	n277	傷んだ ロザリーの紐
 JA	h277	
-JA	n278	ロザリーの紐
+JA	n278	鐘の道
 JA	h278	
-JA	n279	ベンチ
+JA	n279	ロザリーの紐
 JA	h279	
-JA	n280	迷子のノミ
-JA	h280	枝に挟まっている：枝を切る
-JA	n281	鐘の道
-JA	h281	
-JA	n282	ベンチ
+JA	n280	ベンチ
+JA	h280	
+JA	n281	迷子のノミ
+JA	h281	枝に挟まっている：枝を切る
+JA	n282	鐘の道
 JA	h282	
-JA	n283	接着の爪
+JA	n283	ベンチ
 JA	h283	
-JA	n284	花の心臓
+JA	n284	接着の爪
 JA	h284	
-JA	n285	破片の束
+JA	n285	花の心臓
 JA	h285	
-JA	n286	仮面の破片
+JA	n286	破片の束
 JA	h286	
-JA	n287	シャクラ
+JA	n287	仮面の破片
 JA	h287	
-JA	n288	ロザリーの紐
+JA	n288	シャクラ
 JA	h288	
-JA	n289	紡ぐ者の像
+JA	n289	ロザリーの紐
 JA	h289	
-JA	n290	傷んだ ロザリーの紐
-JA	h290	檻の中：檻を壊す
-JA	n291	破片の束
+JA	n290	紡ぐ者の像
+JA	h290	
+JA	n291	傷んだ ロザリーの紐
 JA	h291	檻の中：檻を壊す
-JA	n292	ベンチ
-JA	h292	
-JA	n293	迷子のノミ
-JA	h293	眠っているノミ：起こす
-JA	n294	ルーンの憤怒
-JA	h294	
-JA	n295	紡ぐ者の像
+JA	n292	破片の束
+JA	h292	檻の中：檻を壊す
+JA	n293	ベンチ
+JA	h293	
+JA	n294	迷子のノミ
+JA	h294	眠っているノミ：起こす
+JA	n295	ルーンの憤怒
 JA	h295	
-JA	n296	怠惰者の鍵
+JA	n296	紡ぐ者の像
 JA	h296	
-JA	n297	ベンチ
+JA	n297	怠惰者の鍵
 JA	h297	
 JA	n298	ベンチ
 JA	h298	
-JA	n299	異端者の鍵
+JA	n299	ベンチ
 JA	h299	
-JA	n300	背教者の鍵
-JA	h300	戦闘アリーナを突破する
-JA	n301	排卵の母の眼
-JA	h301	排卵の母 が出現する前
-JA	n302	仮面の破片
-JA	h302	檻の中：檻を壊す
-JA	n303	傷んだ ロザリーの紐
-JA	h303	
-JA	n304	"巨石の牢"の地図
+JA	n300	異端者の鍵
+JA	h300	
+JA	n301	背教者の鍵
+JA	h301	戦闘アリーナを突破する
+JA	n302	排卵の母の眼
+JA	h302	排卵の母 が出現する前
+JA	n303	仮面の破片
+JA	h303	檻の中：檻を壊す
+JA	n304	傷んだ ロザリーの紐
 JA	h304	
-JA	n305	ベンチ
+JA	n305	"巨石の牢"の地図
 JA	h305	
-JA	n306	傷んだ ロザリーの紐
+JA	n306	ベンチ
 JA	h306	
-JA	n307	記憶のロケット
+JA	n307	傷んだ ロザリーの紐
 JA	h307	
-JA	n308	ベンチ
+JA	n308	記憶のロケット
 JA	h308	
-JA	n309	重いロザリーの 首飾り
+JA	n309	ベンチ
 JA	h309	
-JA	n310	ロザリーの首飾り
+JA	n310	重いロザリーの 首飾り
 JA	h310	
-JA	n311	仮面の破片
+JA	n311	ロザリーの首飾り
 JA	h311	
-JA	n312	ロザリーの首飾り
+JA	n312	仮面の破片
 JA	h312	
-JA	n313	ベンチ
+JA	n313	ロザリーの首飾り
 JA	h313	
-JA	n314	迷子のノミ
-JA	h314	眠っているノミ：起こす
+JA	n314	ベンチ
+JA	h314	
 JA	n315	迷子のノミ
-JA	h315	檻の中：檻を壊す
-JA	n316	ベンチ
-JA	h316	
-JA	n317	糸巻の破片
+JA	h315	眠っているノミ：起こす
+JA	n316	迷子のノミ
+JA	h316	檻の中：檻を壊す
+JA	n317	ベンチ
 JA	h317	
-JA	n318	カラクリの心臓のかけら
+JA	n318	糸巻の破片
 JA	h318	
-JA	n319	ベンチ
+JA	n319	カラクリの心臓のかけら
 JA	h319	
-JA	n320	白い鍵
+JA	n320	ベンチ
 JA	h320	
-JA	n321	シルクの心
-JA	h321	部屋のボスを倒すと現れる
-JA	n322	ベンチ
-JA	h322	
+JA	n321	白い鍵
+JA	h321	
+JA	n322	シルクの心
+JA	h322	部屋のボスを倒すと現れる
 JA	n323	ベンチ
 JA	h323	
-JA	n324	"揺り籠"の地図
+JA	n324	ベンチ
 JA	h324	
-JA	n325	傷んだ ロザリーの紐
+JA	n325	"揺り籠"の地図
 JA	h325	
-JA	n326	ベンチ
+JA	n326	傷んだ ロザリーの紐
 JA	h326	
 JA	n327	ベンチ
 JA	h327	
-JA	n328	憑依者
+JA	n328	ベンチ
 JA	h328	
-JA	n329	深淵の哀歌
+JA	n329	憑依者
 JA	h329	
-JA	n330	ベンチ
+JA	n330	深淵の哀歌
 JA	h330	
-JA	n331	破片の束
+JA	n331	ベンチ
 JA	h331	
-JA	n332	ベンチ
+JA	n332	破片の束
 JA	h332	
-JA	n333	傷んだ ロザリーの紐
+JA	n333	ベンチ
 JA	h333	
-JA	n334	聖歌のシリンダー
+JA	n334	傷んだ ロザリーの紐
 JA	h334	
-JA	n335	記憶のロケット
+JA	n335	聖歌のシリンダー
 JA	h335	
-JA	n336	ベンチ
+JA	n336	記憶のロケット
 JA	h336	
-JA	n337	糸巻の破片
+JA	n337	ベンチ
 JA	h337	
-JA	n338	傷んだ ロザリーの紐
+JA	n338	糸巻の破片
 JA	h338	
-JA	n339	採掘者のドリル
+JA	n339	傷んだ ロザリーの紐
 JA	h339	
-JA	n340	骨の巻物
+JA	n340	採掘者のドリル
 JA	h340	
-JA	n341	"聖域の礎"の地図
+JA	n341	骨の巻物
 JA	h341	
-JA	n342	ベンチ
-JA	h342	この部屋では シルクの銛 を使う
-JA	n343	無傷の核
+JA	n342	"聖域の礎"の地図
+JA	h342	
+JA	n343	ベンチ
 JA	h343	この部屋では シルクの銛 を使う
-JA	n344	設計者の メロディ
+JA	n344	無傷の核
 JA	h344	この部屋では シルクの銛 を使う
 JA	n345	シルクの銛
 JA	h345	
@@ -6577,7 +6577,7 @@ KO	h44
 KO	n45	정령불 등
 KO	h45	방의 보스를 쓰러뜨리면 나타남
 KO	n46	비스틀링 부르기
-KO	h46	
+KO	h46	벨웨이 이동 중 습격하는 괴물을 처치 · 3막에서만
 KO	n47	묵주 은닉처
 KO	h47	
 KO	n48	묵주 은닉처
@@ -6734,261 +6734,261 @@ KO	n123	실타래 조각
 KO	h123	
 KO	n124	온전한 핵
 KO	h124	전투 아레나를 돌파하기
-KO	n125	조각 꾸러미
+KO	n125	설계자의 선율
 KO	h125	
-KO	n126	의자
+KO	n126	조각 꾸러미
 KO	h126	
-KO	n127	톱니바퀴 핵 지도
+KO	n127	의자
 KO	h127	
-KO	n128	종의 길
+KO	n128	톱니바퀴 핵 지도
 KO	h128	
-KO	n129	기억 로켓
+KO	n129	종의 길
 KO	h129	
-KO	n130	의자
+KO	n130	기억 로켓
 KO	h130	
-KO	n131	닳은 묵주 줄
+KO	n131	의자
 KO	h131	
-KO	n132	샤크라
+KO	n132	닳은 묵주 줄
 KO	h132	
-KO	n133	가면 조각
+KO	n133	샤크라
 KO	h133	
-KO	n134	기억 로켓
+KO	n134	가면 조각
 KO	h134	
-KO	n135	잃어버린 벼룩
+KO	n135	기억 로켓
 KO	h135	
-KO	n136	벼락의 가는 실
-KO	h136	벼락벌레 처치 후
-KO	n137	제작금속
-KO	h137	
-KO	n138	자철석 주사위
+KO	n136	잃어버린 벼룩
+KO	h136	
+KO	n137	벼락의 가는 실
+KO	h137	벼락벌레 처치 후
+KO	n138	제작금속
 KO	h138	
-KO	n139	영웅의 증표
+KO	n139	자철석 주사위
 KO	h139	
-KO	n140	잃어버린 벼룩
-KO	h140	잠든 벼룩: 깨우기
-KO	n141	영웅의 증표
-KO	h141	
-KO	n142	야수 조각
+KO	n140	영웅의 증표
+KO	h140	
+KO	n141	잃어버린 벼룩
+KO	h141	잠든 벼룩: 깨우기
+KO	n142	영웅의 증표
 KO	h142	
-KO	n143	회색 증표
+KO	n143	야수 조각
 KO	h143	
-KO	n144	샤크라
+KO	n144	회색 증표
 KO	h144	
-KO	n145	단단열매
+KO	n145	샤크라
 KO	h145	
-KO	n146	영웅의 증표
+KO	n146	단단열매
 KO	h146	
-KO	n147	의자
-KO	h147	마지막 심판 처치 후
+KO	n147	영웅의 증표
+KO	h147	
 KO	n148	의자
-KO	h148	
-KO	n149	고둥칼날
+KO	h148	마지막 심판 처치 후
+KO	n149	의자
 KO	h149	
-KO	n150	산호가 덮인 심장
+KO	n150	고둥칼날
 KO	h150	
-KO	n151	창백한 손톱
+KO	n151	산호가 덮인 심장
 KO	h151	
-KO	n152	샤크라
+KO	n152	창백한 손톱
 KO	h152	
-KO	n153	껍질 가방
+KO	n153	샤크라
 KO	h153	
-KO	n154	가면 조각
+KO	n154	껍질 가방
 KO	h154	
-KO	n155	닳은 묵주 줄
+KO	n155	가면 조각
 KO	h155	
-KO	n156	날카로운 찌르기
+KO	n156	닳은 묵주 줄
 KO	h156	
-KO	n157	의자
+KO	n157	날카로운 찌르기
 KO	h157	
-KO	n158	기억 로켓
+KO	n158	의자
 KO	h158	
-KO	n159	종의 길
+KO	n159	기억 로켓
 KO	h159	
-KO	n160	의자
+KO	n160	종의 길
 KO	h160	
-KO	n161	조각 꾸러미
+KO	n161	의자
 KO	h161	
-KO	n162	부싯석판
+KO	n162	조각 꾸러미
 KO	h162	
-KO	n163	제작금속
-KO	h163	상자 안 · 이 방에서는 발톱 실 사용
-KO	n164	보호의 종
-KO	h164	
-KO	n165	실타래 조각
-KO	h165	이 방에서는 발톱 실 사용
-KO	n166	잃어버린 벼룩
-KO	h166	잠든 벼룩: 깨우기
-KO	n167	의자
-KO	h167	
-KO	n168	가면 조각
+KO	n163	부싯석판
+KO	h163	
+KO	n164	제작금속
+KO	h164	상자 안 · 이 방에서는 발톱 실 사용
+KO	n165	보호의 종
+KO	h165	
+KO	n166	실타래 조각
+KO	h166	이 방에서는 발톱 실 사용
+KO	n167	잃어버린 벼룩
+KO	h167	잠든 벼룩: 깨우기
+KO	n168	의자
 KO	h168	
-KO	n169	의자
+KO	n169	가면 조각
 KO	h169	
-KO	n170	야수 조각
+KO	n170	의자
 KO	h170	
-KO	n171	기억 로켓
+KO	n171	야수 조각
 KO	h171	
-KO	n172	잃어버린 벼룩
-KO	h172	잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
-KO	n173	닳은 묵주 줄
-KO	h173	
-KO	n174	단순한 열쇠
-KO	h174	죄인의 길의 우리 열쇠를 줍기 전
-KO	n175	조각 꾸러미
-KO	h175	
-KO	n176	잃어버린 벼룩
-KO	h176	가지에 걸려 있음: 베어내기
-KO	n177	종의 길
-KO	h177	
-KO	n178	샤크라
+KO	n172	기억 로켓
+KO	h172	
+KO	n173	잃어버린 벼룩
+KO	h173	잠든 벼룩: 깨우기 (3막에서는 검은 비단에 싸여 있음)
+KO	n174	닳은 묵주 줄
+KO	h174	
+KO	n175	단순한 열쇠
+KO	h175	죄인의 길의 우리 열쇠를 줍기 전
+KO	n176	조각 꾸러미
+KO	h176	
+KO	n177	잃어버린 벼룩
+KO	h177	가지에 걸려 있음: 베어내기
+KO	n178	종의 길
 KO	h178	
-KO	n179	의자
+KO	n179	샤크라
 KO	h179	
 KO	n180	의자
 KO	h180	
-KO	n181	잃어버린 벼룩
-KO	h181	잠든 벼룩: 깨우기
-KO	n182	가시 팔찌
-KO	h182	
-KO	n183	절인 진흙구더기
-KO	h183	전투 아레나를 돌파하기
-KO	n184	의자
-KO	h184	
-KO	n185	압정
+KO	n181	의자
+KO	h181	
+KO	n182	잃어버린 벼룩
+KO	h182	잠든 벼룩: 깨우기
+KO	n183	가시 팔찌
+KO	h183	
+KO	n184	절인 진흙구더기
+KO	h184	전투 아레나를 돌파하기
+KO	n185	의자
 KO	h185	
-KO	n186	의자
+KO	n186	압정
 KO	h186	
-KO	n187	샤크라
+KO	n187	의자
 KO	h187	
-KO	n188	실타래 조각
+KO	n188	샤크라
 KO	h188	
-KO	n189	조각 꾸러미
+KO	n189	실타래 조각
 KO	h189	
-KO	n190	잃어버린 벼룩
-KO	h190	잠든 벼룩: 깨우기
-KO	n191	묵주 은닉처
-KO	h191	
-KO	n192	샤크라
+KO	n190	조각 꾸러미
+KO	h190	
+KO	n191	잃어버린 벼룩
+KO	h191	잠든 벼룩: 깨우기
+KO	n192	묵주 은닉처
 KO	h192	
-KO	n193	조각 꾸러미
+KO	n193	샤크라
 KO	h193	
-KO	n194	닳은 묵주 줄
+KO	n194	조각 꾸러미
 KO	h194	
-KO	n195	잃어버린 벼룩
-KO	h195	통 안: 부수기
-KO	n196	삼중 핀
-KO	h196	
-KO	n197	닳은 묵주 줄
+KO	n195	닳은 묵주 줄
+KO	h195	
+KO	n196	잃어버린 벼룩
+KO	h196	통 안: 부수기
+KO	n197	삼중 핀
 KO	h197	
-KO	n198	기억 로켓
+KO	n198	닳은 묵주 줄
 KO	h198	
-KO	n199	사신
+KO	n199	기억 로켓
 KO	h199	
-KO	n200	뼈 두루마리
+KO	n200	사신
 KO	h200	
-KO	n201	실 폭풍
+KO	n201	뼈 두루마리
 KO	h201	
-KO	n202	의자
+KO	n202	실 폭풍
 KO	h202	
-KO	n203	기억 로켓
+KO	n203	의자
 KO	h203	
-KO	n204	의자
-KO	h204	이 방에서는 발톱 실 사용
-KO	n205	실타래 조각
+KO	n204	기억 로켓
+KO	h204	
+KO	n205	의자
 KO	h205	이 방에서는 발톱 실 사용
-KO	n206	창백한 묵주 목걸이
-KO	h206	상자 안
-KO	n207	묵주 대포
-KO	h207	
-KO	n208	의자
+KO	n206	실타래 조각
+KO	h206	이 방에서는 발톱 실 사용
+KO	n207	창백한 묵주 목걸이
+KO	h207	상자 안
+KO	n208	묵주 대포
 KO	h208	
-KO	n209	제작 재료
+KO	n209	의자
 KO	h209	
-KO	n210	찬송가 실린더
+KO	n210	제작 재료
 KO	h210	
-KO	n211	룬 하프
+KO	n211	찬송가 실린더
 KO	h211	
-KO	n212	지휘자의 선율
+KO	n212	룬 하프
 KO	h212	
-KO	n213	닳은 묵주 줄
+KO	n213	지휘자의 선율
 KO	h213	
-KO	n214	결속의 비축구
-KO	h214	두 번째 파수병 처치 후
-KO	n215	잃어버린 벼룩
-KO	h215	우리 안에 갇혀 있음: 부수기
-KO	n216	무거운 묵주 목걸이
-KO	h216	전투 아레나를 돌파하기
-KO	n217	창백 기름
-KO	h217	
-KO	n218	묵주 은닉처
+KO	n214	닳은 묵주 줄
+KO	h214	
+KO	n215	결속의 비축구
+KO	h215	두 번째 파수병 처치 후
+KO	n216	잃어버린 벼룩
+KO	h216	우리 안에 갇혀 있음: 부수기
+KO	n217	무거운 묵주 목걸이
+KO	h217	전투 아레나를 돌파하기
+KO	n218	창백 기름
 KO	h218	
-KO	n219	가면 조각
+KO	n219	묵주 은닉처
 KO	h219	
-KO	n220	묵주 은닉처
+KO	n220	가면 조각
 KO	h220	
 KO	n221	묵주 은닉처
-KO	h221	이 방에서는 발톱 실 사용
-KO	n222	의자
-KO	h222	
-KO	n223	기억 로켓
+KO	h221	
+KO	n222	묵주 은닉처
+KO	h222	이 방에서는 발톱 실 사용
+KO	n223	의자
 KO	h223	
-KO	n224	찬송가 실린더
+KO	n224	기억 로켓
 KO	h224	
-KO	n225	금고지기의 선율
+KO	n225	찬송가 실린더
 KO	h225	
-KO	n226	잃어버린 벼룩
-KO	h226	잠든 벼룩: 깨우기 · 이 방에서는 발톱 실 사용
-KO	n227	무거운 묵주 목걸이
-KO	h227	이 방에서는 발톱 실 사용
-KO	n228	찬송가 실린더
+KO	n226	금고지기의 선율
+KO	h226	
+KO	n227	잃어버린 벼룩
+KO	h227	잠든 벼룩: 깨우기 · 이 방에서는 발톱 실 사용
+KO	n228	무거운 묵주 목걸이
 KO	h228	이 방에서는 발톱 실 사용
-KO	n229	의자
-KO	h229	
-KO	n230	신성한 실린더
+KO	n229	찬송가 실린더
+KO	h229	이 방에서는 발톱 실 사용
+KO	n230	의자
 KO	h230	
-KO	n231	실타래 조각
-KO	h231	이 방에서는 발톱 실 사용
-KO	n232	조각 꾸러미
-KO	h232	
-KO	n233	발톱 거울들
-KO	h233	방의 보스를 쓰러뜨리면 나타남
-KO	n234	깃펜
-KO	h234	
-KO	n235	톱니심장 조각
+KO	n231	신성한 실린더
+KO	h231	
+KO	n232	실타래 조각
+KO	h232	이 방에서는 발톱 실 사용
+KO	n233	조각 꾸러미
+KO	h233	
+KO	n234	발톱 거울들
+KO	h234	방의 보스를 쓰러뜨리면 나타남
+KO	n235	깃펜
 KO	h235	
-KO	n236	실크창
+KO	n236	톱니심장 조각
 KO	h236	
-KO	n237	닳은 묵주 줄
+KO	n237	실크창
 KO	h237	
-KO	n238	의자
+KO	n238	닳은 묵주 줄
 KO	h238	
 KO	n239	의자
 KO	h239	
 KO	n240	의자
 KO	h240	
-KO	n241	십자수
-KO	h241	방의 보스를 쓰러뜨리면 나타남
-KO	n242	실타래 조각
-KO	h242	이 방에서는 발톱 실 사용
-KO	n243	의자
-KO	h243	
-KO	n244	샤크라
+KO	n241	의자
+KO	h241	
+KO	n242	십자수
+KO	h242	방의 보스를 쓰러뜨리면 나타남
+KO	n243	실타래 조각
+KO	h243	이 방에서는 발톱 실 사용
+KO	n244	의자
 KO	h244	
-KO	n245	가면 조각
+KO	n245	샤크라
 KO	h245	
 KO	n246	가면 조각
 KO	h246	
-KO	n247	의자
-KO	h247	이 방에서는 발톱 실 사용
-KO	n248	페이 털 망토
-KO	h248	
-KO	n249	의자
+KO	n247	가면 조각
+KO	h247	
+KO	n248	의자
+KO	h248	이 방에서는 발톱 실 사용
+KO	n249	페이 털 망토
 KO	h249	
-KO	n250	까마귀 증표
-KO	h250	전투 아레나를 돌파하기
-KO	n251	까마귀종
-KO	h251	
-KO	n252	의자
+KO	n250	의자
+KO	h250	
+KO	n251	까마귀 증표
+KO	h251	전투 아레나를 돌파하기
+KO	n252	까마귀종
 KO	h252	
 KO	n253	의자
 KO	h253	
@@ -6996,183 +6996,183 @@ KO	n254	의자
 KO	h254	
 KO	n255	의자
 KO	h255	
-KO	n256	조각 꾸러미
+KO	n256	의자
 KO	h256	
-KO	n257	의자
+KO	n257	조각 꾸러미
 KO	h257	
 KO	n258	의자
 KO	h258	
-KO	n259	집중 타격
+KO	n259	의자
 KO	h259	
-KO	n260	닳은 묵주 줄
+KO	n260	집중 타격
 KO	h260	
-KO	n261	의자
+KO	n261	닳은 묵주 줄
 KO	h261	
-KO	n262	잃어버린 벼룩
-KO	h262	가지에 걸려 있음: 베어내기
-KO	n263	신속 투척기
-KO	h263	
-KO	n264	가면 조각
+KO	n262	의자
+KO	h262	
+KO	n263	잃어버린 벼룩
+KO	h263	가지에 걸려 있음: 베어내기
+KO	n264	신속 투척기
 KO	h264	
-KO	n265	의자
-KO	h265	부술 수 있는 벽이나 바닥 뒤
+KO	n265	가면 조각
+KO	h265	
 KO	n266	의자
-KO	h266	
-KO	n267	뒤틀린 싹
+KO	h266	부술 수 있는 벽이나 바닥 뒤
+KO	n267	의자
 KO	h267	
-KO	n268	기억 로켓
+KO	n268	뒤틀린 싹
 KO	h268	
-KO	n269	샤크라
+KO	n269	기억 로켓
 KO	h269	
 KO	n270	샤크라
 KO	h270	
-KO	n271	기억 로켓
-KO	h271	실에 매달려 있음: 쳐서 떨어뜨리기
-KO	n272	잃어버린 벼룩
-KO	h272	
-KO	n273	추적자의 영혼
+KO	n271	샤크라
+KO	h271	
+KO	n272	기억 로켓
+KO	h272	실에 매달려 있음: 쳐서 떨어뜨리기
+KO	n273	잃어버린 벼룩
 KO	h273	
-KO	n274	망가진 도구
+KO	n274	추적자의 영혼
 KO	h274	
-KO	n275	샤크라
+KO	n275	망가진 도구
 KO	h275	
-KO	n276	닳은 묵주 줄
+KO	n276	샤크라
 KO	h276	
-KO	n277	종의 길
+KO	n277	닳은 묵주 줄
 KO	h277	
-KO	n278	묵주 줄
+KO	n278	종의 길
 KO	h278	
-KO	n279	의자
+KO	n279	묵주 줄
 KO	h279	
-KO	n280	잃어버린 벼룩
-KO	h280	가지에 걸려 있음: 베어내기
-KO	n281	종의 길
-KO	h281	
-KO	n282	의자
+KO	n280	의자
+KO	h280	
+KO	n281	잃어버린 벼룩
+KO	h281	가지에 걸려 있음: 베어내기
+KO	n282	종의 길
 KO	h282	
-KO	n283	매달리기
+KO	n283	의자
 KO	h283	
-KO	n284	꽃의 심장
+KO	n284	매달리기
 KO	h284	
-KO	n285	조각 꾸러미
+KO	n285	꽃의 심장
 KO	h285	
-KO	n286	가면 조각
+KO	n286	조각 꾸러미
 KO	h286	
-KO	n287	샤크라
+KO	n287	가면 조각
 KO	h287	
-KO	n288	묵주 줄
+KO	n288	샤크라
 KO	h288	
-KO	n289	방직자 모형
+KO	n289	묵주 줄
 KO	h289	
-KO	n290	닳은 묵주 줄
-KO	h290	우리 안에 갇혀 있음: 부수기
-KO	n291	조각 꾸러미
+KO	n290	방직자 모형
+KO	h290	
+KO	n291	닳은 묵주 줄
 KO	h291	우리 안에 갇혀 있음: 부수기
-KO	n292	의자
-KO	h292	
-KO	n293	잃어버린 벼룩
-KO	h293	잠든 벼룩: 깨우기
-KO	n294	룬 격노
-KO	h294	
-KO	n295	방직자 모형
+KO	n292	조각 꾸러미
+KO	h292	우리 안에 갇혀 있음: 부수기
+KO	n293	의자
+KO	h293	
+KO	n294	잃어버린 벼룩
+KO	h294	잠든 벼룩: 깨우기
+KO	n295	룬 격노
 KO	h295	
-KO	n296	나태의 열쇠
+KO	n296	방직자 모형
 KO	h296	
-KO	n297	의자
+KO	n297	나태의 열쇠
 KO	h297	
 KO	n298	의자
 KO	h298	
-KO	n299	이단의 열쇠
+KO	n299	의자
 KO	h299	
-KO	n300	변절의 열쇠
-KO	h300	전투 아레나를 돌파하기
-KO	n301	무리어미의 눈
-KO	h301	무리어미 등장 전
-KO	n302	가면 조각
-KO	h302	우리 안에 갇혀 있음: 부수기
-KO	n303	닳은 묵주 줄
-KO	h303	
-KO	n304	석판 지도
+KO	n300	이단의 열쇠
+KO	h300	
+KO	n301	변절의 열쇠
+KO	h301	전투 아레나를 돌파하기
+KO	n302	무리어미의 눈
+KO	h302	무리어미 등장 전
+KO	n303	가면 조각
+KO	h303	우리 안에 갇혀 있음: 부수기
+KO	n304	닳은 묵주 줄
 KO	h304	
-KO	n305	의자
+KO	n305	석판 지도
 KO	h305	
-KO	n306	닳은 묵주 줄
+KO	n306	의자
 KO	h306	
-KO	n307	기억 로켓
+KO	n307	닳은 묵주 줄
 KO	h307	
-KO	n308	의자
+KO	n308	기억 로켓
 KO	h308	
-KO	n309	무거운 묵주 목걸이
+KO	n309	의자
 KO	h309	
-KO	n310	묵주 목걸이
+KO	n310	무거운 묵주 목걸이
 KO	h310	
-KO	n311	가면 조각
+KO	n311	묵주 목걸이
 KO	h311	
-KO	n312	묵주 목걸이
+KO	n312	가면 조각
 KO	h312	
-KO	n313	의자
+KO	n313	묵주 목걸이
 KO	h313	
-KO	n314	잃어버린 벼룩
-KO	h314	잠든 벼룩: 깨우기
+KO	n314	의자
+KO	h314	
 KO	n315	잃어버린 벼룩
-KO	h315	우리 안에 갇혀 있음: 부수기
-KO	n316	의자
-KO	h316	
-KO	n317	실타래 조각
+KO	h315	잠든 벼룩: 깨우기
+KO	n316	잃어버린 벼룩
+KO	h316	우리 안에 갇혀 있음: 부수기
+KO	n317	의자
 KO	h317	
-KO	n318	톱니심장 조각
+KO	n318	실타래 조각
 KO	h318	
-KO	n319	의자
+KO	n319	톱니심장 조각
 KO	h319	
-KO	n320	흰색 열쇠
+KO	n320	의자
 KO	h320	
-KO	n321	실크 심장
-KO	h321	방의 보스를 쓰러뜨리면 나타남
-KO	n322	의자
-KO	h322	
+KO	n321	흰색 열쇠
+KO	h321	
+KO	n322	실크 심장
+KO	h322	방의 보스를 쓰러뜨리면 나타남
 KO	n323	의자
 KO	h323	
-KO	n324	요람 지도
+KO	n324	의자
 KO	h324	
-KO	n325	닳은 묵주 줄
+KO	n325	요람 지도
 KO	h325	
-KO	n326	의자
+KO	n326	닳은 묵주 줄
 KO	h326	
 KO	n327	의자
 KO	h327	
-KO	n328	주술사
+KO	n328	의자
 KO	h328	
-KO	n329	깊은 곳의 애도가
+KO	n329	주술사
 KO	h329	
-KO	n330	의자
+KO	n330	깊은 곳의 애도가
 KO	h330	
-KO	n331	조각 꾸러미
+KO	n331	의자
 KO	h331	
-KO	n332	의자
+KO	n332	조각 꾸러미
 KO	h332	
-KO	n333	닳은 묵주 줄
+KO	n333	의자
 KO	h333	
-KO	n334	찬송가 실린더
+KO	n334	닳은 묵주 줄
 KO	h334	
-KO	n335	기억 로켓
+KO	n335	찬송가 실린더
 KO	h335	
-KO	n336	의자
+KO	n336	기억 로켓
 KO	h336	
-KO	n337	실타래 조각
+KO	n337	의자
 KO	h337	
-KO	n338	닳은 묵주 줄
+KO	n338	실타래 조각
 KO	h338	
-KO	n339	파헤치는 자의 드릴
+KO	n339	닳은 묵주 줄
 KO	h339	
-KO	n340	뼈 두루마리
+KO	n340	파헤치는 자의 드릴
 KO	h340	
-KO	n341	지하 작업장 지도
+KO	n341	뼈 두루마리
 KO	h341	
-KO	n342	의자
-KO	h342	이 방에서는 발톱 실 사용
-KO	n343	온전한 핵
+KO	n342	지하 작업장 지도
+KO	h342	
+KO	n343	의자
 KO	h343	이 방에서는 발톱 실 사용
-KO	n344	설계자의 선율
+KO	n344	온전한 핵
 KO	h344	이 방에서는 발톱 실 사용
 KO	n345	발톱 실
 KO	h345	
@@ -7381,7 +7381,7 @@ ZH	h44
 ZH	n45	灵火提灯
 ZH	h45	击败房间首领后出现
 ZH	n46	唤兽曲
-ZH	h46	
+ZH	h46	击败乘坐钟道时袭击的怪物 · 仅限第三幕
 ZH	n47	念珠藏匿处
 ZH	h47	
 ZH	n48	念珠藏匿处
@@ -7538,261 +7538,261 @@ ZH	n123	灵丝轴碎片
 ZH	h123	
 ZH	n124	纯净核心
 ZH	h124	通过战斗竞技场
-ZH	n125	碎片包
+ZH	n125	建筑师的旋律
 ZH	h125	
-ZH	n126	长椅
+ZH	n126	碎片包
 ZH	h126	
-ZH	n127	机枢核心地图
+ZH	n127	长椅
 ZH	h127	
-ZH	n128	钟道
+ZH	n128	机枢核心地图
 ZH	h128	
-ZH	n129	忆境纪念盒
+ZH	n129	钟道
 ZH	h129	
-ZH	n130	长椅
+ZH	n130	忆境纪念盒
 ZH	h130	
-ZH	n131	朽损念珠串
+ZH	n131	长椅
 ZH	h131	
-ZH	n132	沙克拉
+ZH	n132	朽损念珠串
 ZH	h132	
-ZH	n133	面具碎片
+ZH	n133	沙克拉
 ZH	h133	
-ZH	n134	忆境纪念盒
+ZH	n134	面具碎片
 ZH	h134	
-ZH	n135	走失的跳蚤
+ZH	n135	忆境纪念盒
 ZH	h135	
-ZH	n136	伏特丝
-ZH	h136	击败伏特维姆之后
-ZH	n137	制造金属
-ZH	h137	
-ZH	n138	磁石骰
+ZH	n136	走失的跳蚤
+ZH	h136	
+ZH	n137	伏特丝
+ZH	h137	击败伏特维姆之后
+ZH	n138	制造金属
 ZH	h138	
-ZH	n139	英雄忆痕
+ZH	n139	磁石骰
 ZH	h139	
-ZH	n140	走失的跳蚤
-ZH	h140	沉睡的跳蚤：叫醒它
-ZH	n141	英雄忆痕
-ZH	h141	
-ZH	n142	兽甲碎片
+ZH	n140	英雄忆痕
+ZH	h140	
+ZH	n141	走失的跳蚤
+ZH	h141	沉睡的跳蚤：叫醒它
+ZH	n142	英雄忆痕
 ZH	h142	
-ZH	n143	灰色忆痕
+ZH	n143	兽甲碎片
 ZH	h143	
-ZH	n144	沙克拉
+ZH	n144	灰色忆痕
 ZH	h144	
-ZH	n145	硬壳果
+ZH	n145	沙克拉
 ZH	h145	
-ZH	n146	英雄忆痕
+ZH	n146	硬壳果
 ZH	h146	
-ZH	n147	长椅
-ZH	h147	击败末代裁决者之后
+ZH	n147	英雄忆痕
+ZH	h147	
 ZH	n148	长椅
-ZH	h148	
-ZH	n149	螺切刃
+ZH	h148	击败末代裁决者之后
+ZH	n149	长椅
 ZH	h149	
-ZH	n150	硬壳之心
+ZH	n150	螺切刃
 ZH	h150	
-ZH	n151	苍白之爪
+ZH	n151	硬壳之心
 ZH	h151	
-ZH	n152	沙克拉
+ZH	n152	苍白之爪
 ZH	h152	
-ZH	n153	壳囊
+ZH	n153	沙克拉
 ZH	h153	
-ZH	n154	面具碎片
+ZH	n154	壳囊
 ZH	h154	
-ZH	n155	朽损念珠串
+ZH	n155	面具碎片
 ZH	h155	
-ZH	n156	丝刃冲刺
+ZH	n156	朽损念珠串
 ZH	h156	
-ZH	n157	长椅
+ZH	n157	丝刃冲刺
 ZH	h157	
-ZH	n158	忆境纪念盒
+ZH	n158	长椅
 ZH	h158	
-ZH	n159	钟道
+ZH	n159	忆境纪念盒
 ZH	h159	
-ZH	n160	长椅
+ZH	n160	钟道
 ZH	h160	
-ZH	n161	碎片包
+ZH	n161	长椅
 ZH	h161	
-ZH	n162	燧石板
+ZH	n162	碎片包
 ZH	h162	
-ZH	n163	制造金属
-ZH	h163	在宝箱里 · 此房间需要使用飞针冲刺
-ZH	n164	护佑钟
-ZH	h164	
-ZH	n165	灵丝轴碎片
-ZH	h165	此房间需要使用飞针冲刺
-ZH	n166	走失的跳蚤
-ZH	h166	沉睡的跳蚤：叫醒它
-ZH	n167	长椅
-ZH	h167	
-ZH	n168	面具碎片
+ZH	n163	燧石板
+ZH	h163	
+ZH	n164	制造金属
+ZH	h164	在宝箱里 · 此房间需要使用飞针冲刺
+ZH	n165	护佑钟
+ZH	h165	
+ZH	n166	灵丝轴碎片
+ZH	h166	此房间需要使用飞针冲刺
+ZH	n167	走失的跳蚤
+ZH	h167	沉睡的跳蚤：叫醒它
+ZH	n168	长椅
 ZH	h168	
-ZH	n169	长椅
+ZH	n169	面具碎片
 ZH	h169	
-ZH	n170	兽甲碎片
+ZH	n170	长椅
 ZH	h170	
-ZH	n171	忆境纪念盒
+ZH	n171	兽甲碎片
 ZH	h171	
-ZH	n172	走失的跳蚤
-ZH	h172	沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
-ZH	n173	朽损念珠串
-ZH	h173	
-ZH	n174	简易钥匙
-ZH	h174	拾取罪途的笼子钥匙之前
-ZH	n175	碎片包
-ZH	h175	
-ZH	n176	走失的跳蚤
-ZH	h176	卡在树枝间：砍断树枝
-ZH	n177	钟道
-ZH	h177	
-ZH	n178	沙克拉
+ZH	n172	忆境纪念盒
+ZH	h172	
+ZH	n173	走失的跳蚤
+ZH	h173	沉睡的跳蚤：叫醒它（第三幕时被黑丝包裹）
+ZH	n174	朽损念珠串
+ZH	h174	
+ZH	n175	简易钥匙
+ZH	h175	拾取罪途的笼子钥匙之前
+ZH	n176	碎片包
+ZH	h176	
+ZH	n177	走失的跳蚤
+ZH	h177	卡在树枝间：砍断树枝
+ZH	n178	钟道
 ZH	h178	
-ZH	n179	长椅
+ZH	n179	沙克拉
 ZH	h179	
 ZH	n180	长椅
 ZH	h180	
-ZH	n181	走失的跳蚤
-ZH	h181	沉睡的跳蚤：叫醒它
-ZH	n182	棘刺手环
-ZH	h182	
-ZH	n183	腌淤秽蛆
-ZH	h183	通过战斗竞技场
-ZH	n184	长椅
-ZH	h184	
-ZH	n185	钉刺
+ZH	n181	长椅
+ZH	h181	
+ZH	n182	走失的跳蚤
+ZH	h182	沉睡的跳蚤：叫醒它
+ZH	n183	棘刺手环
+ZH	h183	
+ZH	n184	腌淤秽蛆
+ZH	h184	通过战斗竞技场
+ZH	n185	长椅
 ZH	h185	
-ZH	n186	长椅
+ZH	n186	钉刺
 ZH	h186	
-ZH	n187	沙克拉
+ZH	n187	长椅
 ZH	h187	
-ZH	n188	灵丝轴碎片
+ZH	n188	沙克拉
 ZH	h188	
-ZH	n189	碎片包
+ZH	n189	灵丝轴碎片
 ZH	h189	
-ZH	n190	走失的跳蚤
-ZH	h190	沉睡的跳蚤：叫醒它
-ZH	n191	念珠藏匿处
-ZH	h191	
-ZH	n192	沙克拉
+ZH	n190	碎片包
+ZH	h190	
+ZH	n191	走失的跳蚤
+ZH	h191	沉睡的跳蚤：叫醒它
+ZH	n192	念珠藏匿处
 ZH	h192	
-ZH	n193	碎片包
+ZH	n193	沙克拉
 ZH	h193	
-ZH	n194	朽损念珠串
+ZH	n194	碎片包
 ZH	h194	
-ZH	n195	走失的跳蚤
-ZH	h195	在木桶里：打破木桶
-ZH	n196	三重镖
-ZH	h196	
-ZH	n197	朽损念珠串
+ZH	n195	朽损念珠串
+ZH	h195	
+ZH	n196	走失的跳蚤
+ZH	h196	在木桶里：打破木桶
+ZH	n197	三重镖
 ZH	h197	
-ZH	n198	忆境纪念盒
+ZH	n198	朽损念珠串
 ZH	h198	
-ZH	n199	收割者
+ZH	n199	忆境纪念盒
 ZH	h199	
-ZH	n200	骨卷轴
+ZH	n200	收割者
 ZH	h200	
-ZH	n201	灵丝风暴
+ZH	n201	骨卷轴
 ZH	h201	
-ZH	n202	长椅
+ZH	n202	灵丝风暴
 ZH	h202	
-ZH	n203	忆境纪念盒
+ZH	n203	长椅
 ZH	h203	
-ZH	n204	长椅
-ZH	h204	此房间需要使用飞针冲刺
-ZH	n205	灵丝轴碎片
+ZH	n204	忆境纪念盒
+ZH	h204	
+ZH	n205	长椅
 ZH	h205	此房间需要使用飞针冲刺
-ZH	n206	苍白念珠项链
-ZH	h206	在宝箱里
-ZH	n207	念珠炮
-ZH	h207	
-ZH	n208	长椅
+ZH	n206	灵丝轴碎片
+ZH	h206	此房间需要使用飞针冲刺
+ZH	n207	苍白念珠项链
+ZH	h207	在宝箱里
+ZH	n208	念珠炮
 ZH	h208	
-ZH	n209	工艺材料
+ZH	n209	长椅
 ZH	h209	
-ZH	n210	圣咏音筒
+ZH	n210	工艺材料
 ZH	h210	
-ZH	n211	符文竖琴
+ZH	n211	圣咏音筒
 ZH	h211	
-ZH	n212	指挥家的旋律
+ZH	n212	符文竖琴
 ZH	h212	
-ZH	n213	朽损念珠串
+ZH	n213	指挥家的旋律
 ZH	h213	
-ZH	n214	储备缚丝
-ZH	h214	击败次席戍卫之后
-ZH	n215	走失的跳蚤
-ZH	h215	关在笼子里：打破笼子
-ZH	n216	沉甸甸的念珠项链
-ZH	h216	通过战斗竞技场
-ZH	n217	苍白油
-ZH	h217	
-ZH	n218	念珠藏匿处
+ZH	n214	朽损念珠串
+ZH	h214	
+ZH	n215	储备缚丝
+ZH	h215	击败次席戍卫之后
+ZH	n216	走失的跳蚤
+ZH	h216	关在笼子里：打破笼子
+ZH	n217	沉甸甸的念珠项链
+ZH	h217	通过战斗竞技场
+ZH	n218	苍白油
 ZH	h218	
-ZH	n219	面具碎片
+ZH	n219	念珠藏匿处
 ZH	h219	
-ZH	n220	念珠藏匿处
+ZH	n220	面具碎片
 ZH	h220	
 ZH	n221	念珠藏匿处
-ZH	h221	此房间需要使用飞针冲刺
-ZH	n222	长椅
-ZH	h222	
-ZH	n223	忆境纪念盒
+ZH	h221	
+ZH	n222	念珠藏匿处
+ZH	h222	此房间需要使用飞针冲刺
+ZH	n223	长椅
 ZH	h223	
-ZH	n224	圣咏音筒
+ZH	n224	忆境纪念盒
 ZH	h224	
-ZH	n225	管理员的旋律
+ZH	n225	圣咏音筒
 ZH	h225	
-ZH	n226	走失的跳蚤
-ZH	h226	沉睡的跳蚤：叫醒它 · 此房间需要使用飞针冲刺
-ZH	n227	沉甸甸的念珠项链
-ZH	h227	此房间需要使用飞针冲刺
-ZH	n228	圣咏音筒
+ZH	n226	管理员的旋律
+ZH	h226	
+ZH	n227	走失的跳蚤
+ZH	h227	沉睡的跳蚤：叫醒它 · 此房间需要使用飞针冲刺
+ZH	n228	沉甸甸的念珠项链
 ZH	h228	此房间需要使用飞针冲刺
-ZH	n229	长椅
-ZH	h229	
-ZH	n230	圣歌音筒
+ZH	n229	圣咏音筒
+ZH	h229	此房间需要使用飞针冲刺
+ZH	n230	长椅
 ZH	h230	
-ZH	n231	灵丝轴碎片
-ZH	h231	此房间需要使用飞针冲刺
-ZH	n232	碎片包
-ZH	h232	
-ZH	n233	双生爪镜
-ZH	h233	击败房间首领后出现
-ZH	n234	羽毛笔
-ZH	h234	
-ZH	n235	机心部件
+ZH	n231	圣歌音筒
+ZH	h231	
+ZH	n232	灵丝轴碎片
+ZH	h232	此房间需要使用飞针冲刺
+ZH	n233	碎片包
+ZH	h233	
+ZH	n234	双生爪镜
+ZH	h234	击败房间首领后出现
+ZH	n235	羽毛笔
 ZH	h235	
-ZH	n236	丝之矛
+ZH	n236	机心部件
 ZH	h236	
-ZH	n237	朽损念珠串
+ZH	n237	丝之矛
 ZH	h237	
-ZH	n238	长椅
+ZH	n238	朽损念珠串
 ZH	h238	
 ZH	n239	长椅
 ZH	h239	
 ZH	n240	长椅
 ZH	h240	
-ZH	n241	十字绣
-ZH	h241	击败房间首领后出现
-ZH	n242	灵丝轴碎片
-ZH	h242	此房间需要使用飞针冲刺
-ZH	n243	长椅
-ZH	h243	
-ZH	n244	沙克拉
+ZH	n241	长椅
+ZH	h241	
+ZH	n242	十字绣
+ZH	h242	击败房间首领后出现
+ZH	n243	灵丝轴碎片
+ZH	h243	此房间需要使用飞针冲刺
+ZH	n244	长椅
 ZH	h244	
-ZH	n245	面具碎片
+ZH	n245	沙克拉
 ZH	h245	
 ZH	n246	面具碎片
 ZH	h246	
-ZH	n247	长椅
-ZH	h247	此房间需要使用飞针冲刺
-ZH	n248	雪灵披风
-ZH	h248	
-ZH	n249	长椅
+ZH	n247	面具碎片
+ZH	h247	
+ZH	n248	长椅
+ZH	h248	此房间需要使用飞针冲刺
+ZH	n249	雪灵披风
 ZH	h249	
-ZH	n250	鸦虫忆痕
-ZH	h250	通过战斗竞技场
-ZH	n251	鸦虫钟巢
-ZH	h251	
-ZH	n252	长椅
+ZH	n250	长椅
+ZH	h250	
+ZH	n251	鸦虫忆痕
+ZH	h251	通过战斗竞技场
+ZH	n252	鸦虫钟巢
 ZH	h252	
 ZH	n253	长椅
 ZH	h253	
@@ -7800,183 +7800,183 @@ ZH	n254	长椅
 ZH	h254	
 ZH	n255	长椅
 ZH	h255	
-ZH	n256	碎片包
+ZH	n256	长椅
 ZH	h256	
-ZH	n257	长椅
+ZH	n257	碎片包
 ZH	h257	
 ZH	n258	长椅
 ZH	h258	
-ZH	n259	蓄力斩
+ZH	n259	长椅
 ZH	h259	
-ZH	n260	朽损念珠串
+ZH	n260	蓄力斩
 ZH	h260	
-ZH	n261	长椅
+ZH	n261	朽损念珠串
 ZH	h261	
-ZH	n262	走失的跳蚤
-ZH	h262	卡在树枝间：砍断树枝
-ZH	n263	速射索
-ZH	h263	
-ZH	n264	面具碎片
+ZH	n262	长椅
+ZH	h262	
+ZH	n263	走失的跳蚤
+ZH	h263	卡在树枝间：砍断树枝
+ZH	n264	速射索
 ZH	h264	
-ZH	n265	长椅
-ZH	h265	在可破坏的墙壁或地板后面
+ZH	n265	面具碎片
+ZH	h265	
 ZH	n266	长椅
-ZH	h266	
-ZH	n267	畸芽
+ZH	h266	在可破坏的墙壁或地板后面
+ZH	n267	长椅
 ZH	h267	
-ZH	n268	忆境纪念盒
+ZH	n268	畸芽
 ZH	h268	
-ZH	n269	沙克拉
+ZH	n269	忆境纪念盒
 ZH	h269	
 ZH	n270	沙克拉
 ZH	h270	
-ZH	n271	忆境纪念盒
-ZH	h271	挂在丝线上：击打使其掉落
-ZH	n272	走失的跳蚤
-ZH	h272	
-ZH	n273	追寻者之魂
+ZH	n271	沙克拉
+ZH	h271	
+ZH	n272	忆境纪念盒
+ZH	h272	挂在丝线上：击打使其掉落
+ZH	n273	走失的跳蚤
 ZH	h273	
-ZH	n274	损坏的工具
+ZH	n274	追寻者之魂
 ZH	h274	
-ZH	n275	沙克拉
+ZH	n275	损坏的工具
 ZH	h275	
-ZH	n276	朽损念珠串
+ZH	n276	沙克拉
 ZH	h276	
-ZH	n277	钟道
+ZH	n277	朽损念珠串
 ZH	h277	
-ZH	n278	念珠串
+ZH	n278	钟道
 ZH	h278	
-ZH	n279	长椅
+ZH	n279	念珠串
 ZH	h279	
-ZH	n280	走失的跳蚤
-ZH	h280	卡在树枝间：砍断树枝
-ZH	n281	钟道
-ZH	h281	
-ZH	n282	长椅
+ZH	n280	长椅
+ZH	h280	
+ZH	n281	走失的跳蚤
+ZH	h281	卡在树枝间：砍断树枝
+ZH	n282	钟道
 ZH	h282	
-ZH	n283	蛛攀术
+ZH	n283	长椅
 ZH	h283	
-ZH	n284	花粉之心
+ZH	n284	蛛攀术
 ZH	h284	
-ZH	n285	碎片包
+ZH	n285	花粉之心
 ZH	h285	
-ZH	n286	面具碎片
+ZH	n286	碎片包
 ZH	h286	
-ZH	n287	沙克拉
+ZH	n287	面具碎片
 ZH	h287	
-ZH	n288	念珠串
+ZH	n288	沙克拉
 ZH	h288	
-ZH	n289	编织者雕像
+ZH	n289	念珠串
 ZH	h289	
-ZH	n290	朽损念珠串
-ZH	h290	关在笼子里：打破笼子
-ZH	n291	碎片包
+ZH	n290	编织者雕像
+ZH	h290	
+ZH	n291	朽损念珠串
 ZH	h291	关在笼子里：打破笼子
-ZH	n292	长椅
-ZH	h292	
-ZH	n293	走失的跳蚤
-ZH	h293	沉睡的跳蚤：叫醒它
-ZH	n294	符文之怒
-ZH	h294	
-ZH	n295	编织者雕像
+ZH	n292	碎片包
+ZH	h292	关在笼子里：打破笼子
+ZH	n293	长椅
+ZH	h293	
+ZH	n294	走失的跳蚤
+ZH	h294	沉睡的跳蚤：叫醒它
+ZH	n295	符文之怒
 ZH	h295	
-ZH	n296	怠惰之钥
+ZH	n296	编织者雕像
 ZH	h296	
-ZH	n297	长椅
+ZH	n297	怠惰之钥
 ZH	h297	
 ZH	n298	长椅
 ZH	h298	
-ZH	n299	异端之钥
+ZH	n299	长椅
 ZH	h299	
-ZH	n300	叛教之钥
-ZH	h300	通过战斗竞技场
-ZH	n301	育母之眼
-ZH	h301	育母出现之前
-ZH	n302	面具碎片
-ZH	h302	关在笼子里：打破笼子
-ZH	n303	朽损念珠串
-ZH	h303	
-ZH	n304	罪石牢狱地图
+ZH	n300	异端之钥
+ZH	h300	
+ZH	n301	叛教之钥
+ZH	h301	通过战斗竞技场
+ZH	n302	育母之眼
+ZH	h302	育母出现之前
+ZH	n303	面具碎片
+ZH	h303	关在笼子里：打破笼子
+ZH	n304	朽损念珠串
 ZH	h304	
-ZH	n305	长椅
+ZH	n305	罪石牢狱地图
 ZH	h305	
-ZH	n306	朽损念珠串
+ZH	n306	长椅
 ZH	h306	
-ZH	n307	忆境纪念盒
+ZH	n307	朽损念珠串
 ZH	h307	
-ZH	n308	长椅
+ZH	n308	忆境纪念盒
 ZH	h308	
-ZH	n309	沉甸甸的念珠项链
+ZH	n309	长椅
 ZH	h309	
-ZH	n310	念珠项链
+ZH	n310	沉甸甸的念珠项链
 ZH	h310	
-ZH	n311	面具碎片
+ZH	n311	念珠项链
 ZH	h311	
-ZH	n312	念珠项链
+ZH	n312	面具碎片
 ZH	h312	
-ZH	n313	长椅
+ZH	n313	念珠项链
 ZH	h313	
-ZH	n314	走失的跳蚤
-ZH	h314	沉睡的跳蚤：叫醒它
+ZH	n314	长椅
+ZH	h314	
 ZH	n315	走失的跳蚤
-ZH	h315	关在笼子里：打破笼子
-ZH	n316	长椅
-ZH	h316	
-ZH	n317	灵丝轴碎片
+ZH	h315	沉睡的跳蚤：叫醒它
+ZH	n316	走失的跳蚤
+ZH	h316	关在笼子里：打破笼子
+ZH	n317	长椅
 ZH	h317	
-ZH	n318	机心部件
+ZH	n318	灵丝轴碎片
 ZH	h318	
-ZH	n319	长椅
+ZH	n319	机心部件
 ZH	h319	
-ZH	n320	白愈钥匙
+ZH	n320	长椅
 ZH	h320	
-ZH	n321	丝之心
-ZH	h321	击败房间首领后出现
-ZH	n322	长椅
-ZH	h322	
+ZH	n321	白愈钥匙
+ZH	h321	
+ZH	n322	丝之心
+ZH	h322	击败房间首领后出现
 ZH	n323	长椅
 ZH	h323	
-ZH	n324	摇篮圣所地图
+ZH	n324	长椅
 ZH	h324	
-ZH	n325	朽损念珠串
+ZH	n325	摇篮圣所地图
 ZH	h325	
-ZH	n326	长椅
+ZH	n326	朽损念珠串
 ZH	h326	
 ZH	n327	长椅
 ZH	h327	
-ZH	n328	萨满
+ZH	n328	长椅
 ZH	h328	
-ZH	n329	深邃挽歌
+ZH	n329	萨满
 ZH	h329	
-ZH	n330	长椅
+ZH	n330	深邃挽歌
 ZH	h330	
-ZH	n331	碎片包
+ZH	n331	长椅
 ZH	h331	
-ZH	n332	长椅
+ZH	n332	碎片包
 ZH	h332	
-ZH	n333	朽损念珠串
+ZH	n333	长椅
 ZH	h333	
-ZH	n334	圣咏音筒
+ZH	n334	朽损念珠串
 ZH	h334	
-ZH	n335	忆境纪念盒
+ZH	n335	圣咏音筒
 ZH	h335	
-ZH	n336	长椅
+ZH	n336	忆境纪念盒
 ZH	h336	
-ZH	n337	灵丝轴碎片
+ZH	n337	长椅
 ZH	h337	
-ZH	n338	朽损念珠串
+ZH	n338	灵丝轴碎片
 ZH	h338	
-ZH	n339	掘洞钻
+ZH	n339	朽损念珠串
 ZH	h339	
-ZH	n340	骨卷轴
+ZH	n340	掘洞钻
 ZH	h340	
-ZH	n341	圣堡工厂地图
+ZH	n341	骨卷轴
 ZH	h341	
-ZH	n342	长椅
-ZH	h342	此房间需要使用飞针冲刺
-ZH	n343	纯净核心
+ZH	n342	圣堡工厂地图
+ZH	h342	
+ZH	n343	长椅
 ZH	h343	此房间需要使用飞针冲刺
-ZH	n344	建筑师的旋律
+ZH	n344	纯净核心
 ZH	h344	此房间需要使用飞针冲刺
 ZH	n345	飞针冲刺
 ZH	h345	
@@ -8185,7 +8185,7 @@ ZH_TW	h44
 ZH_TW	n45	靈火提燈
 ZH_TW	h45	擊敗房間首領後出現
 ZH_TW	n46	喚獸曲
-ZH_TW	h46	
+ZH_TW	h46	擊敗乘坐鐘道時襲擊的怪物 · 僅限第三幕
 ZH_TW	n47	念珠藏匿處
 ZH_TW	h47	
 ZH_TW	n48	念珠藏匿處
@@ -8342,261 +8342,261 @@ ZH_TW	n123	靈絲軸碎片
 ZH_TW	h123	
 ZH_TW	n124	純淨核心
 ZH_TW	h124	通過戰鬥競技場
-ZH_TW	n125	碎片包
+ZH_TW	n125	建築師的旋律
 ZH_TW	h125	
-ZH_TW	n126	長椅
+ZH_TW	n126	碎片包
 ZH_TW	h126	
-ZH_TW	n127	機樞核心地圖
+ZH_TW	n127	長椅
 ZH_TW	h127	
-ZH_TW	n128	鐘道
+ZH_TW	n128	機樞核心地圖
 ZH_TW	h128	
-ZH_TW	n129	回憶掛墜盒
+ZH_TW	n129	鐘道
 ZH_TW	h129	
-ZH_TW	n130	長椅
+ZH_TW	n130	回憶掛墜盒
 ZH_TW	h130	
-ZH_TW	n131	殘破念珠串
+ZH_TW	n131	長椅
 ZH_TW	h131	
-ZH_TW	n132	沙克拉
+ZH_TW	n132	殘破念珠串
 ZH_TW	h132	
-ZH_TW	n133	面具碎片
+ZH_TW	n133	沙克拉
 ZH_TW	h133	
-ZH_TW	n134	回憶掛墜盒
+ZH_TW	n134	面具碎片
 ZH_TW	h134	
-ZH_TW	n135	走失的跳蚤
+ZH_TW	n135	回憶掛墜盒
 ZH_TW	h135	
-ZH_TW	n136	雷電纖維
-ZH_TW	h136	擊敗雷電維姆之後
-ZH_TW	n137	工匠金屬
-ZH_TW	h137	
-ZH_TW	n138	磁石骰子
+ZH_TW	n136	走失的跳蚤
+ZH_TW	h136	
+ZH_TW	n137	雷電纖維
+ZH_TW	h137	擊敗雷電維姆之後
+ZH_TW	n138	工匠金屬
 ZH_TW	h138	
-ZH_TW	n139	英雄紀念章
+ZH_TW	n139	磁石骰子
 ZH_TW	h139	
-ZH_TW	n140	走失的跳蚤
-ZH_TW	h140	沉睡的跳蚤：叫醒牠
-ZH_TW	n141	英雄紀念章
-ZH_TW	h141	
-ZH_TW	n142	獸甲碎片
+ZH_TW	n140	英雄紀念章
+ZH_TW	h140	
+ZH_TW	n141	走失的跳蚤
+ZH_TW	h141	沉睡的跳蚤：叫醒牠
+ZH_TW	n142	英雄紀念章
 ZH_TW	h142	
-ZH_TW	n143	灰色紀念章
+ZH_TW	n143	獸甲碎片
 ZH_TW	h143	
-ZH_TW	n144	沙克拉
+ZH_TW	n144	灰色紀念章
 ZH_TW	h144	
-ZH_TW	n145	硬殼果
+ZH_TW	n145	沙克拉
 ZH_TW	h145	
-ZH_TW	n146	英雄紀念章
+ZH_TW	n146	硬殼果
 ZH_TW	h146	
-ZH_TW	n147	長椅
-ZH_TW	h147	擊敗最後裁決者之後
+ZH_TW	n147	英雄紀念章
+ZH_TW	h147	
 ZH_TW	n148	長椅
-ZH_TW	h148	
-ZH_TW	n149	螺切刃
+ZH_TW	h148	擊敗最後裁決者之後
+ZH_TW	n149	長椅
 ZH_TW	h149	
-ZH_TW	n150	硬殼之心
+ZH_TW	n150	螺切刃
 ZH_TW	h150	
-ZH_TW	n151	蒼白之爪
+ZH_TW	n151	硬殼之心
 ZH_TW	h151	
-ZH_TW	n152	沙克拉
+ZH_TW	n152	蒼白之爪
 ZH_TW	h152	
-ZH_TW	n153	甲殼包
+ZH_TW	n153	沙克拉
 ZH_TW	h153	
-ZH_TW	n154	面具碎片
+ZH_TW	n154	甲殼包
 ZH_TW	h154	
-ZH_TW	n155	殘破念珠串
+ZH_TW	n155	面具碎片
 ZH_TW	h155	
-ZH_TW	n156	絲刃衝刺
+ZH_TW	n156	殘破念珠串
 ZH_TW	h156	
-ZH_TW	n157	長椅
+ZH_TW	n157	絲刃衝刺
 ZH_TW	h157	
-ZH_TW	n158	回憶掛墜盒
+ZH_TW	n158	長椅
 ZH_TW	h158	
-ZH_TW	n159	鐘道
+ZH_TW	n159	回憶掛墜盒
 ZH_TW	h159	
-ZH_TW	n160	長椅
+ZH_TW	n160	鐘道
 ZH_TW	h160	
-ZH_TW	n161	碎片包
+ZH_TW	n161	長椅
 ZH_TW	h161	
-ZH_TW	n162	燧石板
+ZH_TW	n162	碎片包
 ZH_TW	h162	
-ZH_TW	n163	工匠金屬
-ZH_TW	h163	在寶箱裡 · 此房間需要使用飛針衝刺
-ZH_TW	n164	護佑鐘
-ZH_TW	h164	
-ZH_TW	n165	靈絲軸碎片
-ZH_TW	h165	此房間需要使用飛針衝刺
-ZH_TW	n166	走失的跳蚤
-ZH_TW	h166	沉睡的跳蚤：叫醒牠
-ZH_TW	n167	長椅
-ZH_TW	h167	
-ZH_TW	n168	面具碎片
+ZH_TW	n163	燧石板
+ZH_TW	h163	
+ZH_TW	n164	工匠金屬
+ZH_TW	h164	在寶箱裡 · 此房間需要使用飛針衝刺
+ZH_TW	n165	護佑鐘
+ZH_TW	h165	
+ZH_TW	n166	靈絲軸碎片
+ZH_TW	h166	此房間需要使用飛針衝刺
+ZH_TW	n167	走失的跳蚤
+ZH_TW	h167	沉睡的跳蚤：叫醒牠
+ZH_TW	n168	長椅
 ZH_TW	h168	
-ZH_TW	n169	長椅
+ZH_TW	n169	面具碎片
 ZH_TW	h169	
-ZH_TW	n170	獸甲碎片
+ZH_TW	n170	長椅
 ZH_TW	h170	
-ZH_TW	n171	回憶掛墜盒
+ZH_TW	n171	獸甲碎片
 ZH_TW	h171	
-ZH_TW	n172	走失的跳蚤
-ZH_TW	h172	沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
-ZH_TW	n173	殘破念珠串
-ZH_TW	h173	
-ZH_TW	n174	簡易鑰匙
-ZH_TW	h174	拾取罪途的籠子鑰匙之前
-ZH_TW	n175	碎片包
-ZH_TW	h175	
-ZH_TW	n176	走失的跳蚤
-ZH_TW	h176	卡在樹枝間：砍斷樹枝
-ZH_TW	n177	鐘道
-ZH_TW	h177	
-ZH_TW	n178	沙克拉
+ZH_TW	n172	回憶掛墜盒
+ZH_TW	h172	
+ZH_TW	n173	走失的跳蚤
+ZH_TW	h173	沉睡的跳蚤：叫醒牠（第三幕時被黑絲包裹）
+ZH_TW	n174	殘破念珠串
+ZH_TW	h174	
+ZH_TW	n175	簡易鑰匙
+ZH_TW	h175	拾取罪途的籠子鑰匙之前
+ZH_TW	n176	碎片包
+ZH_TW	h176	
+ZH_TW	n177	走失的跳蚤
+ZH_TW	h177	卡在樹枝間：砍斷樹枝
+ZH_TW	n178	鐘道
 ZH_TW	h178	
-ZH_TW	n179	長椅
+ZH_TW	n179	沙克拉
 ZH_TW	h179	
 ZH_TW	n180	長椅
 ZH_TW	h180	
-ZH_TW	n181	走失的跳蚤
-ZH_TW	h181	沉睡的跳蚤：叫醒牠
-ZH_TW	n182	棘刺手環
-ZH_TW	h182	
-ZH_TW	n183	醃製泥蛆
-ZH_TW	h183	通過戰鬥競技場
-ZH_TW	n184	長椅
-ZH_TW	h184	
-ZH_TW	n185	釘刺
+ZH_TW	n181	長椅
+ZH_TW	h181	
+ZH_TW	n182	走失的跳蚤
+ZH_TW	h182	沉睡的跳蚤：叫醒牠
+ZH_TW	n183	棘刺手環
+ZH_TW	h183	
+ZH_TW	n184	醃製泥蛆
+ZH_TW	h184	通過戰鬥競技場
+ZH_TW	n185	長椅
 ZH_TW	h185	
-ZH_TW	n186	長椅
+ZH_TW	n186	釘刺
 ZH_TW	h186	
-ZH_TW	n187	沙克拉
+ZH_TW	n187	長椅
 ZH_TW	h187	
-ZH_TW	n188	靈絲軸碎片
+ZH_TW	n188	沙克拉
 ZH_TW	h188	
-ZH_TW	n189	碎片包
+ZH_TW	n189	靈絲軸碎片
 ZH_TW	h189	
-ZH_TW	n190	走失的跳蚤
-ZH_TW	h190	沉睡的跳蚤：叫醒牠
-ZH_TW	n191	念珠藏匿處
-ZH_TW	h191	
-ZH_TW	n192	沙克拉
+ZH_TW	n190	碎片包
+ZH_TW	h190	
+ZH_TW	n191	走失的跳蚤
+ZH_TW	h191	沉睡的跳蚤：叫醒牠
+ZH_TW	n192	念珠藏匿處
 ZH_TW	h192	
-ZH_TW	n193	碎片包
+ZH_TW	n193	沙克拉
 ZH_TW	h193	
-ZH_TW	n194	殘破念珠串
+ZH_TW	n194	碎片包
 ZH_TW	h194	
-ZH_TW	n195	走失的跳蚤
-ZH_TW	h195	在木桶裡：打破木桶
-ZH_TW	n196	三重釘
-ZH_TW	h196	
-ZH_TW	n197	殘破念珠串
+ZH_TW	n195	殘破念珠串
+ZH_TW	h195	
+ZH_TW	n196	走失的跳蚤
+ZH_TW	h196	在木桶裡：打破木桶
+ZH_TW	n197	三重釘
 ZH_TW	h197	
-ZH_TW	n198	回憶掛墜盒
+ZH_TW	n198	殘破念珠串
 ZH_TW	h198	
-ZH_TW	n199	收割者
+ZH_TW	n199	回憶掛墜盒
 ZH_TW	h199	
-ZH_TW	n200	骸骨卷軸
+ZH_TW	n200	收割者
 ZH_TW	h200	
-ZH_TW	n201	靈絲風暴
+ZH_TW	n201	骸骨卷軸
 ZH_TW	h201	
-ZH_TW	n202	長椅
+ZH_TW	n202	靈絲風暴
 ZH_TW	h202	
-ZH_TW	n203	回憶掛墜盒
+ZH_TW	n203	長椅
 ZH_TW	h203	
-ZH_TW	n204	長椅
-ZH_TW	h204	此房間需要使用飛針衝刺
-ZH_TW	n205	靈絲軸碎片
+ZH_TW	n204	回憶掛墜盒
+ZH_TW	h204	
+ZH_TW	n205	長椅
 ZH_TW	h205	此房間需要使用飛針衝刺
-ZH_TW	n206	蒼白念珠項鍊
-ZH_TW	h206	在寶箱裡
-ZH_TW	n207	念珠炮
-ZH_TW	h207	
-ZH_TW	n208	長椅
+ZH_TW	n206	靈絲軸碎片
+ZH_TW	h206	此房間需要使用飛針衝刺
+ZH_TW	n207	蒼白念珠項鍊
+ZH_TW	h207	在寶箱裡
+ZH_TW	n208	念珠炮
 ZH_TW	h208	
-ZH_TW	n209	工藝材料
+ZH_TW	n209	長椅
 ZH_TW	h209	
-ZH_TW	n210	聖詠音筒
+ZH_TW	n210	工藝材料
 ZH_TW	h210	
-ZH_TW	n211	符文豎琴
+ZH_TW	n211	聖詠音筒
 ZH_TW	h211	
-ZH_TW	n212	指揮家的旋律
+ZH_TW	n212	符文豎琴
 ZH_TW	h212	
-ZH_TW	n213	殘破念珠串
+ZH_TW	n213	指揮家的旋律
 ZH_TW	h213	
-ZH_TW	n214	儲備縛絲
-ZH_TW	h214	擊敗第二戍衛之後
-ZH_TW	n215	走失的跳蚤
-ZH_TW	h215	關在籠子裡：打破籠子
-ZH_TW	n216	沉甸甸的念珠項鍊
-ZH_TW	h216	通過戰鬥競技場
-ZH_TW	n217	蒼白油
-ZH_TW	h217	
-ZH_TW	n218	念珠藏匿處
+ZH_TW	n214	殘破念珠串
+ZH_TW	h214	
+ZH_TW	n215	儲備縛絲
+ZH_TW	h215	擊敗第二戍衛之後
+ZH_TW	n216	走失的跳蚤
+ZH_TW	h216	關在籠子裡：打破籠子
+ZH_TW	n217	沉甸甸的念珠項鍊
+ZH_TW	h217	通過戰鬥競技場
+ZH_TW	n218	蒼白油
 ZH_TW	h218	
-ZH_TW	n219	面具碎片
+ZH_TW	n219	念珠藏匿處
 ZH_TW	h219	
-ZH_TW	n220	念珠藏匿處
+ZH_TW	n220	面具碎片
 ZH_TW	h220	
 ZH_TW	n221	念珠藏匿處
-ZH_TW	h221	此房間需要使用飛針衝刺
-ZH_TW	n222	長椅
-ZH_TW	h222	
-ZH_TW	n223	回憶掛墜盒
+ZH_TW	h221	
+ZH_TW	n222	念珠藏匿處
+ZH_TW	h222	此房間需要使用飛針衝刺
+ZH_TW	n223	長椅
 ZH_TW	h223	
-ZH_TW	n224	聖詠音筒
+ZH_TW	n224	回憶掛墜盒
 ZH_TW	h224	
-ZH_TW	n225	管理員的旋律
+ZH_TW	n225	聖詠音筒
 ZH_TW	h225	
-ZH_TW	n226	走失的跳蚤
-ZH_TW	h226	沉睡的跳蚤：叫醒牠 · 此房間需要使用飛針衝刺
-ZH_TW	n227	沉甸甸的念珠項鍊
-ZH_TW	h227	此房間需要使用飛針衝刺
-ZH_TW	n228	聖詠音筒
+ZH_TW	n226	管理員的旋律
+ZH_TW	h226	
+ZH_TW	n227	走失的跳蚤
+ZH_TW	h227	沉睡的跳蚤：叫醒牠 · 此房間需要使用飛針衝刺
+ZH_TW	n228	沉甸甸的念珠項鍊
 ZH_TW	h228	此房間需要使用飛針衝刺
-ZH_TW	n229	長椅
-ZH_TW	h229	
-ZH_TW	n230	聖歌音筒
+ZH_TW	n229	聖詠音筒
+ZH_TW	h229	此房間需要使用飛針衝刺
+ZH_TW	n230	長椅
 ZH_TW	h230	
-ZH_TW	n231	靈絲軸碎片
-ZH_TW	h231	此房間需要使用飛針衝刺
-ZH_TW	n232	碎片包
-ZH_TW	h232	
-ZH_TW	n233	雙生爪鏡
-ZH_TW	h233	擊敗房間首領後出現
-ZH_TW	n234	羽毛筆
-ZH_TW	h234	
-ZH_TW	n235	機心部件
+ZH_TW	n231	聖歌音筒
+ZH_TW	h231	
+ZH_TW	n232	靈絲軸碎片
+ZH_TW	h232	此房間需要使用飛針衝刺
+ZH_TW	n233	碎片包
+ZH_TW	h233	
+ZH_TW	n234	雙生爪鏡
+ZH_TW	h234	擊敗房間首領後出現
+ZH_TW	n235	羽毛筆
 ZH_TW	h235	
-ZH_TW	n236	絲之矛
+ZH_TW	n236	機心部件
 ZH_TW	h236	
-ZH_TW	n237	殘破念珠串
+ZH_TW	n237	絲之矛
 ZH_TW	h237	
-ZH_TW	n238	長椅
+ZH_TW	n238	殘破念珠串
 ZH_TW	h238	
 ZH_TW	n239	長椅
 ZH_TW	h239	
 ZH_TW	n240	長椅
 ZH_TW	h240	
-ZH_TW	n241	十字繡
-ZH_TW	h241	擊敗房間首領後出現
-ZH_TW	n242	靈絲軸碎片
-ZH_TW	h242	此房間需要使用飛針衝刺
-ZH_TW	n243	長椅
-ZH_TW	h243	
-ZH_TW	n244	沙克拉
+ZH_TW	n241	長椅
+ZH_TW	h241	
+ZH_TW	n242	十字繡
+ZH_TW	h242	擊敗房間首領後出現
+ZH_TW	n243	靈絲軸碎片
+ZH_TW	h243	此房間需要使用飛針衝刺
+ZH_TW	n244	長椅
 ZH_TW	h244	
-ZH_TW	n245	面具碎片
+ZH_TW	n245	沙克拉
 ZH_TW	h245	
 ZH_TW	n246	面具碎片
 ZH_TW	h246	
-ZH_TW	n247	長椅
-ZH_TW	h247	此房間需要使用飛針衝刺
-ZH_TW	n248	雪靈斗篷
-ZH_TW	h248	
-ZH_TW	n249	長椅
+ZH_TW	n247	面具碎片
+ZH_TW	h247	
+ZH_TW	n248	長椅
+ZH_TW	h248	此房間需要使用飛針衝刺
+ZH_TW	n249	雪靈斗篷
 ZH_TW	h249	
-ZH_TW	n250	鴉蟲紀念章
-ZH_TW	h250	通過戰鬥競技場
-ZH_TW	n251	鴉蟲鐘巢
-ZH_TW	h251	
-ZH_TW	n252	長椅
+ZH_TW	n250	長椅
+ZH_TW	h250	
+ZH_TW	n251	鴉蟲紀念章
+ZH_TW	h251	通過戰鬥競技場
+ZH_TW	n252	鴉蟲鐘巢
 ZH_TW	h252	
 ZH_TW	n253	長椅
 ZH_TW	h253	
@@ -8604,183 +8604,183 @@ ZH_TW	n254	長椅
 ZH_TW	h254	
 ZH_TW	n255	長椅
 ZH_TW	h255	
-ZH_TW	n256	碎片包
+ZH_TW	n256	長椅
 ZH_TW	h256	
-ZH_TW	n257	長椅
+ZH_TW	n257	碎片包
 ZH_TW	h257	
 ZH_TW	n258	長椅
 ZH_TW	h258	
-ZH_TW	n259	蓄力斬
+ZH_TW	n259	長椅
 ZH_TW	h259	
-ZH_TW	n260	殘破念珠串
+ZH_TW	n260	蓄力斬
 ZH_TW	h260	
-ZH_TW	n261	長椅
+ZH_TW	n261	殘破念珠串
 ZH_TW	h261	
-ZH_TW	n262	走失的跳蚤
-ZH_TW	h262	卡在樹枝間：砍斷樹枝
-ZH_TW	n263	速射索
-ZH_TW	h263	
-ZH_TW	n264	面具碎片
+ZH_TW	n262	長椅
+ZH_TW	h262	
+ZH_TW	n263	走失的跳蚤
+ZH_TW	h263	卡在樹枝間：砍斷樹枝
+ZH_TW	n264	速射索
 ZH_TW	h264	
-ZH_TW	n265	長椅
-ZH_TW	h265	在可破壞的牆壁或地板後面
+ZH_TW	n265	面具碎片
+ZH_TW	h265	
 ZH_TW	n266	長椅
-ZH_TW	h266	
-ZH_TW	n267	畸芽
+ZH_TW	h266	在可破壞的牆壁或地板後面
+ZH_TW	n267	長椅
 ZH_TW	h267	
-ZH_TW	n268	回憶掛墜盒
+ZH_TW	n268	畸芽
 ZH_TW	h268	
-ZH_TW	n269	沙克拉
+ZH_TW	n269	回憶掛墜盒
 ZH_TW	h269	
 ZH_TW	n270	沙克拉
 ZH_TW	h270	
-ZH_TW	n271	回憶掛墜盒
-ZH_TW	h271	掛在絲線上：擊打使其掉落
-ZH_TW	n272	走失的跳蚤
-ZH_TW	h272	
-ZH_TW	n273	追尋者之魂
+ZH_TW	n271	沙克拉
+ZH_TW	h271	
+ZH_TW	n272	回憶掛墜盒
+ZH_TW	h272	掛在絲線上：擊打使其掉落
+ZH_TW	n273	走失的跳蚤
 ZH_TW	h273	
-ZH_TW	n274	損壞的工具
+ZH_TW	n274	追尋者之魂
 ZH_TW	h274	
-ZH_TW	n275	沙克拉
+ZH_TW	n275	損壞的工具
 ZH_TW	h275	
-ZH_TW	n276	殘破念珠串
+ZH_TW	n276	沙克拉
 ZH_TW	h276	
-ZH_TW	n277	鐘道
+ZH_TW	n277	殘破念珠串
 ZH_TW	h277	
-ZH_TW	n278	念珠串
+ZH_TW	n278	鐘道
 ZH_TW	h278	
-ZH_TW	n279	長椅
+ZH_TW	n279	念珠串
 ZH_TW	h279	
-ZH_TW	n280	走失的跳蚤
-ZH_TW	h280	卡在樹枝間：砍斷樹枝
-ZH_TW	n281	鐘道
-ZH_TW	h281	
-ZH_TW	n282	長椅
+ZH_TW	n280	長椅
+ZH_TW	h280	
+ZH_TW	n281	走失的跳蚤
+ZH_TW	h281	卡在樹枝間：砍斷樹枝
+ZH_TW	n282	鐘道
 ZH_TW	h282	
-ZH_TW	n283	蛛攀術
+ZH_TW	n283	長椅
 ZH_TW	h283	
-ZH_TW	n284	花粉之心
+ZH_TW	n284	蛛攀術
 ZH_TW	h284	
-ZH_TW	n285	碎片包
+ZH_TW	n285	花粉之心
 ZH_TW	h285	
-ZH_TW	n286	面具碎片
+ZH_TW	n286	碎片包
 ZH_TW	h286	
-ZH_TW	n287	沙克拉
+ZH_TW	n287	面具碎片
 ZH_TW	h287	
-ZH_TW	n288	念珠串
+ZH_TW	n288	沙克拉
 ZH_TW	h288	
-ZH_TW	n289	編織者雕像
+ZH_TW	n289	念珠串
 ZH_TW	h289	
-ZH_TW	n290	殘破念珠串
-ZH_TW	h290	關在籠子裡：打破籠子
-ZH_TW	n291	碎片包
+ZH_TW	n290	編織者雕像
+ZH_TW	h290	
+ZH_TW	n291	殘破念珠串
 ZH_TW	h291	關在籠子裡：打破籠子
-ZH_TW	n292	長椅
-ZH_TW	h292	
-ZH_TW	n293	走失的跳蚤
-ZH_TW	h293	沉睡的跳蚤：叫醒牠
-ZH_TW	n294	符文之怒
-ZH_TW	h294	
-ZH_TW	n295	編織者雕像
+ZH_TW	n292	碎片包
+ZH_TW	h292	關在籠子裡：打破籠子
+ZH_TW	n293	長椅
+ZH_TW	h293	
+ZH_TW	n294	走失的跳蚤
+ZH_TW	h294	沉睡的跳蚤：叫醒牠
+ZH_TW	n295	符文之怒
 ZH_TW	h295	
-ZH_TW	n296	怠惰之鑰
+ZH_TW	n296	編織者雕像
 ZH_TW	h296	
-ZH_TW	n297	長椅
+ZH_TW	n297	怠惰之鑰
 ZH_TW	h297	
 ZH_TW	n298	長椅
 ZH_TW	h298	
-ZH_TW	n299	異端之鑰
+ZH_TW	n299	長椅
 ZH_TW	h299	
-ZH_TW	n300	叛教之鑰
-ZH_TW	h300	通過戰鬥競技場
-ZH_TW	n301	育母之眼
-ZH_TW	h301	育母出現之前
-ZH_TW	n302	面具碎片
-ZH_TW	h302	關在籠子裡：打破籠子
-ZH_TW	n303	殘破念珠串
-ZH_TW	h303	
-ZH_TW	n304	罪石牢獄地圖
+ZH_TW	n300	異端之鑰
+ZH_TW	h300	
+ZH_TW	n301	叛教之鑰
+ZH_TW	h301	通過戰鬥競技場
+ZH_TW	n302	育母之眼
+ZH_TW	h302	育母出現之前
+ZH_TW	n303	面具碎片
+ZH_TW	h303	關在籠子裡：打破籠子
+ZH_TW	n304	殘破念珠串
 ZH_TW	h304	
-ZH_TW	n305	長椅
+ZH_TW	n305	罪石牢獄地圖
 ZH_TW	h305	
-ZH_TW	n306	殘破念珠串
+ZH_TW	n306	長椅
 ZH_TW	h306	
-ZH_TW	n307	回憶掛墜盒
+ZH_TW	n307	殘破念珠串
 ZH_TW	h307	
-ZH_TW	n308	長椅
+ZH_TW	n308	回憶掛墜盒
 ZH_TW	h308	
-ZH_TW	n309	沉甸甸的念珠項鍊
+ZH_TW	n309	長椅
 ZH_TW	h309	
-ZH_TW	n310	念珠項鍊
+ZH_TW	n310	沉甸甸的念珠項鍊
 ZH_TW	h310	
-ZH_TW	n311	面具碎片
+ZH_TW	n311	念珠項鍊
 ZH_TW	h311	
-ZH_TW	n312	念珠項鍊
+ZH_TW	n312	面具碎片
 ZH_TW	h312	
-ZH_TW	n313	長椅
+ZH_TW	n313	念珠項鍊
 ZH_TW	h313	
-ZH_TW	n314	走失的跳蚤
-ZH_TW	h314	沉睡的跳蚤：叫醒牠
+ZH_TW	n314	長椅
+ZH_TW	h314	
 ZH_TW	n315	走失的跳蚤
-ZH_TW	h315	關在籠子裡：打破籠子
-ZH_TW	n316	長椅
-ZH_TW	h316	
-ZH_TW	n317	靈絲軸碎片
+ZH_TW	h315	沉睡的跳蚤：叫醒牠
+ZH_TW	n316	走失的跳蚤
+ZH_TW	h316	關在籠子裡：打破籠子
+ZH_TW	n317	長椅
 ZH_TW	h317	
-ZH_TW	n318	機心部件
+ZH_TW	n318	靈絲軸碎片
 ZH_TW	h318	
-ZH_TW	n319	長椅
+ZH_TW	n319	機心部件
 ZH_TW	h319	
-ZH_TW	n320	白色鑰匙
+ZH_TW	n320	長椅
 ZH_TW	h320	
-ZH_TW	n321	絲之心
-ZH_TW	h321	擊敗房間首領後出現
-ZH_TW	n322	長椅
-ZH_TW	h322	
+ZH_TW	n321	白色鑰匙
+ZH_TW	h321	
+ZH_TW	n322	絲之心
+ZH_TW	h322	擊敗房間首領後出現
 ZH_TW	n323	長椅
 ZH_TW	h323	
-ZH_TW	n324	搖籃聖所地圖
+ZH_TW	n324	長椅
 ZH_TW	h324	
-ZH_TW	n325	殘破念珠串
+ZH_TW	n325	搖籃聖所地圖
 ZH_TW	h325	
-ZH_TW	n326	長椅
+ZH_TW	n326	殘破念珠串
 ZH_TW	h326	
 ZH_TW	n327	長椅
 ZH_TW	h327	
-ZH_TW	n328	薩滿
+ZH_TW	n328	長椅
 ZH_TW	h328	
-ZH_TW	n329	深邃輓歌
+ZH_TW	n329	薩滿
 ZH_TW	h329	
-ZH_TW	n330	長椅
+ZH_TW	n330	深邃輓歌
 ZH_TW	h330	
-ZH_TW	n331	碎片包
+ZH_TW	n331	長椅
 ZH_TW	h331	
-ZH_TW	n332	長椅
+ZH_TW	n332	碎片包
 ZH_TW	h332	
-ZH_TW	n333	殘破念珠串
+ZH_TW	n333	長椅
 ZH_TW	h333	
-ZH_TW	n334	聖詠音筒
+ZH_TW	n334	殘破念珠串
 ZH_TW	h334	
-ZH_TW	n335	回憶掛墜盒
+ZH_TW	n335	聖詠音筒
 ZH_TW	h335	
-ZH_TW	n336	長椅
+ZH_TW	n336	回憶掛墜盒
 ZH_TW	h336	
-ZH_TW	n337	靈絲軸碎片
+ZH_TW	n337	長椅
 ZH_TW	h337	
-ZH_TW	n338	殘破念珠串
+ZH_TW	n338	靈絲軸碎片
 ZH_TW	h338	
-ZH_TW	n339	掘洞鑽
+ZH_TW	n339	殘破念珠串
 ZH_TW	h339	
-ZH_TW	n340	骸骨卷軸
+ZH_TW	n340	掘洞鑽
 ZH_TW	h340	
-ZH_TW	n341	下層工廠地圖
+ZH_TW	n341	骸骨卷軸
 ZH_TW	h341	
-ZH_TW	n342	長椅
-ZH_TW	h342	此房間需要使用飛針衝刺
-ZH_TW	n343	純淨核心
+ZH_TW	n342	下層工廠地圖
+ZH_TW	h342	
+ZH_TW	n343	長椅
 ZH_TW	h343	此房間需要使用飛針衝刺
-ZH_TW	n344	建築師的旋律
+ZH_TW	n344	純淨核心
 ZH_TW	h344	此房間需要使用飛針衝刺
 ZH_TW	n345	飛針衝刺
 ZH_TW	h345	

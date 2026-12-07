@@ -26,8 +26,8 @@ GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"], "abili
            ("belltown_shrine", "Boss Scene", [60.82, 17.69], "hasNeedolin", ["boss"], "ability", None, None),
            ("weave_10", "Eva (Crest Upgrade Shrine)", [92.0, 10.93], "HasBoundCrestUpgrader", [], "melody", None, "Canto de las sílfides"),
            ("tut_04", "Snail Shamans Set", [47.96, 6.74], "hasNeedolinMemoryPowerup", [], "melody", None, "Elegía de lo profundo"),
-           ("belltown_basement", "Bone Beast NPC", [17.73, 95.22], "UnlockedFastTravelTeleport", [], "melody", None, "Llamada bestial"),
-           ("under_17", "Architect NPC", [76.82, 27.17], "HasMelodyArchitect", [], "melody", None, "Melodía de la Arquitecta"),
+           ("belltown_basement", "Bone Beast NPC", [17.73, 95.22], "UnlockedFastTravelTeleport", ["bellEater"], "melody", None, "Llamada bestial"),
+           ("cog_09", "puzzle cylinders", [29.86, 68.62], "HasMelodyArchitect", [], "melody", None, "Melodía de la Arquitecta"),
            ("hang_12", "Last Conductor NPC", [12.17, 8.1], "HasMelodyConductor", [], "melody", None, "Melodía del Director"),
            ("library_08", "Librarian", [29.49, 11.73], "HasMelodyLibrarian", [], "melody", None, "Melodía de la Guardiana")]
 # Weaver shrine "Ability" enum (GlobalEnums.WeaverSpireAbility) read from each scene's FSM -> PlayerData bool + icon item.
@@ -42,7 +42,7 @@ MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover 
 HINT = {"boss": "Aparece al derrotar al jefe de la sala", "arena": "Supera la arena de combate", "cage": "Está en una jaula: rómpela",
         "reward": "Recompensa de un evento o personaje", "hanging": "Cuelga de un hilo: golpéalo para que caiga", "sleeping": "Pulga dormida: despiértala",
         "barrel": "Dentro de un barril: rómpelo", "branches": "Atrapada entre ramas: córtalas", "blackthread": "Envuelta en seda negra", "sleepingAct3": "Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)",
-        "chest": "Dentro de un cofre", "wall": "Tras una pared o suelo rompible"}
+        "chest": "Dentro de un cofre", "bellEater": "Derrota a la criatura que ataca la Vía Campana al viajar", "wall": "Tras una pared o suelo rompible"}
 
 
 def words(s):
@@ -99,7 +99,7 @@ ONE_OFF = {"tool", "relic", "memento", "map", "crest", "ability", "melody"}  # u
 items = []
 for scene, sv in scenes.items():
     real = sv["scene"]
-    granted = [{"c": "Granted", "go": go, "pos": p, "key": None, "req": [], "hint": h, "pd": pd, "cat": c, "icon": ic, "name": n}
+    granted = [{"c": "Granted", "go": go, "pos": p, "key": None, "req": ["blackThreadWorld"] if "bellEater" in h else [], "hint": h, "pd": pd, "cat": c, "icon": ic, "name": n}
                for s, go, p, pd, h, c, ic, n in GRANTED if s == scene]
     for e in sv["objs"] + granted:
         c, go = e["c"], re.sub(r" \(\d+\)$", "", e["go"])

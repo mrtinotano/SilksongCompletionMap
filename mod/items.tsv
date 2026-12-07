@@ -44,7 +44,7 @@ locket	-1.387	-5.539	Crest Socket Unlocker	Belltown	Collectable Item Pickup		Cre
 rosary	-0.911	-4.158	Alijo de rosarios							Belltown
 flea	-2.139	-3.447	Pulga perdida			SavedFlea_Belltown_04				Belltown
 tool	-1.796	-2.220	Wisp Lantern	Belltown_08	Lantern Item		Wisp Lantern	item	Aparece al derrotar al jefe de la sala	Wisp
-melody	-1.474	-6.158	Llamada bestial			UnlockedFastTravelTeleport		item		Belltown
+melody	-1.474	-6.158	Llamada bestial			UnlockedFastTravelTeleport		item	Derrota a la criatura que ataca la Vía Campana al viajar · Solo en el Acto 3	Belltown
 rosary	-1.644	-9.311	Alijo de rosarios							Belltown
 rosary	-1.638	-7.525	Alijo de rosarios							Belltown
 tool	-2.834	-6.122	Harpoon	Belltown_Room_shellwood	Collectable Item Pickup		Harpoon	item		Shellwood
@@ -123,6 +123,7 @@ bench	23.900	-4.859	Banco							Clover
 map	23.998	-4.865	Clover Map	Clover_20	Collectable Item Pickup	HasCloverMap	Clover Map	item		Clover
 spool	4.682	5.332	Fragmento de carrete	Cog_07	Silk Spool		Silk Spool			Cog
 misc	3.280	5.107	Pristine Core	Cog_07	Collectable Item Pickup		Pristine Core		Supera la arena de combate	Cog
+melody	2.602	11.924	Melodía de la Arquitecta			HasMelodyArchitect		item		Cog
 shards	1.284	7.490	Shard Pouch	Cog_10	Collectable Item Pickup		Shard Pouch			Cog
 bench	2.288	7.491	Banco							Cog
 map	2.322	7.842	Cog Map			HasCogMap	Cog Map	item		Cog
@@ -342,7 +343,6 @@ relic	-4.684	-0.101	Bone Record Understore Map Room	Under_16	Collectable Item Pi
 map	-4.779	0.240	Understore Map			HasCitadelUnderstoreMap	Understore Map	item		Under
 bench	3.440	1.202	Banco						En esta sala se usa Clawline (garfio)	Under
 misc	4.101	1.372	Pristine Core	Under_17	Collectable Item Pickup		Pristine Core		En esta sala se usa Clawline (garfio)	Under
-melody	4.125	1.438	Melodía de la Arquitecta			HasMelodyArchitect		item	En esta sala se usa Clawline (garfio)	Under
 ability	3.254	0.353	Santuario: Clawline (garfio)			hasHarpoonDash		item		Under
 shards	3.384	0.702	Shard Pouch	Under_18	Collectable Item Pickup (1)		Shard Pouch		En esta sala se usa Clawline (garfio)	Under
 craftmetal	2.967	-0.136	Tool Metal	Under_19b	Collectable Item Pickup - Tool Metal		Tool Metal			Under
