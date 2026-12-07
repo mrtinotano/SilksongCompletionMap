@@ -1,0 +1,106 @@
+<!-- Written by tools/readme.py: edit there, not here. -->
+<p align="center">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map">
+</p>
+
+<h1 align="center">Silksong 100% Map</h1>
+
+<p align="center">
+  <b>Interaktive Karte zu Hollow Knight: Silksong, 100-%-Guide und Mod im Spiel.</b><br>
+  Alle Sammelobjekte auf der Karte des Spiels, mit den Icons des Spiels und wie man sie bekommt, in den 11 Sprachen des Spiels.
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/"><img src="https://img.shields.io/badge/web-map-c9a46b?style=flat-square" alt="Interaktive Karte"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><img src="https://img.shields.io/github/v/release/mrtinotano/SilksongCompletionMap?style=flat-square&label=mod&color=c9a46b" alt="mod"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases"><img src="https://img.shields.io/github/downloads/mrtinotano/SilksongCompletionMap/total?style=flat-square&color=4a4a4a" alt="downloads"></a>
+  <img src="https://img.shields.io/badge/languages-11-4a4a4a?style=flat-square" alt="11">
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/mrtinotano/SilksongCompletionMap?style=flat-square&color=4a4a4a" alt="MIT"></a>
+  <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+</p>
+
+<p align="center">
+  <a href="../README.md">English</a> ·
+  <a href="../readme/README.es.md">Español</a> ·
+  <a href="../readme/README.fr.md">Français</a> ·
+  <b>Deutsch</b> ·
+  <a href="../readme/README.it.md">Italiano</a> ·
+  <a href="../readme/README.pt.md">Português (Brasil)</a> ·
+  <a href="../readme/README.ru.md">Русский</a> ·
+  <a href="../readme/README.ja.md">日本語</a> ·
+  <a href="../readme/README.ko.md">한국어</a> ·
+  <a href="../readme/README.zh.md">简体中文</a> ·
+  <a href="../readme/README.zh-TW.md">繁體中文</a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=de"><b>Interaktive Karte</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><b>Mod herunterladen</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose">Falsches Objekt melden</a> ·
+  <a href="https://ko-fi.com/adriamartin">Spenden</a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=de"><img src="../web/img/og.png" width="860" alt="Silksong 100 % Karte — Interaktiver Sammelobjekt-Guide"></a>
+</p>
+
+## Highlights
+- **Alle Sammelobjekte für 100 %:** Maskenscherben, Spulenfragmente, Verlorene Flöhe, Werkzeuge, Wappen, Fähigkeiten, Seidenherzen, Medaillons, Relikte, Andenken, Karten, Handwerksmetall, Bleiches Öl, Schlüssel.
+- **Die Karte und Icons des Spiels:** jeder Raum wie im Spiel gezeichnet, jedes Objekt mit seinem Icon. Die Positionen stammen aus den Spieldateien, nicht aus Wikis.
+- **Wie man es bekommt:** Boss, Arena oder Käfig, benötigte Fähigkeiten, Objekte nur in Akt 3 und andere Bedingungen; dazu ein Tab Läden mit dem Angebot jedes Händlers und den Preisen.
+- **In den 11 Sprachen des Spiels**, mit den offiziellen Namen von Objekten, Gebieten und Figuren.
+- **Fortschritt gespeichert** im Browser, mit Export und Import. Als App installierbar; funktioniert offline.
+- **Mod im Spiel (BepInEx 5):** dieselben Icons auf Silksongs eigener Karte, Gesammeltes wird anhand deines Spielstands von selbst ausgeblendet, und **F9** zeigt, was in deinem Gebiet noch fehlt.
+
+Fanprojekt, nicht mit Team Cherry verbunden oder von ihnen unterstützt. Kartengrafik, Icons und Spieltexte sind (c) Team Cherry; siehe [LICENSE](../LICENSE) und [NOTICE.md](../NOTICE.md).
+
+## Webkarte
+- Öffne sie unter [https://mrtinotano.github.io/SilksongCompletionMap/web/](https://mrtinotano.github.io/SilksongCompletionMap/web/) und wähle oben links deine Sprache.
+- Mausrad zum Zoomen, Ziehen zum Verschieben, Klick auf ein Icon für Details, Doppelklick zum Abhaken.
+- Standardmäßig ausgeblendete Extras: Bänke, Rosenkränze, Panzerscherben und anderes.
+
+## Mod im Spiel
+1. Installiere [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) im Spielordner und starte das Spiel einmal.
+2. Lade `Silksong100Map.zip` von [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases/latest) herunter und entpacke es nach `BepInEx/plugins/Silksong100Map/`.
+3. Öffne die Karte im Inventar.
+
+Was du schon hast, wird von selbst ausgeblendet: Der Mod liest deinen Spielstand (Raum-Flags, Flöhe, Fähigkeiten, Karten, Werkzeuge, Wappen, Relikte und Andenken). Das F9-Fenster folgt der Spielsprache.
+
+**F6** Markierungen ein/aus · **F7** Extras · **F8** Diagnose im Log · **F9** was in diesem Gebiet fehlt und wie man es bekommt · **F10** auch Gesammeltes zeigen
+
+## Bekannte Einschränkungen
+- Objekte aus Quests, von Bossen oder aus Dialogen ohne Objekt im Raum sind nicht auf der Karte (Käufe schon, im Tab Läden).
+- Die Hinweise werden aus den Spieldaten gebaut (Boss des Raums, Arena, Käfig, Bedingungen); sie sind kein handgeschriebener Guide.
+- Räume, die die Spielkarte nicht zeichnet, erscheinen als gestrichelter Umriss geschätzter Größe.
+- Zwei Seidenherzen, Bänke, Rosenkranz-Verstecke und Shakra lassen sich nicht als gesammelt erkennen und bleiben sichtbar.
+- Texte, die nicht aus dem Spiel stammen (Oberfläche, Hinweise und Bedingungen), sind eigene Übersetzungen.
+
+## Feedback
+Ein Objekt am falschen Ort, eines fehlt oder eine Idee? [Erstelle ein Issue](https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose) (für jeden Fall gibt es ein Formular).
+
+## Für Entwickler
+Alles stammt aus dem installierten Spiel: Die Skripte in `tools/` (Python, UnityPy) erzeugen die Daten neu, sodass neue Objekte und Gebiete aus Patches oder DLC durch erneutes Ausführen hinzukommen.
+
+| Ordner | Inhalt |
+|---|---|
+| `web/` | Die interaktive Karte (HTML und JS, ohne Abhängigkeiten), als App installierbar. |
+| `web/data/` | `items.json` (382 Orte), `rooms.json`, `map.json`, `shops.json` und `i18n/` (11 Sprachen). |
+| `web/img/` | `map.webp` (die Spielkarte) und `icons/`. |
+| `mod/` | Das BepInEx-5-Plugin: `powershell -File mod/build.ps1` baut es mit dem `csc.exe` von .NET Framework (kein SDK nötig). |
+| `tools/` | Die Skripte, die die Spieldateien lesen; `readme.py` schreibt diese READMEs. |
+
+Die Webseite lokal: `python -m http.server` im Repo-Stamm, dann `http://localhost:8000/web/` öffnen.
+
+Daten neu erzeugen:
+```powershell
+pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
+cd tools
+python index_assets.py; python extract.py; python mapx.py
+python build_data.py .; python shops.py .
+python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
+```
+
+## Unterstützen
+Karte und Mod sind kostenlos und werbefrei. Wenn sie dir zu 100 % verholfen haben und du dich bedanken möchtest, kannst du [mir auf Ko-fi einen Kaffee spendieren](https://ko-fi.com/adriamartin). Danke!
+
+<a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>

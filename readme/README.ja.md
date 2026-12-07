@@ -1,0 +1,106 @@
+<!-- Written by tools/readme.py: edit there, not here. -->
+<p align="center">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map">
+</p>
+
+<h1 align="center">Silksong 100% Map</h1>
+
+<p align="center">
+  <b>Hollow Knight: Silksong のインタラクティブマップ、100%攻略ガイド、ゲーム内MOD。</b><br>
+  ゲーム本来の地図に全収集物を、ゲームのアイコンと入手方法つきで表示。ゲームと同じ11言語に対応。
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/"><img src="https://img.shields.io/badge/web-map-c9a46b?style=flat-square" alt="インタラクティブマップ"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><img src="https://img.shields.io/github/v/release/mrtinotano/SilksongCompletionMap?style=flat-square&label=mod&color=c9a46b" alt="mod"></a>
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases"><img src="https://img.shields.io/github/downloads/mrtinotano/SilksongCompletionMap/total?style=flat-square&color=4a4a4a" alt="downloads"></a>
+  <img src="https://img.shields.io/badge/languages-11-4a4a4a?style=flat-square" alt="11">
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/mrtinotano/SilksongCompletionMap?style=flat-square&color=4a4a4a" alt="MIT"></a>
+  <a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+</p>
+
+<p align="center">
+  <a href="../README.md">English</a> ·
+  <a href="../readme/README.es.md">Español</a> ·
+  <a href="../readme/README.fr.md">Français</a> ·
+  <a href="../readme/README.de.md">Deutsch</a> ·
+  <a href="../readme/README.it.md">Italiano</a> ·
+  <a href="../readme/README.pt.md">Português (Brasil)</a> ·
+  <a href="../readme/README.ru.md">Русский</a> ·
+  <b>日本語</b> ·
+  <a href="../readme/README.ko.md">한국어</a> ·
+  <a href="../readme/README.zh.md">简体中文</a> ·
+  <a href="../readme/README.zh-TW.md">繁體中文</a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><b>インタラクティブマップ</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/releases/latest"><b>MODをダウンロード</b></a> ·
+  <a href="https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose">間違いを報告</a> ·
+  <a href="https://ko-fi.com/adriamartin">寄付</a>
+</p>
+
+<p align="center">
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><img src="../web/img/og.png" width="860" alt="Silksong 100% マップ — 収集物インタラクティブガイド"></a>
+</p>
+
+## 特長
+- **100%に必要な全収集物:** 仮面の欠片、スプールの欠片、迷子のノミ、ツール、紋章、能力、シルクの心臓、ロケット、遺物、形見、地図、クラフト用金属、青白い油、鍵。
+- **ゲームの地図とアイコン:** 各部屋をゲームどおりに描画し、各アイテムにゲーム内アイコンを表示。位置はWikiではなくゲームファイルから取得。
+- **入手方法:** ボス、アリーナ、檻、必要な能力、第3幕限定のアイテムなどの条件。さらに「ショップ」タブで各商人の品物と値段を確認できます。
+- **ゲームと同じ11言語**に対応し、アイテム・エリア・キャラクターは公式名称。
+- **進行状況を保存**（ブラウザ内、エクスポート／インポート可）。アプリとしてインストールでき、オフラインでも動作。
+- **ゲーム内MOD（BepInEx 5）:** Silksong の地図に同じアイコンを表示。入手済みはセーブデータから自動で非表示になり、**F9** で現在のエリアの未入手一覧を表示。
+
+非公式のファンメイド作品で、Team Cherry とは関係なく、承認も受けていません。地図の絵、アイコン、ゲーム内テキストは (c) Team Cherry です。[LICENSE](../LICENSE) と [NOTICE.md](../NOTICE.md) を参照。
+
+## Webマップ
+- [https://mrtinotano.github.io/SilksongCompletionMap/web/](https://mrtinotano.github.io/SilksongCompletionMap/web/) を開き、左上で言語を選びます。
+- ホイールでズーム、ドラッグで移動、アイコンをクリックで詳細、ダブルクリックでチェック。
+- 初期状態で非表示の追加項目: ベンチ、ロザリオ、殻の欠片など。
+
+## ゲーム内MOD
+1. [BepInEx 5](https://github.com/BepInEx/BepInEx/releases)（x64）をゲームフォルダに入れ、一度ゲームを起動します。
+2. [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases/latest) から `Silksong100Map.zip` をダウンロードし、`BepInEx/plugins/Silksong100Map/` に展開します。
+3. インベントリの地図を開きます。
+
+入手済みのものは自動で隠れます。MODはセーブデータ（部屋のフラグ、ノミ、能力、地図、ツール、紋章、遺物、形見）を読みます。F9パネルはゲームの言語に従います。
+
+**F6** マーカー表示切替 · **F7** 追加項目 · **F8** ログに診断を出力 · **F9** このエリアの未入手と入手方法 · **F10** 入手済みも表示
+
+## 既知の制限
+- クエスト・ボス・会話で入手し、部屋に物体がないアイテムは地図に載りません（購入品は「ショップ」タブにあります）。
+- ヒントはゲームデータ（部屋のボス、アリーナ、檻、条件）から生成しており、手書きのガイドではありません。
+- ゲームの地図に描かれない部屋は、推定サイズの破線の枠で表示します。
+- シルクの心臓2つ、ベンチ、ロザリオの隠し場所、シャクラは入手判定ができないため常に表示されます。
+- ゲーム由来でないテキスト（UI、ヒント、条件）は独自の翻訳です。
+
+## フィードバック
+場所の間違い、抜け、アイデアがあれば [Issue を作成](https://github.com/mrtinotano/SilksongCompletionMap/issues/new/choose) してください（ケースごとにフォームがあります）。
+
+## 開発者向け
+すべてインストール済みのゲームから取得します。`tools/` のスクリプト（Python、UnityPy）でデータを再生成できるので、パッチやDLCの新アイテム・新エリアも再実行で追加できます。
+
+| フォルダ | 内容 |
+|---|---|
+| `web/` | インタラクティブマップ（HTMLとJS、依存なし）。アプリとしてインストール可能。 |
+| `web/data/` | `items.json`（382か所）、`rooms.json`、`map.json`、`shops.json`、`i18n/`（11言語）。 |
+| `web/img/` | `map.webp`（ゲームの地図）と `icons/`。 |
+| `mod/` | BepInEx 5 プラグイン。`powershell -File mod/build.ps1` で .NET Framework の `csc.exe` を使ってビルド（SDK不要）。 |
+| `tools/` | ゲームファイルを読むスクリプト。`readme.py` がこれらの README を書き出します。 |
+
+ローカルで動かすには、リポジトリのルートで `python -m http.server` を実行し `http://localhost:8000/web/` を開きます。
+
+データの再生成:
+```powershell
+pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
+cd tools
+python index_assets.py; python extract.py; python mapx.py
+python build_data.py .; python shops.py .
+python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
+```
+
+## 支援
+マップとMODは無料・広告なしです。100%達成の役に立ち、お礼をしたいと思ったら [Ko-fi でコーヒーをおごって](https://ko-fi.com/adriamartin) いただけると嬉しいです。ありがとうございます！
+
+<a href="https://ko-fi.com/adriamartin"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
