@@ -79,7 +79,7 @@ rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_
 spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown
 bench	-1.924	-10.549	Banco							Bone
 tool	-1.551	-10.148	Straight Pin	Bone_12	Collectable Item Pickup Pin		Straight Pin	item		Bone
-craftmetal	-1.850	-10.520	Material de fabricación	Bone_12	Ladybug Craft Pickup					Bone
+misc	-1.850	-10.520	Tool Pouch	Bone_12	Ladybug Craft Pickup		Tool Pouch Pickup			Bone
 misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Condición: skull king defeated	Bone
 tool	-7.166	-10.160	Bone Necklace	Bone_17	Collectable Item Pickup		Bone Necklace	item		Bone
 locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate	Bone
@@ -88,7 +88,6 @@ rosary	6.261	-9.689	Rosary Set Frayed	Bone_East_04b	Collectable Item Pickup		Ros
 ability	4.637	-10.318	Santuario: Swift Step (carrera)			hasDash		item		Dock
 flea	3.474	-9.909	Pulga perdida			SavedFlea_Bone_East_05			Dentro de un barril: rómpelo	Dock
 tool	12.424	-10.837	Weighted Anklet	Bone_East_07	Collectable Item Pickup		Weighted Anklet	item	Condición: mort kept weighted anklet	Wilds
-silkheart	14.220	-12.468	Corazón de seda				Silk Heart		Aparece al derrotar al jefe de la sala	Wilds
 flea	15.767	-9.439	Pulga perdida			SavedFlea_Bone_East_10_Church			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Wilds
 bench	13.579	-9.736	Banco							Wilds
 spool	4.214	-13.068	Fragmento de carrete	Bone_East_13	Silk Spool		Silk Spool			Dock
@@ -205,7 +204,7 @@ spool	-1.332	12.461	Fragmento de carrete	Hang_03_top	Silk Spool		Silk Spool		En 
 rosary	-0.044	8.781	Rosary Set Huge White	Hang_06_bank	Collectable Item Pickup		Rosary_Set_Huge_White		Dentro de un cofre	Hang
 tool	-0.581	8.462	Rosary Cannon	Hang_06_bank	Rosary Cannon Pickup		Rosary Cannon	item		Hang
 bench	1.217	8.473	Banco							Hang
-craftmetal	-0.282	10.378	Material de fabricación							Hang
+tool	-0.282	10.378	Cogfly				Cogwork Flier	item		Hang
 relic	0.134	9.486	Psalm Cylinder Hang	Hang_10	Collectable Item Pickup		Psalm Cylinder Hang	item		Hang
 relic	-2.481	8.595	Weaver Record Conductor	Hang_12	Collectable Item Pickup		Weaver Record Conductor	item		Hang
 melody	-2.539	8.653	Melodía del Director			HasMelodyConductor		item		Hang
@@ -367,6 +366,6 @@ rosary	1.045	-3.832	Rosary Set Frayed	Wisp_03	Collectable Item Pickup		Rosary_Se
 crest	0.820	-4.390	Emblema de la Bruja				Witch	item	Recompensa de un evento o personaje	Greymoor
 bench	4.124	-2.561	Banco							Wisp
 craftmetal	1.807	-1.116	Tool Metal	Wisp_05	Collectable Item Pickup - Tool Metal		Tool Metal			Wisp
-craftmetal	1.027	-3.535	Material de fabricación							Greymoor
+tool	1.027	-3.535	Pimpillo				Pimpilo	item		Greymoor
 mask	7.475	-1.818	Fragmento de máscara	Wisp_07	Heart Piece		Heart Piece			Wisp
 relic	4.594	-0.869	Bone Record Wisp Top	Wisp_08	Collectable Item Pickup		Bone Record Wisp Top	item		Wisp

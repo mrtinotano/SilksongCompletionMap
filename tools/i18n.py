@@ -38,6 +38,7 @@ ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKI
         "HasMelodyLibrarian": "Quests/SQ_MELODY_LIBRARIAN_NAME", "hasSilkBomb": "UI/INV_NAME_SKILL_SILKBOMB", "hasSilkBossNeedle": "UI/INV_NAME_SKILL_SILKBOSS_NEEDLE"}
 CAT_NAME = {"bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
             "spool": "UI/INV_NAME_SPOOL_PIECE_HALF", "silkheart": "Prompts/MEMORY_MSG_TITLE_SILKHEART"}
+NAMEKEY = {"Pimpilo": "Tools/PIMPILO_NAME", "Cogwork Flier": "Tools/COGWORK_FLIER_NAME", "Tool Pouch Pickup": "UI/INV_NAME_TOOLPOUCH"}  # no icon of their own in icons.json
 CAT_ONE = {"rosary": "one.rosary", "craftmetal": "one.craft", "flea": "one.flea", "crest": "one.crest", "ability": "one.ability"}
 ABIL_IMG = {"hasDash": "Ability Sprint", "hasWalljump": "Ability Wall Jump", "hasHarpoonDash": "Ability Harpoon Dash", "hasSuperJump": "Ability Super Jump", "hasNeedolin": "Ability Needolin", "hasDoubleJump": "Ability Faydown Cloak", "hasBrolly": "Ability Drifters Cloak", "hasChargeSlash": "Ability Needle Strike",
             "HasBoundCrestUpgrader": "Melody Sylphsong", "hasNeedolinMemoryPowerup": "Melody Elegy", "UnlockedFastTravelTeleport": "Melody Beastling Call",
@@ -48,7 +49,7 @@ VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja
           "Jubilana": "CITY_MERCHANT", "Mercader de la Senda del Cazador": "ANT_MERCHANT", "Mort": "PILGRIM_REST_SHOP", "Pebb": "BB_SHOPKEEP",
           "Shakra": "MAPPER"}  # Titles sheet: <KEY>_SUPER + _MAIN + _SUB
 for i in items:
-    i["nk"] = ((icons.get(i["icon"]) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
+    i["nk"] = (NAMEKEY.get(i["icon"]) or (icons.get(i["icon"]) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
                or CAT_NAME.get(i["cat"]) or "ui:" + CAT_ONE.get(i["cat"], "cat." + i["cat"]))
     i["img"] = i["icon"] if i["icon"] in ICONS else ABIL_IMG.get(i["pd"]) or CAT_IMG.get(i["cat"])
 for s in shops:

@@ -1774,8 +1774,8 @@
 },
 {
 "id": "bone_12:Ladybug Craft Pickup",
-"cat": "craftmetal",
-"name": "Material de fabricación",
+"cat": "misc",
+"name": "Tool Pouch",
 "scene": "Bone_12",
 "room": "Bone_12",
 "area": "Bone",
@@ -1788,12 +1788,12 @@
 "Ladybug Craft Pickup"
 ],
 "pd": null,
-"icon": null,
+"icon": "Tool Pouch Pickup",
 "check": null,
 "req": [],
 "hint": [],
-"nk": "ui:one.craft",
-"img": "Tool Metal"
+"nk": "UI/INV_NAME_TOOLPOUCH",
+"img": "Tool Pouch Pickup"
 },
 {
 "id": "bone_15:Collectable Item Pickup",
@@ -1977,28 +1977,6 @@
 "hint": [],
 "nk": "Tools/WEIGHTED_ANKLET_NAME",
 "img": "Weighted Anklet"
-},
-{
-"id": "bone_east_08:Silk Heart",
-"cat": "silkheart",
-"name": "Corazón de seda",
-"scene": "Bone_East_08",
-"room": "Bone_East_08",
-"area": "Wilds",
-"u": 0.5398,
-"v": 0.312,
-"x": -379.828,
-"y": 54.288,
-"key": null,
-"pd": null,
-"icon": "Silk Heart",
-"check": null,
-"req": [],
-"hint": [
-"boss"
-],
-"nk": "Prompts/MEMORY_MSG_TITLE_SILKHEART",
-"img": "Silk Heart"
 },
 {
 "id": "bone_east_10_church:Flea Rescue BlackSilk",
@@ -4576,8 +4554,8 @@
 },
 {
 "id": "hang_09:Craft Pickup",
-"cat": "craftmetal",
-"name": "Material de fabricación",
+"cat": "tool",
+"name": "Cogfly",
 "scene": "Hang_09",
 "room": "Hang_09",
 "area": "Hang",
@@ -4587,12 +4565,12 @@
 "y": 77.134,
 "key": null,
 "pd": null,
-"icon": null,
-"check": null,
+"icon": "Cogwork Flier",
+"check": "item",
 "req": [],
 "hint": [],
-"nk": "ui:one.craft",
-"img": "Tool Metal"
+"nk": "Tools/COGWORK_FLIER_NAME",
+"img": null
 },
 {
 "id": "hang_10:Collectable Item Pickup",
@@ -8155,8 +8133,8 @@
 },
 {
 "id": "wisp_06:Craft Pickup",
-"cat": "craftmetal",
-"name": "Material de fabricación",
+"cat": "tool",
+"name": "Pimpillo",
 "scene": "Wisp_06",
 "room": "Wisp_06",
 "area": "Greymoor",
@@ -8166,12 +8144,12 @@
 "y": 63.221,
 "key": null,
 "pd": null,
-"icon": null,
-"check": null,
+"icon": "Pimpilo",
+"check": "item",
 "req": [],
 "hint": [],
-"nk": "ui:one.craft",
-"img": "Tool Metal"
+"nk": "Tools/PIMPILO_NAME",
+"img": null
 },
 {
 "id": "wisp_07:Heart Piece",

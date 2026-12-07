@@ -36,6 +36,8 @@ SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("has
           "abyss_08": ("hasSuperJump", None)}
 CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c": ("Reaper", "Emblema del Segador"), "ant_19": ("Warrior", "Emblema de la Bestia"),
          "under_20": ("Toolmaster", "Emblema del Arquitecto"), "tut_04": ("Spell", "Emblema del Chamán"), "tut_05": ("Spell", "Emblema del Chamán")}
+# only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
+CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
 SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower"}
 MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover Map": "HasCloverMap", "Cog Map": "HasCogMap",
           "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap"}
@@ -123,9 +125,10 @@ for scene, sv in scenes.items():
             name = "Santuario: " + ABIL_NAME[pd] if pd else "Santuario tejedor"
         elif c == "Granted": cat, pd, icon, name = e["cat"], e["pd"], e["icon"], e["name"] or ABIL_NAME[e["pd"]]
         elif go == "Silk Needle Spell Get": cat, name, pd, icon = "ability", "Pale Nails", "hasSilkBossNeedle", "Silk Boss Needle"
-        elif go == "Silk Heart": cat, name, pd, icon = "silkheart", "Corazón de seda", SILK_HEART.get(scene), "Silk Heart"
+        elif go == "Silk Heart" and scene != "bone_east_08": cat, name, pd, icon = "silkheart", "Corazón de seda", SILK_HEART.get(scene), "Silk Heart"
         elif go.startswith("Mapper"): cat, name = "mapper", "Shakra (mapas)"
-        elif go in ("Craft Pickup", "Ladybug Craft Pickup"): cat, name = "craftmetal", "Material de fabricación"
+        # crafting benches (Pimpillo, Cogfly) and Loddie's Tool Pouch prize, not Craftmetal
+        elif go in ("Craft Pickup", "Ladybug Craft Pickup"): cat, name, icon = CRAFT[scene]
         else: continue
         size = sv["size"]; room, b = room_for(scene)
         if not size or not room or not size[0] or "IsDemoMode" in e["req"]: continue
