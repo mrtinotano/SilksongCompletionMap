@@ -8,7 +8,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.9")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.10")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
