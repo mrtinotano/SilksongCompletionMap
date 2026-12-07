@@ -80,6 +80,10 @@ for sub in (False, True):
         if l["sub"] == sub: area_key.setdefault(l["area"], l["key"])
 gmap["areaKey"] = area_key
 
+# How to get each item, from the wiki (tools/howto.json): {NAME} / {MAP_ZONE} become the game's own names in each language
+HOW = json.load(open(os.path.join(HERE, "howto.json"), encoding="utf-8"))
+HOWN = HOW.pop("_names")
+assert set(HOW) <= {i["id"] for i in items}, set(HOW) - {i["id"] for i in items}
 keys = {i["nk"] for i in items} | {s["nk"] for s in shops if s["nk"]}
 os.makedirs(os.path.join(D, "i18n"), exist_ok=True)
 out = {}
@@ -95,7 +99,9 @@ for lang, u in ui.items():
         conds[f], conds["!" + f] = (u[t].replace("{x}", a["x"]).replace("{y}", a.get("y", "")) for t in (pos, neg))
     zones = dict(L["Map Zones"], SURFACE=get("MainMenu/UI_MENU_STYLE_SURFACE"))
     names = {k: get(k) for k in keys if not k.startswith("ui:") and get(k)}
-    out[lang] = {"ui": u, "names": names, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
+    fill = lambda m: get(HOWN[m[1]]) if m[1] in HOWN else zones[m[1]]
+    how = {k: re.sub(r"\{(\w+)\}", fill, v[lang]) for k, v in HOW.items()}
+    out[lang] = {"ui": u, "names": names, "how": how, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
     json.dump(out[lang], open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # Mod texts: lang, key, text. n<i> / h<i> = name / hints of line i of items.tsv (same order as items.json).
 with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
@@ -112,7 +118,7 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         rows += [("z" + a, d["zones"][k]) for a, k in area_key.items()]
         for n, i in enumerate(items):
             rows += [(f"n{n}", T[i["nk"][3:]] if i["nk"].startswith("ui:") else d["names"][i["nk"]]),
-                     (f"h{n}", " · ".join(dict.fromkeys([T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
+                     (f"h{n}", " · ".join(dict.fromkeys([d["how"].get(i["id"])] * (i["id"] in d["how"]) + [T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
 json.dump(items, open(os.path.join(D, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(shops, open(os.path.join(D, "shops.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

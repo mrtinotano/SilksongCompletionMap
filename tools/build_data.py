@@ -86,7 +86,6 @@ def cat_from_item(name, klass):
     if klass == "CollectableItemMemento": return "memento"
     if name == "Crest Socket Unlocker": return "locket"
     if name.endswith(" Map") and klass == "PlayerDataCollectable": return "map"
-    if name == "Cog Heart Pieces": return "mask"
     if name == "Tool Metal": return "craftmetal"
     if name == "Pale_Oil": return "paleoil"
     if name.startswith("Rosary_Set"): return "rosary"

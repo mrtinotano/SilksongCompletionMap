@@ -682,7 +682,7 @@
 },
 {
 "id": "arborium_10:Collectable Item Pickup",
-"cat": "mask",
+"cat": "misc",
 "name": "Cog Heart Pieces",
 "scene": "Arborium_10",
 "room": "Arborium_10",
@@ -5224,7 +5224,7 @@
 },
 {
 "id": "library_16:Collectable Item Pickup",
-"cat": "mask",
+"cat": "misc",
 "name": "Cog Heart Pieces",
 "scene": "Library_16",
 "room": "Library_16",
@@ -7048,7 +7048,7 @@
 },
 {
 "id": "song_26:Collectable Item Pickup",
-"cat": "mask",
+"cat": "misc",
 "name": "Cog Heart Pieces",
 "scene": "Song_26",
 "room": "Song_26",

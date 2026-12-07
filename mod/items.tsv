@@ -28,7 +28,7 @@ misc	6.801	10.539	Materium	Arborium_07	Collectable Item Pickup Materium		Materiu
 tool	7.605	10.530	Lightning Rod	Arborium_07	Collectable Item Pickup Battle		Lightning Rod	item	Supera la arena de combate	Arborium
 flea	5.688	11.306	Pulga gigante			uncagedGiantFlea			Está en una jaula: rómpela	Arborium
 spool	3.887	8.945	Fragmento de carrete	Arborium_09	Silk Spool		Silk Spool			Arborium
-mask	8.079	9.099	Cog Heart Pieces	Arborium_10	Collectable Item Pickup		Cog Heart Pieces			Arborium
+misc	8.079	9.099	Cog Heart Pieces	Arborium_10	Collectable Item Pickup		Cog Heart Pieces			Arborium
 shards	11.179	8.690	Shard Pouch	Arborium_11	Collectable Item Pickup		Shard Pouch			Arborium
 relic	-13.121	-8.652	Seal Chit Aspid 01	Aspid_01	Collectable Item Pickup (2)		Seal Chit Aspid_01	item		Bonetown
 bench	-7.137	-9.257	Banco							Bone
@@ -234,7 +234,7 @@ spool	5.964	-0.321	Fragmento de carrete	Library_11b	Silk Spool		Silk Spool		En e
 shards	10.192	1.681	Shard Pouch	Library_12	Collectable Item Pickup		Shard Pouch			Under
 tool	6.725	4.787	Dazzle Bind Upgraded	Library_13	Re-Entry Pickup Upgrade		Dazzle Bind Upgraded	item	Aparece al derrotar al jefe de la sala	Library
 misc	7.847	5.188	Trobbio Quill Red	Library_13b	Collectable Item Pickup - Quill Red		Trobbio Quill Red			Library
-mask	8.343	4.564	Cog Heart Pieces	Library_16	Collectable Item Pickup		Cog Heart Pieces			Library
+misc	8.343	4.564	Cog Heart Pieces	Library_16	Collectable Item Pickup		Cog Heart Pieces			Library
 ability	-11.391	-8.374	Santuario: Silkspear			hasNeedleThrow	Silk Spear	item		Bonetown
 rosary	-12.330	-8.600	Rosary Set Frayed	Mosstown_02	Collectable Item Pickup		Rosary_Set_Frayed			Bonetown
 bench	-9.859	-8.755	Banco							Bonetown
@@ -317,7 +317,7 @@ flea	-0.541	7.835	Pulga perdida			SavedFlea_Song_11			Pulga dormida: despiértal
 flea	-1.797	6.644	Pulga perdida			SavedFlea_Song_14			Está en una jaula: rómpela	Song
 bench	0.687	5.840	Banco							Song
 spool	-7.057	2.164	Fragmento de carrete	Song_19_entrance	Silk Spool		Silk Spool			Song_Gate
-mask	-3.722	6.892	Cog Heart Pieces	Song_26	Collectable Item Pickup		Cog Heart Pieces			Song
+misc	-3.722	6.892	Cog Heart Pieces	Song_26	Collectable Item Pickup		Cog Heart Pieces			Song
 bench	8.205	7.749	Banco							Song
 key	9.238	7.742	Ward Key	Song_Enclave	Collectable Item Pickup	collectedWardKey	Ward Key			Song
 silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart		Aparece al derrotar al jefe de la sala	Cradle
