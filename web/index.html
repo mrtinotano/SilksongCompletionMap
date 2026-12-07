@@ -178,7 +178,7 @@ function render(){
 }
 function drawCats(){
   const box=$("#cats");box.replaceChildren();let tt=0,td=0;
-  for(const [k,col] of Object.entries(COL)){
+  for(const k in COL){
     const all=items.filter(i=>i.cat==k);if(!all.length)continue;const d=all.filter(i=>done.has(i.id)).length;
     if(!OFF_BY_DEFAULT.has(k)){tt+=all.length;td+=d}
     const row=document.createElement("label");row.className="cat";
