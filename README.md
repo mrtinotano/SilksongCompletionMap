@@ -1,4 +1,4 @@
-# Silksong 100% — Mapa interactivo
+﻿# Silksong 100% — Mapa interactivo
 
 Mapa interactivo para completar **Hollow Knight: Silksong** al 100%, con web/app instalable y un mod que pinta los coleccionables dentro del mapa del propio juego.
 
@@ -33,7 +33,7 @@ La pestaña **Tiendas** lista lo que se compra (máscaras, carretes, herramienta
 2. Descarga `Silksong100Map.zip` de [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases) y descomprímelo en `BepInEx/plugins/Silksong100Map/` (`Silksong100Map.dll` + `items.tsv`).
 3. Abre el mapa del inventario.
 
-Teclas: **F6** muestra/oculta los puntos · **F7** alterna extras (bancos, rosarios…).
+Teclas: **F6** muestra/oculta los puntos · **F7** alterna extras (bancos, rosarios…) · **F8** escribe un diagnóstico en el log.
 
 Compilar: `powershell -File mod/build.ps1` (usa el `csc.exe` de .NET Framework; no necesita SDK).
 
@@ -51,7 +51,7 @@ python build_data.py .; python shops.py .
 - Los objetos que se obtienen por misiones, jefes o diálogos sin un objeto físico en la escena no aparecen en el mapa (las compras sí, en la pestaña Tiendas).
 - Algunos santuarios de habilidad y emblemas no tienen nombre concreto porque el juego asigna la recompensa dentro de la FSM.
 - Las salas sin sprite de mapa (santuarios, salas pequeñas) se dibujan con tamaño estimado (borde discontinuo).
-- Los nombres de objetos son los internos del juego (en inglés); las zonas están traducidas.
+- Los nombres de objetos son los internos del juego (en inglés); las zonas usan los nombres oficiales en español.
 - El mod aún no detecta qué has recogido: muestra todos los puntos.
 
 Proyecto de fans sin relación con Team Cherry. No incluye ningún recurso gráfico ni de audio del juego.

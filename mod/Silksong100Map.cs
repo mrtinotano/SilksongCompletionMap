@@ -1,6 +1,6 @@
 // Silksong 100% Map — BepInEx 5 plugin.
 // Draws a coloured dot for every 100% collectible on the in-game map (inventory map pane).
-// F6: show / hide markers. F7: toggle "100% only" vs every category (benches, rosaries...).
+// F6: show / hide markers. F7: toggle "100% only" vs every category (benches, rosaries...). F8: log diagnostics.
 using System.Collections.Generic;
 using System.IO;
 using BepInEx;
@@ -45,6 +45,7 @@ public class Silksong100Map : BaseUnityPlugin
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.F6)) { show = !show; if (root) root.SetActive(show); }
+        if (Input.GetKeyDown(KeyCode.F8)) Diag();
         if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
@@ -82,6 +83,27 @@ public class Silksong100Map : BaseUnityPlugin
         }
     }
 
+    // Logs where the map, a known room, a marker and the cameras are (F8 repeats it).
+    void Diag()
+    {
+        if (map == null || root == null) { Debug.Log("[Silksong100Map] diag: no map"); return; }
+        Transform t = map.transform;
+        Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " layer=" + map.gameObject.layer +
+                  " pos=" + t.position.ToString("F3") + " lossy=" + t.lossyScale.ToString("F3") + " children=" + t.childCount + " markers=" + root.transform.childCount);
+        foreach (SpriteRenderer s in map.GetComponentsInChildren<SpriteRenderer>(true))
+            if (s.name == "Song_02" || s.name == "Bone_01")
+                Debug.Log("[Silksong100Map] room " + s.name + " local=" + t.InverseTransformPoint(s.transform.position).ToString("F3") +
+                          " bounds=" + s.bounds.ToString("F3") + " sortL=" + s.sortingLayerName + " order=" + s.sortingOrder + " layer=" + s.gameObject.layer + " enabled=" + s.enabled);
+        if (root.transform.childCount > 0)
+        {
+            Transform m = root.transform.GetChild(0);
+            Debug.Log("[Silksong100Map] marker0 " + m.name + " world=" + m.position.ToString("F3") + " active=" + m.gameObject.activeInHierarchy);
+        }
+        foreach (Camera c in Camera.allCameras)
+            Debug.Log("[Silksong100Map] cam " + c.name + " ortho=" + c.orthographic + " size=" + c.orthographicSize + " pos=" + c.transform.position.ToString("F3") +
+                      " near=" + c.nearClipPlane + " far=" + c.farClipPlane + " seesMapLayer=" + ((c.cullingMask & (1 << map.gameObject.layer)) != 0));
+    }
+
     static Sprite MakeDot()
     {
         const int n = 32;
@@ -94,7 +116,7 @@ public class Silksong100Map : BaseUnityPlugin
                 tex.SetPixel(x, y, d > 1f ? Color.clear : d > 0.75f ? new Color(0, 0, 0, 1) : Color.white);
             }
         tex.Apply();
-        return Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), n / 0.15f); // ~0.15 map units wide
+        return Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), n / 0.35f); // ~0.35 map units wide
     }
 
     static Color Hex(int rgb) { return new Color((rgb >> 16 & 255) / 255f, (rgb >> 8 & 255) / 255f, (rgb & 255) / 255f); }
