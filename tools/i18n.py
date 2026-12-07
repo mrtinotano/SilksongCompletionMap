@@ -80,7 +80,7 @@ for sub in (False, True):
         if l["sub"] == sub: area_key.setdefault(l["area"], l["key"])
 gmap["areaKey"] = area_key
 
-# How to get each item, from the wiki (tools/howto.json): {NAME} / {MAP_ZONE} become the game's own names in each language
+# How to get each item, from the wiki (tools/howto.json): {NAME} / {MAP_ZONE} become the game's own names in each language ("title:X" = an NPC title)
 HOW = json.load(open(os.path.join(HERE, "howto.json"), encoding="utf-8"))
 HOWN = HOW.pop("_names")
 assert set(HOW) <= {i["id"] for i in items}, set(HOW) - {i["id"] for i in items}
@@ -99,7 +99,8 @@ for lang, u in ui.items():
         conds[f], conds["!" + f] = (u[t].replace("{x}", a["x"]).replace("{y}", a.get("y", "")) for t in (pos, neg))
     zones = dict(L["Map Zones"], SURFACE=get("MainMenu/UI_MENU_STYLE_SURFACE"))
     names = {k: get(k) for k in keys if not k.startswith("ui:") and get(k)}
-    fill = lambda m: get(HOWN[m[1]]) if m[1] in HOWN else zones[m[1]]
+    name = lambda k: title(k[6:]) if k.startswith("title:") else get(k)
+    fill = lambda m: name(HOWN[m[1]]) if m[1] in HOWN else zones[m[1]]
     how = {k: re.sub(r"\{(\w+)\}", fill, v[lang]) for k, v in HOW.items()}
     out[lang] = {"ui": u, "names": names, "how": how, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
     json.dump(out[lang], open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
