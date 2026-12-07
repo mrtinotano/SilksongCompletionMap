@@ -51,8 +51,12 @@ x0 = min(p[0] for p in parts); y0 = min(p[1] for p in parts)
 x1 = max(p[0] + p[2] for p in parts); y1 = max(p[1] + p[3] for p in parts)
 canvas = Image.new("RGBA", (round((x1 - x0) * S), round((y1 - y0) * S)))
 for x, y, w, h, sp, c, fx, fy in parts:
-    try: im = sp.image.convert("RGBA")
+    try: crop = sp.image.convert("RGBA")
     except FileNotFoundError as e: missing.add(str(e).split()[1]); continue
+    # Unity trims transparent borders when packing: put the trimmed pixels back at their offset inside the full sprite rect.
+    r, off = sp.m_Rect, sp.m_RD.textureRectOffset
+    im = Image.new("RGBA", (round(r.width), round(r.height)))
+    im.paste(crop, (round(off.x), round(r.height - off.y - crop.height)))
     im = im.resize((max(1, round(w * S)), max(1, round(h * S))), Image.LANCZOS)
     if fx: im = im.transpose(Image.FLIP_LEFT_RIGHT)
     if fy: im = im.transpose(Image.FLIP_TOP_BOTTOM)
