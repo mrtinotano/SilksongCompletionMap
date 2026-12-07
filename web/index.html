@@ -105,12 +105,14 @@ const LANGS={"ES": "Español", "EN": "English", "FR": "Français", "DE": "Deutsc
 const $=s=>document.querySelector(s), NS="http://www.w3.org/2000/svg";
 const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
-let items=[],rooms={},gmap,shops=[],T,done=new Set(JSON.parse(localStorage.done||"[]"));
-let on=new Set(JSON.parse(localStorage.on||"null")||Object.keys(COL).filter(c=>!OFF_BY_DEFAULT.has(c)));
-const save=()=>{localStorage.done=JSON.stringify([...done]);localStorage.on=JSON.stringify([...on])};
+// Storage is shared by every page on mrtinotano.github.io: use our own keys and never trust what is there.
+const store=(k,d)=>{try{const v=JSON.parse(localStorage["ss100."+k]??localStorage[k]??"null");return Array.isArray(v)?v:d}catch{return d}};
+let items=[],rooms={},gmap,shops=[],T,done=new Set(store("done",[]));
+let on=new Set(store("on",Object.keys(COL).filter(c=>!OFF_BY_DEFAULT.has(c))));
+const save=()=>{localStorage["ss100.done"]=JSON.stringify([...done]);localStorage["ss100.on"]=JSON.stringify([...on])};
 let vb;
 const nav=(navigator.language||"en").toLowerCase();
-let lang=(new URLSearchParams(location.search).get("lang")||"").toUpperCase();if(!LANGS[lang])lang=localStorage.lang||(/^zh-(tw|hk|mo|hant)/.test(nav)?"ZH_TW":Object.keys(LANGS).find(l=>l.toLowerCase()==nav.slice(0,2))||"EN");
+let lang=(new URLSearchParams(location.search).get("lang")||"").toUpperCase();if(!LANGS[lang])lang=LANGS[localStorage["ss100.lang"]]?localStorage["ss100.lang"]:(/^zh-(tw|hk|mo|hant)/.test(nav)?"ZH_TW":Object.keys(LANGS).find(l=>l.toLowerCase()==nav.slice(0,2))||"EN");
 
 // localised text helpers
 const t=k=>T.ui[k]??k;
@@ -134,7 +136,7 @@ Promise.all(["items","rooms","shops","map"].map(n=>fetch(`data/${n}.json`).then(
   drawRooms();setLang(lang);
 });
 async function setLang(l){
-  T=await fetch(`data/i18n/${l}.json`).then(r=>r.json());lang=l;localStorage.lang=l;$("#lang").value=l;document.documentElement.lang=l.toLowerCase().replace("_","-");
+  T=await fetch(`data/i18n/${l}.json`).then(r=>r.json());lang=l;localStorage["ss100.lang"]=l;$("#lang").value=l;document.documentElement.lang=l.toLowerCase().replace("_","-");
   document.title=t("title");document.querySelector('meta[name=description]').content=t("desc");
   const u=new URL(location);u.searchParams.set("lang",l.toLowerCase());history.replaceState(null,"",u);
   document.querySelector('link[rel=canonical]').href=`https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=${l.toLowerCase()}`;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
