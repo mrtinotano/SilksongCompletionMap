@@ -63,7 +63,7 @@
 "req": [],
 "hint": [],
 "nk": "UI/INV_NAME_SKILL_ASCENT",
-"img": null
+"img": "Ability Super Jump"
 },
 {
 "id": "abyss_08:Collectable Item Pickup",
@@ -2021,7 +2021,7 @@
 "req": [],
 "hint": [],
 "nk": "UI/INV_NAME_SKILL_SPRINT",
-"img": null
+"img": "Ability Sprint"
 },
 {
 "id": "bone_east_05:Flea Rescue Barrel",
@@ -6439,7 +6439,7 @@
 "req": [],
 "hint": [],
 "nk": "UI/INV_NAME_WALLJUMP",
-"img": null
+"img": "Ability Wall Jump"
 },
 {
 "id": "shellwood_11b:Collectable Item Pickup",
@@ -7827,7 +7827,7 @@
 ],
 "hint": [],
 "nk": "UI/INV_NAME_SKILL_HARPOON",
-"img": null
+"img": "Ability Harpoon Dash"
 },
 {
 "id": "under_18:Collectable Item Pickup (1)",

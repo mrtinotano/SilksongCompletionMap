@@ -11,7 +11,9 @@ items = json.load(open(os.path.join(D, "items.json"), encoding="utf-8"))
 shops = json.load(open(os.path.join(D, "shops.json"), encoding="utf-8"))
 want = {i["icon"] for i in items if i["icon"]} | {s["item"] for s in shops} | {s["shopItem"] for s in shops}
 SP = AA + "atlases_assets_assets/sprites/"
-env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)])
+env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)], SP + "_atlases/inventory.spriteatlas.bundle")
+ABIL_SPRITES = {"Inv_0029_spell_core_outer_icons_0000_1_" + k: v for k, v in
+                {"sprint": "Ability Sprint", "wall_jump": "Ability Wall Jump", "harpoon_dash": "Ability Harpoon Dash", "super_jump": "Ability Super Jump"}.items()}
 ITEM = re.compile(r"^(ToolItem|Collectable|ToolCrest|PlayerDataCollectable|MateriumItem|ShopItem)")
 
 
@@ -58,9 +60,11 @@ for n, (c, o) in sorted(objs.items()):
             PPtr(m_FileID=ic["m_FileID"], m_PathID=ic["m_PathID"], assetsfile=o.assets_file).read().image.save(os.path.join(IMG, n + ".png"))
             e["icon"] = 1
         except Exception as ex: e["err"] = str(ex)[:60]
-for o in env.objects:  # map pins for benches, bellway stations and fleas
-    if o.type.name == "Sprite" and o.read(check_read=False).m_Name in ("pin_bench", "pin_bench_bell", "pin_flea"):
-        sp = o.read(); sp.image.save(os.path.join(IMG, sp.m_Name + ".png"))
+for o in env.objects:  # map pins for benches, bellway stations and fleas; movement ability icons
+    if o.type.name != "Sprite": continue
+    n = o.read(check_read=False).m_Name
+    if n in ("pin_bench", "pin_bench_bell", "pin_flea") or n in ABIL_SPRITES:
+        o.read().image.save(os.path.join(IMG, ABIL_SPRITES.get(n, n) + ".png"))
 for f in os.listdir(IMG):  # markers are drawn small: 64 px is plenty
     im = Image.open(os.path.join(IMG, f)); im.thumbnail((64, 64)); im.save(os.path.join(IMG, f), optimize=True)
 json.dump(out, open("icons.json", "w"), indent=0)

@@ -36,6 +36,7 @@ ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKI
 CAT_NAME = {"bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
             "spool": "UI/INV_NAME_SPOOL_PIECE_HALF", "silkheart": "Prompts/MEMORY_MSG_TITLE_SILKHEART"}
 CAT_ONE = {"rosary": "one.rosary", "craftmetal": "one.craft", "flea": "one.flea", "crest": "one.crest", "ability": "one.ability"}
+ABIL_IMG = {"hasDash": "Ability Sprint", "hasWalljump": "Ability Wall Jump", "hasHarpoonDash": "Ability Harpoon Dash", "hasSuperJump": "Ability Super Jump"}
 CAT_IMG = {"bench": "pin_bench", "bellway": "pin_bench_bell", "flea": "pin_flea", "rosary": "Rosary_Set_Small", "craftmetal": "Tool Metal",
            "mapper": "Abyss Map", "mask": "Heart Piece", "spool": "Silk Spool"}
 VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja": "FORGEDAUGHTER", "Frey": "BELLHART_SHOPKEEP", "Grindle": "GRINDLE",
@@ -44,7 +45,7 @@ VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja
 for i in items:
     i["nk"] = ((icons.get(i["icon"]) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
                or CAT_NAME.get(i["cat"]) or "ui:" + CAT_ONE.get(i["cat"], "cat." + i["cat"]))
-    i["img"] = i["icon"] if i["icon"] in ICONS else CAT_IMG.get(i["cat"])
+    i["img"] = i["icon"] if i["icon"] in ICONS else ABIL_IMG.get(i["pd"]) or CAT_IMG.get(i["cat"])
 for s in shops:
     s["nk"] = (icons.get(s["shopItem"]) or {}).get("name") or (icons.get(s["item"]) or {}).get("name")
     s["img"] = next((n for n in (s["item"], s["shopItem"]) if n in ICONS), None)
