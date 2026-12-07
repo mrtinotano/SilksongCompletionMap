@@ -84,7 +84,7 @@
 | 資料夾 | 內容 |
 |---|---|
 | `web/` | 互動地圖（HTML 和 JS，無相依套件），可安裝為應用程式。 |
-| `web/data/` | `items.json`（362 處）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 種語言）。 |
+| `web/data/` | `items.json`（369 處）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 種語言）。 |
 | `web/img/` | `map.webp`（遊戲地圖）和 `icons/`。 |
 | `mod/` | BepInEx 5 外掛：`powershell -File mod/build.ps1` 使用 .NET Framework 的 `csc.exe` 建置（不需 SDK）。 |
 | `tools/` | 讀取遊戲檔案的腳本；`readme.py` 產生這些 README。 |

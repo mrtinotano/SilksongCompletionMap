@@ -14,6 +14,8 @@ SP = AA + "atlases_assets_assets/sprites/"
 env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)], SP + "_atlases/inventory.spriteatlas.bundle")
 ABIL_SPRITES = {"Inv_0029_spell_core_outer_icons_0000_1_" + k: v for k, v in
                 {"sprint": "Ability Sprint", "wall_jump": "Ability Wall Jump", "harpoon_dash": "Ability Harpoon Dash", "super_jump": "Ability Super Jump"}.items()}
+ABIL_SPRITES.update({"Inv_0029_spell_core_outer_icons_0000_1": "Ability Needolin", "I_crimson_cloak": "Ability Faydown Cloak",
+                     "I_spine_cloak": "Ability Drifters Cloak", "Hornet_Inv_pane_icons_0003_needle_sharpened": "Ability Needle Strike"})
 ITEM = re.compile(r"^(ToolItem|Collectable|ToolCrest|PlayerDataCollectable|MateriumItem|ShopItem)")
 
 

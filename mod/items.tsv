@@ -49,6 +49,7 @@ rosary	-1.638	-7.525	Alijo de rosarios							Belltown
 tool	-2.834	-6.122	Harpoon	Belltown_Room_shellwood	Collectable Item Pickup		Harpoon	item		Shellwood
 bench	-1.402	-6.044	Banco							Belltown
 bench	-1.219	-5.325	Banco						Aparece al derrotar al jefe de la sala	Belltown
+ability	-1.088	-5.224	Needolin			hasNeedolin		item	Aparece al derrotar al jefe de la sala	Belltown
 bellway	13.719	-11.125	Estación de Vía Campana	Bellway_03	bell_toll_machine					Wilds
 bench	13.722	-11.232	Banco							Wilds
 bellway	-14.257	-0.439	Estación de Vía Campana	Bellway_08	bell_toll_machine					Blasted_Steps
@@ -107,6 +108,7 @@ bench	20.229	-7.377	Banco						En esta sala se usa Clawline (garfio)	Wilds
 bench	17.612	-7.164	Banco							Wilds
 mask	20.270	-10.252	Fragmento de máscara	Bone_East_LavaChallenge	Heart Piece (1)		Heart Piece			Wilds
 bench	16.032	-12.372	Banco							Wilds
+ability	16.156	-12.344	Capa (planear)			hasBrolly		item		Wilds
 bench	22.523	-12.790	Banco							Wilds
 relic	22.730	-13.285	Weaver Record Sprint Challenge	Bone_East_Weavehome	Collectable Item Pickup		Weaver Record Sprint_Challenge	item		Wilds
 tool	23.971	-12.827	Sprintmaster	Bone_East_Weavehome	Collectable Item Pickup		Sprintmaster	item	Recompensa de un evento o personaje	Wilds
@@ -234,12 +236,14 @@ rosary	-12.330	-8.600	Rosary Set Frayed	Mosstown_02	Collectable Item Pickup		Ros
 bench	-9.859	-8.755	Banco							Bonetown
 bench	-8.527	-7.976	Banco							Shellwood
 bench	9.615	-1.234	Banco	Organ_01	Organ Webbed Bench					Swamp
+ability	10.031	-0.013	Cross Stitch (puntada cruzada)			hasParry	Parry	item	Aparece al derrotar al jefe de la sala	Swamp
 spool	-11.828	6.854	Fragmento de carrete	Peak_01	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Peak
 bench	-13.843	4.803	Banco							Peak
 mapper	-13.924	4.832	Shakra (mapas)							Peak
 mask	-21.656	6.511	Fragmento de máscara	Peak_04c	Heart Piece		Heart Piece			Peak
 mask	-14.563	10.653	Fragmento de máscara	Peak_06	Heart Piece		Heart Piece			Peak
 bench	-12.995	8.737	Banco						En esta sala se usa Clawline (garfio)	Peak
+ability	-12.437	13.067	Faydown Cloak (doble salto)			hasDoubleJump		item		Peak
 bench	-12.595	12.334	Banco							Peak
 memento	17.687	-6.088	Crowman Memento	Room_CrowCourt_02	Collectable Item Pickup	PickedUpCrowMemento	Crowman Memento	item	Supera la arena de combate	Greymoor
 misc	17.434	-5.691	Crawbell	Room_CrowCourt_02	Collectable Item Pickup Crawbell		Crawbell			Greymoor
@@ -250,6 +254,7 @@ bench	4.518	-12.292	Banco							Dock
 shards	3.632	-12.200	Shard Pouch	Room_Forge	Collectable Item Pickup		Shard Pouch			Dock
 bench	14.002	7.078	Banco							Aqueduct
 bench	-19.633	-1.789	Banco							Blasted_Steps
+ability	-19.494	-1.778	Needle Strike (golpe de aguja)			hasChargeSlash		item		Blasted_Steps
 rosary	15.355	2.957	Rosary Set Frayed	Shadow_02	Collectable Item Pickup		Rosary_Set_Frayed			Swamp
 bench	20.046	4.188	Banco							Swamp
 flea	19.024	5.625	Pulga perdida			SavedFlea_Shadow_10			Atrapada entre ramas: córtalas	Swamp
@@ -284,6 +289,7 @@ rosary	-8.526	6.191	Rosary Set Frayed	Slab_02	Collectable Item Pickup		Rosary_Se
 shards	-11.394	6.106	Shard Pouch	Slab_04	Collectable Item Pickup		Shard Pouch		Está en una jaula: rómpela	Slab
 bench	-10.095	4.810	Banco							Slab
 flea	-10.220	5.122	Pulga perdida			SavedFlea_Slab_06			Pulga dormida: despiértala	Slab
+ability	-8.223	4.335	Rune Rage (furia rúnica)			hasSilkBomb	Silk Bomb	item		Slab
 relic	-7.755	4.108	Weaver Totem Slab Bottom	Slab_12	Collectable Item Pickup		Weaver Totem Slab_Bottom	item		Slab
 key	-11.354	7.024	Slab Key A	Slab_14	Collectable Item Pickup (1)		Slab Key A			Slab
 bench	-11.284	8.758	Banco							Slab
@@ -332,7 +338,7 @@ relic	-4.684	-0.101	Bone Record Understore Map Room	Under_16	Collectable Item Pi
 map	-4.779	0.240	Understore Map			HasCitadelUnderstoreMap	Understore Map	item		Under
 bench	3.440	1.202	Banco						En esta sala se usa Clawline (garfio)	Under
 misc	4.101	1.372	Pristine Core	Under_17	Collectable Item Pickup		Pristine Core		En esta sala se usa Clawline (garfio)	Under
-ability	3.254	0.353	Santuario: Clawline (garfio)			hasHarpoonDash		item	En esta sala se usa Clawline (garfio)	Under
+ability	3.254	0.353	Santuario: Clawline (garfio)			hasHarpoonDash		item		Under
 shards	3.384	0.702	Shard Pouch	Under_18	Collectable Item Pickup (1)		Shard Pouch		En esta sala se usa Clawline (garfio)	Under
 craftmetal	2.967	-0.136	Tool Metal	Under_19b	Collectable Item Pickup - Tool Metal		Tool Metal			Under
 crest	3.116	1.549	Emblema del Arquitecto				Toolmaster	item		Under
@@ -355,6 +361,7 @@ map	-9.107	-12.453	Weavehome Map			HasWeavehomeMap	Weavehome Map	item		Weavehome
 tool	-10.091	-12.869	Silk Snare	Weave_14	Collectable Item Pickup (1)		Silk Snare	item		Weavehome
 rosary	1.219	-2.122	Rosary Set Medium	Wisp_02	Collectable Item Pickup		Rosary_Set_Medium			Wisp
 rosary	1.045	-3.832	Rosary Set Frayed	Wisp_03	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor
+crest	0.820	-4.390	Emblema de la Bruja				Witch	item	Recompensa de un evento o personaje	Greymoor
 bench	4.124	-2.561	Banco							Wisp
 craftmetal	1.807	-1.116	Tool Metal	Wisp_05	Collectable Item Pickup - Tool Metal		Tool Metal			Wisp
 craftmetal	1.027	-3.535	Material de fabricación							Greymoor

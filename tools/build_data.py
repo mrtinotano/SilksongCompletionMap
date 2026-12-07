@@ -11,7 +11,18 @@ AREA = {"Abyss":"El Abismo","Ant":"Marcha del Cazador","Aqueduct":"Conductos Put
 
 ABIL_NAME = {"hasNeedleThrow": "Silkspear", "hasDash": "Swift Step (carrera)", "hasThreadSphere": "Thread Storm", "hasWalljump": "Cling Grip (agarre a paredes)",
              "hasSilkCharge": "Sharpdart", "hasHarpoonDash": "Clawline (garfio)", "hasSuperJump": "Silk Soar (supersalto)", "hasNeedolin": "Needolin",
-             "hasBrolly": "Capa (planear)", "hasDoubleJump": "Faydown Cloak (doble salto)", "hasSilkBossNeedle": "Pale Nails"}
+             "hasBrolly": "Capa (planear)", "hasDoubleJump": "Faydown Cloak (doble salto)", "hasSilkBossNeedle": "Pale Nails", "hasChargeSlash": "Needle Strike (golpe de aguja)",
+             "hasParry": "Cross Stitch (puntada cruzada)", "hasSilkBomb": "Rune Rage (furia rúnica)"}
+# (scene, object that sets the flag, its position in the scene, flag, hints): read from each scene's FSMs.
+# Crests/skills also carry the item they unlock (icon; the mod checks it like a pickup). The Witch crest is given by the doctor
+# behind Wisp_03's door, whose room the game map does not draw: the marker goes on that door.
+GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"]),
+           ("slab_10b", "Shrine First Weaver NPC", [38.49, 9.52], "hasSilkBomb", []),
+           ("wisp_03", "door1", [50.79, 5.92], None, ["reward"]),
+           ("peak_08b", "DJ Get Sequence", [279.5, 105.53], "hasDoubleJump", []),
+           ("bone_east_umbrella", "Seamstress", [27.63, 8.37], "hasBrolly", []),
+           ("room_pinstress", "Pinstress", [30.7, 7.31], "hasChargeSlash", []),
+           ("belltown_shrine", "Boss Scene", [60.82, 17.69], "hasNeedolin", ["boss"])]
 # Weaver shrine "Ability" enum (GlobalEnums.WeaverSpireAbility) read from each scene's FSM -> PlayerData bool + icon item.
 SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("hasDash", None), "greymoor_22": ("hasThreadSphere", "Thread Sphere"),
           "shellwood_10": ("hasWalljump", None), "crawl_05": ("hasSilkCharge", "Silk Charge"), "under_18": ("hasHarpoonDash", None),
@@ -81,7 +92,8 @@ ONE_OFF = {"tool", "relic", "memento", "map", "crest", "ability"}  # unique item
 items = []
 for scene, sv in scenes.items():
     real = sv["scene"]
-    for e in sv["objs"]:
+    granted = [{"c": "Granted", "go": go, "pos": p, "key": None, "req": [], "hint": h, "pd": pd} for s, go, p, pd, h in GRANTED if s == scene]
+    for e in sv["objs"] + granted:
         c, go = e["c"], re.sub(r" \(\d+\)$", "", e["go"])
         icon = pd = None
         if c == "CollectableItemPickup":
@@ -102,6 +114,8 @@ for scene, sv in scenes.items():
         elif go == "Shrine Weaver Ability":
             pd, icon = SHRINE.get(scene, (None, None)); cat = "ability"
             name = "Santuario: " + ABIL_NAME[pd] if pd else "Santuario tejedor"
+        elif c == "Granted" and not e["pd"]: cat, name, icon = "crest", "Emblema de la Bruja", "Witch"
+        elif c == "Granted": cat, name, pd, icon = "ability", ABIL_NAME[e["pd"]], e["pd"], {"hasParry": "Parry", "hasSilkBomb": "Silk Bomb"}.get(e["pd"])
         elif go == "Silk Needle Spell Get": cat, name, pd, icon = "ability", "Pale Nails", "hasSilkBossNeedle", "Silk Boss Needle"
         elif go == "Silk Heart": cat, name, pd, icon = "silkheart", "Corazón de seda", SILK_HEART.get(scene), "Silk Heart"
         elif go.startswith("Mapper"): cat, name = "mapper", "Shakra (mapas)"
@@ -131,7 +145,7 @@ for i in items:
     else: out.append(i)
 for i in out:
     opp = lambda r: r[1:] if r[0] == "!" else "!" + r  # "x" and "!x" on one entry: true either way
-    i["req"] = [r for r in i["req"] if opp(r) not in i["req"] and not (r[0] == "!" and r[1:] in SELF)]
+    i["req"] = [r for r in i["req"] if opp(r) not in i["req"] and not (r[0] == "!" and r[1:] in SELF) and r != "room:" + str(i["pd"])]
     if {"sleeping", "blackthread"} <= set(i["hint"]):  # one flea, asleep until Act 3 wraps it in black silk
         i["hint"] = ["sleepingAct3" if h == "sleeping" else h for h in i["hint"] if h != "blackthread"]
     if any(re.search(r"(?i)defeated|killed", r) and r[0] != "!" for r in i["req"]):  # "after defeating X" already says it

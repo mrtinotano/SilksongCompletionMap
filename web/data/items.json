@@ -1126,6 +1126,28 @@
 "img": "pin_bench"
 },
 {
+"id": "belltown_shrine:Boss Scene",
+"cat": "ability",
+"name": "Needolin",
+"scene": "Belltown_Shrine",
+"room": "Belltown_Shrine",
+"area": "Belltown",
+"u": 0.6402,
+"v": 0.4655,
+"x": -395.136,
+"y": 61.532,
+"key": null,
+"pd": "hasNeedolin",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [
+"boss"
+],
+"nk": "UI/INV_NAME_SKILL_NEEDOLIN",
+"img": "Ability Needolin"
+},
+{
 "id": "bellway_03:bell_bench",
 "cat": "bellway",
 "name": "Estación de Vía Campana",
@@ -2404,6 +2426,26 @@
 "hint": [],
 "nk": "UI/KEY_BENCH",
 "img": "pin_bench"
+},
+{
+"id": "bone_east_umbrella:Seamstress",
+"cat": "ability",
+"name": "Capa (planear)",
+"scene": "Bone_East_Umbrella",
+"room": "Bone_East_Umbrella",
+"area": "Wilds",
+"u": 0.5024,
+"v": 0.3219,
+"x": -377.892,
+"y": 54.412,
+"key": null,
+"pd": "hasBrolly",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_DRESS_BROLLY",
+"img": "Ability Drifters Cloak"
 },
 {
 "id": "bone_east_weavehome:RestBench",
@@ -5226,6 +5268,28 @@
 "img": "pin_bench"
 },
 {
+"id": "organ_01:Phantom",
+"cat": "ability",
+"name": "Cross Stitch (puntada cruzada)",
+"scene": "Organ_01",
+"room": "Organ_01",
+"area": "Swamp",
+"u": 0.484,
+"v": 0.4552,
+"x": -384.017,
+"y": 66.743,
+"key": null,
+"pd": "hasParry",
+"icon": "Parry",
+"check": "item",
+"req": [],
+"hint": [
+"boss"
+],
+"nk": "UI/INV_NAME_SKILL_PARRY",
+"img": "Parry"
+},
+{
 "id": "peak_01:Silk Spool",
 "cat": "spool",
 "name": "Fragmento de carrete",
@@ -5357,6 +5421,26 @@
 "hint": [],
 "nk": "UI/KEY_BENCH",
 "img": "pin_bench"
+},
+{
+"id": "peak_08b:DJ Get Sequence",
+"cat": "ability",
+"name": "Faydown Cloak (doble salto)",
+"scene": "Peak_08b",
+"room": "Peak_08b",
+"area": "Peak",
+"u": 0.8318,
+"v": 0.7647,
+"x": -406.485,
+"y": 79.823,
+"key": null,
+"pd": "hasDoubleJump",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_DRESS_DJ",
+"img": "Ability Faydown Cloak"
 },
 {
 "id": "peak_12:RestBench (1)",
@@ -5571,6 +5655,26 @@
 "hint": [],
 "nk": "UI/KEY_BENCH",
 "img": "pin_bench"
+},
+{
+"id": "room_pinstress:Pinstress",
+"cat": "ability",
+"name": "Needle Strike (golpe de aguja)",
+"scene": "Room_Pinstress",
+"room": "Room_Pinstress",
+"area": "Blasted_Steps",
+"u": 0.614,
+"v": 0.2812,
+"x": -413.542,
+"y": 64.978,
+"key": null,
+"pd": "hasChargeSlash",
+"icon": null,
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_CHARGESLASH",
+"img": "Ability Needle Strike"
 },
 {
 "id": "shadow_02:Collectable Item Pickup",
@@ -6328,6 +6432,26 @@
 ],
 "nk": "ui:one.flea",
 "img": "pin_flea"
+},
+{
+"id": "slab_10b:Shrine First Weaver NPC",
+"cat": "ability",
+"name": "Rune Rage (furia rúnica)",
+"scene": "Slab_10b",
+"room": "Slab_10b",
+"area": "Slab",
+"u": 0.6415,
+"v": 0.3173,
+"x": -402.271,
+"y": 71.091,
+"key": null,
+"pd": "hasSilkBomb",
+"icon": "Silk Bomb",
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_SILKBOMB",
+"img": "Silk Bomb"
 },
 {
 "id": "slab_12:Collectable Item Pickup",
@@ -7398,9 +7522,7 @@
 "pd": "hasHarpoonDash",
 "icon": null,
 "check": "item",
-"req": [
-"room:hasHarpoonDash"
-],
+"req": [],
 "hint": [],
 "nk": "UI/INV_NAME_SKILL_HARPOON",
 "img": "Ability Harpoon Dash"
@@ -7901,6 +8023,28 @@
 "hint": [],
 "nk": "UI/INV_NAME_COIN_SET_F",
 "img": "Rosary_Set_Frayed"
+},
+{
+"id": "wisp_03:door1",
+"cat": "crest",
+"name": "Emblema de la Bruja",
+"scene": "Wisp_03",
+"room": "Wisp_03",
+"area": "Greymoor",
+"u": 0.2837,
+"v": 0.126,
+"x": -393.228,
+"y": 62.366,
+"key": null,
+"pd": null,
+"icon": "Witch",
+"check": "item",
+"req": [],
+"hint": [
+"reward"
+],
+"nk": "Tools/CREST_WITCH_NAME",
+"img": "Witch"
 },
 {
 "id": "wisp_04:RestBench",
