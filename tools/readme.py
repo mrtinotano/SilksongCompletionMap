@@ -50,7 +50,7 @@ T = {
  dev="Everything comes from the installed game: the scripts in `tools/` (Python, UnityPy) regenerate the data, so new items and areas from patches or DLC can be added by running them again.",
  cols=["Folder", "Contents"],
  rows=["The interactive map (HTML and JS, no dependencies), installable as an app.",
-  "`items.json` (362 places), `rooms.json`, `map.json`, `shops.json` and `i18n/` (11 languages).",
+  "`items.json` ({n} places), `rooms.json`, `map.json`, `shops.json` and `i18n/` (11 languages).",
   "`map.webp` (the game's map) and `icons/`.",
   "The BepInEx 5 plugin: `powershell -File mod/build.ps1` builds it with .NET Framework's `csc.exe` (no SDK needed).",
   "The scripts that read the game files; `readme.py` writes these READMEs."],
@@ -92,7 +92,7 @@ T = {
  dev="Todo sale del juego instalado: los scripts de `tools/` (Python, UnityPy) regeneran los datos, así que los objetos y zonas nuevos de parches o DLC se añaden volviéndolos a ejecutar.",
  cols=["Carpeta", "Contenido"],
  rows=["El mapa interactivo (HTML y JS, sin dependencias), instalable como app.",
-  "`items.json` (362 ubicaciones), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas).",
+  "`items.json` ({n} ubicaciones), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas).",
   "`map.webp` (el mapa del juego) e `icons/`.",
   "El plugin de BepInEx 5: `powershell -File mod/build.ps1` lo compila con el `csc.exe` de .NET Framework (no necesita SDK).",
   "Los scripts que leen los archivos del juego; `readme.py` escribe estos README."],
@@ -134,7 +134,7 @@ T = {
  dev="Tout vient du jeu installé : les scripts de `tools/` (Python, UnityPy) régénèrent les données, donc les nouveaux objets et zones des mises à jour ou DLC s'ajoutent en les relançant.",
  cols=["Dossier", "Contenu"],
  rows=["La carte interactive (HTML et JS, sans dépendances), installable comme application.",
-  "`items.json` (362 emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues).",
+  "`items.json` ({n} emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues).",
   "`map.webp` (la carte du jeu) et `icons/`.",
   "Le plugin BepInEx 5 : `powershell -File mod/build.ps1` le compile avec le `csc.exe` de .NET Framework (pas besoin de SDK).",
   "Les scripts qui lisent les fichiers du jeu ; `readme.py` écrit ces README."],
@@ -176,7 +176,7 @@ T = {
  dev="Alles stammt aus dem installierten Spiel: Die Skripte in `tools/` (Python, UnityPy) erzeugen die Daten neu, sodass neue Objekte und Gebiete aus Patches oder DLC durch erneutes Ausführen hinzukommen.",
  cols=["Ordner", "Inhalt"],
  rows=["Die interaktive Karte (HTML und JS, ohne Abhängigkeiten), als App installierbar.",
-  "`items.json` (362 Orte), `rooms.json`, `map.json`, `shops.json` und `i18n/` (11 Sprachen).",
+  "`items.json` ({n} Orte), `rooms.json`, `map.json`, `shops.json` und `i18n/` (11 Sprachen).",
   "`map.webp` (die Spielkarte) und `icons/`.",
   "Das BepInEx-5-Plugin: `powershell -File mod/build.ps1` baut es mit dem `csc.exe` von .NET Framework (kein SDK nötig).",
   "Die Skripte, die die Spieldateien lesen; `readme.py` schreibt diese READMEs."],
@@ -218,7 +218,7 @@ T = {
  dev="Tutto viene dal gioco installato: gli script in `tools/` (Python, UnityPy) rigenerano i dati, quindi nuovi oggetti e zone di patch o DLC si aggiungono rieseguendoli.",
  cols=["Cartella", "Contenuto"],
  rows=["La mappa interattiva (HTML e JS, senza dipendenze), installabile come app.",
-  "`items.json` (362 posizioni), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 lingue).",
+  "`items.json` ({n} posizioni), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 lingue).",
   "`map.webp` (la mappa del gioco) e `icons/`.",
   "Il plugin BepInEx 5: `powershell -File mod/build.ps1` lo compila con il `csc.exe` di .NET Framework (nessun SDK necessario).",
   "Gli script che leggono i file del gioco; `readme.py` scrive questi README."],
@@ -260,7 +260,7 @@ T = {
  dev="Tudo vem do jogo instalado: os scripts em `tools/` (Python, UnityPy) regeneram os dados, então novos itens e áreas de patches ou DLC entram ao executá-los de novo.",
  cols=["Pasta", "Conteúdo"],
  rows=["O mapa interativo (HTML e JS, sem dependências), instalável como app.",
-  "`items.json` (362 locais), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas).",
+  "`items.json` ({n} locais), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas).",
   "`map.webp` (o mapa do jogo) e `icons/`.",
   "O plugin BepInEx 5: `powershell -File mod/build.ps1` o compila com o `csc.exe` do .NET Framework (sem SDK).",
   "Os scripts que leem os arquivos do jogo; `readme.py` escreve estes READMEs."],
@@ -302,7 +302,7 @@ T = {
  dev="Всё берётся из установленной игры: скрипты в `tools/` (Python, UnityPy) заново создают данные, поэтому новые предметы и локации из патчей или DLC добавляются повторным запуском.",
  cols=["Папка", "Содержимое"],
  rows=["Интерактивная карта (HTML и JS, без зависимостей), устанавливается как приложение.",
-  "`items.json` (362 места), `rooms.json`, `map.json`, `shops.json` и `i18n/` (11 языков).",
+  "`items.json` ({n} места), `rooms.json`, `map.json`, `shops.json` и `i18n/` (11 языков).",
   "`map.webp` (карта игры) и `icons/`.",
   "Плагин BepInEx 5: `powershell -File mod/build.ps1` собирает его через `csc.exe` из .NET Framework (SDK не нужен).",
   "Скрипты, читающие файлы игры; `readme.py` пишет эти README."],
@@ -344,7 +344,7 @@ T = {
  dev="すべてインストール済みのゲームから取得します。`tools/` のスクリプト（Python、UnityPy）でデータを再生成できるので、パッチやDLCの新アイテム・新エリアも再実行で追加できます。",
  cols=["フォルダ", "内容"],
  rows=["インタラクティブマップ（HTMLとJS、依存なし）。アプリとしてインストール可能。",
-  "`items.json`（362か所）、`rooms.json`、`map.json`、`shops.json`、`i18n/`（11言語）。",
+  "`items.json`（{n}か所）、`rooms.json`、`map.json`、`shops.json`、`i18n/`（11言語）。",
   "`map.webp`（ゲームの地図）と `icons/`。",
   "BepInEx 5 プラグイン。`powershell -File mod/build.ps1` で .NET Framework の `csc.exe` を使ってビルド（SDK不要）。",
   "ゲームファイルを読むスクリプト。`readme.py` がこれらの README を書き出します。"],
@@ -386,7 +386,7 @@ T = {
  dev="모든 데이터는 설치된 게임에서 나옵니다. `tools/`의 스크립트(Python, UnityPy)로 데이터를 다시 만들 수 있어, 패치나 DLC의 새 아이템과 지역도 다시 실행하면 추가됩니다.",
  cols=["폴더", "내용"],
  rows=["인터랙티브 지도 (HTML과 JS, 의존성 없음), 앱으로 설치 가능.",
-  "`items.json` (362곳), `rooms.json`, `map.json`, `shops.json`, `i18n/` (11개 언어).",
+  "`items.json` ({n}곳), `rooms.json`, `map.json`, `shops.json`, `i18n/` (11개 언어).",
   "`map.webp` (게임 지도)와 `icons/`.",
   "BepInEx 5 플러그인: `powershell -File mod/build.ps1`이 .NET Framework의 `csc.exe`로 빌드합니다 (SDK 불필요).",
   "게임 파일을 읽는 스크립트. `readme.py`가 이 README들을 씁니다."],
@@ -428,7 +428,7 @@ T = {
  dev="所有数据均来自已安装的游戏：`tools/` 中的脚本（Python、UnityPy）可重新生成数据，因此补丁或 DLC 的新物品和新区域重新运行即可加入。",
  cols=["文件夹", "内容"],
  rows=["互动地图（HTML 和 JS，无依赖），可作为应用安装。",
-  "`items.json`（362 处）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 种语言）。",
+  "`items.json`（{n} 处）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 种语言）。",
   "`map.webp`（游戏地图）和 `icons/`。",
   "BepInEx 5 插件：`powershell -File mod/build.ps1` 使用 .NET Framework 的 `csc.exe` 构建（无需 SDK）。",
   "读取游戏文件的脚本；`readme.py` 生成这些 README。"],
@@ -470,7 +470,7 @@ T = {
  dev="所有資料都來自已安裝的遊戲：`tools/` 中的腳本（Python、UnityPy）可重新產生資料，因此更新或 DLC 的新物品和新區域重新執行即可加入。",
  cols=["資料夾", "內容"],
  rows=["互動地圖（HTML 和 JS，無相依套件），可安裝為應用程式。",
-  "`items.json`（362 處）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 種語言）。",
+  "`items.json`（{n} 處）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 種語言）。",
   "`map.webp`（遊戲地圖）和 `icons/`。",
   "BepInEx 5 外掛：`powershell -File mod/build.ps1` 使用 .NET Framework 的 `csc.exe` 建置（不需 SDK）。",
   "讀取遊戲檔案的腳本；`readme.py` 產生這些 README。"],
@@ -493,7 +493,7 @@ def page(lang):
     t, ui = T[lang], UI[lang]
     r = "" if lang == "EN" else "../"
     sep = "、" if lang in ("JA", "ZH", "ZH_TW") else ", "
-    f = dict(cats=sep.join(ui["cat." + c] for c in CATS), shops=ui["tabShops"], web=WEB, rel=REL, iss=ISS, kofi=KOFI, r=r)
+    f = dict(n=len(json.load(open(os.path.join(ROOT, "web", "data", "items.json"), encoding="utf-8"))), cats=sep.join(ui["cat." + c] for c in CATS), shops=ui["tabShops"], web=WEB, rel=REL, iss=ISS, kofi=KOFI, r=r)
     fmt = lambda s: s.format(**f)
     bar = " ·\n  ".join(f"<b>{UI[l]['langName']}</b>" if l == lang else f'<a href="{r}{FILES[l]}">{UI[l]["langName"]}</a>' for l in FILES)
     nav = t["nav"]
@@ -560,7 +560,7 @@ def page(lang):
 
 | {t["cols"][0]} | {t["cols"][1]} |
 |---|---|
-''' + "\n".join(f"| `{d}` | {row} |" for d, row in zip(folders, t["rows"])) + f'''
+''' + "\n".join(f"| `{d}` | {fmt(row)} |" for d, row in zip(folders, t["rows"])) + f'''
 
 {t["local"]}
 
