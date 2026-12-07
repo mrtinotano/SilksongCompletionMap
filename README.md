@@ -1,4 +1,4 @@
-﻿# Silksong 100% — Mapa interactivo
+# Silksong 100% — Mapa interactivo
 
 Mapa interactivo para completar **Hollow Knight: Silksong** al 100%, con web/app instalable y un mod que pinta los coleccionables dentro del mapa del propio juego.
 
