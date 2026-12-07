@@ -84,7 +84,7 @@ Tudo vem do jogo instalado: os scripts em `tools/` (Python, UnityPy) regeneram o
 | Pasta | Conteúdo |
 |---|---|
 | `web/` | O mapa interativo (HTML e JS, sem dependências), instalável como app. |
-| `web/data/` | `items.json` (371 locais), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas). |
+| `web/data/` | `items.json` (370 locais), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas). |
 | `web/img/` | `map.webp` (o mapa do jogo) e `icons/`. |
 | `mod/` | O plugin BepInEx 5: `powershell -File mod/build.ps1` o compila com o `csc.exe` do .NET Framework (sem SDK). |
 | `tools/` | Os scripts que leem os arquivos do jogo; `readme.py` escreve estes READMEs. |

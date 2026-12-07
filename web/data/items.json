@@ -6565,31 +6565,6 @@
 "img": "Slab Key B"
 },
 {
-"id": "slab_16b:Collectable Item Pickup",
-"cat": "key",
-"name": "Slab Key C",
-"scene": "Slab_16b",
-"room": "Slab_16b",
-"area": "Slab",
-"u": 0.7497,
-"v": 0.4763,
-"x": -404.703,
-"y": 75.046,
-"key": [
-"Slab_16b",
-"Collectable Item Pickup"
-],
-"pd": null,
-"icon": "Slab Key C",
-"check": null,
-"req": [],
-"hint": [
-"arena"
-],
-"nk": "UI/INV_NAME_SLAB_KEY_C",
-"img": "Slab Key C"
-},
-{
 "id": "slab_16b:Collectable Item Pickup - Broodmother Eye",
 "cat": "misc",
 "name": "Broodmother Remains",

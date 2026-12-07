@@ -646,154 +646,152 @@ ES	n295	Banco
 ES	h295	
 ES	n296	Llave del Hereje
 ES	h296	Noroeste de La Losa: la suelta el último enemigo de la oleada.
-ES	n297	Llave del Apóstata
-ES	h297	Supera la arena de combate
-ES	n298	Ojo de la Madre Ponedora
-ES	h298	Lo suelta la Madre Ponedora, que solo aparece en La Losa mientras está en curso el encargo «La madre que se lamenta». · Antes de que aparezca Madre Ponedora
-ES	n299	Fragmento de máscara
-ES	h299	Noreste de La Losa. Necesitas la Llave del Apóstata y Capa de fayforno (con Vuelo sedeño te saltas el desafío). · Está en una jaula: rómpela
-ES	n300	Ristra de rosarios desgastada
-ES	h300	Golpéalo para que suelte los rosarios.
-ES	n301	Mapa de la Losa
-ES	h301	Se recoge examinándolo en esta sala.
-ES	n302	Banco
-ES	h302	
-ES	n303	Ristra de rosarios desgastada
-ES	h303	Golpéalo para que suelte los rosarios.
-ES	n304	Relicario de memorias
-ES	h304	La Losa: en la cueva atajo entre la zona de la estación de Vía Campana y las zonas superiores. Necesitas Llave del Apóstata y Capa de fayforno.
-ES	n305	Banco
-ES	h305	
-ES	n306	Collar de rosarios pesado
+ES	n297	Ojo de la Madre Ponedora
+ES	h297	Lo suelta la Madre Ponedora, que solo aparece en La Losa mientras está en curso el encargo «La madre que se lamenta». · Antes de que aparezca Madre Ponedora
+ES	n298	Fragmento de máscara
+ES	h298	Noreste de La Losa. Necesitas la Llave del Apóstata y Capa de fayforno (con Vuelo sedeño te saltas el desafío). · Está en una jaula: rómpela
+ES	n299	Ristra de rosarios desgastada
+ES	h299	Golpéalo para que suelte los rosarios.
+ES	n300	Mapa de la Losa
+ES	h300	Se recoge examinándolo en esta sala.
+ES	n301	Banco
+ES	h301	
+ES	n302	Ristra de rosarios desgastada
+ES	h302	Golpéalo para que suelte los rosarios.
+ES	n303	Relicario de memorias
+ES	h303	La Losa: en la cueva atajo entre la zona de la estación de Vía Campana y las zonas superiores. Necesitas Llave del Apóstata y Capa de fayforno.
+ES	n304	Banco
+ES	h304	
+ES	n305	Collar de rosarios pesado
+ES	h305	Golpéalo para que suelte los rosarios.
+ES	n306	Collar de rosarios
 ES	h306	Golpéalo para que suelte los rosarios.
-ES	n307	Collar de rosarios
-ES	h307	Golpéalo para que suelte los rosarios.
-ES	n308	Fragmento de máscara
-ES	h308	Oeste de Núcleo Mecánico, tras superar una oleada de enemigos. Accesible después de derrotar a los Bailarines Mecánicos.
-ES	n309	Collar de rosarios
-ES	h309	Golpéalo para que suelte los rosarios.
-ES	n310	Banco
-ES	h310	
+ES	n307	Fragmento de máscara
+ES	h307	Oeste de Núcleo Mecánico, tras superar una oleada de enemigos. Accesible después de derrotar a los Bailarines Mecánicos.
+ES	n308	Collar de rosarios
+ES	h308	Golpéalo para que suelte los rosarios.
+ES	n309	Banco
+ES	h309	
+ES	n310	Pulga perdida
+ES	h310	Cámaras Corales: tras un tramo de plataformas. · Pulga dormida: despiértala
 ES	n311	Pulga perdida
-ES	h311	Cámaras Corales: tras un tramo de plataformas. · Pulga dormida: despiértala
-ES	n312	Pulga perdida
-ES	h312	Cámaras Corales: tras una pared rompible. Con Capa de flotador activa el mecanismo de abajo (tras otra pared rompible); si no, rebota con la aguja en las sierras. · Está en una jaula: rómpela
-ES	n313	Banco
-ES	h313	
-ES	n314	Fragmento de carrete
-ES	h314	En lo alto de Gran Puerta. Si llegas desde abajo, golpea la balanza hacia arriba para inclinarla. Sin requisitos.
-ES	n315	Pieza de corazón de engranajes
-ES	h315	Pieza del Corazón de engranajes: al oeste de Cámaras Corales, junto a la sala alta que lleva a La Losa. Resuelve el puzle de campanas tocándolas en el mismo orden en que suenan. Con las 3 piezas se reactiva al Segundo Centinela en Núcleo Mecánico.
-ES	n316	Banco
-ES	h316	
-ES	n317	Llave blanca
-ES	h317	Sobre el cadáver de un cirujano en el extremo derecho de Enclave Cancioneril, si aún no se ha convertido en pueblo. Si ya lo es, cómprasela a Jubilana por 220 rosarios tras completar «La comerciante ambulante».
-ES	n318	Corazón de seda
-ES	h318	Aparece al derrotar a Lace en La Cuna (para subir hay que haber aprendido las tres melodías de la Ciudadela); tócalo y supera el recuerdo de plataformas. · Aparece al derrotar al jefe de la sala
+ES	h311	Cámaras Corales: tras una pared rompible. Con Capa de flotador activa el mecanismo de abajo (tras otra pared rompible); si no, rebota con la aguja en las sierras. · Está en una jaula: rómpela
+ES	n312	Banco
+ES	h312	
+ES	n313	Fragmento de carrete
+ES	h313	En lo alto de Gran Puerta. Si llegas desde abajo, golpea la balanza hacia arriba para inclinarla. Sin requisitos.
+ES	n314	Pieza de corazón de engranajes
+ES	h314	Pieza del Corazón de engranajes: al oeste de Cámaras Corales, junto a la sala alta que lleva a La Losa. Resuelve el puzle de campanas tocándolas en el mismo orden en que suenan. Con las 3 piezas se reactiva al Segundo Centinela en Núcleo Mecánico.
+ES	n315	Banco
+ES	h315	
+ES	n316	Llave blanca
+ES	h316	Sobre el cadáver de un cirujano en el extremo derecho de Enclave Cancioneril, si aún no se ha convertido en pueblo. Si ya lo es, cómprasela a Jubilana por 220 rosarios tras completar «La comerciante ambulante».
+ES	n317	Corazón de seda
+ES	h317	Aparece al derrotar a Lace en La Cuna (para subir hay que haber aprendido las tres melodías de la Ciudadela); tócalo y supera el recuerdo de plataformas. · Aparece al derrotar al jefe de la sala
+ES	n318	Banco
+ES	h318	
 ES	n319	Banco
 ES	h319	
-ES	n320	Banco
-ES	h320	
-ES	n321	Mapa de la Cuna
-ES	h321	Se recoge examinándolo en esta sala.
-ES	n322	Ristra de rosarios desgastada
-ES	h322	Golpéalo para que suelte los rosarios.
+ES	n320	Mapa de la Cuna
+ES	h320	Se recoge examinándolo en esta sala.
+ES	n321	Ristra de rosarios desgastada
+ES	h321	Golpéalo para que suelte los rosarios.
+ES	n322	Banco
+ES	h322	
 ES	n323	Banco
 ES	h323	
-ES	n324	Banco
-ES	h324	
-ES	n325	Chamana
-ES	h325	Solo en el Acto 3: Capilla en Ruinas en Gruta Musgosa. En la sala del consejo de los chamanes, justo antes de la tablilla, sube con Vuelo sedeño a una zona oculta; rompe las paredes hasta la gran concha de caracol.
-ES	n326	Elegía de las profundidades
-ES	h326	Te la enseñan los chamanes caracol de Gruta Musgosa cuando vuelves de El Abismo.
-ES	n327	Banco
-ES	h327	
-ES	n328	Manojo de fragmentos
-ES	h328	En el oeste de Talleres Inferiores, tras una pared rompible.
-ES	n329	Banco
-ES	h329	
-ES	n330	Ristra de rosarios desgastada
-ES	h330	Golpéalo para que suelte los rosarios.
-ES	n331	Cilindro de salmo
-ES	h331	Talleres Inferiores: debajo de la sala donde se lucha contra Los Desentrañados.
-ES	n332	Relicario de memorias
-ES	h332	Talleres Inferiores: tras un techo falso encima de los bancos junto al confesionario. Sin requisitos.
-ES	n333	Banco
-ES	h333	
-ES	n334	Fragmento de carrete
-ES	h334	Centro de Talleres Inferiores: desde la estación de Ventrica ve al sur y luego al oeste, supera la oleada de enemigos y sigue al oeste. Sin requisitos.
-ES	n335	Ristra de rosarios desgastada
-ES	h335	Golpéalo para que suelte los rosarios.
-ES	n336	Taladro de excavador
-ES	h336	Sobre una mesa al suroeste de Talleres Inferiores.
-ES	n337	Pergamino óseo
-ES	h337	Oeste de Talleres Inferiores.
-ES	n338	Mapa de los Talleres Inferiores
-ES	h338	Se recoge examinándolo en esta sala.
-ES	n339	Banco
-ES	h339	En esta sala se usa Garra elongada
-ES	n340	Núcleo prístino
-ES	h340	Compra todo al Duodécimo Arquitecto y consigue su melodía; habla con él una última vez, descansa en un banco lejano y, al volver, estará muerto: el objeto está en su cuerpo. · En esta sala se usa Garra elongada
-ES	n341	Garra elongada
-ES	h341	Santuario tejedor en la sala central de El Caldero, tras un tramo de lava. Se llega por un pasaje lateral de Ala Blanca o por el ascensor que se abre al derrotar a Trobbio; se entra por una puerta de un solo sentido desde el este.
-ES	n342	Manojo de fragmentos
-ES	h342	En un saliente en lo alto de El Caldero. · En esta sala se usa Garra elongada
-ES	n343	Metal artesano
-ES	h343	Al final de un túnel en el este de Talleres Inferiores, justo al sur de donde está Garra elongada.
-ES	n344	Arquitecta
-ES	h344	Capilla del Arquitecto, en Talleres Inferiores: se abre con la Llave de los Arquitectos, que vende el Duodécimo Arquitecto cuando tienes 25 herramientas.
+ES	n324	Chamana
+ES	h324	Solo en el Acto 3: Capilla en Ruinas en Gruta Musgosa. En la sala del consejo de los chamanes, justo antes de la tablilla, sube con Vuelo sedeño a una zona oculta; rompe las paredes hasta la gran concha de caracol.
+ES	n325	Elegía de las profundidades
+ES	h325	Te la enseñan los chamanes caracol de Gruta Musgosa cuando vuelves de El Abismo.
+ES	n326	Banco
+ES	h326	
+ES	n327	Manojo de fragmentos
+ES	h327	En el oeste de Talleres Inferiores, tras una pared rompible.
+ES	n328	Banco
+ES	h328	
+ES	n329	Ristra de rosarios desgastada
+ES	h329	Golpéalo para que suelte los rosarios.
+ES	n330	Cilindro de salmo
+ES	h330	Talleres Inferiores: debajo de la sala donde se lucha contra Los Desentrañados.
+ES	n331	Relicario de memorias
+ES	h331	Talleres Inferiores: tras un techo falso encima de los bancos junto al confesionario. Sin requisitos.
+ES	n332	Banco
+ES	h332	
+ES	n333	Fragmento de carrete
+ES	h333	Centro de Talleres Inferiores: desde la estación de Ventrica ve al sur y luego al oeste, supera la oleada de enemigos y sigue al oeste. Sin requisitos.
+ES	n334	Ristra de rosarios desgastada
+ES	h334	Golpéalo para que suelte los rosarios.
+ES	n335	Taladro de excavador
+ES	h335	Sobre una mesa al suroeste de Talleres Inferiores.
+ES	n336	Pergamino óseo
+ES	h336	Oeste de Talleres Inferiores.
+ES	n337	Mapa de los Talleres Inferiores
+ES	h337	Se recoge examinándolo en esta sala.
+ES	n338	Banco
+ES	h338	En esta sala se usa Garra elongada
+ES	n339	Núcleo prístino
+ES	h339	Compra todo al Duodécimo Arquitecto y consigue su melodía; habla con él una última vez, descansa en un banco lejano y, al volver, estará muerto: el objeto está en su cuerpo. · En esta sala se usa Garra elongada
+ES	n340	Garra elongada
+ES	h340	Santuario tejedor en la sala central de El Caldero, tras un tramo de lava. Se llega por un pasaje lateral de Ala Blanca o por el ascensor que se abre al derrotar a Trobbio; se entra por una puerta de un solo sentido desde el este.
+ES	n341	Manojo de fragmentos
+ES	h341	En un saliente en lo alto de El Caldero. · En esta sala se usa Garra elongada
+ES	n342	Metal artesano
+ES	h342	Al final de un túnel en el este de Talleres Inferiores, justo al sur de donde está Garra elongada.
+ES	n343	Arquitecta
+ES	h343	Capilla del Arquitecto, en Talleres Inferiores: se abre con la Llave de los Arquitectos, que vende el Duodécimo Arquitecto cuando tienes 25 herramientas.
+ES	n344	Pulga perdida
+ES	h344	Talleres Inferiores: al otro lado de la sala con varios Transportista mecánico. · Dentro de un barril: rómpelo
 ES	n345	Pulga perdida
-ES	h345	Talleres Inferiores: al otro lado de la sala con varios Transportista mecánico. · Dentro de un barril: rómpelo
-ES	n346	Pulga perdida
-ES	h346	No se llega desde Talleres Inferiores: entra desde Espesura Fatua por un techo rompible y supera unas plataformas. Necesitas Agarre de pinza y Capa de fayforno. · Dentro de un barril: rómpelo
-ES	n347	Banco
-ES	h347	
-ES	n348	Fragmento de carrete
-ES	h348	Ala Blanca, bajo el ascensor: llámalo con los botones de arriba, salta al hueco, métete en un pasadizo lateral para dejarlo pasar y baja hasta el fondo. Necesitas la Llave blanca.
-ES	n349	Corazón de seda
-ES	h349	Aparece al derrotar a Los Desentrañados en Ala Blanca; tócalo y supera el recuerdo de plataformas. Necesitas Llave del cirujano. · Aparece al derrotar al jefe de la sala
-ES	n350	Mandamiento coral
-ES	h350	Ala Blanca: lado izquierdo de la sala. Al cogerla te embosca una Cáscara de restos.
-ES	n351	Banda inyectora
-ES	h351	Parte baja este de Ala Blanca, encima del pasaje de los Funerario.
-ES	n352	Mandamiento coral
-ES	h352	Ala Blanca: lado derecho de la sala, entre cadáveres; el acceso está oculto tras una pared rompible. Necesitas Vuelo sedeño o un salto preciso con Capa de fayforno.
-ES	n353	Llave del cirujano
-ES	h353	Ala Blanca: sube por un paso oculto en el techo sobre la zona de los Funerario; en la sala oeste usa Garra elongada para abrir un pozo: cae el cadáver de un cirujano con la llave. · En esta sala se usa Garra elongada
-ES	n354	Tejeluz
-ES	h354	Tras vencer a las Madremusgo en Nido de Tejedora Atla. · Aparece al derrotar al jefe de la sala
-ES	n355	Fragmento de máscara
-ES	h355	Este de Nido de Tejedora Atla, tras una pared rompible. Necesitas Agujolín.
-ES	n356	Banco
-ES	h356	
-ES	n357	Arpa rúnica
-ES	h357	Nido de Tejedora Atla: repisa superior izquierda de una sala a la que se entra por la derecha del hueco del ascensor. Necesitas Agujolín.
-ES	n358	Cazadora
-ES	h358	Lo tienes desde el principio. Eva lo mejora en Nido de Tejedora Atla (puerta que se abre con Agujolín en el extremo este de Gruta Musgosa); tras desbloquear 27 ranuras en los demás emblemas, lo mejora del todo.
-ES	n359	Silfonía
-ES	h359	Cuando sumas 32 ranuras desbloqueadas entre tus emblemas (sin contar el del Cazador), Eva te pide que la ates a ti y se convierte en esta melodía.
-ES	n360	Fragmento de carrete
-ES	h360	Nido de Tejedora Atla: tras el teletransporte a la zona baja, sube por la pared este, ve al oeste hasta el primer Apisonador, salta al pasadizo de arriba, deja atrás al segundo y déjate caer. Necesitas Agujolín para abrir el nido.
-ES	n361	Mapa de Nido de Tejedora Atla
-ES	h361	Se recoge examinándolo en esta sala.
-ES	n362	Fijatrampas
-ES	h362	Sala oculta de Nido de Tejedora Atla: trepa la pared sobre la entrada del túnel de Eva, ve al oeste hasta un estanque verde y haz doble salto. Necesitas Capa de fayforno.
-ES	n363	Collar de rosarios
+ES	h345	No se llega desde Talleres Inferiores: entra desde Espesura Fatua por un techo rompible y supera unas plataformas. Necesitas Agarre de pinza y Capa de fayforno. · Dentro de un barril: rómpelo
+ES	n346	Banco
+ES	h346	
+ES	n347	Fragmento de carrete
+ES	h347	Ala Blanca, bajo el ascensor: llámalo con los botones de arriba, salta al hueco, métete en un pasadizo lateral para dejarlo pasar y baja hasta el fondo. Necesitas la Llave blanca.
+ES	n348	Corazón de seda
+ES	h348	Aparece al derrotar a Los Desentrañados en Ala Blanca; tócalo y supera el recuerdo de plataformas. Necesitas Llave del cirujano. · Aparece al derrotar al jefe de la sala
+ES	n349	Mandamiento coral
+ES	h349	Ala Blanca: lado izquierdo de la sala. Al cogerla te embosca una Cáscara de restos.
+ES	n350	Banda inyectora
+ES	h350	Parte baja este de Ala Blanca, encima del pasaje de los Funerario.
+ES	n351	Mandamiento coral
+ES	h351	Ala Blanca: lado derecho de la sala, entre cadáveres; el acceso está oculto tras una pared rompible. Necesitas Vuelo sedeño o un salto preciso con Capa de fayforno.
+ES	n352	Llave del cirujano
+ES	h352	Ala Blanca: sube por un paso oculto en el techo sobre la zona de los Funerario; en la sala oeste usa Garra elongada para abrir un pozo: cae el cadáver de un cirujano con la llave. · En esta sala se usa Garra elongada
+ES	n353	Tejeluz
+ES	h353	Tras vencer a las Madremusgo en Nido de Tejedora Atla. · Aparece al derrotar al jefe de la sala
+ES	n354	Fragmento de máscara
+ES	h354	Este de Nido de Tejedora Atla, tras una pared rompible. Necesitas Agujolín.
+ES	n355	Banco
+ES	h355	
+ES	n356	Arpa rúnica
+ES	h356	Nido de Tejedora Atla: repisa superior izquierda de una sala a la que se entra por la derecha del hueco del ascensor. Necesitas Agujolín.
+ES	n357	Cazadora
+ES	h357	Lo tienes desde el principio. Eva lo mejora en Nido de Tejedora Atla (puerta que se abre con Agujolín en el extremo este de Gruta Musgosa); tras desbloquear 27 ranuras en los demás emblemas, lo mejora del todo.
+ES	n358	Silfonía
+ES	h358	Cuando sumas 32 ranuras desbloqueadas entre tus emblemas (sin contar el del Cazador), Eva te pide que la ates a ti y se convierte en esta melodía.
+ES	n359	Fragmento de carrete
+ES	h359	Nido de Tejedora Atla: tras el teletransporte a la zona baja, sube por la pared este, ve al oeste hasta el primer Apisonador, salta al pasadizo de arriba, deja atrás al segundo y déjate caer. Necesitas Agujolín para abrir el nido.
+ES	n360	Mapa de Nido de Tejedora Atla
+ES	h360	Se recoge examinándolo en esta sala.
+ES	n361	Fijatrampas
+ES	h361	Sala oculta de Nido de Tejedora Atla: trepa la pared sobre la entrada del túnel de Eva, ve al oeste hasta un estanque verde y haz doble salto. Necesitas Capa de fayforno.
+ES	n362	Collar de rosarios
+ES	h362	Golpéalo para que suelte los rosarios.
+ES	n363	Ristra de rosarios desgastada
 ES	h363	Golpéalo para que suelte los rosarios.
-ES	n364	Ristra de rosarios desgastada
-ES	h364	Golpéalo para que suelte los rosarios.
-ES	n365	Bruja
-ES	h365	Completa «Rito de renacimiento»: lleva el Cogollo retorcido de Aguas Biliares a Raíz Gris en Bosque Coraza (quedas maldita). Luego «Extirpación de infestación»: Yarnaby, tras esta puerta, te pide las Púas de acero de Crull y Benjin (160 rosarios; gratis en el Acto 3). · Recompensa de un evento o personaje
-ES	n366	Banco
-ES	h366	
-ES	n367	Metal artesano
-ES	h367	Tras un techo rompible en Espesura Fatua. Necesitas Capa de fayforno.
-ES	n368	Alfimohada
-ES	h368	Mesa de fabricación sobre la casa de Yarnaby: aquí fabricas el Alfimohada con 1 Metal artesano.
-ES	n369	Fragmento de máscara
-ES	h369	Este de Espesura Fatua. Necesitas Capa de fayforno.
-ES	n370	Pergamino óseo
-ES	h370	Espesura Fatua: en la sala al este del banco.
+ES	n364	Bruja
+ES	h364	Completa «Rito de renacimiento»: lleva el Cogollo retorcido de Aguas Biliares a Raíz Gris en Bosque Coraza (quedas maldita). Luego «Extirpación de infestación»: Yarnaby, tras esta puerta, te pide las Púas de acero de Crull y Benjin (160 rosarios; gratis en el Acto 3). · Recompensa de un evento o personaje
+ES	n365	Banco
+ES	h365	
+ES	n366	Metal artesano
+ES	h366	Tras un techo rompible en Espesura Fatua. Necesitas Capa de fayforno.
+ES	n367	Alfimohada
+ES	h367	Mesa de fabricación sobre la casa de Yarnaby: aquí fabricas el Alfimohada con 1 Metal artesano.
+ES	n368	Fragmento de máscara
+ES	h368	Este de Espesura Fatua. Necesitas Capa de fayforno.
+ES	n369	Pergamino óseo
+ES	h369	Espesura Fatua: en la sala al este del banco.
 EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
@@ -1442,154 +1440,152 @@ EN	n295	Bench
 EN	h295	
 EN	n296	Key of Heretic
 EN	h296	Northwest The Slab: dropped by the last enemy of the gauntlet.
-EN	n297	Key of Apostate
-EN	h297	Clear the battle arena
-EN	n298	Broodmother’s Eye
-EN	h298	Dropped by the Broodmother, which only appears in The Slab while the “The Wailing Mother” wish is in progress. · Before Broodmother appears
-EN	n299	Mask Shard
-EN	h299	Northeast The Slab. Needs the Key of Apostate and Faydown Cloak (Silk Soar lets you skip the challenge). · Locked in a cage: break it
-EN	n300	Frayed Rosary String
-EN	h300	Strike it to make it drop its rosaries.
-EN	n301	Slab Map
-EN	h301	Picked up by inspecting it in this room.
-EN	n302	Bench
-EN	h302	
-EN	n303	Frayed Rosary String
-EN	h303	Strike it to make it drop its rosaries.
-EN	n304	Memory Locket
-EN	h304	The Slab: in the shortcut cave between the Bellway area and the upper areas. Needs Key of Apostate and Faydown Cloak.
-EN	n305	Bench
-EN	h305	
-EN	n306	Heavy Rosary Necklace
+EN	n297	Broodmother’s Eye
+EN	h297	Dropped by the Broodmother, which only appears in The Slab while the “The Wailing Mother” wish is in progress. · Before Broodmother appears
+EN	n298	Mask Shard
+EN	h298	Northeast The Slab. Needs the Key of Apostate and Faydown Cloak (Silk Soar lets you skip the challenge). · Locked in a cage: break it
+EN	n299	Frayed Rosary String
+EN	h299	Strike it to make it drop its rosaries.
+EN	n300	Slab Map
+EN	h300	Picked up by inspecting it in this room.
+EN	n301	Bench
+EN	h301	
+EN	n302	Frayed Rosary String
+EN	h302	Strike it to make it drop its rosaries.
+EN	n303	Memory Locket
+EN	h303	The Slab: in the shortcut cave between the Bellway area and the upper areas. Needs Key of Apostate and Faydown Cloak.
+EN	n304	Bench
+EN	h304	
+EN	n305	Heavy Rosary Necklace
+EN	h305	Strike it to make it drop its rosaries.
+EN	n306	Rosary Necklace
 EN	h306	Strike it to make it drop its rosaries.
-EN	n307	Rosary Necklace
-EN	h307	Strike it to make it drop its rosaries.
-EN	n308	Mask Shard
-EN	h308	West Cogwork Core, past an enemy gauntlet. Reachable after defeating the Cogwork Dancers.
-EN	n309	Rosary Necklace
-EN	h309	Strike it to make it drop its rosaries.
-EN	n310	Bench
-EN	h310	
+EN	n307	Mask Shard
+EN	h307	West Cogwork Core, past an enemy gauntlet. Reachable after defeating the Cogwork Dancers.
+EN	n308	Rosary Necklace
+EN	h308	Strike it to make it drop its rosaries.
+EN	n309	Bench
+EN	h309	
+EN	n310	Lost flea
+EN	h310	Choral Chambers: after a platforming section. · Sleeping flea: wake it up
 EN	n311	Lost flea
-EN	h311	Choral Chambers: after a platforming section. · Sleeping flea: wake it up
-EN	n312	Lost flea
-EN	h312	Choral Chambers: behind a breakable wall. With Drifter’s Cloak, trigger the mechanism below (behind another breakable wall); otherwise pogo off the sawblades. · Locked in a cage: break it
-EN	n313	Bench
-EN	h313	
-EN	n314	Spool Fragment
-EN	h314	At the top of Grand Gate. Coming from below, strike the scales upwards to tip them. No requirements.
-EN	n315	Cogheart Piece
-EN	h315	Cogheart piece: west Choral Chambers, next to the tall room leading to The Slab. Solve the bell puzzle by striking the bells in the order they ring. The 3 pieces reactivate the Second Sentinel in Cogwork Core.
-EN	n316	Bench
-EN	h316	
-EN	n317	White Key
-EN	h317	On a surgeon's corpse at the far right of Songclave, while it is not yet a town. If it is, buy it from Jubilana for 220 rosaries after completing “The Wandering Merchant”.
-EN	n318	Silk Heart
-EN	h318	Appears after defeating Lace in The Cradle (reaching it takes all three Citadel melodies); touch it and clear the platforming memory. · Appears after defeating the room's boss
+EN	h311	Choral Chambers: behind a breakable wall. With Drifter’s Cloak, trigger the mechanism below (behind another breakable wall); otherwise pogo off the sawblades. · Locked in a cage: break it
+EN	n312	Bench
+EN	h312	
+EN	n313	Spool Fragment
+EN	h313	At the top of Grand Gate. Coming from below, strike the scales upwards to tip them. No requirements.
+EN	n314	Cogheart Piece
+EN	h314	Cogheart piece: west Choral Chambers, next to the tall room leading to The Slab. Solve the bell puzzle by striking the bells in the order they ring. The 3 pieces reactivate the Second Sentinel in Cogwork Core.
+EN	n315	Bench
+EN	h315	
+EN	n316	White Key
+EN	h316	On a surgeon's corpse at the far right of Songclave, while it is not yet a town. If it is, buy it from Jubilana for 220 rosaries after completing “The Wandering Merchant”.
+EN	n317	Silk Heart
+EN	h317	Appears after defeating Lace in The Cradle (reaching it takes all three Citadel melodies); touch it and clear the platforming memory. · Appears after defeating the room's boss
+EN	n318	Bench
+EN	h318	
 EN	n319	Bench
 EN	h319	
-EN	n320	Bench
-EN	h320	
-EN	n321	Cradle Map
-EN	h321	Picked up by inspecting it in this room.
-EN	n322	Frayed Rosary String
-EN	h322	Strike it to make it drop its rosaries.
+EN	n320	Cradle Map
+EN	h320	Picked up by inspecting it in this room.
+EN	n321	Frayed Rosary String
+EN	h321	Strike it to make it drop its rosaries.
+EN	n322	Bench
+EN	h322	
 EN	n323	Bench
 EN	h323	
-EN	n324	Bench
-EN	h324	
-EN	n325	Shaman
-EN	h325	Act 3 only: Ruined Chapel in Moss Grotto. In the shamans' council room, just before the lore tablet, use Silk Soar to reach a hidden area above; break the walls up to the large snail shell.
-EN	n326	Elegy of the Deep
-EN	h326	Taught by the snail shamans in Moss Grotto after you climb back up from The Abyss.
-EN	n327	Bench
-EN	h327	
-EN	n328	Shard Bundle
-EN	h328	Western Underworks, behind a breakable wall.
-EN	n329	Bench
-EN	h329	
-EN	n330	Frayed Rosary String
-EN	h330	Strike it to make it drop its rosaries.
-EN	n331	Psalm Cylinder
-EN	h331	Underworks: below the room where The Unravelled is fought.
-EN	n332	Memory Locket
-EN	h332	Underworks: through a false ceiling above the benches by the confessional. No requirements.
-EN	n333	Bench
-EN	h333	
-EN	n334	Spool Fragment
-EN	h334	Central Underworks: from the Ventrica station go south, then west, beat the enemy gauntlet and keep going west. No requirements.
-EN	n335	Frayed Rosary String
-EN	h335	Strike it to make it drop its rosaries.
-EN	n336	Delver’s Drill
-EN	h336	On a table in southwest Underworks.
-EN	n337	Bone Scroll
-EN	h337	West Underworks.
-EN	n338	Underworks Map
-EN	h338	Picked up by inspecting it in this room.
-EN	n339	Bench
-EN	h339	This room uses Clawline
-EN	n340	Pristine Core
-EN	h340	Buy everything from the Twelfth Architect and get its melody; talk to it one last time, rest at a faraway bench and on return it will be dead: the item is on its body. · This room uses Clawline
-EN	n341	Clawline
-EN	h341	Weaver shrine in the central room of The Cauldron, past a stretch of lava. Reach it through a side passage in Whiteward or the lift unlocked by defeating Trobbio; enter by a one-way door from the east.
-EN	n342	Shard Bundle
-EN	h342	On a ledge at the top of The Cauldron. · This room uses Clawline
-EN	n343	Craftmetal
-EN	h343	At the end of a tunnel in eastern Underworks, directly south of where Clawline is found.
-EN	n344	Architect
-EN	h344	Chapel of the Architect in Underworks: opened with the Architect’s Key, sold by the Twelfth Architect once you have 25 tools.
+EN	n324	Shaman
+EN	h324	Act 3 only: Ruined Chapel in Moss Grotto. In the shamans' council room, just before the lore tablet, use Silk Soar to reach a hidden area above; break the walls up to the large snail shell.
+EN	n325	Elegy of the Deep
+EN	h325	Taught by the snail shamans in Moss Grotto after you climb back up from The Abyss.
+EN	n326	Bench
+EN	h326	
+EN	n327	Shard Bundle
+EN	h327	Western Underworks, behind a breakable wall.
+EN	n328	Bench
+EN	h328	
+EN	n329	Frayed Rosary String
+EN	h329	Strike it to make it drop its rosaries.
+EN	n330	Psalm Cylinder
+EN	h330	Underworks: below the room where The Unravelled is fought.
+EN	n331	Memory Locket
+EN	h331	Underworks: through a false ceiling above the benches by the confessional. No requirements.
+EN	n332	Bench
+EN	h332	
+EN	n333	Spool Fragment
+EN	h333	Central Underworks: from the Ventrica station go south, then west, beat the enemy gauntlet and keep going west. No requirements.
+EN	n334	Frayed Rosary String
+EN	h334	Strike it to make it drop its rosaries.
+EN	n335	Delver’s Drill
+EN	h335	On a table in southwest Underworks.
+EN	n336	Bone Scroll
+EN	h336	West Underworks.
+EN	n337	Underworks Map
+EN	h337	Picked up by inspecting it in this room.
+EN	n338	Bench
+EN	h338	This room uses Clawline
+EN	n339	Pristine Core
+EN	h339	Buy everything from the Twelfth Architect and get its melody; talk to it one last time, rest at a faraway bench and on return it will be dead: the item is on its body. · This room uses Clawline
+EN	n340	Clawline
+EN	h340	Weaver shrine in the central room of The Cauldron, past a stretch of lava. Reach it through a side passage in Whiteward or the lift unlocked by defeating Trobbio; enter by a one-way door from the east.
+EN	n341	Shard Bundle
+EN	h341	On a ledge at the top of The Cauldron. · This room uses Clawline
+EN	n342	Craftmetal
+EN	h342	At the end of a tunnel in eastern Underworks, directly south of where Clawline is found.
+EN	n343	Architect
+EN	h343	Chapel of the Architect in Underworks: opened with the Architect’s Key, sold by the Twelfth Architect once you have 25 tools.
+EN	n344	Lost flea
+EN	h344	Underworks: across the room with several Cogwork Haulers. · Inside a barrel: break it
 EN	n345	Lost flea
-EN	h345	Underworks: across the room with several Cogwork Haulers. · Inside a barrel: break it
-EN	n346	Lost flea
-EN	h346	Not reachable from Underworks: enter from Wisp Thicket through a breakable ceiling and some platforming. Needs Cling Grip and Faydown Cloak. · Inside a barrel: break it
-EN	n347	Bench
-EN	h347	
-EN	n348	Spool Fragment
-EN	h348	Whiteward, under the lift: call it with the buttons at the top, jump down the shaft, duck into a side passage to let it pass and dive to the bottom. Needs the White Key.
-EN	n349	Silk Heart
-EN	h349	Appears after defeating The Unravelled in Whiteward; touch it and clear the platforming memory. Needs Surgeon’s Key. · Appears after defeating the room's boss
-EN	n350	Choral Commandment
-EN	h350	Whiteward: left side of the room. Picking it up triggers a Dreg Husk ambush.
-EN	n351	Injector Band
-EN	h351	Lower east Whiteward, above the passage with the Mortician enemies.
-EN	n352	Choral Commandment
-EN	h352	Whiteward: right side of the room among corpses; the way in is hidden behind a breakable wall. Needs Silk Soar or a precise Faydown Cloak jump.
-EN	n353	Surgeon’s Key
-EN	h353	Whiteward: go up a hidden path in the ceiling above the Mortician area; in the west room use Clawline to open a shaft, which drops a surgeon's corpse holding the key. · This room uses Clawline
-EN	n354	Weavelight
-EN	h354	After defeating the Moss Mothers in Weavenest Atla. · Appears after defeating the room's boss
-EN	n355	Mask Shard
-EN	h355	East Weavenest Atla, behind a breakable wall. Needs Needolin.
-EN	n356	Bench
-EN	h356	
-EN	n357	Rune Harp
-EN	h357	Weavenest Atla: upper left ledge of a room reached from the right side of the lift shaft. Needs Needolin.
-EN	n358	Hunter
-EN	h358	You start with it. Eva upgrades it in Weavenest Atla (door opened with Needolin at the east edge of Moss Grotto); after unlocking 27 slots on the other crests, she fully upgrades it.
-EN	n359	Sylphsong
-EN	h359	Once your crests add up to 32 unlocked slots (Hunter crest not counted), Eva asks you to bind her and becomes this melody.
-EN	n360	Spool Fragment
-EN	h360	Weavenest Atla: after the teleporter to the lower area, climb the east wall, go west to the first Marrowmaw, jump into the upper passage, get past the second one and drop down. Needs Needolin to open the nest.
-EN	n361	Weavenest Atla Map
-EN	h361	Picked up by inspecting it in this room.
-EN	n362	Snare Setter
-EN	h362	Hidden room in Weavenest Atla: climb the wall above the entrance to Eva's tunnel, go west to a green pond and double jump. Needs Faydown Cloak.
-EN	n363	Rosary Necklace
+EN	h345	Not reachable from Underworks: enter from Wisp Thicket through a breakable ceiling and some platforming. Needs Cling Grip and Faydown Cloak. · Inside a barrel: break it
+EN	n346	Bench
+EN	h346	
+EN	n347	Spool Fragment
+EN	h347	Whiteward, under the lift: call it with the buttons at the top, jump down the shaft, duck into a side passage to let it pass and dive to the bottom. Needs the White Key.
+EN	n348	Silk Heart
+EN	h348	Appears after defeating The Unravelled in Whiteward; touch it and clear the platforming memory. Needs Surgeon’s Key. · Appears after defeating the room's boss
+EN	n349	Choral Commandment
+EN	h349	Whiteward: left side of the room. Picking it up triggers a Dreg Husk ambush.
+EN	n350	Injector Band
+EN	h350	Lower east Whiteward, above the passage with the Mortician enemies.
+EN	n351	Choral Commandment
+EN	h351	Whiteward: right side of the room among corpses; the way in is hidden behind a breakable wall. Needs Silk Soar or a precise Faydown Cloak jump.
+EN	n352	Surgeon’s Key
+EN	h352	Whiteward: go up a hidden path in the ceiling above the Mortician area; in the west room use Clawline to open a shaft, which drops a surgeon's corpse holding the key. · This room uses Clawline
+EN	n353	Weavelight
+EN	h353	After defeating the Moss Mothers in Weavenest Atla. · Appears after defeating the room's boss
+EN	n354	Mask Shard
+EN	h354	East Weavenest Atla, behind a breakable wall. Needs Needolin.
+EN	n355	Bench
+EN	h355	
+EN	n356	Rune Harp
+EN	h356	Weavenest Atla: upper left ledge of a room reached from the right side of the lift shaft. Needs Needolin.
+EN	n357	Hunter
+EN	h357	You start with it. Eva upgrades it in Weavenest Atla (door opened with Needolin at the east edge of Moss Grotto); after unlocking 27 slots on the other crests, she fully upgrades it.
+EN	n358	Sylphsong
+EN	h358	Once your crests add up to 32 unlocked slots (Hunter crest not counted), Eva asks you to bind her and becomes this melody.
+EN	n359	Spool Fragment
+EN	h359	Weavenest Atla: after the teleporter to the lower area, climb the east wall, go west to the first Marrowmaw, jump into the upper passage, get past the second one and drop down. Needs Needolin to open the nest.
+EN	n360	Weavenest Atla Map
+EN	h360	Picked up by inspecting it in this room.
+EN	n361	Snare Setter
+EN	h361	Hidden room in Weavenest Atla: climb the wall above the entrance to Eva's tunnel, go west to a green pond and double jump. Needs Faydown Cloak.
+EN	n362	Rosary Necklace
+EN	h362	Strike it to make it drop its rosaries.
+EN	n363	Frayed Rosary String
 EN	h363	Strike it to make it drop its rosaries.
-EN	n364	Frayed Rosary String
-EN	h364	Strike it to make it drop its rosaries.
-EN	n365	Witch
-EN	h365	Complete “Rite of Rebirth”: bring the Twisted Bud from Bilewater to Greyroot in Shellwood (you get cursed). Then “Infestation Operation”: Yarnaby, behind this door, asks for the Steel Spines from Crull and Benjin (160 rosaries; free in Act 3). · Reward from an event or character
-EN	n366	Bench
-EN	h366	
-EN	n367	Craftmetal
-EN	h367	Behind a breakable ceiling in Wisp Thicket. Needs Faydown Cloak.
-EN	n368	Pimpillo
-EN	h368	Crafting bench above Yarnaby's home: craft the Pimpillo here with 1 Craftmetal.
-EN	n369	Mask Shard
-EN	h369	East Wisp Thicket. Needs Faydown Cloak.
-EN	n370	Bone Scroll
-EN	h370	Wisp Thicket: in the room east of the bench.
+EN	n364	Witch
+EN	h364	Complete “Rite of Rebirth”: bring the Twisted Bud from Bilewater to Greyroot in Shellwood (you get cursed). Then “Infestation Operation”: Yarnaby, behind this door, asks for the Steel Spines from Crull and Benjin (160 rosaries; free in Act 3). · Reward from an event or character
+EN	n365	Bench
+EN	h365	
+EN	n366	Craftmetal
+EN	h366	Behind a breakable ceiling in Wisp Thicket. Needs Faydown Cloak.
+EN	n367	Pimpillo
+EN	h367	Crafting bench above Yarnaby's home: craft the Pimpillo here with 1 Craftmetal.
+EN	n368	Mask Shard
+EN	h368	East Wisp Thicket. Needs Faydown Cloak.
+EN	n369	Bone Scroll
+EN	h369	Wisp Thicket: in the room east of the bench.
 FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
@@ -2238,154 +2234,152 @@ FR	n295	Banc
 FR	h295	
 FR	n296	Clé de l’Hérétique
 FR	h296	Nord-ouest de Le Bloc : lâchée par le dernier ennemi de la vague.
-FR	n297	Clé de l’Apostat
-FR	h297	Terminez l'arène de combat
-FR	n298	Œil de la mère nourricière
-FR	h298	Lâché par la Mère Nourricière, qui n'apparaît dans Le Bloc que pendant le vœu « La mère des lamentations ». · Avant l'apparition de Mère Nourricière
-FR	n299	Fragment de masque
-FR	h299	Nord-est de Le Bloc. Nécessite la Clé de l’Apostat et Cape de plumes (Élan de soie permet d'éviter le défi). · Enfermé dans une cage : brisez-la
-FR	n300	Chapelet usé
-FR	h300	Frappe-le pour qu'il lâche ses chapelets.
-FR	n301	Carte du Bloc
-FR	h301	S'obtient en l'examinant dans cette salle.
-FR	n302	Banc
-FR	h302	
-FR	n303	Chapelet usé
-FR	h303	Frappe-le pour qu'il lâche ses chapelets.
-FR	n304	Médaillon de souvenir
-FR	h304	Le Bloc : dans la grotte raccourci entre la zone de la station Clochevoies et les zones supérieures. Nécessite Clé de l’Apostat et Cape de plumes.
-FR	n305	Banc
-FR	h305	
-FR	n306	Lourd collier de perles
+FR	n297	Œil de la mère nourricière
+FR	h297	Lâché par la Mère Nourricière, qui n'apparaît dans Le Bloc que pendant le vœu « La mère des lamentations ». · Avant l'apparition de Mère Nourricière
+FR	n298	Fragment de masque
+FR	h298	Nord-est de Le Bloc. Nécessite la Clé de l’Apostat et Cape de plumes (Élan de soie permet d'éviter le défi). · Enfermé dans une cage : brisez-la
+FR	n299	Chapelet usé
+FR	h299	Frappe-le pour qu'il lâche ses chapelets.
+FR	n300	Carte du Bloc
+FR	h300	S'obtient en l'examinant dans cette salle.
+FR	n301	Banc
+FR	h301	
+FR	n302	Chapelet usé
+FR	h302	Frappe-le pour qu'il lâche ses chapelets.
+FR	n303	Médaillon de souvenir
+FR	h303	Le Bloc : dans la grotte raccourci entre la zone de la station Clochevoies et les zones supérieures. Nécessite Clé de l’Apostat et Cape de plumes.
+FR	n304	Banc
+FR	h304	
+FR	n305	Lourd collier de perles
+FR	h305	Frappe-le pour qu'il lâche ses chapelets.
+FR	n306	Collier de perles
 FR	h306	Frappe-le pour qu'il lâche ses chapelets.
-FR	n307	Collier de perles
-FR	h307	Frappe-le pour qu'il lâche ses chapelets.
-FR	n308	Fragment de masque
-FR	h308	Ouest de Noyau Mécanique, après une vague d'ennemis. Accessible après avoir vaincu les Duo-mécanique.
-FR	n309	Collier de perles
-FR	h309	Frappe-le pour qu'il lâche ses chapelets.
-FR	n310	Banc
-FR	h310	
+FR	n307	Fragment de masque
+FR	h307	Ouest de Noyau Mécanique, après une vague d'ennemis. Accessible après avoir vaincu les Duo-mécanique.
+FR	n308	Collier de perles
+FR	h308	Frappe-le pour qu'il lâche ses chapelets.
+FR	n309	Banc
+FR	h309	
+FR	n310	Puce perdue
+FR	h310	Alcôves de la Chorale : après une section de plateformes. · Puce endormie : réveillez-la
 FR	n311	Puce perdue
-FR	h311	Alcôves de la Chorale : après une section de plateformes. · Puce endormie : réveillez-la
-FR	n312	Puce perdue
-FR	h312	Alcôves de la Chorale : derrière un mur cassable. Avec Cape flottante, active le mécanisme en dessous (derrière un autre mur cassable) ; sinon, rebondis sur les scies. · Enfermé dans une cage : brisez-la
-FR	n313	Banc
-FR	h313	
-FR	n314	Fragment de bobine
-FR	h314	Tout en haut de Grand Portail. Si tu arrives par le bas, frappe la balance vers le haut pour la faire basculer. Aucun prérequis.
-FR	n315	Composant mécanique
-FR	h315	Pièce du Cœur mécanique : à l'ouest de Alcôves de la Chorale, à côté de la haute salle qui mène à Le Bloc. Résous l'énigme des cloches en les frappant dans l'ordre où elles sonnent. Les 3 pièces réactivent le Seconde Sentinelle dans Noyau Mécanique.
-FR	n316	Banc
-FR	h316	
-FR	n317	Clé blanche
-FR	h317	Sur le cadavre d'un chirurgien à l'extrême droite de Chantsoir, tant que ce n'est pas encore un village. Sinon, achète-la à Jubilana pour 220 chapelets après « La marchande vagabonde ».
-FR	n318	Cœur de Soie
-FR	h318	Apparaît après avoir vaincu Lace dans Le Berceau (il faut les trois mélodies de la Citadelle pour y monter) ; touche-le et termine le souvenir de plateformes. · Apparaît après avoir vaincu le boss de la salle
+FR	h311	Alcôves de la Chorale : derrière un mur cassable. Avec Cape flottante, active le mécanisme en dessous (derrière un autre mur cassable) ; sinon, rebondis sur les scies. · Enfermé dans une cage : brisez-la
+FR	n312	Banc
+FR	h312	
+FR	n313	Fragment de bobine
+FR	h313	Tout en haut de Grand Portail. Si tu arrives par le bas, frappe la balance vers le haut pour la faire basculer. Aucun prérequis.
+FR	n314	Composant mécanique
+FR	h314	Pièce du Cœur mécanique : à l'ouest de Alcôves de la Chorale, à côté de la haute salle qui mène à Le Bloc. Résous l'énigme des cloches en les frappant dans l'ordre où elles sonnent. Les 3 pièces réactivent le Seconde Sentinelle dans Noyau Mécanique.
+FR	n315	Banc
+FR	h315	
+FR	n316	Clé blanche
+FR	h316	Sur le cadavre d'un chirurgien à l'extrême droite de Chantsoir, tant que ce n'est pas encore un village. Sinon, achète-la à Jubilana pour 220 chapelets après « La marchande vagabonde ».
+FR	n317	Cœur de Soie
+FR	h317	Apparaît après avoir vaincu Lace dans Le Berceau (il faut les trois mélodies de la Citadelle pour y monter) ; touche-le et termine le souvenir de plateformes. · Apparaît après avoir vaincu le boss de la salle
+FR	n318	Banc
+FR	h318	
 FR	n319	Banc
 FR	h319	
-FR	n320	Banc
-FR	h320	
-FR	n321	Carte du Berceau
-FR	h321	S'obtient en l'examinant dans cette salle.
-FR	n322	Chapelet usé
-FR	h322	Frappe-le pour qu'il lâche ses chapelets.
+FR	n320	Carte du Berceau
+FR	h320	S'obtient en l'examinant dans cette salle.
+FR	n321	Chapelet usé
+FR	h321	Frappe-le pour qu'il lâche ses chapelets.
+FR	n322	Banc
+FR	h322	
 FR	n323	Banc
 FR	h323	
-FR	n324	Banc
-FR	h324	
-FR	n325	Chaman
-FR	h325	Seulement à l'acte 3 : Ancienne Chapelle dans Grotte Verdoyante. Dans la salle du conseil des chamans, juste avant la tablette, utilise Élan de soie pour atteindre une zone cachée au-dessus ; brise les murs jusqu'à la grande coquille.
-FR	n326	Élégie des Profondeurs
-FR	h326	Enseignée par les chamans escargots de Grotte Verdoyante à ton retour de Les Abysses.
-FR	n327	Banc
-FR	h327	
-FR	n328	Paquet de fragments de carapace
-FR	h328	À l'ouest de Fonderie, derrière un mur destructible.
-FR	n329	Banc
-FR	h329	
-FR	n330	Chapelet usé
-FR	h330	Frappe-le pour qu'il lâche ses chapelets.
-FR	n331	Cylindre de psaume
-FR	h331	Fonderie : sous la salle où l'on affronte Les Tissés.
-FR	n332	Médaillon de souvenir
-FR	h332	Fonderie : derrière un faux plafond au-dessus des bancs près du confessionnal. Aucun prérequis.
-FR	n333	Banc
-FR	h333	
-FR	n334	Fragment de bobine
-FR	h334	Centre de Fonderie : depuis la station Ventrica, va au sud puis à l'ouest, bats la vague d'ennemis et continue vers l'ouest. Aucun prérequis.
-FR	n335	Chapelet usé
-FR	h335	Frappe-le pour qu'il lâche ses chapelets.
-FR	n336	Foreuse du mineur
-FR	h336	Sur une table au sud-ouest de Fonderie.
-FR	n337	Manuscrit d’os
-FR	h337	Ouest de Fonderie.
-FR	n338	Carte de la Fonderie
-FR	h338	S'obtient en l'examinant dans cette salle.
-FR	n339	Banc
-FR	h339	Cette salle utilise Serrefil
-FR	n340	Noyau intact
-FR	h340	Achète tout à l'Douzième Architecte et obtiens sa mélodie ; parle-lui une dernière fois, repose-toi sur un banc éloigné et, à ton retour, il sera mort : l'objet est sur son corps. · Cette salle utilise Serrefil
-FR	n341	Serrefil
-FR	h341	Sanctuaire tisseur dans la salle centrale de Le Chaudron, après de la lave. Accès par un passage latéral de Aile Blanche ou par l'ascenseur débloqué en battant Trobbio ; on entre par une porte à sens unique à l'est.
-FR	n342	Paquet de fragments de carapace
-FR	h342	Sur une corniche en haut de Le Chaudron. · Cette salle utilise Serrefil
-FR	n343	Métal artisanal
-FR	h343	Au bout d'un tunnel à l'est de Fonderie, juste au sud de l'endroit où se trouve Serrefil.
-FR	n344	Architecte
-FR	h344	Chapelle de l'Architecte, dans Fonderie : s'ouvre avec la Clé de l’architecte, vendue par le Douzième Architecte dès que tu as 25 outils.
+FR	n324	Chaman
+FR	h324	Seulement à l'acte 3 : Ancienne Chapelle dans Grotte Verdoyante. Dans la salle du conseil des chamans, juste avant la tablette, utilise Élan de soie pour atteindre une zone cachée au-dessus ; brise les murs jusqu'à la grande coquille.
+FR	n325	Élégie des Profondeurs
+FR	h325	Enseignée par les chamans escargots de Grotte Verdoyante à ton retour de Les Abysses.
+FR	n326	Banc
+FR	h326	
+FR	n327	Paquet de fragments de carapace
+FR	h327	À l'ouest de Fonderie, derrière un mur destructible.
+FR	n328	Banc
+FR	h328	
+FR	n329	Chapelet usé
+FR	h329	Frappe-le pour qu'il lâche ses chapelets.
+FR	n330	Cylindre de psaume
+FR	h330	Fonderie : sous la salle où l'on affronte Les Tissés.
+FR	n331	Médaillon de souvenir
+FR	h331	Fonderie : derrière un faux plafond au-dessus des bancs près du confessionnal. Aucun prérequis.
+FR	n332	Banc
+FR	h332	
+FR	n333	Fragment de bobine
+FR	h333	Centre de Fonderie : depuis la station Ventrica, va au sud puis à l'ouest, bats la vague d'ennemis et continue vers l'ouest. Aucun prérequis.
+FR	n334	Chapelet usé
+FR	h334	Frappe-le pour qu'il lâche ses chapelets.
+FR	n335	Foreuse du mineur
+FR	h335	Sur une table au sud-ouest de Fonderie.
+FR	n336	Manuscrit d’os
+FR	h336	Ouest de Fonderie.
+FR	n337	Carte de la Fonderie
+FR	h337	S'obtient en l'examinant dans cette salle.
+FR	n338	Banc
+FR	h338	Cette salle utilise Serrefil
+FR	n339	Noyau intact
+FR	h339	Achète tout à l'Douzième Architecte et obtiens sa mélodie ; parle-lui une dernière fois, repose-toi sur un banc éloigné et, à ton retour, il sera mort : l'objet est sur son corps. · Cette salle utilise Serrefil
+FR	n340	Serrefil
+FR	h340	Sanctuaire tisseur dans la salle centrale de Le Chaudron, après de la lave. Accès par un passage latéral de Aile Blanche ou par l'ascenseur débloqué en battant Trobbio ; on entre par une porte à sens unique à l'est.
+FR	n341	Paquet de fragments de carapace
+FR	h341	Sur une corniche en haut de Le Chaudron. · Cette salle utilise Serrefil
+FR	n342	Métal artisanal
+FR	h342	Au bout d'un tunnel à l'est de Fonderie, juste au sud de l'endroit où se trouve Serrefil.
+FR	n343	Architecte
+FR	h343	Chapelle de l'Architecte, dans Fonderie : s'ouvre avec la Clé de l’architecte, vendue par le Douzième Architecte dès que tu as 25 outils.
+FR	n344	Puce perdue
+FR	h344	Fonderie : de l'autre côté de la salle aux Transporteur Mécanique. · Dans un tonneau : cassez-le
 FR	n345	Puce perdue
-FR	h345	Fonderie : de l'autre côté de la salle aux Transporteur Mécanique. · Dans un tonneau : cassez-le
-FR	n346	Puce perdue
-FR	h346	Inaccessible depuis Fonderie : entre depuis Bosquet de Feu Follet par un plafond cassable, puis quelques plateformes. Nécessite Prise ferme et Cape de plumes. · Dans un tonneau : cassez-le
-FR	n347	Banc
-FR	h347	
-FR	n348	Fragment de bobine
-FR	h348	Aile Blanche, sous l'ascenseur : appelle-le avec les boutons du haut, saute dans le puits, abrite-toi dans un passage latéral pour le laisser passer et plonge jusqu'au fond. Nécessite la Clé blanche.
-FR	n349	Cœur de Soie
-FR	h349	Apparaît après avoir vaincu Les Tissés dans Aile Blanche ; touche-le et termine le souvenir de plateformes. Nécessite Clé du chirurgien. · Apparaît après avoir vaincu le boss de la salle
-FR	n350	Commandement de la chorale
-FR	h350	Aile Blanche : côté gauche de la salle. La ramasser déclenche une embuscade de Carapace de Résidus.
-FR	n351	Ceinture d’injection
-FR	h351	Bas-est de Aile Blanche, au-dessus du passage des Morticien.
-FR	n352	Commandement de la chorale
-FR	h352	Aile Blanche : côté droit de la salle, parmi les cadavres ; l'accès est caché derrière un mur cassable. Nécessite Élan de soie ou un saut précis avec Cape de plumes.
-FR	n353	Clé du chirurgien
-FR	h353	Aile Blanche : monte par un passage caché dans le plafond au-dessus de la zone des Morticien ; dans la salle ouest, utilise Serrefil pour ouvrir un puits : un cadavre de chirurgien tombe avec la clé. · Cette salle utilise Serrefil
-FR	n354	Tisséclat
-FR	h354	Après avoir vaincu les Mère Forestière dans Tisse-nid d’Alta. · Apparaît après avoir vaincu le boss de la salle
-FR	n355	Fragment de masque
-FR	h355	Est de Tisse-nid d’Alta, derrière un mur cassable. Nécessite Aiguilline.
-FR	n356	Banc
-FR	h356	
-FR	n357	Harpe runique
-FR	h357	Tisse-nid d’Alta : corniche en haut à gauche d'une salle accessible par la droite du puits de l'ascenseur. Nécessite Aiguilline.
-FR	n358	Chasseur
-FR	h358	Tu l'as dès le début. Eva l'améliore dans Tisse-nid d’Alta (porte ouverte avec Aiguilline à l'extrémité est de Grotte Verdoyante) ; après 27 emplacements débloqués sur les autres blasons, elle l'améliore complètement.
-FR	n359	Sylphonie
-FR	h359	Quand tes blasons totalisent 32 emplacements débloqués (sans compter celui du Chasseur), Eva te demande de la lier et devient cette mélodie.
-FR	n360	Fragment de bobine
-FR	h360	Tisse-nid d’Alta : après le téléporteur vers la zone basse, grimpe le mur est, va à l'ouest jusqu'au premier Mawrok, saute dans le passage du haut, dépasse le second et laisse-toi tomber. Nécessite Aiguilline pour ouvrir le nid.
-FR	n361	Carte du Tisse-nid d’Atla
-FR	h361	S'obtient en l'examinant dans cette salle.
-FR	n362	Piège runique
-FR	h362	Salle cachée de Tisse-nid d’Alta : grimpe le mur au-dessus de l'entrée du tunnel d'Eva, va à l'ouest jusqu'à un étang vert et fais un double saut. Nécessite Cape de plumes.
-FR	n363	Collier de perles
+FR	h345	Inaccessible depuis Fonderie : entre depuis Bosquet de Feu Follet par un plafond cassable, puis quelques plateformes. Nécessite Prise ferme et Cape de plumes. · Dans un tonneau : cassez-le
+FR	n346	Banc
+FR	h346	
+FR	n347	Fragment de bobine
+FR	h347	Aile Blanche, sous l'ascenseur : appelle-le avec les boutons du haut, saute dans le puits, abrite-toi dans un passage latéral pour le laisser passer et plonge jusqu'au fond. Nécessite la Clé blanche.
+FR	n348	Cœur de Soie
+FR	h348	Apparaît après avoir vaincu Les Tissés dans Aile Blanche ; touche-le et termine le souvenir de plateformes. Nécessite Clé du chirurgien. · Apparaît après avoir vaincu le boss de la salle
+FR	n349	Commandement de la chorale
+FR	h349	Aile Blanche : côté gauche de la salle. La ramasser déclenche une embuscade de Carapace de Résidus.
+FR	n350	Ceinture d’injection
+FR	h350	Bas-est de Aile Blanche, au-dessus du passage des Morticien.
+FR	n351	Commandement de la chorale
+FR	h351	Aile Blanche : côté droit de la salle, parmi les cadavres ; l'accès est caché derrière un mur cassable. Nécessite Élan de soie ou un saut précis avec Cape de plumes.
+FR	n352	Clé du chirurgien
+FR	h352	Aile Blanche : monte par un passage caché dans le plafond au-dessus de la zone des Morticien ; dans la salle ouest, utilise Serrefil pour ouvrir un puits : un cadavre de chirurgien tombe avec la clé. · Cette salle utilise Serrefil
+FR	n353	Tisséclat
+FR	h353	Après avoir vaincu les Mère Forestière dans Tisse-nid d’Alta. · Apparaît après avoir vaincu le boss de la salle
+FR	n354	Fragment de masque
+FR	h354	Est de Tisse-nid d’Alta, derrière un mur cassable. Nécessite Aiguilline.
+FR	n355	Banc
+FR	h355	
+FR	n356	Harpe runique
+FR	h356	Tisse-nid d’Alta : corniche en haut à gauche d'une salle accessible par la droite du puits de l'ascenseur. Nécessite Aiguilline.
+FR	n357	Chasseur
+FR	h357	Tu l'as dès le début. Eva l'améliore dans Tisse-nid d’Alta (porte ouverte avec Aiguilline à l'extrémité est de Grotte Verdoyante) ; après 27 emplacements débloqués sur les autres blasons, elle l'améliore complètement.
+FR	n358	Sylphonie
+FR	h358	Quand tes blasons totalisent 32 emplacements débloqués (sans compter celui du Chasseur), Eva te demande de la lier et devient cette mélodie.
+FR	n359	Fragment de bobine
+FR	h359	Tisse-nid d’Alta : après le téléporteur vers la zone basse, grimpe le mur est, va à l'ouest jusqu'au premier Mawrok, saute dans le passage du haut, dépasse le second et laisse-toi tomber. Nécessite Aiguilline pour ouvrir le nid.
+FR	n360	Carte du Tisse-nid d’Atla
+FR	h360	S'obtient en l'examinant dans cette salle.
+FR	n361	Piège runique
+FR	h361	Salle cachée de Tisse-nid d’Alta : grimpe le mur au-dessus de l'entrée du tunnel d'Eva, va à l'ouest jusqu'à un étang vert et fais un double saut. Nécessite Cape de plumes.
+FR	n362	Collier de perles
+FR	h362	Frappe-le pour qu'il lâche ses chapelets.
+FR	n363	Chapelet usé
 FR	h363	Frappe-le pour qu'il lâche ses chapelets.
-FR	n364	Chapelet usé
-FR	h364	Frappe-le pour qu'il lâche ses chapelets.
-FR	n365	Sorcière
-FR	h365	Accomplis « Rite de réincarnation » : apporte le Mandrago de Bilesac à Griseracine dans Coquibois (tu es maudite). Puis « Chirurgie parasitaire » : Yarnaby, derrière cette porte, demande les Épines d’acier de Crull et Benjin (160 chapelets ; gratuites à l'acte 3). · Récompense d'un événement ou d'un personnage
-FR	n366	Banc
-FR	h366	
-FR	n367	Métal artisanal
-FR	h367	Derrière un plafond destructible dans Bosquet de Feu Follet. Nécessite Cape de plumes.
-FR	n368	Pompillo
-FR	h368	Établi au-dessus de la maison de Yarnaby : fabrique ici le Pompillo avec 1 Métal artisanal.
-FR	n369	Fragment de masque
-FR	h369	Est de Bosquet de Feu Follet. Nécessite Cape de plumes.
-FR	n370	Manuscrit d’os
-FR	h370	Bosquet de Feu Follet : dans la salle à l'est du banc.
+FR	n364	Sorcière
+FR	h364	Accomplis « Rite de réincarnation » : apporte le Mandrago de Bilesac à Griseracine dans Coquibois (tu es maudite). Puis « Chirurgie parasitaire » : Yarnaby, derrière cette porte, demande les Épines d’acier de Crull et Benjin (160 chapelets ; gratuites à l'acte 3). · Récompense d'un événement ou d'un personnage
+FR	n365	Banc
+FR	h365	
+FR	n366	Métal artisanal
+FR	h366	Derrière un plafond destructible dans Bosquet de Feu Follet. Nécessite Cape de plumes.
+FR	n367	Pompillo
+FR	h367	Établi au-dessus de la maison de Yarnaby : fabrique ici le Pompillo avec 1 Métal artisanal.
+FR	n368	Fragment de masque
+FR	h368	Est de Bosquet de Feu Follet. Nécessite Cape de plumes.
+FR	n369	Manuscrit d’os
+FR	h369	Bosquet de Feu Follet : dans la salle à l'est du banc.
 DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
@@ -3034,154 +3028,152 @@ DE	n295	Bank
 DE	h295	
 DE	n296	Schlüssel des Ketzers
 DE	h296	Nordwestlich in Der Brocken: lässt der letzte Gegner der Gegnerwelle fallen.
-DE	n297	Schlüssel des Abtrünnigen
-DE	h297	Bestehe die Kampfarena
-DE	n298	Auge der Brutmutter
-DE	h298	Fällt von der Brutmutter, die nur in Der Brocken erscheint, während der Wunsch „Die klagende Mutter“ läuft. · Bevor Brutmutter erscheint
-DE	n299	Maskenscherbe
-DE	h299	Nordöstlich in Der Brocken. Benötigt den Schlüssel des Abtrünnigen und Feidaunen-Umhang (mit Seidenaufschwung überspringbar). · In einem Käfig: zerbrich ihn
-DE	n300	Ausgefranste Rosenkranzschnur
-DE	h300	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n301	Karte des Brockens
-DE	h301	Wird in diesem Raum durch Untersuchen aufgenommen.
-DE	n302	Bank
-DE	h302	
-DE	n303	Ausgefranste Rosenkranzschnur
-DE	h303	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n304	Erinnerungsmedaillon
-DE	h304	Der Brocken: in der Abkürzungshöhle zwischen dem Glockenweg-Bereich und den oberen Bereichen. Benötigt Schlüssel des Abtrünnigen und Feidaunen-Umhang.
-DE	n305	Bank
-DE	h305	
-DE	n306	Schwerer Rosenkranz
+DE	n297	Auge der Brutmutter
+DE	h297	Fällt von der Brutmutter, die nur in Der Brocken erscheint, während der Wunsch „Die klagende Mutter“ läuft. · Bevor Brutmutter erscheint
+DE	n298	Maskenscherbe
+DE	h298	Nordöstlich in Der Brocken. Benötigt den Schlüssel des Abtrünnigen und Feidaunen-Umhang (mit Seidenaufschwung überspringbar). · In einem Käfig: zerbrich ihn
+DE	n299	Ausgefranste Rosenkranzschnur
+DE	h299	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n300	Karte des Brockens
+DE	h300	Wird in diesem Raum durch Untersuchen aufgenommen.
+DE	n301	Bank
+DE	h301	
+DE	n302	Ausgefranste Rosenkranzschnur
+DE	h302	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n303	Erinnerungsmedaillon
+DE	h303	Der Brocken: in der Abkürzungshöhle zwischen dem Glockenweg-Bereich und den oberen Bereichen. Benötigt Schlüssel des Abtrünnigen und Feidaunen-Umhang.
+DE	n304	Bank
+DE	h304	
+DE	n305	Schwerer Rosenkranz
+DE	h305	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n306	Rosenkranz
 DE	h306	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n307	Rosenkranz
-DE	h307	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n308	Maskenscherbe
-DE	h308	Westlich in Räderwerk- Kern, hinter einer Gegnerwelle. Erreichbar, nachdem du die Räderwerk-Tänzer besiegt hast.
-DE	n309	Rosenkranz
-DE	h309	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n310	Bank
-DE	h310	
+DE	n307	Maskenscherbe
+DE	h307	Westlich in Räderwerk- Kern, hinter einer Gegnerwelle. Erreichbar, nachdem du die Räderwerk-Tänzer besiegt hast.
+DE	n308	Rosenkranz
+DE	h308	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n309	Bank
+DE	h309	
+DE	n310	Verlorener Floh
+DE	h310	Chorkammern: nach einem Plattform-Abschnitt. · Schlafender Floh: weck ihn auf
 DE	n311	Verlorener Floh
-DE	h311	Chorkammern: nach einem Plattform-Abschnitt. · Schlafender Floh: weck ihn auf
-DE	n312	Verlorener Floh
-DE	h312	Chorkammern: hinter einer zerbrechlichen Wand. Mit Schwebeumhang den Mechanismus darunter (hinter einer weiteren zerbrechlichen Wand) auslösen; sonst auf den Sägeblättern abprallen. · In einem Käfig: zerbrich ihn
-DE	n313	Bank
-DE	h313	
-DE	n314	Spulenfragment
-DE	h314	Ganz oben in Großes Tor. Von unten kommend die Waage mit einem Schlag nach oben kippen. Keine Voraussetzungen.
-DE	n315	Teil eines Räderherzens
-DE	h315	Teil des Räderherz: westlich in Chorkammern, neben dem hohen Raum, der zu Der Brocken führt. Löse das Glockenrätsel, indem du die Glocken in der Reihenfolge anschlägst, in der sie klingen. Die 3 Teile reaktivieren den Zweiter Wächter in Räderwerk- Kern.
-DE	n316	Bank
-DE	h316	
-DE	n317	Weißer Schlüssel
-DE	h317	Bei einer Chirurgenleiche ganz rechts in Sangesloge, solange es noch kein Dorf ist. Sonst bei Jubilana für 220 Rosenkränze kaufen, nachdem du „Die umherziehende Händlerin“ erfüllt hast.
-DE	n318	Seidenherz
-DE	h318	Erscheint nach dem Sieg über Lace in Die Wiege (der Aufstieg braucht alle drei Melodien der Zitadelle); berühre es und schaffe die Plattform-Erinnerung. · Erscheint nach dem Sieg über den Boss des Raums
+DE	h311	Chorkammern: hinter einer zerbrechlichen Wand. Mit Schwebeumhang den Mechanismus darunter (hinter einer weiteren zerbrechlichen Wand) auslösen; sonst auf den Sägeblättern abprallen. · In einem Käfig: zerbrich ihn
+DE	n312	Bank
+DE	h312	
+DE	n313	Spulenfragment
+DE	h313	Ganz oben in Großes Tor. Von unten kommend die Waage mit einem Schlag nach oben kippen. Keine Voraussetzungen.
+DE	n314	Teil eines Räderherzens
+DE	h314	Teil des Räderherz: westlich in Chorkammern, neben dem hohen Raum, der zu Der Brocken führt. Löse das Glockenrätsel, indem du die Glocken in der Reihenfolge anschlägst, in der sie klingen. Die 3 Teile reaktivieren den Zweiter Wächter in Räderwerk- Kern.
+DE	n315	Bank
+DE	h315	
+DE	n316	Weißer Schlüssel
+DE	h316	Bei einer Chirurgenleiche ganz rechts in Sangesloge, solange es noch kein Dorf ist. Sonst bei Jubilana für 220 Rosenkränze kaufen, nachdem du „Die umherziehende Händlerin“ erfüllt hast.
+DE	n317	Seidenherz
+DE	h317	Erscheint nach dem Sieg über Lace in Die Wiege (der Aufstieg braucht alle drei Melodien der Zitadelle); berühre es und schaffe die Plattform-Erinnerung. · Erscheint nach dem Sieg über den Boss des Raums
+DE	n318	Bank
+DE	h318	
 DE	n319	Bank
 DE	h319	
-DE	n320	Bank
-DE	h320	
-DE	n321	Karte der Wiege
-DE	h321	Wird in diesem Raum durch Untersuchen aufgenommen.
-DE	n322	Ausgefranste Rosenkranzschnur
-DE	h322	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n320	Karte der Wiege
+DE	h320	Wird in diesem Raum durch Untersuchen aufgenommen.
+DE	n321	Ausgefranste Rosenkranzschnur
+DE	h321	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n322	Bank
+DE	h322	
 DE	n323	Bank
 DE	h323	
-DE	n324	Bank
-DE	h324	
-DE	n325	Schamane
-DE	h325	Nur in Akt 3: Ruinierte Kapelle in Moosgrotte. Im Ratsraum der Schamanen kurz vor der Tafel mit Seidenaufschwung in einen versteckten Bereich darüber; die Wände bis zum großen Schneckenhaus zerbrechen.
-DE	n326	Klagelied der Tiefe
-DE	h326	Die Schneckenschamanen in Moosgrotte bringen sie dir bei, wenn du aus Der Abgrund zurückkehrst.
-DE	n327	Bank
-DE	h327	
-DE	n328	Splitterbündel
-DE	h328	Im Westen von Unterwerk, hinter einer zerbrechlichen Wand.
-DE	n329	Bank
-DE	h329	
-DE	n330	Ausgefranste Rosenkranzschnur
-DE	h330	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n331	Psalmenwalze
-DE	h331	Unterwerk: unter dem Raum, in dem man gegen Der Aufgelöste kämpft.
-DE	n332	Erinnerungsmedaillon
-DE	h332	Unterwerk: durch eine falsche Decke über den Bänken beim Beichtstuhl. Keine Voraussetzungen.
-DE	n333	Bank
-DE	h333	
-DE	n334	Spulenfragment
-DE	h334	Mitte von Unterwerk: von der Ventrica-Station nach Süden, dann nach Westen, die Gegnerwelle besiegen und weiter nach Westen. Keine Voraussetzungen.
-DE	n335	Ausgefranste Rosenkranzschnur
-DE	h335	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n336	Forschungsbohrer
-DE	h336	Auf einem Tisch im Südwesten von Unterwerk.
-DE	n337	Knochenschriftrolle
-DE	h337	Westlich in Unterwerk.
-DE	n338	Karte des Unterwerks
-DE	h338	Wird in diesem Raum durch Untersuchen aufgenommen.
-DE	n339	Bank
-DE	h339	Dieser Raum erfordert Greifschnur
-DE	n340	Makelloser Kern
-DE	h340	Kauf alles beim Zwölfter Architekt und hol dir seine Melodie; sprich ein letztes Mal mit ihm, ruh dich an einer weit entfernten Bank aus, und bei der Rückkehr ist er tot: der Gegenstand liegt bei ihm. · Dieser Raum erfordert Greifschnur
-DE	n341	Greifschnur
-DE	h341	Weberschrein im zentralen Raum von Der Kessel, hinter einem Lavaabschnitt. Erreichbar über einen Seitengang in Weißstation oder den Aufzug, der nach dem Sieg über Trobbio frei wird; Eingang durch eine Einbahntür von Osten.
-DE	n342	Splitterbündel
-DE	h342	Auf einem Vorsprung ganz oben in Der Kessel. · Dieser Raum erfordert Greifschnur
-DE	n343	Fertigungsmetall
-DE	h343	Am Ende eines Tunnels im Osten von Unterwerk, direkt südlich von Greifschnur.
-DE	n344	Architekt
-DE	h344	Kapelle des Architekten in Unterwerk: öffnet sich mit dem Architektenschlüssel, den der Zwölfter Architekt verkauft, sobald du 25 Werkzeuge hast.
+DE	n324	Schamane
+DE	h324	Nur in Akt 3: Ruinierte Kapelle in Moosgrotte. Im Ratsraum der Schamanen kurz vor der Tafel mit Seidenaufschwung in einen versteckten Bereich darüber; die Wände bis zum großen Schneckenhaus zerbrechen.
+DE	n325	Klagelied der Tiefe
+DE	h325	Die Schneckenschamanen in Moosgrotte bringen sie dir bei, wenn du aus Der Abgrund zurückkehrst.
+DE	n326	Bank
+DE	h326	
+DE	n327	Splitterbündel
+DE	h327	Im Westen von Unterwerk, hinter einer zerbrechlichen Wand.
+DE	n328	Bank
+DE	h328	
+DE	n329	Ausgefranste Rosenkranzschnur
+DE	h329	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n330	Psalmenwalze
+DE	h330	Unterwerk: unter dem Raum, in dem man gegen Der Aufgelöste kämpft.
+DE	n331	Erinnerungsmedaillon
+DE	h331	Unterwerk: durch eine falsche Decke über den Bänken beim Beichtstuhl. Keine Voraussetzungen.
+DE	n332	Bank
+DE	h332	
+DE	n333	Spulenfragment
+DE	h333	Mitte von Unterwerk: von der Ventrica-Station nach Süden, dann nach Westen, die Gegnerwelle besiegen und weiter nach Westen. Keine Voraussetzungen.
+DE	n334	Ausgefranste Rosenkranzschnur
+DE	h334	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n335	Forschungsbohrer
+DE	h335	Auf einem Tisch im Südwesten von Unterwerk.
+DE	n336	Knochenschriftrolle
+DE	h336	Westlich in Unterwerk.
+DE	n337	Karte des Unterwerks
+DE	h337	Wird in diesem Raum durch Untersuchen aufgenommen.
+DE	n338	Bank
+DE	h338	Dieser Raum erfordert Greifschnur
+DE	n339	Makelloser Kern
+DE	h339	Kauf alles beim Zwölfter Architekt und hol dir seine Melodie; sprich ein letztes Mal mit ihm, ruh dich an einer weit entfernten Bank aus, und bei der Rückkehr ist er tot: der Gegenstand liegt bei ihm. · Dieser Raum erfordert Greifschnur
+DE	n340	Greifschnur
+DE	h340	Weberschrein im zentralen Raum von Der Kessel, hinter einem Lavaabschnitt. Erreichbar über einen Seitengang in Weißstation oder den Aufzug, der nach dem Sieg über Trobbio frei wird; Eingang durch eine Einbahntür von Osten.
+DE	n341	Splitterbündel
+DE	h341	Auf einem Vorsprung ganz oben in Der Kessel. · Dieser Raum erfordert Greifschnur
+DE	n342	Fertigungsmetall
+DE	h342	Am Ende eines Tunnels im Osten von Unterwerk, direkt südlich von Greifschnur.
+DE	n343	Architekt
+DE	h343	Kapelle des Architekten in Unterwerk: öffnet sich mit dem Architektenschlüssel, den der Zwölfter Architekt verkauft, sobald du 25 Werkzeuge hast.
+DE	n344	Verlorener Floh
+DE	h344	Unterwerk: auf der anderen Seite des Raums mit mehreren Räderwerk-Schlepper. · In einem Fass: zerbrich es
 DE	n345	Verlorener Floh
-DE	h345	Unterwerk: auf der anderen Seite des Raums mit mehreren Räderwerk-Schlepper. · In einem Fass: zerbrich es
-DE	n346	Verlorener Floh
-DE	h346	Nicht von Unterwerk aus erreichbar: von Irrwisch- Dickicht durch eine zerbrechliche Decke und etwas Plattform-Springen. Benötigt Klammergriff und Feidaunen-Umhang. · In einem Fass: zerbrich es
-DE	n347	Bank
-DE	h347	
-DE	n348	Spulenfragment
-DE	h348	Weißstation, unter dem Aufzug: ruf ihn mit den Knöpfen oben, spring in den Schacht, weiche in einen Seitengang aus, um ihn vorbeizulassen, und lass dich bis ganz nach unten fallen. Benötigt den Weißer Schlüssel.
-DE	n349	Seidenherz
-DE	h349	Erscheint nach dem Sieg über Der Aufgelöste in Weißstation; berühre es und schaffe die Plattform-Erinnerung. Benötigt Chirurgenschlüssel. · Erscheint nach dem Sieg über den Boss des Raums
-DE	n350	Chorgebot
-DE	h350	Weißstation: linke Seite des Raums. Beim Aufheben greift dich eine Fetzenhülle an.
-DE	n351	Injektorenband
-DE	h351	Unten im Osten von Weißstation, über dem Gang mit den Bestatter-Gegnern.
-DE	n352	Chorgebot
-DE	h352	Weißstation: rechte Seite des Raums zwischen Leichen; der Zugang liegt hinter einer zerbrechlichen Wand. Benötigt Seidenaufschwung oder einen präzisen Sprung mit Feidaunen-Umhang.
-DE	n353	Chirurgenschlüssel
-DE	h353	Weißstation: über einen versteckten Weg in der Decke über dem Bereich der Bestatter hinauf; im Westraum mit Greifschnur einen Schacht öffnen, aus dem eine Chirurgenleiche mit dem Schlüssel fällt. · Dieser Raum erfordert Greifschnur
-DE	n354	Weblicht
-DE	h354	Nach dem Sieg über die Moosmutter in Webnest Atla. · Erscheint nach dem Sieg über den Boss des Raums
-DE	n355	Maskenscherbe
-DE	h355	Östlich in Webnest Atla, hinter einer zerbrechlichen Wand. Benötigt Nadoline.
-DE	n356	Bank
-DE	h356	
-DE	n357	Runenharfe
-DE	h357	Webnest Atla: oberer linker Vorsprung eines Raums rechts vom Aufzugsschacht. Benötigt Nadoline.
-DE	n358	Jäger
-DE	h358	Du hast es von Anfang an. Eva verbessert es in Webnest Atla (Tür, die sich mit Nadoline am Ostrand von Moosgrotte öffnet); nach 27 freigeschalteten Plätzen auf den anderen Wappen verbessert sie es vollständig.
-DE	n359	Sylphenlied
-DE	h359	Sobald deine Wappen zusammen 32 freigeschaltete Plätze haben (Jäger-Wappen nicht mitgezählt), bittet Eva dich, sie zu binden, und wird zu dieser Melodie.
-DE	n360	Spulenfragment
-DE	h360	Webnest Atla: nach dem Teleporter in den unteren Bereich die Ostwand hoch, nach Westen bis zum ersten Markschlund, in den oberen Gang springen, am zweiten vorbei und hinunterfallen lassen. Benötigt Nadoline, um das Nest zu öffnen.
-DE	n361	Karte von Webnest Atla
-DE	h361	Wird in diesem Raum durch Untersuchen aufgenommen.
-DE	n362	Schlingensetzer
-DE	h362	Versteckter Raum in Webnest Atla: kletter die Wand über dem Eingang zu Evas Tunnel hoch, geh nach Westen zu einem grünen Teich und mach einen Doppelsprung. Benötigt Feidaunen-Umhang.
-DE	n363	Rosenkranz
+DE	h345	Nicht von Unterwerk aus erreichbar: von Irrwisch- Dickicht durch eine zerbrechliche Decke und etwas Plattform-Springen. Benötigt Klammergriff und Feidaunen-Umhang. · In einem Fass: zerbrich es
+DE	n346	Bank
+DE	h346	
+DE	n347	Spulenfragment
+DE	h347	Weißstation, unter dem Aufzug: ruf ihn mit den Knöpfen oben, spring in den Schacht, weiche in einen Seitengang aus, um ihn vorbeizulassen, und lass dich bis ganz nach unten fallen. Benötigt den Weißer Schlüssel.
+DE	n348	Seidenherz
+DE	h348	Erscheint nach dem Sieg über Der Aufgelöste in Weißstation; berühre es und schaffe die Plattform-Erinnerung. Benötigt Chirurgenschlüssel. · Erscheint nach dem Sieg über den Boss des Raums
+DE	n349	Chorgebot
+DE	h349	Weißstation: linke Seite des Raums. Beim Aufheben greift dich eine Fetzenhülle an.
+DE	n350	Injektorenband
+DE	h350	Unten im Osten von Weißstation, über dem Gang mit den Bestatter-Gegnern.
+DE	n351	Chorgebot
+DE	h351	Weißstation: rechte Seite des Raums zwischen Leichen; der Zugang liegt hinter einer zerbrechlichen Wand. Benötigt Seidenaufschwung oder einen präzisen Sprung mit Feidaunen-Umhang.
+DE	n352	Chirurgenschlüssel
+DE	h352	Weißstation: über einen versteckten Weg in der Decke über dem Bereich der Bestatter hinauf; im Westraum mit Greifschnur einen Schacht öffnen, aus dem eine Chirurgenleiche mit dem Schlüssel fällt. · Dieser Raum erfordert Greifschnur
+DE	n353	Weblicht
+DE	h353	Nach dem Sieg über die Moosmutter in Webnest Atla. · Erscheint nach dem Sieg über den Boss des Raums
+DE	n354	Maskenscherbe
+DE	h354	Östlich in Webnest Atla, hinter einer zerbrechlichen Wand. Benötigt Nadoline.
+DE	n355	Bank
+DE	h355	
+DE	n356	Runenharfe
+DE	h356	Webnest Atla: oberer linker Vorsprung eines Raums rechts vom Aufzugsschacht. Benötigt Nadoline.
+DE	n357	Jäger
+DE	h357	Du hast es von Anfang an. Eva verbessert es in Webnest Atla (Tür, die sich mit Nadoline am Ostrand von Moosgrotte öffnet); nach 27 freigeschalteten Plätzen auf den anderen Wappen verbessert sie es vollständig.
+DE	n358	Sylphenlied
+DE	h358	Sobald deine Wappen zusammen 32 freigeschaltete Plätze haben (Jäger-Wappen nicht mitgezählt), bittet Eva dich, sie zu binden, und wird zu dieser Melodie.
+DE	n359	Spulenfragment
+DE	h359	Webnest Atla: nach dem Teleporter in den unteren Bereich die Ostwand hoch, nach Westen bis zum ersten Markschlund, in den oberen Gang springen, am zweiten vorbei und hinunterfallen lassen. Benötigt Nadoline, um das Nest zu öffnen.
+DE	n360	Karte von Webnest Atla
+DE	h360	Wird in diesem Raum durch Untersuchen aufgenommen.
+DE	n361	Schlingensetzer
+DE	h361	Versteckter Raum in Webnest Atla: kletter die Wand über dem Eingang zu Evas Tunnel hoch, geh nach Westen zu einem grünen Teich und mach einen Doppelsprung. Benötigt Feidaunen-Umhang.
+DE	n362	Rosenkranz
+DE	h362	Schlag darauf, damit es seine Rosenkränze fallen lässt.
+DE	n363	Ausgefranste Rosenkranzschnur
 DE	h363	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n364	Ausgefranste Rosenkranzschnur
-DE	h364	Schlag darauf, damit es seine Rosenkränze fallen lässt.
-DE	n365	Hexe
-DE	h365	Erfülle „Ritual der Wiedergeburt“: bring die Verdrehte Knospe aus Gallwasser zu Grauwurz in Schalenwald (du wirst verflucht). Dann „Odiöse Operation“: Yarnaby hinter dieser Tür will die Stahlstacheln von Crull und Benjin (160 Rosenkränze; in Akt 3 gratis). · Belohnung für ein Ereignis oder eine Figur
-DE	n366	Bank
-DE	h366	
-DE	n367	Fertigungsmetall
-DE	h367	Hinter einer zerbrechlichen Decke in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
-DE	n368	Pimpillo
-DE	h368	Werkbank über Yarnabys Zuhause: stelle hier den Pimpillo mit 1 Fertigungsmetall her.
-DE	n369	Maskenscherbe
-DE	h369	Östlich in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
-DE	n370	Knochenschriftrolle
-DE	h370	Irrwisch- Dickicht: im Raum östlich der Bank.
+DE	n364	Hexe
+DE	h364	Erfülle „Ritual der Wiedergeburt“: bring die Verdrehte Knospe aus Gallwasser zu Grauwurz in Schalenwald (du wirst verflucht). Dann „Odiöse Operation“: Yarnaby hinter dieser Tür will die Stahlstacheln von Crull und Benjin (160 Rosenkränze; in Akt 3 gratis). · Belohnung für ein Ereignis oder eine Figur
+DE	n365	Bank
+DE	h365	
+DE	n366	Fertigungsmetall
+DE	h366	Hinter einer zerbrechlichen Decke in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
+DE	n367	Pimpillo
+DE	h367	Werkbank über Yarnabys Zuhause: stelle hier den Pimpillo mit 1 Fertigungsmetall her.
+DE	n368	Maskenscherbe
+DE	h368	Östlich in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
+DE	n369	Knochenschriftrolle
+DE	h369	Irrwisch- Dickicht: im Raum östlich der Bank.
 IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
@@ -3830,154 +3822,152 @@ IT	n295	Panchina
 IT	h295	
 IT	n296	Chiave dell’Eretico
 IT	h296	Nord-ovest di La Lastra: la lascia l'ultimo nemico dell'ondata.
-IT	n297	Chiave dell’Apostata
-IT	h297	Supera l'arena di combattimento
-IT	n298	Occhio di Madre Nutrice
-IT	h298	Lo lascia la Madre Nutrice, che appare in La Lastra solo durante il desiderio «La madre piangente». · Prima che appaia Madre Nutrice
-IT	n299	Frammento di maschera
-IT	h299	Nord-est di La Lastra. Richiede la Chiave dell’Apostata e Mantello fatato (con Seta Planante salti la sfida). · Chiuso in una gabbia: rompila
-IT	n300	Filo di grani rovinato
-IT	h300	Colpiscilo perché lasci cadere i rosari.
-IT	n301	Mappa della Lastra
-IT	h301	Si ottiene esaminandola in questa stanza.
-IT	n302	Panchina
-IT	h302	
-IT	n303	Filo di grani rovinato
-IT	h303	Colpiscilo perché lasci cadere i rosari.
-IT	n304	Medaglione del ricordo
-IT	h304	La Lastra: nella grotta scorciatoia tra la zona della stazione Viacampana e le zone superiori. Richiede Chiave dell’Apostata e Mantello fatato.
-IT	n305	Panchina
-IT	h305	
-IT	n306	Collana di grani pesante
+IT	n297	Occhio di Madre Nutrice
+IT	h297	Lo lascia la Madre Nutrice, che appare in La Lastra solo durante il desiderio «La madre piangente». · Prima che appaia Madre Nutrice
+IT	n298	Frammento di maschera
+IT	h298	Nord-est di La Lastra. Richiede la Chiave dell’Apostata e Mantello fatato (con Seta Planante salti la sfida). · Chiuso in una gabbia: rompila
+IT	n299	Filo di grani rovinato
+IT	h299	Colpiscilo perché lasci cadere i rosari.
+IT	n300	Mappa della Lastra
+IT	h300	Si ottiene esaminandola in questa stanza.
+IT	n301	Panchina
+IT	h301	
+IT	n302	Filo di grani rovinato
+IT	h302	Colpiscilo perché lasci cadere i rosari.
+IT	n303	Medaglione del ricordo
+IT	h303	La Lastra: nella grotta scorciatoia tra la zona della stazione Viacampana e le zone superiori. Richiede Chiave dell’Apostata e Mantello fatato.
+IT	n304	Panchina
+IT	h304	
+IT	n305	Collana di grani pesante
+IT	h305	Colpiscilo perché lasci cadere i rosari.
+IT	n306	Collana di grani
 IT	h306	Colpiscilo perché lasci cadere i rosari.
-IT	n307	Collana di grani
-IT	h307	Colpiscilo perché lasci cadere i rosari.
-IT	n308	Frammento di maschera
-IT	h308	Ovest di Nucleo Meccanico, dopo un'ondata di nemici. Accessibile dopo aver sconfitto i Duo Meccanico.
-IT	n309	Collana di grani
-IT	h309	Colpiscilo perché lasci cadere i rosari.
-IT	n310	Panchina
-IT	h310	
+IT	n307	Frammento di maschera
+IT	h307	Ovest di Nucleo Meccanico, dopo un'ondata di nemici. Accessibile dopo aver sconfitto i Duo Meccanico.
+IT	n308	Collana di grani
+IT	h308	Colpiscilo perché lasci cadere i rosari.
+IT	n309	Panchina
+IT	h309	
+IT	n310	Pulce smarrita
+IT	h310	Stanze Corali: dopo una sezione di piattaforme. · Pulce addormentata: svegliala
 IT	n311	Pulce smarrita
-IT	h311	Stanze Corali: dopo una sezione di piattaforme. · Pulce addormentata: svegliala
-IT	n312	Pulce smarrita
-IT	h312	Stanze Corali: dietro un muro distruttibile. Con Mantello del nomade attiva il meccanismo sotto (dietro un altro muro); altrimenti rimbalza sulle seghe. · Chiuso in una gabbia: rompila
-IT	n313	Panchina
-IT	h313	
-IT	n314	Frammento di spola
-IT	h314	In cima a Gran Portale. Se arrivi dal basso, colpisci la bilancia verso l'alto per inclinarla. Nessun requisito.
-IT	n315	Pezzo di cuore meccanico
-IT	h315	Pezzo del Cuore meccanico: a ovest di Stanze Corali, accanto alla stanza alta che porta a La Lastra. Risolvi l'enigma delle campane colpendole nell'ordine in cui suonano. I 3 pezzi riattivano il Seconda Sentinella in Nucleo Meccanico.
-IT	n316	Panchina
-IT	h316	
-IT	n317	Chiave bianca
-IT	h317	Sul cadavere di un chirurgo all'estrema destra di Suonclave, finché non è ancora un villaggio. Altrimenti comprala da Jubilana per 220 rosari dopo «La mercantessa errante».
-IT	n318	Cuor di Seta
-IT	h318	Appare dopo aver sconfitto Merletta in La Culla (per salirci servono le tre melodie della Cittadella); toccalo e supera il ricordo di piattaforme. · Appare dopo aver sconfitto il boss della stanza
+IT	h311	Stanze Corali: dietro un muro distruttibile. Con Mantello del nomade attiva il meccanismo sotto (dietro un altro muro); altrimenti rimbalza sulle seghe. · Chiuso in una gabbia: rompila
+IT	n312	Panchina
+IT	h312	
+IT	n313	Frammento di spola
+IT	h313	In cima a Gran Portale. Se arrivi dal basso, colpisci la bilancia verso l'alto per inclinarla. Nessun requisito.
+IT	n314	Pezzo di cuore meccanico
+IT	h314	Pezzo del Cuore meccanico: a ovest di Stanze Corali, accanto alla stanza alta che porta a La Lastra. Risolvi l'enigma delle campane colpendole nell'ordine in cui suonano. I 3 pezzi riattivano il Seconda Sentinella in Nucleo Meccanico.
+IT	n315	Panchina
+IT	h315	
+IT	n316	Chiave bianca
+IT	h316	Sul cadavere di un chirurgo all'estrema destra di Suonclave, finché non è ancora un villaggio. Altrimenti comprala da Jubilana per 220 rosari dopo «La mercantessa errante».
+IT	n317	Cuor di Seta
+IT	h317	Appare dopo aver sconfitto Merletta in La Culla (per salirci servono le tre melodie della Cittadella); toccalo e supera il ricordo di piattaforme. · Appare dopo aver sconfitto il boss della stanza
+IT	n318	Panchina
+IT	h318	
 IT	n319	Panchina
 IT	h319	
-IT	n320	Panchina
-IT	h320	
-IT	n321	Mappa della Culla
-IT	h321	Si ottiene esaminandola in questa stanza.
-IT	n322	Filo di grani rovinato
-IT	h322	Colpiscilo perché lasci cadere i rosari.
+IT	n320	Mappa della Culla
+IT	h320	Si ottiene esaminandola in questa stanza.
+IT	n321	Filo di grani rovinato
+IT	h321	Colpiscilo perché lasci cadere i rosari.
+IT	n322	Panchina
+IT	h322	
 IT	n323	Panchina
 IT	h323	
-IT	n324	Panchina
-IT	h324	
-IT	n325	Augure
-IT	h325	Solo nell'Atto 3: Cappella in Rovina in Grottamuschio. Nella sala del consiglio degli sciamani, poco prima della tavoletta, usa Seta Planante per salire in una zona nascosta; rompi i muri fino al grande guscio.
-IT	n326	Elegia del Profondo
-IT	h326	Te la insegnano gli sciamani lumaca di Grottamuschio quando torni da L’Abisso.
-IT	n327	Panchina
-IT	h327	
-IT	n328	Fascio di schegge
-IT	h328	A ovest di Fonderie, dietro un muro distruttibile.
-IT	n329	Panchina
-IT	h329	
-IT	n330	Filo di grani rovinato
-IT	h330	Colpiscilo perché lasci cadere i rosari.
-IT	n331	Cilindro dei salmi
-IT	h331	Fonderie: sotto la stanza dove si affrontano I Rimasugli.
-IT	n332	Medaglione del ricordo
-IT	h332	Fonderie: oltre un falso soffitto sopra le panche vicino al confessionale. Nessun requisito.
-IT	n333	Panchina
-IT	h333	
-IT	n334	Frammento di spola
-IT	h334	Centro di Fonderie: dalla stazione Ventricoli vai a sud, poi a ovest, supera l'ondata di nemici e prosegui a ovest. Nessun requisito.
-IT	n335	Filo di grani rovinato
-IT	h335	Colpiscilo perché lasci cadere i rosari.
-IT	n336	Trapano da scavo
-IT	h336	Su un tavolo a sud-ovest di Fonderie.
-IT	n337	Rotolo d’ossa
-IT	h337	Ovest di Fonderie.
-IT	n338	Mappa delle Fonderie
-IT	h338	Si ottiene esaminandola in questa stanza.
-IT	n339	Panchina
-IT	h339	In questa stanza si usa Pescartiglio
-IT	n340	Nucleo intatto
-IT	h340	Compra tutto dal Artefice-13 e ottieni la sua melodia; parlagli un'ultima volta, riposa su una panchina lontana e al ritorno sarà morto: l'oggetto è sul suo corpo. · In questa stanza si usa Pescartiglio
-IT	n341	Pescartiglio
-IT	h341	Santuario tessitore nella stanza centrale di Il Calderone, oltre un tratto di lava. Ci si arriva da un passaggio laterale di Corsia Bianca o dall'ascensore sbloccato sconfiggendo Farfleto; si entra da una porta a senso unico a est.
-IT	n342	Fascio di schegge
-IT	h342	Su una sporgenza in cima a Il Calderone. · In questa stanza si usa Pescartiglio
-IT	n343	Metallo artigiano
-IT	h343	In fondo a un tunnel a est di Fonderie, subito a sud di dove si trova Pescartiglio.
-IT	n344	Artefice
-IT	h344	Cappella dell'Architetto, in Fonderie: si apre con la Chiave dell’Artefice, venduta dal Artefice-13 quando hai 25 strumenti.
+IT	n324	Augure
+IT	h324	Solo nell'Atto 3: Cappella in Rovina in Grottamuschio. Nella sala del consiglio degli sciamani, poco prima della tavoletta, usa Seta Planante per salire in una zona nascosta; rompi i muri fino al grande guscio.
+IT	n325	Elegia del Profondo
+IT	h325	Te la insegnano gli sciamani lumaca di Grottamuschio quando torni da L’Abisso.
+IT	n326	Panchina
+IT	h326	
+IT	n327	Fascio di schegge
+IT	h327	A ovest di Fonderie, dietro un muro distruttibile.
+IT	n328	Panchina
+IT	h328	
+IT	n329	Filo di grani rovinato
+IT	h329	Colpiscilo perché lasci cadere i rosari.
+IT	n330	Cilindro dei salmi
+IT	h330	Fonderie: sotto la stanza dove si affrontano I Rimasugli.
+IT	n331	Medaglione del ricordo
+IT	h331	Fonderie: oltre un falso soffitto sopra le panche vicino al confessionale. Nessun requisito.
+IT	n332	Panchina
+IT	h332	
+IT	n333	Frammento di spola
+IT	h333	Centro di Fonderie: dalla stazione Ventricoli vai a sud, poi a ovest, supera l'ondata di nemici e prosegui a ovest. Nessun requisito.
+IT	n334	Filo di grani rovinato
+IT	h334	Colpiscilo perché lasci cadere i rosari.
+IT	n335	Trapano da scavo
+IT	h335	Su un tavolo a sud-ovest di Fonderie.
+IT	n336	Rotolo d’ossa
+IT	h336	Ovest di Fonderie.
+IT	n337	Mappa delle Fonderie
+IT	h337	Si ottiene esaminandola in questa stanza.
+IT	n338	Panchina
+IT	h338	In questa stanza si usa Pescartiglio
+IT	n339	Nucleo intatto
+IT	h339	Compra tutto dal Artefice-13 e ottieni la sua melodia; parlagli un'ultima volta, riposa su una panchina lontana e al ritorno sarà morto: l'oggetto è sul suo corpo. · In questa stanza si usa Pescartiglio
+IT	n340	Pescartiglio
+IT	h340	Santuario tessitore nella stanza centrale di Il Calderone, oltre un tratto di lava. Ci si arriva da un passaggio laterale di Corsia Bianca o dall'ascensore sbloccato sconfiggendo Farfleto; si entra da una porta a senso unico a est.
+IT	n341	Fascio di schegge
+IT	h341	Su una sporgenza in cima a Il Calderone. · In questa stanza si usa Pescartiglio
+IT	n342	Metallo artigiano
+IT	h342	In fondo a un tunnel a est di Fonderie, subito a sud di dove si trova Pescartiglio.
+IT	n343	Artefice
+IT	h343	Cappella dell'Architetto, in Fonderie: si apre con la Chiave dell’Artefice, venduta dal Artefice-13 quando hai 25 strumenti.
+IT	n344	Pulce smarrita
+IT	h344	Fonderie: dall'altra parte della stanza con diversi Meccanismo Vettore. · Dentro un barile: rompilo
 IT	n345	Pulce smarrita
-IT	h345	Fonderie: dall'altra parte della stanza con diversi Meccanismo Vettore. · Dentro un barile: rompilo
-IT	n346	Pulce smarrita
-IT	h346	Non si raggiunge da Fonderie: entra da Fratta Fatua attraverso un soffitto distruttibile e un po' di piattaforme. Richiede Presa Avvinghiante e Mantello fatato. · Dentro un barile: rompilo
-IT	n347	Panchina
-IT	h347	
-IT	n348	Frammento di spola
-IT	h348	Corsia Bianca, sotto l'ascensore: chiamalo con i pulsanti in alto, salta nel pozzo, infilati in un passaggio laterale per lasciarlo passare e scendi fino in fondo. Richiede la Chiave bianca.
-IT	n349	Cuor di Seta
-IT	h349	Appare dopo aver sconfitto I Rimasugli in Corsia Bianca; toccalo e supera il ricordo di piattaforme. Richiede Chiave del Chirurgo. · Appare dopo aver sconfitto il boss della stanza
-IT	n350	Comandamento corale
-IT	h350	Corsia Bianca: lato sinistro della stanza. Raccoglierla fa scattare un agguato di Relitto Residuale.
-IT	n351	Fascia di iniettori
-IT	h351	Parte bassa est di Corsia Bianca, sopra il passaggio dei Beccamorti.
-IT	n352	Comandamento corale
-IT	h352	Corsia Bianca: lato destro della stanza, tra i cadaveri; l'accesso è dietro un muro distruttibile. Richiede Seta Planante o un salto preciso con Mantello fatato.
-IT	n353	Chiave del Chirurgo
-IT	h353	Corsia Bianca: sali da un passaggio nascosto nel soffitto sopra la zona dei Beccamorti; nella stanza ovest usa Pescartiglio per aprire un pozzo: cade il cadavere di un chirurgo con la chiave. · In questa stanza si usa Pescartiglio
-IT	n354	Tessiluce
-IT	h354	Dopo aver sconfitto le Madre Muschio in Tessinido Atla. · Appare dopo aver sconfitto il boss della stanza
-IT	n355	Frammento di maschera
-IT	h355	Est di Tessinido Atla, dietro un muro distruttibile. Richiede Aghironda.
-IT	n356	Panchina
-IT	h356	
-IT	n357	Arpa runica
-IT	h357	Tessinido Atla: sporgenza in alto a sinistra di una stanza raggiungibile dal lato destro del pozzo dell'ascensore. Richiede Aghironda.
-IT	n358	Cacciatore
-IT	h358	Lo hai dall'inizio. Eva lo potenzia in Tessinido Atla (porta che si apre con Aghironda all'estremità est di Grottamuschio); dopo 27 slot sbloccati sugli altri stemmi, lo potenzia del tutto.
-IT	n359	Silfonia
-IT	h359	Quando i tuoi stemmi arrivano a 32 slot sbloccati (escluso quello del Cacciatore), Eva ti chiede di legarla a te e diventa questa melodia.
-IT	n360	Frammento di spola
-IT	h360	Tessinido Atla: dopo il teletrasporto nella zona bassa, sali sulla parete est, vai a ovest fino al primo Schiacciatore, salta nel passaggio superiore, supera il secondo e lasciati cadere. Richiede Aghironda per aprire il nido.
-IT	n361	Mappa del Tessinido Atla
-IT	h361	Si ottiene esaminandola in questa stanza.
-IT	n362	Piantatrappole
-IT	h362	Stanza nascosta di Tessinido Atla: arrampicati sulla parete sopra l'ingresso del tunnel di Eva, vai a ovest fino a uno stagno verde e fai un doppio salto. Richiede Mantello fatato.
-IT	n363	Collana di grani
+IT	h345	Non si raggiunge da Fonderie: entra da Fratta Fatua attraverso un soffitto distruttibile e un po' di piattaforme. Richiede Presa Avvinghiante e Mantello fatato. · Dentro un barile: rompilo
+IT	n346	Panchina
+IT	h346	
+IT	n347	Frammento di spola
+IT	h347	Corsia Bianca, sotto l'ascensore: chiamalo con i pulsanti in alto, salta nel pozzo, infilati in un passaggio laterale per lasciarlo passare e scendi fino in fondo. Richiede la Chiave bianca.
+IT	n348	Cuor di Seta
+IT	h348	Appare dopo aver sconfitto I Rimasugli in Corsia Bianca; toccalo e supera il ricordo di piattaforme. Richiede Chiave del Chirurgo. · Appare dopo aver sconfitto il boss della stanza
+IT	n349	Comandamento corale
+IT	h349	Corsia Bianca: lato sinistro della stanza. Raccoglierla fa scattare un agguato di Relitto Residuale.
+IT	n350	Fascia di iniettori
+IT	h350	Parte bassa est di Corsia Bianca, sopra il passaggio dei Beccamorti.
+IT	n351	Comandamento corale
+IT	h351	Corsia Bianca: lato destro della stanza, tra i cadaveri; l'accesso è dietro un muro distruttibile. Richiede Seta Planante o un salto preciso con Mantello fatato.
+IT	n352	Chiave del Chirurgo
+IT	h352	Corsia Bianca: sali da un passaggio nascosto nel soffitto sopra la zona dei Beccamorti; nella stanza ovest usa Pescartiglio per aprire un pozzo: cade il cadavere di un chirurgo con la chiave. · In questa stanza si usa Pescartiglio
+IT	n353	Tessiluce
+IT	h353	Dopo aver sconfitto le Madre Muschio in Tessinido Atla. · Appare dopo aver sconfitto il boss della stanza
+IT	n354	Frammento di maschera
+IT	h354	Est di Tessinido Atla, dietro un muro distruttibile. Richiede Aghironda.
+IT	n355	Panchina
+IT	h355	
+IT	n356	Arpa runica
+IT	h356	Tessinido Atla: sporgenza in alto a sinistra di una stanza raggiungibile dal lato destro del pozzo dell'ascensore. Richiede Aghironda.
+IT	n357	Cacciatore
+IT	h357	Lo hai dall'inizio. Eva lo potenzia in Tessinido Atla (porta che si apre con Aghironda all'estremità est di Grottamuschio); dopo 27 slot sbloccati sugli altri stemmi, lo potenzia del tutto.
+IT	n358	Silfonia
+IT	h358	Quando i tuoi stemmi arrivano a 32 slot sbloccati (escluso quello del Cacciatore), Eva ti chiede di legarla a te e diventa questa melodia.
+IT	n359	Frammento di spola
+IT	h359	Tessinido Atla: dopo il teletrasporto nella zona bassa, sali sulla parete est, vai a ovest fino al primo Schiacciatore, salta nel passaggio superiore, supera il secondo e lasciati cadere. Richiede Aghironda per aprire il nido.
+IT	n360	Mappa del Tessinido Atla
+IT	h360	Si ottiene esaminandola in questa stanza.
+IT	n361	Piantatrappole
+IT	h361	Stanza nascosta di Tessinido Atla: arrampicati sulla parete sopra l'ingresso del tunnel di Eva, vai a ovest fino a uno stagno verde e fai un doppio salto. Richiede Mantello fatato.
+IT	n362	Collana di grani
+IT	h362	Colpiscilo perché lasci cadere i rosari.
+IT	n363	Filo di grani rovinato
 IT	h363	Colpiscilo perché lasci cadere i rosari.
-IT	n364	Filo di grani rovinato
-IT	h364	Colpiscilo perché lasci cadere i rosari.
-IT	n365	Strega
-IT	h365	Completa «Rito di rinascita»: porta il Bocciotorto da Acquafiele a Ceneradice in Carapiano (resti maledetta). Poi «Operazione di rimozione»: Sutunia, dietro questa porta, chiede le Spine d’acciaio di Crull e Benjin (160 rosari; gratis nell'Atto 3). · Ricompensa di un evento o di un personaggio
-IT	n366	Panchina
-IT	h366	
-IT	n367	Metallo artigiano
-IT	h367	Dietro un soffitto distruttibile in Fratta Fatua. Richiede Mantello fatato.
-IT	n368	Foschinnolo
-IT	h368	Banco da lavoro sopra la casa di Sutunia: qui crei il Foschinnolo con 1 Metallo artigiano.
-IT	n369	Frammento di maschera
-IT	h369	Est di Fratta Fatua. Richiede Mantello fatato.
-IT	n370	Rotolo d’ossa
-IT	h370	Fratta Fatua: nella stanza a est della panchina.
+IT	n364	Strega
+IT	h364	Completa «Rito di rinascita»: porta il Bocciotorto da Acquafiele a Ceneradice in Carapiano (resti maledetta). Poi «Operazione di rimozione»: Sutunia, dietro questa porta, chiede le Spine d’acciaio di Crull e Benjin (160 rosari; gratis nell'Atto 3). · Ricompensa di un evento o di un personaggio
+IT	n365	Panchina
+IT	h365	
+IT	n366	Metallo artigiano
+IT	h366	Dietro un soffitto distruttibile in Fratta Fatua. Richiede Mantello fatato.
+IT	n367	Foschinnolo
+IT	h367	Banco da lavoro sopra la casa di Sutunia: qui crei il Foschinnolo con 1 Metallo artigiano.
+IT	n368	Frammento di maschera
+IT	h368	Est di Fratta Fatua. Richiede Mantello fatato.
+IT	n369	Rotolo d’ossa
+IT	h369	Fratta Fatua: nella stanza a est della panchina.
 PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
@@ -4626,154 +4616,152 @@ PT	n295	Banco
 PT	h295	
 PT	n296	Chave de Herege
 PT	h296	Noroeste de O Rochedo: largada pelo último inimigo da onda.
-PT	n297	Chave de Apóstata
-PT	h297	Vença a arena de combate
-PT	n298	Olho da Progenitora
-PT	h298	Largado pela Progenitora, que só aparece em O Rochedo durante o desejo «A Mãe Desolada». · Antes de Progenitora aparecer
-PT	n299	Fragmento de Máscara
-PT	h299	Nordeste de O Rochedo. Requer a Chave de Apóstata e Manto de Plumídio (com Impulso de Seda dá para pular o desafio). · Preso numa jaula: quebre-a
-PT	n300	Cordão de Rosários Desgastado
-PT	h300	Golpeia-o para largar os rosários.
-PT	n301	Mapa do Rochedo
-PT	h301	Obtém-se examinando-o nesta sala.
-PT	n302	Banco
-PT	h302	
-PT	n303	Cordão de Rosários Desgastado
-PT	h303	Golpeia-o para largar os rosários.
-PT	n304	Medalhão Memorial
-PT	h304	O Rochedo: na caverna-atalho entre a zona da estação Via Campanária e as zonas superiores. Requer Chave de Apóstata e Manto de Plumídio.
-PT	n305	Banco
-PT	h305	
-PT	n306	Colar de Rosários Pesado
+PT	n297	Olho da Progenitora
+PT	h297	Largado pela Progenitora, que só aparece em O Rochedo durante o desejo «A Mãe Desolada». · Antes de Progenitora aparecer
+PT	n298	Fragmento de Máscara
+PT	h298	Nordeste de O Rochedo. Requer a Chave de Apóstata e Manto de Plumídio (com Impulso de Seda dá para pular o desafio). · Preso numa jaula: quebre-a
+PT	n299	Cordão de Rosários Desgastado
+PT	h299	Golpeia-o para largar os rosários.
+PT	n300	Mapa do Rochedo
+PT	h300	Obtém-se examinando-o nesta sala.
+PT	n301	Banco
+PT	h301	
+PT	n302	Cordão de Rosários Desgastado
+PT	h302	Golpeia-o para largar os rosários.
+PT	n303	Medalhão Memorial
+PT	h303	O Rochedo: na caverna-atalho entre a zona da estação Via Campanária e as zonas superiores. Requer Chave de Apóstata e Manto de Plumídio.
+PT	n304	Banco
+PT	h304	
+PT	n305	Colar de Rosários Pesado
+PT	h305	Golpeia-o para largar os rosários.
+PT	n306	Colar de Rosários
 PT	h306	Golpeia-o para largar os rosários.
-PT	n307	Colar de Rosários
-PT	h307	Golpeia-o para largar os rosários.
-PT	n308	Fragmento de Máscara
-PT	h308	Oeste de Mecanismo Vital, depois de uma onda de inimigos. Acessível após derrotar os Dançarinos Mecânicos.
-PT	n309	Colar de Rosários
-PT	h309	Golpeia-o para largar os rosários.
-PT	n310	Banco
-PT	h310	
+PT	n307	Fragmento de Máscara
+PT	h307	Oeste de Mecanismo Vital, depois de uma onda de inimigos. Acessível após derrotar os Dançarinos Mecânicos.
+PT	n308	Colar de Rosários
+PT	h308	Golpeia-o para largar os rosários.
+PT	n309	Banco
+PT	h309	
+PT	n310	Pulga perdida
+PT	h310	Salões Harmônicos: depois de um trecho de plataformas. · Pulga adormecida: acorde-a
 PT	n311	Pulga perdida
-PT	h311	Salões Harmônicos: depois de um trecho de plataformas. · Pulga adormecida: acorde-a
-PT	n312	Pulga perdida
-PT	h312	Salões Harmônicos: atrás de uma parede quebrável. Com Manto do Errante, ativa o mecanismo de baixo (atrás de outra parede quebrável); senão, quica nas serras. · Preso numa jaula: quebre-a
-PT	n313	Banco
-PT	h313	
-PT	n314	Fragmento de Carretel
-PT	h314	No topo de Grande Portão. Vindo de baixo, golpeia a balança para cima para incliná-la. Sem requisitos.
-PT	n315	Peça de Coração Mecânico
-PT	h315	Peça do Coração Mecânico: a oeste de Salões Harmônicos, junto à sala alta que leva a O Rochedo. Resolve o enigma dos sinos tocando-os na ordem em que soam. As 3 peças reativam o Segundo Sentinela em Mecanismo Vital.
-PT	n316	Banco
-PT	h316	
-PT	n317	Chave Branca
-PT	h317	Sobre o cadáver de um cirurgião no extremo direito de Cantoclave, enquanto ainda não é uma vila. Se já for, compra-a a Jubilana por 220 rosários após «A Mercadora Errante».
-PT	n318	Coração de Seda
-PT	h318	Aparece ao derrotar Tessela em O Berço (para subir são precisas as três melodias da Cidadela); toca-lhe e supera a memória de plataformas. · Aparece ao derrotar o chefe da sala
+PT	h311	Salões Harmônicos: atrás de uma parede quebrável. Com Manto do Errante, ativa o mecanismo de baixo (atrás de outra parede quebrável); senão, quica nas serras. · Preso numa jaula: quebre-a
+PT	n312	Banco
+PT	h312	
+PT	n313	Fragmento de Carretel
+PT	h313	No topo de Grande Portão. Vindo de baixo, golpeia a balança para cima para incliná-la. Sem requisitos.
+PT	n314	Peça de Coração Mecânico
+PT	h314	Peça do Coração Mecânico: a oeste de Salões Harmônicos, junto à sala alta que leva a O Rochedo. Resolve o enigma dos sinos tocando-os na ordem em que soam. As 3 peças reativam o Segundo Sentinela em Mecanismo Vital.
+PT	n315	Banco
+PT	h315	
+PT	n316	Chave Branca
+PT	h316	Sobre o cadáver de um cirurgião no extremo direito de Cantoclave, enquanto ainda não é uma vila. Se já for, compra-a a Jubilana por 220 rosários após «A Mercadora Errante».
+PT	n317	Coração de Seda
+PT	h317	Aparece ao derrotar Tessela em O Berço (para subir são precisas as três melodias da Cidadela); toca-lhe e supera a memória de plataformas. · Aparece ao derrotar o chefe da sala
+PT	n318	Banco
+PT	h318	
 PT	n319	Banco
 PT	h319	
-PT	n320	Banco
-PT	h320	
-PT	n321	Mapa do Berço
-PT	h321	Obtém-se examinando-o nesta sala.
-PT	n322	Cordão de Rosários Desgastado
-PT	h322	Golpeia-o para largar os rosários.
+PT	n320	Mapa do Berço
+PT	h320	Obtém-se examinando-o nesta sala.
+PT	n321	Cordão de Rosários Desgastado
+PT	h321	Golpeia-o para largar os rosários.
+PT	n322	Banco
+PT	h322	
 PT	n323	Banco
 PT	h323	
-PT	n324	Banco
-PT	h324	
-PT	n325	Xamã
-PT	h325	Só no Ato 3: Capela Arruinada em Gruta Musgosa. Na sala do conselho dos xamãs, logo antes da tábua, usa Impulso de Seda para chegar a uma área escondida acima; quebra as paredes até à grande concha.
-PT	n326	Elegia das Profundezas
-PT	h326	Ensinada pelos xamãs caracóis de Gruta Musgosa quando voltas de O Abismo.
-PT	n327	Banco
-PT	h327	
-PT	n328	Feixe de Fragmentos
-PT	h328	No oeste de Claustroforjas, atrás de uma parede quebrável.
-PT	n329	Banco
-PT	h329	
-PT	n330	Cordão de Rosários Desgastado
-PT	h330	Golpeia-o para largar os rosários.
-PT	n331	Cilindro dos Salmos
-PT	h331	Claustroforjas: abaixo da sala onde se enfrenta Sepulcro de Seda.
-PT	n332	Medalhão Memorial
-PT	h332	Claustroforjas: atrás de um teto falso acima dos bancos junto ao confessionário. Sem requisitos.
-PT	n333	Banco
-PT	h333	
-PT	n334	Fragmento de Carretel
-PT	h334	Centro de Claustroforjas: a partir da estação Ventrícula vai para sul, depois para oeste, vence a onda de inimigos e segue para oeste. Sem requisitos.
-PT	n335	Cordão de Rosários Desgastado
-PT	h335	Golpeia-o para largar os rosários.
-PT	n336	Broca do Cavador
-PT	h336	Sobre uma mesa a sudoeste de Claustroforjas.
-PT	n337	Pergaminho de Osso
-PT	h337	Oeste de Claustroforjas.
-PT	n338	Mapa das Claustroforjas
-PT	h338	Obtém-se examinando-o nesta sala.
-PT	n339	Banco
-PT	h339	Nesta sala se usa Garra de Seda
-PT	n340	Núcleo Imaculado
-PT	h340	Compra tudo ao Arquiteto-13 e obtém a sua melodia; fala com ele uma última vez, descansa num banco distante e, ao voltar, estará morto: o objeto está no corpo. · Nesta sala se usa Garra de Seda
-PT	n341	Garra de Seda
-PT	h341	Santuário tecelão na sala central de O Caldeirão, após um trecho de lava. Chega-se por uma passagem lateral de Ala Branca ou pelo elevador desbloqueado ao derrotar Trobbio; entra-se por uma porta de sentido único a leste.
-PT	n342	Feixe de Fragmentos
-PT	h342	Numa saliência no topo de O Caldeirão. · Nesta sala se usa Garra de Seda
-PT	n343	Metal Artesanal
-PT	h343	No fim de um túnel no leste de Claustroforjas, logo a sul de onde está Garra de Seda.
-PT	n344	Arquiteto
-PT	h344	Capela do Arquiteto, em Claustroforjas: abre-se com a Chave de Arquiteto, vendida pelo Arquiteto-13 quando tens 25 ferramentas.
+PT	n324	Xamã
+PT	h324	Só no Ato 3: Capela Arruinada em Gruta Musgosa. Na sala do conselho dos xamãs, logo antes da tábua, usa Impulso de Seda para chegar a uma área escondida acima; quebra as paredes até à grande concha.
+PT	n325	Elegia das Profundezas
+PT	h325	Ensinada pelos xamãs caracóis de Gruta Musgosa quando voltas de O Abismo.
+PT	n326	Banco
+PT	h326	
+PT	n327	Feixe de Fragmentos
+PT	h327	No oeste de Claustroforjas, atrás de uma parede quebrável.
+PT	n328	Banco
+PT	h328	
+PT	n329	Cordão de Rosários Desgastado
+PT	h329	Golpeia-o para largar os rosários.
+PT	n330	Cilindro dos Salmos
+PT	h330	Claustroforjas: abaixo da sala onde se enfrenta Sepulcro de Seda.
+PT	n331	Medalhão Memorial
+PT	h331	Claustroforjas: atrás de um teto falso acima dos bancos junto ao confessionário. Sem requisitos.
+PT	n332	Banco
+PT	h332	
+PT	n333	Fragmento de Carretel
+PT	h333	Centro de Claustroforjas: a partir da estação Ventrícula vai para sul, depois para oeste, vence a onda de inimigos e segue para oeste. Sem requisitos.
+PT	n334	Cordão de Rosários Desgastado
+PT	h334	Golpeia-o para largar os rosários.
+PT	n335	Broca do Cavador
+PT	h335	Sobre uma mesa a sudoeste de Claustroforjas.
+PT	n336	Pergaminho de Osso
+PT	h336	Oeste de Claustroforjas.
+PT	n337	Mapa das Claustroforjas
+PT	h337	Obtém-se examinando-o nesta sala.
+PT	n338	Banco
+PT	h338	Nesta sala se usa Garra de Seda
+PT	n339	Núcleo Imaculado
+PT	h339	Compra tudo ao Arquiteto-13 e obtém a sua melodia; fala com ele uma última vez, descansa num banco distante e, ao voltar, estará morto: o objeto está no corpo. · Nesta sala se usa Garra de Seda
+PT	n340	Garra de Seda
+PT	h340	Santuário tecelão na sala central de O Caldeirão, após um trecho de lava. Chega-se por uma passagem lateral de Ala Branca ou pelo elevador desbloqueado ao derrotar Trobbio; entra-se por uma porta de sentido único a leste.
+PT	n341	Feixe de Fragmentos
+PT	h341	Numa saliência no topo de O Caldeirão. · Nesta sala se usa Garra de Seda
+PT	n342	Metal Artesanal
+PT	h342	No fim de um túnel no leste de Claustroforjas, logo a sul de onde está Garra de Seda.
+PT	n343	Arquiteto
+PT	h343	Capela do Arquiteto, em Claustroforjas: abre-se com a Chave de Arquiteto, vendida pelo Arquiteto-13 quando tens 25 ferramentas.
+PT	n344	Pulga perdida
+PT	h344	Claustroforjas: do outro lado da sala com vários Transportador Mecânico. · Dentro de um barril: quebre-o
 PT	n345	Pulga perdida
-PT	h345	Claustroforjas: do outro lado da sala com vários Transportador Mecânico. · Dentro de um barril: quebre-o
-PT	n346	Pulga perdida
-PT	h346	Não se chega por Claustroforjas: entra por Bosque dos Lumes através de um teto quebrável e algumas plataformas. Requer Garra Aderente e Manto de Plumídio. · Dentro de um barril: quebre-o
-PT	n347	Banco
-PT	h347	
-PT	n348	Fragmento de Carretel
-PT	h348	Ala Branca, sob o elevador: chama-o com os botões de cima, salta no poço, entra numa passagem lateral para deixá-lo passar e desce até o fundo. Requer a Chave Branca.
-PT	n349	Coração de Seda
-PT	h349	Aparece ao derrotar Sepulcro de Seda em Ala Branca; toca-lhe e supera a memória de plataformas. Requer Chave do Cirurgião.. · Aparece ao derrotar o chefe da sala
-PT	n350	Decreto Harmônico
-PT	h350	Ala Branca: lado esquerdo da sala. Ao apanhá-la és emboscado por Carcaça Residual.
-PT	n351	Conjunto Injetor
-PT	h351	Parte baixa leste de Ala Branca, acima da passagem dos Funesto.
-PT	n352	Decreto Harmônico
-PT	h352	Ala Branca: lado direito da sala, entre cadáveres; o acesso está atrás de uma parede quebrável. Requer Impulso de Seda ou um salto preciso com Manto de Plumídio.
-PT	n353	Chave do Cirurgião.
-PT	h353	Ala Branca: sobe por uma passagem escondida no teto acima da zona dos Funesto; na sala oeste usa Garra de Seda para abrir um poço: cai o cadáver de um cirurgião com a chave. · Nesta sala se usa Garra de Seda
-PT	n354	Teceleve
-PT	h354	Depois de derrotar as Musgo-mãe em Ninho de Tecelã Atla. · Aparece ao derrotar o chefe da sala
-PT	n355	Fragmento de Máscara
-PT	h355	Leste de Ninho de Tecelã Atla, atrás de uma parede quebrável. Requer Agulino.
-PT	n356	Banco
-PT	h356	
-PT	n357	Harpa Rúnica
-PT	h357	Ninho de Tecelã Atla: saliência superior esquerda de uma sala acessível pelo lado direito do poço do elevador. Requer Agulino.
-PT	n358	Caçador
-PT	h358	Tens desde o início. Eva melhora-o em Ninho de Tecelã Atla (porta aberta com Agulino no extremo leste de Gruta Musgosa); após desbloquear 27 espaços nos outros brasões, melhora-o por completo.
-PT	n359	Silfonia
-PT	h359	Quando os teus brasões somam 32 espaços desbloqueados (sem contar o do Caçador), Eva pede-te que a prendas a ti e torna-se esta melodia.
-PT	n360	Fragmento de Carretel
-PT	h360	Ninho de Tecelã Atla: depois do teletransporte para a zona baixa, sobe a parede leste, vai para oeste até o primeiro Trinca-ossos, salta para a passagem de cima, passa o segundo e deixa-te cair. Requer Agulino para abrir o ninho.
-PT	n361	Mapa do Ninho de Tecelã Atla
-PT	h361	Obtém-se examinando-o nesta sala.
-PT	n362	Aranhol
-PT	h362	Sala escondida de Ninho de Tecelã Atla: escala a parede acima da entrada do túnel de Eva, vai para oeste até um lago verde e dá um salto duplo. Requer Manto de Plumídio.
-PT	n363	Colar de Rosários
+PT	h345	Não se chega por Claustroforjas: entra por Bosque dos Lumes através de um teto quebrável e algumas plataformas. Requer Garra Aderente e Manto de Plumídio. · Dentro de um barril: quebre-o
+PT	n346	Banco
+PT	h346	
+PT	n347	Fragmento de Carretel
+PT	h347	Ala Branca, sob o elevador: chama-o com os botões de cima, salta no poço, entra numa passagem lateral para deixá-lo passar e desce até o fundo. Requer a Chave Branca.
+PT	n348	Coração de Seda
+PT	h348	Aparece ao derrotar Sepulcro de Seda em Ala Branca; toca-lhe e supera a memória de plataformas. Requer Chave do Cirurgião.. · Aparece ao derrotar o chefe da sala
+PT	n349	Decreto Harmônico
+PT	h349	Ala Branca: lado esquerdo da sala. Ao apanhá-la és emboscado por Carcaça Residual.
+PT	n350	Conjunto Injetor
+PT	h350	Parte baixa leste de Ala Branca, acima da passagem dos Funesto.
+PT	n351	Decreto Harmônico
+PT	h351	Ala Branca: lado direito da sala, entre cadáveres; o acesso está atrás de uma parede quebrável. Requer Impulso de Seda ou um salto preciso com Manto de Plumídio.
+PT	n352	Chave do Cirurgião.
+PT	h352	Ala Branca: sobe por uma passagem escondida no teto acima da zona dos Funesto; na sala oeste usa Garra de Seda para abrir um poço: cai o cadáver de um cirurgião com a chave. · Nesta sala se usa Garra de Seda
+PT	n353	Teceleve
+PT	h353	Depois de derrotar as Musgo-mãe em Ninho de Tecelã Atla. · Aparece ao derrotar o chefe da sala
+PT	n354	Fragmento de Máscara
+PT	h354	Leste de Ninho de Tecelã Atla, atrás de uma parede quebrável. Requer Agulino.
+PT	n355	Banco
+PT	h355	
+PT	n356	Harpa Rúnica
+PT	h356	Ninho de Tecelã Atla: saliência superior esquerda de uma sala acessível pelo lado direito do poço do elevador. Requer Agulino.
+PT	n357	Caçador
+PT	h357	Tens desde o início. Eva melhora-o em Ninho de Tecelã Atla (porta aberta com Agulino no extremo leste de Gruta Musgosa); após desbloquear 27 espaços nos outros brasões, melhora-o por completo.
+PT	n358	Silfonia
+PT	h358	Quando os teus brasões somam 32 espaços desbloqueados (sem contar o do Caçador), Eva pede-te que a prendas a ti e torna-se esta melodia.
+PT	n359	Fragmento de Carretel
+PT	h359	Ninho de Tecelã Atla: depois do teletransporte para a zona baixa, sobe a parede leste, vai para oeste até o primeiro Trinca-ossos, salta para a passagem de cima, passa o segundo e deixa-te cair. Requer Agulino para abrir o ninho.
+PT	n360	Mapa do Ninho de Tecelã Atla
+PT	h360	Obtém-se examinando-o nesta sala.
+PT	n361	Aranhol
+PT	h361	Sala escondida de Ninho de Tecelã Atla: escala a parede acima da entrada do túnel de Eva, vai para oeste até um lago verde e dá um salto duplo. Requer Manto de Plumídio.
+PT	n362	Colar de Rosários
+PT	h362	Golpeia-o para largar os rosários.
+PT	n363	Cordão de Rosários Desgastado
 PT	h363	Golpeia-o para largar os rosários.
-PT	n364	Cordão de Rosários Desgastado
-PT	h364	Golpeia-o para largar os rosários.
-PT	n365	Bruxa
-PT	h365	Completa «Rito de Renascimento»: leva o Broto Retorcido de Bilebrejo a Grisradix em Cascomadeira (ficas amaldiçoada). Depois «Operação Infestação»: Yarnaby, atrás desta porta, pede os Espinhas de Aço de Crull e Benjin (160 rosários; grátis no Ato 3). · Recompensa de um evento ou personagem
-PT	n366	Banco
-PT	h366	
-PT	n367	Metal Artesanal
-PT	h367	Atrás de um teto quebrável em Bosque dos Lumes. Requer Manto de Plumídio.
-PT	n368	Almofapino
-PT	h368	Bancada de fabrico por cima da casa de Yarnaby: fabrica aqui o Almofapino com 1 Metal Artesanal.
-PT	n369	Fragmento de Máscara
-PT	h369	Leste de Bosque dos Lumes. Requer Manto de Plumídio.
-PT	n370	Pergaminho de Osso
-PT	h370	Bosque dos Lumes: na sala a leste do banco.
+PT	n364	Bruxa
+PT	h364	Completa «Rito de Renascimento»: leva o Broto Retorcido de Bilebrejo a Grisradix em Cascomadeira (ficas amaldiçoada). Depois «Operação Infestação»: Yarnaby, atrás desta porta, pede os Espinhas de Aço de Crull e Benjin (160 rosários; grátis no Ato 3). · Recompensa de um evento ou personagem
+PT	n365	Banco
+PT	h365	
+PT	n366	Metal Artesanal
+PT	h366	Atrás de um teto quebrável em Bosque dos Lumes. Requer Manto de Plumídio.
+PT	n367	Almofapino
+PT	h367	Bancada de fabrico por cima da casa de Yarnaby: fabrica aqui o Almofapino com 1 Metal Artesanal.
+PT	n368	Fragmento de Máscara
+PT	h368	Leste de Bosque dos Lumes. Requer Manto de Plumídio.
+PT	n369	Pergaminho de Osso
+PT	h369	Bosque dos Lumes: na sala a leste do banco.
 RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
@@ -5422,154 +5410,152 @@ RU	n295	Скамейка
 RU	h295	
 RU	n296	Ключ «Еретик»
 RU	h296	Северо-запад локации Плита: выпадает из последнего врага волны.
-RU	n297	Ключ «Отступник»
-RU	h297	Пройдите боевую арену
-RU	n298	Глаз Матери рода
-RU	h298	Выпадает из босса «Матерь рода», который появляется в локации Плита только во время желания «Рыдающая мать». · До появления: Матерь рода
-RU	n299	Обломок маски
-RU	h299	Северо-восток локации Плита. Нужно: Ключ «Отступник» и Плащ из пуха фейфорнов (с «Окрыляющий Шёлк» испытание можно пропустить). · Заперто в клетке: сломайте её
-RU	n300	Ветхие чётки
-RU	h300	Ударь по нему, чтобы выпали чётки.
-RU	n301	Карта Плиты
-RU	h301	Подбирается, если осмотреть его в этой комнате.
-RU	n302	Скамейка
-RU	h302	
-RU	n303	Ветхие чётки
-RU	h303	Ударь по нему, чтобы выпали чётки.
-RU	n304	Медальон на память
-RU	h304	Плита: в пещере-срезке между зоной станции «Звонкий путь» и верхними зонами. Нужно: Ключ «Отступник» и Плащ из пуха фейфорнов.
-RU	n305	Скамейка
-RU	h305	
-RU	n306	Тяжёлые чётки-ожерелье
+RU	n297	Глаз Матери рода
+RU	h297	Выпадает из босса «Матерь рода», который появляется в локации Плита только во время желания «Рыдающая мать». · До появления: Матерь рода
+RU	n298	Обломок маски
+RU	h298	Северо-восток локации Плита. Нужно: Ключ «Отступник» и Плащ из пуха фейфорнов (с «Окрыляющий Шёлк» испытание можно пропустить). · Заперто в клетке: сломайте её
+RU	n299	Ветхие чётки
+RU	h299	Ударь по нему, чтобы выпали чётки.
+RU	n300	Карта Плиты
+RU	h300	Подбирается, если осмотреть его в этой комнате.
+RU	n301	Скамейка
+RU	h301	
+RU	n302	Ветхие чётки
+RU	h302	Ударь по нему, чтобы выпали чётки.
+RU	n303	Медальон на память
+RU	h303	Плита: в пещере-срезке между зоной станции «Звонкий путь» и верхними зонами. Нужно: Ключ «Отступник» и Плащ из пуха фейфорнов.
+RU	n304	Скамейка
+RU	h304	
+RU	n305	Тяжёлые чётки-ожерелье
+RU	h305	Ударь по нему, чтобы выпали чётки.
+RU	n306	Чётки-ожерелье
 RU	h306	Ударь по нему, чтобы выпали чётки.
-RU	n307	Чётки-ожерелье
-RU	h307	Ударь по нему, чтобы выпали чётки.
-RU	n308	Обломок маски
-RU	h308	Запад локации Главный механизм, за волной врагов. Доступно после победы над боссом «Заводные танцоры».
-RU	n309	Чётки-ожерелье
-RU	h309	Ударь по нему, чтобы выпали чётки.
-RU	n310	Скамейка
-RU	h310	
+RU	n307	Обломок маски
+RU	h307	Запад локации Главный механизм, за волной врагов. Доступно после победы над боссом «Заводные танцоры».
+RU	n308	Чётки-ожерелье
+RU	h308	Ударь по нему, чтобы выпали чётки.
+RU	n309	Скамейка
+RU	h309	
+RU	n310	Потерянная блоха
+RU	h310	Хоровые палаты: после платформенного участка. · Спящая блоха: разбудите её
 RU	n311	Потерянная блоха
-RU	h311	Хоровые палаты: после платформенного участка. · Спящая блоха: разбудите её
-RU	n312	Потерянная блоха
-RU	h312	Хоровые палаты: за разрушаемой стеной. С «Плащ бродяги» включи механизм ниже (за ещё одной стеной); иначе отталкивайся иглой от пил. · Заперто в клетке: сломайте её
-RU	n313	Скамейка
-RU	h313	
-RU	n314	Обломок катушки
-RU	h314	На самом верху локации Большие врата. Если идёшь снизу, ударь весы вверх, чтобы наклонить их. Без требований.
-RU	n315	Часть заводного сердца
-RU	h315	Часть предмета «Заводное сердце»: запад локации Хоровые палаты, рядом с высокой комнатой, ведущей в локацию Плита. Реши загадку с колоколами, ударяя их в том порядке, в каком они звучат. 3 части оживляют: Второй Страж (Главный механизм).
-RU	n316	Скамейка
-RU	h316	
-RU	n317	Белый ключ
-RU	h317	На трупе хирурга у правого края локации Уголок Песни, пока она ещё не стала городком. Иначе купи у персонажа «Юбилана» за 220 чёток после желания «Странствующая торговка».
-RU	n318	Шёлковое сердце
-RU	h318	Появляется после победы над боссом «Лейс» (Колыбель; чтобы туда подняться, нужны все три мелодии Цитадели); коснись его и пройди платформенное воспоминание. · Появляется после победы над боссом комнаты
+RU	h311	Хоровые палаты: за разрушаемой стеной. С «Плащ бродяги» включи механизм ниже (за ещё одной стеной); иначе отталкивайся иглой от пил. · Заперто в клетке: сломайте её
+RU	n312	Скамейка
+RU	h312	
+RU	n313	Обломок катушки
+RU	h313	На самом верху локации Большие врата. Если идёшь снизу, ударь весы вверх, чтобы наклонить их. Без требований.
+RU	n314	Часть заводного сердца
+RU	h314	Часть предмета «Заводное сердце»: запад локации Хоровые палаты, рядом с высокой комнатой, ведущей в локацию Плита. Реши загадку с колоколами, ударяя их в том порядке, в каком они звучат. 3 части оживляют: Второй Страж (Главный механизм).
+RU	n315	Скамейка
+RU	h315	
+RU	n316	Белый ключ
+RU	h316	На трупе хирурга у правого края локации Уголок Песни, пока она ещё не стала городком. Иначе купи у персонажа «Юбилана» за 220 чёток после желания «Странствующая торговка».
+RU	n317	Шёлковое сердце
+RU	h317	Появляется после победы над боссом «Лейс» (Колыбель; чтобы туда подняться, нужны все три мелодии Цитадели); коснись его и пройди платформенное воспоминание. · Появляется после победы над боссом комнаты
+RU	n318	Скамейка
+RU	h318	
 RU	n319	Скамейка
 RU	h319	
-RU	n320	Скамейка
-RU	h320	
-RU	n321	Карта Колыбели
-RU	h321	Подбирается, если осмотреть его в этой комнате.
-RU	n322	Ветхие чётки
-RU	h322	Ударь по нему, чтобы выпали чётки.
+RU	n320	Карта Колыбели
+RU	h320	Подбирается, если осмотреть его в этой комнате.
+RU	n321	Ветхие чётки
+RU	h321	Ударь по нему, чтобы выпали чётки.
+RU	n322	Скамейка
+RU	h322	
 RU	n323	Скамейка
 RU	h323	
-RU	n324	Скамейка
-RU	h324	
-RU	n325	Шаманка
-RU	h325	Только в акте 3: Старая капелла в локации Мшистый грот. В зале совета шаманов, перед табличкой, взлети с «Окрыляющий Шёлк» в тайную зону сверху и разбей стены до большой раковины.
-RU	n326	Элегия глубин
-RU	h326	Её разучивают шаманы-улитки в локации Мшистый грот, когда ты возвращаешься из локации Бездна.
-RU	n327	Скамейка
-RU	h327	
-RU	n328	Набор осколков
-RU	h328	Запад локации Нижние цеха, за разрушаемой стеной.
-RU	n329	Скамейка
-RU	h329	
-RU	n330	Ветхие чётки
-RU	h330	Ударь по нему, чтобы выпали чётки.
-RU	n331	Псалмовый цилиндр
-RU	h331	Нижние цеха: под комнатой битвы с боссом «Распутыватель».
-RU	n332	Медальон на память
-RU	h332	Нижние цеха: за фальшпотолком над скамьями у исповедальни. Без требований.
-RU	n333	Скамейка
-RU	h333	
-RU	n334	Обломок катушки
-RU	h334	Центр локации Нижние цеха: от станции «Артерио» иди на юг, потом на запад, одолей волну врагов и иди дальше на запад. Без требований.
-RU	n335	Ветхие чётки
-RU	h335	Ударь по нему, чтобы выпали чётки.
-RU	n336	Бур копателя
-RU	h336	На столе на юго-западе локации Нижние цеха.
-RU	n337	Костяной свиток
-RU	h337	Запад локации Нижние цеха.
-RU	n338	Карта Нижних цехов
-RU	h338	Подбирается, если осмотреть его в этой комнате.
-RU	n339	Скамейка
-RU	h339	В этой комнате нужно: Цепкая нить
-RU	n340	Целое нутро
-RU	h340	Купи всё у персонажа «Архитектор-13» и получи его мелодию; поговори с ним в последний раз, отдохни на далёкой скамейке — по возвращении он будет мёртв, предмет лежит при нём. · В этой комнате нужно: Цепкая нить
-RU	n341	Цепкая нить
-RU	h341	Святилище ткачей в центральной комнате локации Котёл, за участком с лавой. Путь — боковой проход из локации Белые покои или лифт, открывающийся после победы над боссом «Троббио»; вход через одностороннюю дверь с востока.
-RU	n342	Набор осколков
-RU	h342	На уступе наверху локации Котёл. · В этой комнате нужно: Цепкая нить
-RU	n343	Ремесленный металл
-RU	h343	В конце туннеля на востоке локации Нижние цеха, прямо к югу от места, где лежит «Цепкая нить».
-RU	n344	Архитектор
-RU	h344	Часовня Архитектора (Нижние цеха): открывается ключом «Ключ Архитектора», который продаёт «Архитектор-13», когда у тебя 25 инструментов.
+RU	n324	Шаманка
+RU	h324	Только в акте 3: Старая капелла в локации Мшистый грот. В зале совета шаманов, перед табличкой, взлети с «Окрыляющий Шёлк» в тайную зону сверху и разбей стены до большой раковины.
+RU	n325	Элегия глубин
+RU	h325	Её разучивают шаманы-улитки в локации Мшистый грот, когда ты возвращаешься из локации Бездна.
+RU	n326	Скамейка
+RU	h326	
+RU	n327	Набор осколков
+RU	h327	Запад локации Нижние цеха, за разрушаемой стеной.
+RU	n328	Скамейка
+RU	h328	
+RU	n329	Ветхие чётки
+RU	h329	Ударь по нему, чтобы выпали чётки.
+RU	n330	Псалмовый цилиндр
+RU	h330	Нижние цеха: под комнатой битвы с боссом «Распутыватель».
+RU	n331	Медальон на память
+RU	h331	Нижние цеха: за фальшпотолком над скамьями у исповедальни. Без требований.
+RU	n332	Скамейка
+RU	h332	
+RU	n333	Обломок катушки
+RU	h333	Центр локации Нижние цеха: от станции «Артерио» иди на юг, потом на запад, одолей волну врагов и иди дальше на запад. Без требований.
+RU	n334	Ветхие чётки
+RU	h334	Ударь по нему, чтобы выпали чётки.
+RU	n335	Бур копателя
+RU	h335	На столе на юго-западе локации Нижние цеха.
+RU	n336	Костяной свиток
+RU	h336	Запад локации Нижние цеха.
+RU	n337	Карта Нижних цехов
+RU	h337	Подбирается, если осмотреть его в этой комнате.
+RU	n338	Скамейка
+RU	h338	В этой комнате нужно: Цепкая нить
+RU	n339	Целое нутро
+RU	h339	Купи всё у персонажа «Архитектор-13» и получи его мелодию; поговори с ним в последний раз, отдохни на далёкой скамейке — по возвращении он будет мёртв, предмет лежит при нём. · В этой комнате нужно: Цепкая нить
+RU	n340	Цепкая нить
+RU	h340	Святилище ткачей в центральной комнате локации Котёл, за участком с лавой. Путь — боковой проход из локации Белые покои или лифт, открывающийся после победы над боссом «Троббио»; вход через одностороннюю дверь с востока.
+RU	n341	Набор осколков
+RU	h341	На уступе наверху локации Котёл. · В этой комнате нужно: Цепкая нить
+RU	n342	Ремесленный металл
+RU	h342	В конце туннеля на востоке локации Нижние цеха, прямо к югу от места, где лежит «Цепкая нить».
+RU	n343	Архитектор
+RU	h343	Часовня Архитектора (Нижние цеха): открывается ключом «Ключ Архитектора», который продаёт «Архитектор-13», когда у тебя 25 инструментов.
+RU	n344	Потерянная блоха
+RU	h344	Нижние цеха: на другой стороне комнаты с несколькими «Заводной носильщик». · В бочке: разбейте её
 RU	n345	Потерянная блоха
-RU	h345	Нижние цеха: на другой стороне комнаты с несколькими «Заводной носильщик». · В бочке: разбейте её
-RU	n346	Потерянная блоха
-RU	h346	Из локации Нижние цеха не попасть: заходи из локации Трутовая чаща через разрушаемый потолок и немного платформинга. Нужно: Цепкий захват и Плащ из пуха фейфорнов. · В бочке: разбейте её
-RU	n347	Скамейка
-RU	h347	
-RU	n348	Обломок катушки
-RU	h348	Белые покои, под лифтом: вызови его кнопками наверху, прыгни в шахту, пережди его в боковом проходе и спустись на самое дно. Нужно: Белый ключ.
-RU	n349	Шёлковое сердце
-RU	h349	Появляется после победы над боссом «Распутыватель» (Белые покои); коснись его и пройди платформенное воспоминание. Нужно: Ключ Хирурга. · Появляется после победы над боссом комнаты
-RU	n350	Приказ для Хора
-RU	h350	Белые покои: левая часть комнаты. Когда подберёшь, нападёт «Ошмёточная оболочка».
-RU	n351	Инъекторная повязка
-RU	h351	Нижний восток локации Белые покои, над проходом с врагами «Похоронщик».
-RU	n352	Приказ для Хора
-RU	h352	Белые покои: правая часть комнаты среди трупов; вход скрыт за разрушаемой стеной. Нужно: «Окрыляющий Шёлк» или точный прыжок с «Плащ из пуха фейфорнов».
-RU	n353	Ключ Хирурга
-RU	h353	Белые покои: поднимись по скрытому ходу в потолке над зоной врагов «Похоронщик»; в западной комнате открой шахту с помощью «Цепкая нить» — выпадет труп хирурга с ключом. · В этой комнате нужно: Цепкая нить
-RU	n354	Ткачесвет
-RU	h354	После победы над врагами «Матерь Мхов» (Ткачедом Атла). · Появляется после победы над боссом комнаты
-RU	n355	Обломок маски
-RU	h355	Восток локации Ткачедом Атла, за разрушаемой стеной. Нужно: Иглончель.
-RU	n356	Скамейка
-RU	h356	
-RU	n357	Рунная арфа
-RU	h357	Ткачедом Атла: верхний левый уступ комнаты, вход справа от шахты лифта. Нужно: Иглончель.
-RU	n358	Охотница
-RU	h358	Есть с самого начала. «Ева» улучшает его в локации Ткачедом Атла (дверь открывается с «Иглончель» на восточном краю локации Мшистый грот); после 27 открытых ячеек на других гербах улучшает полностью.
-RU	n359	Песнь сильфиды
-RU	h359	Когда на твоих гербах будет 32 открытые ячейки (герб Охотника не считается), «Ева» попросит связать её с собой и станет этой мелодией.
-RU	n360	Обломок катушки
-RU	h360	Ткачедом Атла: после телепорта в нижнюю зону поднимись по восточной стене, иди на запад до первого врага «Мувень», запрыгни в верхний проход, обойди второго и спрыгни вниз. Нужно: Иглончель (открывает гнездо).
-RU	n361	Карта Ткачедома Атла
-RU	h361	Подбирается, если осмотреть его в этой комнате.
-RU	n362	Установщик ловушек
-RU	h362	Тайная комната в локации Ткачедом Атла: заберись по стене над входом в туннель персонажа «Ева», иди на запад к зелёному пруду и сделай двойной прыжок. Нужно: Плащ из пуха фейфорнов.
-RU	n363	Чётки-ожерелье
+RU	h345	Из локации Нижние цеха не попасть: заходи из локации Трутовая чаща через разрушаемый потолок и немного платформинга. Нужно: Цепкий захват и Плащ из пуха фейфорнов. · В бочке: разбейте её
+RU	n346	Скамейка
+RU	h346	
+RU	n347	Обломок катушки
+RU	h347	Белые покои, под лифтом: вызови его кнопками наверху, прыгни в шахту, пережди его в боковом проходе и спустись на самое дно. Нужно: Белый ключ.
+RU	n348	Шёлковое сердце
+RU	h348	Появляется после победы над боссом «Распутыватель» (Белые покои); коснись его и пройди платформенное воспоминание. Нужно: Ключ Хирурга. · Появляется после победы над боссом комнаты
+RU	n349	Приказ для Хора
+RU	h349	Белые покои: левая часть комнаты. Когда подберёшь, нападёт «Ошмёточная оболочка».
+RU	n350	Инъекторная повязка
+RU	h350	Нижний восток локации Белые покои, над проходом с врагами «Похоронщик».
+RU	n351	Приказ для Хора
+RU	h351	Белые покои: правая часть комнаты среди трупов; вход скрыт за разрушаемой стеной. Нужно: «Окрыляющий Шёлк» или точный прыжок с «Плащ из пуха фейфорнов».
+RU	n352	Ключ Хирурга
+RU	h352	Белые покои: поднимись по скрытому ходу в потолке над зоной врагов «Похоронщик»; в западной комнате открой шахту с помощью «Цепкая нить» — выпадет труп хирурга с ключом. · В этой комнате нужно: Цепкая нить
+RU	n353	Ткачесвет
+RU	h353	После победы над врагами «Матерь Мхов» (Ткачедом Атла). · Появляется после победы над боссом комнаты
+RU	n354	Обломок маски
+RU	h354	Восток локации Ткачедом Атла, за разрушаемой стеной. Нужно: Иглончель.
+RU	n355	Скамейка
+RU	h355	
+RU	n356	Рунная арфа
+RU	h356	Ткачедом Атла: верхний левый уступ комнаты, вход справа от шахты лифта. Нужно: Иглончель.
+RU	n357	Охотница
+RU	h357	Есть с самого начала. «Ева» улучшает его в локации Ткачедом Атла (дверь открывается с «Иглончель» на восточном краю локации Мшистый грот); после 27 открытых ячеек на других гербах улучшает полностью.
+RU	n358	Песнь сильфиды
+RU	h358	Когда на твоих гербах будет 32 открытые ячейки (герб Охотника не считается), «Ева» попросит связать её с собой и станет этой мелодией.
+RU	n359	Обломок катушки
+RU	h359	Ткачедом Атла: после телепорта в нижнюю зону поднимись по восточной стене, иди на запад до первого врага «Мувень», запрыгни в верхний проход, обойди второго и спрыгни вниз. Нужно: Иглончель (открывает гнездо).
+RU	n360	Карта Ткачедома Атла
+RU	h360	Подбирается, если осмотреть его в этой комнате.
+RU	n361	Установщик ловушек
+RU	h361	Тайная комната в локации Ткачедом Атла: заберись по стене над входом в туннель персонажа «Ева», иди на запад к зелёному пруду и сделай двойной прыжок. Нужно: Плащ из пуха фейфорнов.
+RU	n362	Чётки-ожерелье
+RU	h362	Ударь по нему, чтобы выпали чётки.
+RU	n363	Ветхие чётки
 RU	h363	Ударь по нему, чтобы выпали чётки.
-RU	n364	Ветхие чётки
-RU	h364	Ударь по нему, чтобы выпали чётки.
-RU	n365	Ведьма
-RU	h365	Выполни «Ритуал возрождения»: отнеси «Искривлённый бутон» из локации Желчноводье к персонажу «Сизокорень» (Панцирный лес) — получишь проклятие. Затем «Инвазивная операция»: «Ярнаби» за этой дверью попросит «Стальные шипы» у «Крулл» и «Бенджин» (160 чёток; в акте 3 бесплатно). · Награда за событие или персонажа
-RU	n366	Скамейка
-RU	h366	
-RU	n367	Ремесленный металл
-RU	h367	За разрушаемым потолком в локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
-RU	n368	Бумдушка
-RU	h368	Верстак над домом персонажа «Ярнаби»: здесь создаётся «Бумдушка» за 1 «Ремесленный металл».
-RU	n369	Обломок маски
-RU	h369	Восток локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
-RU	n370	Костяной свиток
-RU	h370	Трутовая чаща: в комнате к востоку от скамейки.
+RU	n364	Ведьма
+RU	h364	Выполни «Ритуал возрождения»: отнеси «Искривлённый бутон» из локации Желчноводье к персонажу «Сизокорень» (Панцирный лес) — получишь проклятие. Затем «Инвазивная операция»: «Ярнаби» за этой дверью попросит «Стальные шипы» у «Крулл» и «Бенджин» (160 чёток; в акте 3 бесплатно). · Награда за событие или персонажа
+RU	n365	Скамейка
+RU	h365	
+RU	n366	Ремесленный металл
+RU	h366	За разрушаемым потолком в локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
+RU	n367	Бумдушка
+RU	h367	Верстак над домом персонажа «Ярнаби»: здесь создаётся «Бумдушка» за 1 «Ремесленный металл».
+RU	n368	Обломок маски
+RU	h368	Восток локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
+RU	n369	Костяной свиток
+RU	h369	Трутовая чаща: в комнате к востоку от скамейки.
 JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
@@ -6218,154 +6204,152 @@ JA	n295	ベンチ
 JA	h295	
 JA	n296	異端者の鍵
 JA	h296	巨石の牢の北西：連戦の最後の敵が落とす。
-JA	n297	背教者の鍵
-JA	h297	戦闘アリーナを突破する
-JA	n298	排卵の母の眼
-JA	h298	願い「哀しみの母」の進行中だけ巨石の牢に現れる排卵の母を倒すと落とす。 · 排卵の母 が出現する前
-JA	n299	仮面の破片
-JA	h299	巨石の牢の北東。背教者の鍵とフェイのクロークが必要（シルクの跳躍でチャレンジを省略可）。 · 檻の中：檻を壊す
-JA	n300	傷んだ ロザリーの紐
-JA	h300	叩くとロザリオを落とす。
-JA	n301	"巨石の牢"の地図
-JA	h301	この部屋で調べると入手できる。
-JA	n302	ベンチ
-JA	h302	
-JA	n303	傷んだ ロザリーの紐
-JA	h303	叩くとロザリオを落とす。
-JA	n304	記憶のロケット
-JA	h304	巨石の牢：鐘の道駅周辺と上層をつなぐ近道の洞窟。背教者の鍵とフェイのクロークが必要。
-JA	n305	ベンチ
-JA	h305	
-JA	n306	重いロザリーの 首飾り
+JA	n297	排卵の母の眼
+JA	h297	願い「哀しみの母」の進行中だけ巨石の牢に現れる排卵の母を倒すと落とす。 · 排卵の母 が出現する前
+JA	n298	仮面の破片
+JA	h298	巨石の牢の北東。背教者の鍵とフェイのクロークが必要（シルクの跳躍でチャレンジを省略可）。 · 檻の中：檻を壊す
+JA	n299	傷んだ ロザリーの紐
+JA	h299	叩くとロザリオを落とす。
+JA	n300	"巨石の牢"の地図
+JA	h300	この部屋で調べると入手できる。
+JA	n301	ベンチ
+JA	h301	
+JA	n302	傷んだ ロザリーの紐
+JA	h302	叩くとロザリオを落とす。
+JA	n303	記憶のロケット
+JA	h303	巨石の牢：鐘の道駅周辺と上層をつなぐ近道の洞窟。背教者の鍵とフェイのクロークが必要。
+JA	n304	ベンチ
+JA	h304	
+JA	n305	重いロザリーの 首飾り
+JA	h305	叩くとロザリオを落とす。
+JA	n306	ロザリーの首飾り
 JA	h306	叩くとロザリオを落とす。
-JA	n307	ロザリーの首飾り
-JA	h307	叩くとロザリオを落とす。
-JA	n308	仮面の破片
-JA	h308	カラクリの中枢の西、敵の連戦の先。カラクリの舞踏者を倒した後に行ける。
-JA	n309	ロザリーの首飾り
-JA	h309	叩くとロザリオを落とす。
-JA	n310	ベンチ
-JA	h310	
+JA	n307	仮面の破片
+JA	h307	カラクリの中枢の西、敵の連戦の先。カラクリの舞踏者を倒した後に行ける。
+JA	n308	ロザリーの首飾り
+JA	h308	叩くとロザリオを落とす。
+JA	n309	ベンチ
+JA	h309	
+JA	n310	迷子のノミ
+JA	h310	合唱の間：足場の区間の先。 · 眠っているノミ：起こす
 JA	n311	迷子のノミ
-JA	h311	合唱の間：足場の区間の先。 · 眠っているノミ：起こす
-JA	n312	迷子のノミ
-JA	h312	合唱の間：壊せる壁の奥。漂流者のクロークがあれば下の装置（別の壊せる壁の奥）を作動させる。なければ回転ノコを踏み台にする。 · 檻の中：檻を壊す
-JA	n313	ベンチ
-JA	h313	
-JA	n314	糸巻の破片
-JA	h314	偉大なる門の最上部。下から来た場合は天秤を上攻撃で傾ける。条件なし。
-JA	n315	カラクリの心臓のかけら
-JA	h315	カラクリの心臓のかけら：合唱の間の西、巨石の牢へ続く縦長の部屋の隣。鐘が鳴った順に叩く鐘のパズルを解く。3つ揃えるとカラクリの中枢の第二の歩哨が再起動する。
-JA	n316	ベンチ
-JA	h316	
-JA	n317	白い鍵
-JA	h317	歌の集落の右端、外科医の死骸の上（まだ町になっていない場合）。町になっていたら「放浪のよろず屋」達成後にジュビラナから220ロザリーで購入。
-JA	n318	シルクの心
-JA	h318	揺り籠でレースを倒すと現れる（行くには城塞の3つの旋律が必要）。触れて足場の記憶を突破する。 · 部屋のボスを倒すと現れる
+JA	h311	合唱の間：壊せる壁の奥。漂流者のクロークがあれば下の装置（別の壊せる壁の奥）を作動させる。なければ回転ノコを踏み台にする。 · 檻の中：檻を壊す
+JA	n312	ベンチ
+JA	h312	
+JA	n313	糸巻の破片
+JA	h313	偉大なる門の最上部。下から来た場合は天秤を上攻撃で傾ける。条件なし。
+JA	n314	カラクリの心臓のかけら
+JA	h314	カラクリの心臓のかけら：合唱の間の西、巨石の牢へ続く縦長の部屋の隣。鐘が鳴った順に叩く鐘のパズルを解く。3つ揃えるとカラクリの中枢の第二の歩哨が再起動する。
+JA	n315	ベンチ
+JA	h315	
+JA	n316	白い鍵
+JA	h316	歌の集落の右端、外科医の死骸の上（まだ町になっていない場合）。町になっていたら「放浪のよろず屋」達成後にジュビラナから220ロザリーで購入。
+JA	n317	シルクの心
+JA	h317	揺り籠でレースを倒すと現れる（行くには城塞の3つの旋律が必要）。触れて足場の記憶を突破する。 · 部屋のボスを倒すと現れる
+JA	n318	ベンチ
+JA	h318	
 JA	n319	ベンチ
 JA	h319	
-JA	n320	ベンチ
-JA	h320	
-JA	n321	"揺り籠"の地図
-JA	h321	この部屋で調べると入手できる。
-JA	n322	傷んだ ロザリーの紐
-JA	h322	叩くとロザリオを落とす。
+JA	n320	"揺り籠"の地図
+JA	h320	この部屋で調べると入手できる。
+JA	n321	傷んだ ロザリーの紐
+JA	h321	叩くとロザリオを落とす。
+JA	n322	ベンチ
+JA	h322	
 JA	n323	ベンチ
 JA	h323	
-JA	n324	ベンチ
-JA	h324	
-JA	n325	憑依者
-JA	h325	第3幕のみ：苔の洞穴の朽ちたチャペル。シャーマンの評議の間で石板の手前からシルクの跳躍で上の隠しエリアへ。壁を壊して大きな巻貝まで進む。
-JA	n326	深淵の哀歌
-JA	h326	アビスから戻ると、苔の洞穴のカタツムリのシャーマンが教えてくれる。
-JA	n327	ベンチ
-JA	h327	
-JA	n328	破片の束
-JA	h328	聖域の礎西部、壊せる壁の奥。
-JA	n329	ベンチ
-JA	h329	
-JA	n330	傷んだ ロザリーの紐
-JA	h330	叩くとロザリオを落とす。
-JA	n331	聖歌のシリンダー
-JA	h331	聖域の礎：糸解かれし者と戦う部屋の下。
-JA	n332	記憶のロケット
-JA	h332	聖域の礎：懺悔室のそばのベンチの上、偽の天井の奥。条件なし。
-JA	n333	ベンチ
-JA	h333	
-JA	n334	糸巻の破片
-JA	h334	聖域の礎の中央：聖脈行路駅から南へ、次に西へ。敵の連戦を突破してさらに西へ。条件なし。
-JA	n335	傷んだ ロザリーの紐
-JA	h335	叩くとロザリオを落とす。
-JA	n336	採掘者のドリル
-JA	h336	聖域の礎南西のテーブルの上。
-JA	n337	骨の巻物
-JA	h337	聖域の礎の西部。
-JA	n338	"聖域の礎"の地図
-JA	h338	この部屋で調べると入手できる。
-JA	n339	ベンチ
-JA	h339	この部屋では シルクの銛 を使う
-JA	n340	無傷の核
-JA	h340	十二番目の設計者から全部買って旋律も手に入れ、最後に話しかけてから遠くのベンチで休む。戻ると死んでおり、亡骸にある。 · この部屋では シルクの銛 を使う
-JA	n341	シルクの銛
-JA	h341	大釜の中央の部屋、溶岩地帯の先にある織り手の祠。白色の棟の脇道か、トロッビオを倒すと使える昇降機で行き、東の一方通行の扉から入る。
-JA	n342	破片の束
-JA	h342	大釜の最上部の出っ張り。 · この部屋では シルクの銛 を使う
-JA	n343	素材金属
-JA	h343	聖域の礎東部のトンネルの突き当たり。シルクの銛がある場所のすぐ南。
-JA	n344	設計者
-JA	h344	聖域の礎の建築家の礼拝堂：設計者の鍵で開く。道具を25個集めると十二番目の設計者が売ってくれる。
+JA	n324	憑依者
+JA	h324	第3幕のみ：苔の洞穴の朽ちたチャペル。シャーマンの評議の間で石板の手前からシルクの跳躍で上の隠しエリアへ。壁を壊して大きな巻貝まで進む。
+JA	n325	深淵の哀歌
+JA	h325	アビスから戻ると、苔の洞穴のカタツムリのシャーマンが教えてくれる。
+JA	n326	ベンチ
+JA	h326	
+JA	n327	破片の束
+JA	h327	聖域の礎西部、壊せる壁の奥。
+JA	n328	ベンチ
+JA	h328	
+JA	n329	傷んだ ロザリーの紐
+JA	h329	叩くとロザリオを落とす。
+JA	n330	聖歌のシリンダー
+JA	h330	聖域の礎：糸解かれし者と戦う部屋の下。
+JA	n331	記憶のロケット
+JA	h331	聖域の礎：懺悔室のそばのベンチの上、偽の天井の奥。条件なし。
+JA	n332	ベンチ
+JA	h332	
+JA	n333	糸巻の破片
+JA	h333	聖域の礎の中央：聖脈行路駅から南へ、次に西へ。敵の連戦を突破してさらに西へ。条件なし。
+JA	n334	傷んだ ロザリーの紐
+JA	h334	叩くとロザリオを落とす。
+JA	n335	採掘者のドリル
+JA	h335	聖域の礎南西のテーブルの上。
+JA	n336	骨の巻物
+JA	h336	聖域の礎の西部。
+JA	n337	"聖域の礎"の地図
+JA	h337	この部屋で調べると入手できる。
+JA	n338	ベンチ
+JA	h338	この部屋では シルクの銛 を使う
+JA	n339	無傷の核
+JA	h339	十二番目の設計者から全部買って旋律も手に入れ、最後に話しかけてから遠くのベンチで休む。戻ると死んでおり、亡骸にある。 · この部屋では シルクの銛 を使う
+JA	n340	シルクの銛
+JA	h340	大釜の中央の部屋、溶岩地帯の先にある織り手の祠。白色の棟の脇道か、トロッビオを倒すと使える昇降機で行き、東の一方通行の扉から入る。
+JA	n341	破片の束
+JA	h341	大釜の最上部の出っ張り。 · この部屋では シルクの銛 を使う
+JA	n342	素材金属
+JA	h342	聖域の礎東部のトンネルの突き当たり。シルクの銛がある場所のすぐ南。
+JA	n343	設計者
+JA	h343	聖域の礎の建築家の礼拝堂：設計者の鍵で開く。道具を25個集めると十二番目の設計者が売ってくれる。
+JA	n344	迷子のノミ
+JA	h344	聖域の礎：カラクリウンパンムシが並ぶ部屋の向こう側。 · 樽の中：樽を壊す
 JA	n345	迷子のノミ
-JA	h345	聖域の礎：カラクリウンパンムシが並ぶ部屋の向こう側。 · 樽の中：樽を壊す
-JA	n346	迷子のノミ
-JA	h346	聖域の礎からは行けない。ウィスプの 茂みから壊せる天井を抜け、少し足場を進む。接着の爪とフェイのクロークが必要。 · 樽の中：樽を壊す
-JA	n347	ベンチ
-JA	h347	
-JA	n348	糸巻の破片
-JA	h348	白色の棟、昇降機の下：上のボタンで呼び、縦穴へ飛び降り、横の通路に入ってやり過ごしてから底まで降りる。白い鍵が必要。
-JA	n349	シルクの心
-JA	h349	白色の棟で糸解かれし者を倒すと現れる。触れて足場の記憶を突破する。外科医の鍵が必要。 · 部屋のボスを倒すと現れる
-JA	n350	合唱者への指令
-JA	h350	白色の棟：部屋の左側。拾うとクズイトノカラが奇襲してくる。
-JA	n351	注入バンド
-JA	h351	白色の棟の東下部、ソウギヤのいる通路の上。
-JA	n352	合唱者への指令
-JA	h352	白色の棟：部屋の右側、死骸の間。入口は壊せる壁の奥。シルクの跳躍か、フェイのクロークでの正確なジャンプが必要。
-JA	n353	外科医の鍵
-JA	h353	白色の棟：ソウギヤのいる場所の上、天井の隠し通路を上る。西の部屋でシルクの銛を使って縦穴を開けると、鍵を持った外科医の死骸が落ちてくる。 · この部屋では シルクの銛 を使う
-JA	n354	紡ぎの光
-JA	h354	紡ぎの巣アトラでコケママたちを倒した後。 · 部屋のボスを倒すと現れる
-JA	n355	仮面の破片
-JA	h355	紡ぎの巣アトラの東、壊せる壁の奥。ニードリンが必要。
-JA	n356	ベンチ
-JA	h356	
-JA	n357	ルーンのハープ
-JA	h357	紡ぎの巣アトラ：昇降機の縦穴の右側から入る部屋の左上の岩棚。ニードリンが必要。
-JA	n358	狩猟者
-JA	h358	最初から持っている。紡ぎの巣アトラのエヴァが強化する（苔の洞穴東端の扉をニードリンで開く）。他の紋章のスロットを27個解放すると完全に強化される。
-JA	n359	シルフソング
-JA	h359	紋章のスロットが合計32個解放されると（狩人の紋章は除く）、エヴァが自分を縛るよう頼み、この旋律になる。
-JA	n360	糸巻の破片
-JA	h360	紡ぎの巣アトラ：転送装置で下層へ行き、東の壁を登って西へ。最初のマロマウの所で上の通路へ跳び、2体目を越えて飛び降りる。巣を開くのにニードリンが必要。
-JA	n361	"紡ぎの巣アトラ"の地図
-JA	h361	この部屋で調べると入手できる。
-JA	n362	罠の土台
-JA	h362	紡ぎの巣アトラの隠し部屋：エヴァのトンネル入口の上の壁を登り、西の緑の池まで行って二段ジャンプ。フェイのクロークが必要。
-JA	n363	ロザリーの首飾り
+JA	h345	聖域の礎からは行けない。ウィスプの 茂みから壊せる天井を抜け、少し足場を進む。接着の爪とフェイのクロークが必要。 · 樽の中：樽を壊す
+JA	n346	ベンチ
+JA	h346	
+JA	n347	糸巻の破片
+JA	h347	白色の棟、昇降機の下：上のボタンで呼び、縦穴へ飛び降り、横の通路に入ってやり過ごしてから底まで降りる。白い鍵が必要。
+JA	n348	シルクの心
+JA	h348	白色の棟で糸解かれし者を倒すと現れる。触れて足場の記憶を突破する。外科医の鍵が必要。 · 部屋のボスを倒すと現れる
+JA	n349	合唱者への指令
+JA	h349	白色の棟：部屋の左側。拾うとクズイトノカラが奇襲してくる。
+JA	n350	注入バンド
+JA	h350	白色の棟の東下部、ソウギヤのいる通路の上。
+JA	n351	合唱者への指令
+JA	h351	白色の棟：部屋の右側、死骸の間。入口は壊せる壁の奥。シルクの跳躍か、フェイのクロークでの正確なジャンプが必要。
+JA	n352	外科医の鍵
+JA	h352	白色の棟：ソウギヤのいる場所の上、天井の隠し通路を上る。西の部屋でシルクの銛を使って縦穴を開けると、鍵を持った外科医の死骸が落ちてくる。 · この部屋では シルクの銛 を使う
+JA	n353	紡ぎの光
+JA	h353	紡ぎの巣アトラでコケママたちを倒した後。 · 部屋のボスを倒すと現れる
+JA	n354	仮面の破片
+JA	h354	紡ぎの巣アトラの東、壊せる壁の奥。ニードリンが必要。
+JA	n355	ベンチ
+JA	h355	
+JA	n356	ルーンのハープ
+JA	h356	紡ぎの巣アトラ：昇降機の縦穴の右側から入る部屋の左上の岩棚。ニードリンが必要。
+JA	n357	狩猟者
+JA	h357	最初から持っている。紡ぎの巣アトラのエヴァが強化する（苔の洞穴東端の扉をニードリンで開く）。他の紋章のスロットを27個解放すると完全に強化される。
+JA	n358	シルフソング
+JA	h358	紋章のスロットが合計32個解放されると（狩人の紋章は除く）、エヴァが自分を縛るよう頼み、この旋律になる。
+JA	n359	糸巻の破片
+JA	h359	紡ぎの巣アトラ：転送装置で下層へ行き、東の壁を登って西へ。最初のマロマウの所で上の通路へ跳び、2体目を越えて飛び降りる。巣を開くのにニードリンが必要。
+JA	n360	"紡ぎの巣アトラ"の地図
+JA	h360	この部屋で調べると入手できる。
+JA	n361	罠の土台
+JA	h361	紡ぎの巣アトラの隠し部屋：エヴァのトンネル入口の上の壁を登り、西の緑の池まで行って二段ジャンプ。フェイのクロークが必要。
+JA	n362	ロザリーの首飾り
+JA	h362	叩くとロザリオを落とす。
+JA	n363	傷んだ ロザリーの紐
 JA	h363	叩くとロザリオを落とす。
-JA	n364	傷んだ ロザリーの紐
-JA	h364	叩くとロザリオを落とす。
-JA	n365	魔導者
-JA	h365	「再誕の儀式」を達成：胆液の沼のねじれた芽を殻木の森のハイネに届ける（呪われる）。次に「手術の準備」：この扉の奥のヤーナビィがクルル&ベンジンの鋼鉄のトゲを求める（160ロザリー、第3幕は無料）。 · イベントやキャラクターからの報酬
-JA	n366	ベンチ
-JA	h366	
-JA	n367	素材金属
-JA	h367	ウィスプの 茂みの壊せる天井の奥。フェイのクロークが必要。
-JA	n368	ピンピロー
-JA	h368	ヤーナビィの家の上の作業台。素材金属1個でピンピローを作る。
-JA	n369	仮面の破片
-JA	h369	ウィスプの 茂みの東。フェイのクロークが必要。
-JA	n370	骨の巻物
-JA	h370	ウィスプの 茂み：ベンチの東の部屋。
+JA	n364	魔導者
+JA	h364	「再誕の儀式」を達成：胆液の沼のねじれた芽を殻木の森のハイネに届ける（呪われる）。次に「手術の準備」：この扉の奥のヤーナビィがクルル&ベンジンの鋼鉄のトゲを求める（160ロザリー、第3幕は無料）。 · イベントやキャラクターからの報酬
+JA	n365	ベンチ
+JA	h365	
+JA	n366	素材金属
+JA	h366	ウィスプの 茂みの壊せる天井の奥。フェイのクロークが必要。
+JA	n367	ピンピロー
+JA	h367	ヤーナビィの家の上の作業台。素材金属1個でピンピローを作る。
+JA	n368	仮面の破片
+JA	h368	ウィスプの 茂みの東。フェイのクロークが必要。
+JA	n369	骨の巻物
+JA	h369	ウィスプの 茂み：ベンチの東の部屋。
 KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
@@ -7014,154 +6998,152 @@ KO	n295	의자
 KO	h295	
 KO	n296	이단의 열쇠
 KO	h296	석판 북서쪽: 연속 전투의 마지막 적이 떨어뜨린다.
-KO	n297	변절의 열쇠
-KO	h297	전투 아레나를 돌파하기
-KO	n298	무리어미의 눈
-KO	h298	소원 「울부짖는 어미」 진행 중에만 석판에 나타나는 무리어미을(를) 처치하면 떨어뜨린다. · 무리어미 등장 전
-KO	n299	가면 조각
-KO	h299	석판 북동쪽. 변절의 열쇠, 페이 털 망토 필요(솟구치는 실크(으)로 도전을 건너뛸 수 있음). · 우리 안에 갇혀 있음: 부수기
-KO	n300	닳은 묵주 줄
-KO	h300	때리면 묵주를 떨어뜨린다.
-KO	n301	석판 지도
-KO	h301	이 방에서 조사하면 얻는다.
-KO	n302	의자
-KO	h302	
-KO	n303	닳은 묵주 줄
-KO	h303	때리면 묵주를 떨어뜨린다.
-KO	n304	기억 로켓
-KO	h304	석판: 종의 길 역 구역과 위쪽 구역 사이의 지름길 동굴.변절의 열쇠, 페이 털 망토 필요.
-KO	n305	의자
-KO	h305	
-KO	n306	무거운 묵주 목걸이
+KO	n297	무리어미의 눈
+KO	h297	소원 「울부짖는 어미」 진행 중에만 석판에 나타나는 무리어미을(를) 처치하면 떨어뜨린다. · 무리어미 등장 전
+KO	n298	가면 조각
+KO	h298	석판 북동쪽. 변절의 열쇠, 페이 털 망토 필요(솟구치는 실크(으)로 도전을 건너뛸 수 있음). · 우리 안에 갇혀 있음: 부수기
+KO	n299	닳은 묵주 줄
+KO	h299	때리면 묵주를 떨어뜨린다.
+KO	n300	석판 지도
+KO	h300	이 방에서 조사하면 얻는다.
+KO	n301	의자
+KO	h301	
+KO	n302	닳은 묵주 줄
+KO	h302	때리면 묵주를 떨어뜨린다.
+KO	n303	기억 로켓
+KO	h303	석판: 종의 길 역 구역과 위쪽 구역 사이의 지름길 동굴.변절의 열쇠, 페이 털 망토 필요.
+KO	n304	의자
+KO	h304	
+KO	n305	무거운 묵주 목걸이
+KO	h305	때리면 묵주를 떨어뜨린다.
+KO	n306	묵주 목걸이
 KO	h306	때리면 묵주를 떨어뜨린다.
-KO	n307	묵주 목걸이
-KO	h307	때리면 묵주를 떨어뜨린다.
-KO	n308	가면 조각
-KO	h308	톱니바퀴 핵 서쪽, 적 연속 전투 너머. 톱니바퀴 춤꾼들을(를) 처치한 뒤 갈 수 있음.
-KO	n309	묵주 목걸이
-KO	h309	때리면 묵주를 떨어뜨린다.
-KO	n310	의자
-KO	h310	
+KO	n307	가면 조각
+KO	h307	톱니바퀴 핵 서쪽, 적 연속 전투 너머. 톱니바퀴 춤꾼들을(를) 처치한 뒤 갈 수 있음.
+KO	n308	묵주 목걸이
+KO	h308	때리면 묵주를 떨어뜨린다.
+KO	n309	의자
+KO	h309	
+KO	n310	잃어버린 벼룩
+KO	h310	합창의 방: 플랫폼 구간 너머. · 잠든 벼룩: 깨우기
 KO	n311	잃어버린 벼룩
-KO	h311	합창의 방: 플랫폼 구간 너머. · 잠든 벼룩: 깨우기
-KO	n312	잃어버린 벼룩
-KO	h312	합창의 방: 부술 수 있는 벽 뒤. 방랑자의 망토이(가) 있으면 아래 장치(다른 부술 수 있는 벽 뒤)를 작동, 없으면 톱날을 밟고 튀어 오른다. · 우리 안에 갇혀 있음: 부수기
-KO	n313	의자
-KO	h313	
-KO	n314	실타래 조각
-KO	h314	장엄한 문 꼭대기. 아래에서 오면 저울을 위로 쳐서 기울인다. 조건 없음.
-KO	n315	톱니심장 조각
-KO	h315	톱니심장 조각: 합창의 방 서쪽, 석판(으)로 이어지는 높은 방 옆. 종이 울린 순서대로 종을 쳐서 퍼즐을 푼다. 조각 3개로 톱니바퀴 핵의 두 번째 파수병을(를) 다시 깨운다.
-KO	n316	의자
-KO	h316	
-KO	n317	흰색 열쇠
-KO	h317	노래 부르는 자들 오른쪽 끝 외과의 시체 위(아직 마을이 아닐 때). 이미 마을이면 「방랑하는 장사꾼」 완료 후 주빌라나에게서 220 묵주에 구매.
-KO	n318	실크 심장
-KO	h318	요람에서 레이스을(를) 처치하면 나타난다(올라가려면 성채의 세 선율이 모두 필요). 만져서 플랫폼 기억을 통과한다. · 방의 보스를 쓰러뜨리면 나타남
+KO	h311	합창의 방: 부술 수 있는 벽 뒤. 방랑자의 망토이(가) 있으면 아래 장치(다른 부술 수 있는 벽 뒤)를 작동, 없으면 톱날을 밟고 튀어 오른다. · 우리 안에 갇혀 있음: 부수기
+KO	n312	의자
+KO	h312	
+KO	n313	실타래 조각
+KO	h313	장엄한 문 꼭대기. 아래에서 오면 저울을 위로 쳐서 기울인다. 조건 없음.
+KO	n314	톱니심장 조각
+KO	h314	톱니심장 조각: 합창의 방 서쪽, 석판(으)로 이어지는 높은 방 옆. 종이 울린 순서대로 종을 쳐서 퍼즐을 푼다. 조각 3개로 톱니바퀴 핵의 두 번째 파수병을(를) 다시 깨운다.
+KO	n315	의자
+KO	h315	
+KO	n316	흰색 열쇠
+KO	h316	노래 부르는 자들 오른쪽 끝 외과의 시체 위(아직 마을이 아닐 때). 이미 마을이면 「방랑하는 장사꾼」 완료 후 주빌라나에게서 220 묵주에 구매.
+KO	n317	실크 심장
+KO	h317	요람에서 레이스을(를) 처치하면 나타난다(올라가려면 성채의 세 선율이 모두 필요). 만져서 플랫폼 기억을 통과한다. · 방의 보스를 쓰러뜨리면 나타남
+KO	n318	의자
+KO	h318	
 KO	n319	의자
 KO	h319	
-KO	n320	의자
-KO	h320	
-KO	n321	요람 지도
-KO	h321	이 방에서 조사하면 얻는다.
-KO	n322	닳은 묵주 줄
-KO	h322	때리면 묵주를 떨어뜨린다.
+KO	n320	요람 지도
+KO	h320	이 방에서 조사하면 얻는다.
+KO	n321	닳은 묵주 줄
+KO	h321	때리면 묵주를 떨어뜨린다.
+KO	n322	의자
+KO	h322	
 KO	n323	의자
 KO	h323	
-KO	n324	의자
-KO	h324	
-KO	n325	주술사
-KO	h325	3막 전용: 이끼 동굴의 황폐한 예배당. 주술사 회의실의 석판 바로 앞에서 솟구치는 실크(으)로 위의 숨겨진 구역에 가서 벽을 부수며 큰 달팽이 껍데기까지 간다.솟구치는 실크 필요.
-KO	n326	깊은 곳의 애도가
-KO	h326	심연에서 돌아오면 이끼 동굴의 달팽이 주술사들이 가르쳐 준다.
-KO	n327	의자
-KO	h327	
-KO	n328	조각 꾸러미
-KO	h328	지하 작업장 서쪽, 부술 수 있는 벽 너머.
-KO	n329	의자
-KO	h329	
-KO	n330	닳은 묵주 줄
-KO	h330	때리면 묵주를 떨어뜨린다.
-KO	n331	찬송가 실린더
-KO	h331	지하 작업장: 풀려난 자와(과) 싸우는 방 아래.
-KO	n332	기억 로켓
-KO	h332	지하 작업장: 고해실 옆 벤치 위 가짜 천장 너머. 조건 없음.
-KO	n333	의자
-KO	h333	
-KO	n334	실타래 조각
-KO	h334	지하 작업장 중앙: 벤트리카 역에서 남쪽, 이어서 서쪽으로 가서 적 연속 전투를 이기고 계속 서쪽으로. 조건 없음.
-KO	n335	닳은 묵주 줄
-KO	h335	때리면 묵주를 떨어뜨린다.
-KO	n336	파헤치는 자의 드릴
-KO	h336	지하 작업장 남서쪽 탁자 위.
-KO	n337	뼈 두루마리
-KO	h337	지하 작업장 서쪽.
-KO	n338	지하 작업장 지도
-KO	h338	이 방에서 조사하면 얻는다.
-KO	n339	의자
-KO	h339	이 방에서는 발톱 실 사용
-KO	n340	온전한 핵
-KO	h340	설계자-13에게서 모두 사고 선율도 얻은 뒤 마지막으로 말을 걸고 먼 벤치에서 쉰다. 돌아오면 죽어 있고 시신에 있다. · 이 방에서는 발톱 실 사용
-KO	n341	발톱 실
-KO	h341	가마솥 중앙 방, 용암 구간 너머의 직조공 사당. 백색 병동의 옆 통로나 트로비오 처치 후 열리는 승강기로 가서 동쪽의 일방통행 문으로 들어간다.
-KO	n342	조각 꾸러미
-KO	h342	가마솥 꼭대기의 턱. · 이 방에서는 발톱 실 사용
-KO	n343	제작금속
-KO	h343	지하 작업장 동쪽 터널 끝, 발톱 실이(가) 있는 곳 바로 남쪽.
-KO	n344	설계자
-KO	h344	지하 작업장의 건축가의 예배당: 설계자의 열쇠(으)로 연다. 도구 25개를 모으면 설계자-13이(가) 판다.
+KO	n324	주술사
+KO	h324	3막 전용: 이끼 동굴의 황폐한 예배당. 주술사 회의실의 석판 바로 앞에서 솟구치는 실크(으)로 위의 숨겨진 구역에 가서 벽을 부수며 큰 달팽이 껍데기까지 간다.솟구치는 실크 필요.
+KO	n325	깊은 곳의 애도가
+KO	h325	심연에서 돌아오면 이끼 동굴의 달팽이 주술사들이 가르쳐 준다.
+KO	n326	의자
+KO	h326	
+KO	n327	조각 꾸러미
+KO	h327	지하 작업장 서쪽, 부술 수 있는 벽 너머.
+KO	n328	의자
+KO	h328	
+KO	n329	닳은 묵주 줄
+KO	h329	때리면 묵주를 떨어뜨린다.
+KO	n330	찬송가 실린더
+KO	h330	지하 작업장: 풀려난 자와(과) 싸우는 방 아래.
+KO	n331	기억 로켓
+KO	h331	지하 작업장: 고해실 옆 벤치 위 가짜 천장 너머. 조건 없음.
+KO	n332	의자
+KO	h332	
+KO	n333	실타래 조각
+KO	h333	지하 작업장 중앙: 벤트리카 역에서 남쪽, 이어서 서쪽으로 가서 적 연속 전투를 이기고 계속 서쪽으로. 조건 없음.
+KO	n334	닳은 묵주 줄
+KO	h334	때리면 묵주를 떨어뜨린다.
+KO	n335	파헤치는 자의 드릴
+KO	h335	지하 작업장 남서쪽 탁자 위.
+KO	n336	뼈 두루마리
+KO	h336	지하 작업장 서쪽.
+KO	n337	지하 작업장 지도
+KO	h337	이 방에서 조사하면 얻는다.
+KO	n338	의자
+KO	h338	이 방에서는 발톱 실 사용
+KO	n339	온전한 핵
+KO	h339	설계자-13에게서 모두 사고 선율도 얻은 뒤 마지막으로 말을 걸고 먼 벤치에서 쉰다. 돌아오면 죽어 있고 시신에 있다. · 이 방에서는 발톱 실 사용
+KO	n340	발톱 실
+KO	h340	가마솥 중앙 방, 용암 구간 너머의 직조공 사당. 백색 병동의 옆 통로나 트로비오 처치 후 열리는 승강기로 가서 동쪽의 일방통행 문으로 들어간다.
+KO	n341	조각 꾸러미
+KO	h341	가마솥 꼭대기의 턱. · 이 방에서는 발톱 실 사용
+KO	n342	제작금속
+KO	h342	지하 작업장 동쪽 터널 끝, 발톱 실이(가) 있는 곳 바로 남쪽.
+KO	n343	설계자
+KO	h343	지하 작업장의 건축가의 예배당: 설계자의 열쇠(으)로 연다. 도구 25개를 모으면 설계자-13이(가) 판다.
+KO	n344	잃어버린 벼룩
+KO	h344	지하 작업장: 톱니바퀴 운반자 여러 대가 있는 방 건너편. · 통 안: 부수기
 KO	n345	잃어버린 벼룩
-KO	h345	지하 작업장: 톱니바퀴 운반자 여러 대가 있는 방 건너편. · 통 안: 부수기
-KO	n346	잃어버린 벼룩
-KO	h346	지하 작업장에서는 갈 수 없다. 정령의 덤불에서 부술 수 있는 천장을 지나 플랫폼을 조금 넘는다.매달리기, 페이 털 망토 필요. · 통 안: 부수기
-KO	n347	의자
-KO	h347	
-KO	n348	실타래 조각
-KO	h348	백색 병동, 승강기 아래: 위의 버튼으로 부른 뒤 통로로 뛰어내려 옆 통로에서 지나가게 하고 바닥까지 내려간다. 흰색 열쇠 필요.
-KO	n349	실크 심장
-KO	h349	백색 병동에서 풀려난 자을(를) 처치하면 나타난다. 만져서 플랫폼 기억을 통과한다.외과의사의 열쇠 필요. · 방의 보스를 쓰러뜨리면 나타남
-KO	n350	합창 계명
-KO	h350	백색 병동: 방 왼쪽. 주우면 찌꺼기 껍데기이(가) 기습한다.
-KO	n351	주사기 끈
-KO	h351	백색 병동 동쪽 아래, 장의사이(가) 있는 통로 위.
-KO	n352	합창 계명
-KO	h352	백색 병동: 방 오른쪽 시체들 사이. 입구는 부술 수 있는 벽 뒤. 솟구치는 실크 또는 페이 털 망토(으)로 정확한 점프 필요.
-KO	n353	외과의사의 열쇠
-KO	h353	백색 병동: 장의사 구역 위 천장의 숨겨진 길로 올라간다. 서쪽 방에서 발톱 실(으)로 통로를 열면 열쇠를 든 외과의 시체가 떨어진다. · 이 방에서는 발톱 실 사용
-KO	n354	방직자의 빛
-KO	h354	방직둥지 아틀라에서 이끼 어미들을 처치한 뒤. · 방의 보스를 쓰러뜨리면 나타남
-KO	n355	가면 조각
-KO	h355	방직둥지 아틀라 동쪽, 부술 수 있는 벽 뒤. 바늘의 선율 필요.
-KO	n356	의자
-KO	h356	
-KO	n357	룬 하프
-KO	h357	방직둥지 아틀라: 승강기 통로 오른쪽으로 들어가는 방의 왼쪽 위 턱.바늘의 선율 필요.
-KO	n358	사냥꾼
-KO	h358	처음부터 가지고 있다. 방직둥지 아틀라의 에바이(가) 강화한다(이끼 동굴 동쪽 끝의 문을 바늘의 선율(으)로 연다). 다른 문장 슬롯 27개를 열면 완전히 강화된다.
-KO	n359	실프의 노래
-KO	h359	문장 슬롯이 합계 32개 열리면(사냥꾼 문장 제외) 에바이(가) 자신을 묶어 달라고 하며 이 선율이 된다.
-KO	n360	실타래 조각
-KO	h360	방직둥지 아틀라: 순간이동 장치로 아래 구역에 간 뒤 동쪽 벽을 올라 서쪽으로, 첫 번째 골수 분쇄자에서 위 통로로 뛰어 두 번째를 지나 아래로 내려간다. 둥지를 열려면 바늘의 선율 필요.
-KO	n361	방직둥지 아틀라 지도
-KO	h361	이 방에서 조사하면 얻는다.
-KO	n362	덫 설치기
-KO	h362	방직둥지 아틀라의 숨겨진 방: 에바의 터널 입구 위 벽을 올라 서쪽 초록 연못까지 가서 이단 점프. 페이 털 망토 필요.
-KO	n363	묵주 목걸이
+KO	h345	지하 작업장에서는 갈 수 없다. 정령의 덤불에서 부술 수 있는 천장을 지나 플랫폼을 조금 넘는다.매달리기, 페이 털 망토 필요. · 통 안: 부수기
+KO	n346	의자
+KO	h346	
+KO	n347	실타래 조각
+KO	h347	백색 병동, 승강기 아래: 위의 버튼으로 부른 뒤 통로로 뛰어내려 옆 통로에서 지나가게 하고 바닥까지 내려간다. 흰색 열쇠 필요.
+KO	n348	실크 심장
+KO	h348	백색 병동에서 풀려난 자을(를) 처치하면 나타난다. 만져서 플랫폼 기억을 통과한다.외과의사의 열쇠 필요. · 방의 보스를 쓰러뜨리면 나타남
+KO	n349	합창 계명
+KO	h349	백색 병동: 방 왼쪽. 주우면 찌꺼기 껍데기이(가) 기습한다.
+KO	n350	주사기 끈
+KO	h350	백색 병동 동쪽 아래, 장의사이(가) 있는 통로 위.
+KO	n351	합창 계명
+KO	h351	백색 병동: 방 오른쪽 시체들 사이. 입구는 부술 수 있는 벽 뒤. 솟구치는 실크 또는 페이 털 망토(으)로 정확한 점프 필요.
+KO	n352	외과의사의 열쇠
+KO	h352	백색 병동: 장의사 구역 위 천장의 숨겨진 길로 올라간다. 서쪽 방에서 발톱 실(으)로 통로를 열면 열쇠를 든 외과의 시체가 떨어진다. · 이 방에서는 발톱 실 사용
+KO	n353	방직자의 빛
+KO	h353	방직둥지 아틀라에서 이끼 어미들을 처치한 뒤. · 방의 보스를 쓰러뜨리면 나타남
+KO	n354	가면 조각
+KO	h354	방직둥지 아틀라 동쪽, 부술 수 있는 벽 뒤. 바늘의 선율 필요.
+KO	n355	의자
+KO	h355	
+KO	n356	룬 하프
+KO	h356	방직둥지 아틀라: 승강기 통로 오른쪽으로 들어가는 방의 왼쪽 위 턱.바늘의 선율 필요.
+KO	n357	사냥꾼
+KO	h357	처음부터 가지고 있다. 방직둥지 아틀라의 에바이(가) 강화한다(이끼 동굴 동쪽 끝의 문을 바늘의 선율(으)로 연다). 다른 문장 슬롯 27개를 열면 완전히 강화된다.
+KO	n358	실프의 노래
+KO	h358	문장 슬롯이 합계 32개 열리면(사냥꾼 문장 제외) 에바이(가) 자신을 묶어 달라고 하며 이 선율이 된다.
+KO	n359	실타래 조각
+KO	h359	방직둥지 아틀라: 순간이동 장치로 아래 구역에 간 뒤 동쪽 벽을 올라 서쪽으로, 첫 번째 골수 분쇄자에서 위 통로로 뛰어 두 번째를 지나 아래로 내려간다. 둥지를 열려면 바늘의 선율 필요.
+KO	n360	방직둥지 아틀라 지도
+KO	h360	이 방에서 조사하면 얻는다.
+KO	n361	덫 설치기
+KO	h361	방직둥지 아틀라의 숨겨진 방: 에바의 터널 입구 위 벽을 올라 서쪽 초록 연못까지 가서 이단 점프. 페이 털 망토 필요.
+KO	n362	묵주 목걸이
+KO	h362	때리면 묵주를 떨어뜨린다.
+KO	n363	닳은 묵주 줄
 KO	h363	때리면 묵주를 떨어뜨린다.
-KO	n364	닳은 묵주 줄
-KO	h364	때리면 묵주를 떨어뜨린다.
-KO	n365	마녀
-KO	h365	「부활의 의식」 완료: 담즙의 늪의 뒤틀린 싹을(를) 갑목의 숲의 회색 뿌리에게 가져간다(저주받음). 다음 「기생충 제거 수술」: 이 문 뒤의 야르나비이(가) 크룰와(과) 벤진의 강철 가시을(를) 요구한다(160 묵주, 3막엔 무료). · 이벤트나 인물의 보상
-KO	n366	의자
-KO	h366	
-KO	n367	제작금속
-KO	h367	정령의 덤불의 부술 수 있는 천장 너머.페이 털 망토 필요.
-KO	n368	발화 자루
-KO	h368	야르나비의 집 위 제작대. 제작금속 1개로 발화 자루을(를) 만든다.
-KO	n369	가면 조각
-KO	h369	정령의 덤불 동쪽. 페이 털 망토 필요.
-KO	n370	뼈 두루마리
-KO	h370	정령의 덤불: 벤치 동쪽 방.
+KO	n364	마녀
+KO	h364	「부활의 의식」 완료: 담즙의 늪의 뒤틀린 싹을(를) 갑목의 숲의 회색 뿌리에게 가져간다(저주받음). 다음 「기생충 제거 수술」: 이 문 뒤의 야르나비이(가) 크룰와(과) 벤진의 강철 가시을(를) 요구한다(160 묵주, 3막엔 무료). · 이벤트나 인물의 보상
+KO	n365	의자
+KO	h365	
+KO	n366	제작금속
+KO	h366	정령의 덤불의 부술 수 있는 천장 너머.페이 털 망토 필요.
+KO	n367	발화 자루
+KO	h367	야르나비의 집 위 제작대. 제작금속 1개로 발화 자루을(를) 만든다.
+KO	n368	가면 조각
+KO	h368	정령의 덤불 동쪽. 페이 털 망토 필요.
+KO	n369	뼈 두루마리
+KO	h369	정령의 덤불: 벤치 동쪽 방.
 ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
@@ -7810,154 +7792,152 @@ ZH	n295	长椅
 ZH	h295	
 ZH	n296	异端之钥
 ZH	h296	罪石牢狱西北：一波敌人中的最后一个掉落。
-ZH	n297	叛教之钥
-ZH	h297	通过战斗竞技场
-ZH	n298	育母之眼
-ZH	h298	由育母掉落，它只在心愿「哀嚎母体」进行中出现在罪石牢狱。 · 育母出现之前
-ZH	n299	面具碎片
-ZH	h299	罪石牢狱东北。需要叛教之钥和雪灵披风（有灵丝升腾可跳过挑战）。 · 关在笼子里：打破笼子
-ZH	n300	朽损念珠串
-ZH	h300	击打它，让它掉出念珠。
-ZH	n301	罪石牢狱地图
-ZH	h301	在此房间调查即可获得。
-ZH	n302	长椅
-ZH	h302	
-ZH	n303	朽损念珠串
-ZH	h303	击打它，让它掉出念珠。
-ZH	n304	忆境纪念盒
-ZH	h304	罪石牢狱：钟道站区域与上层区域之间的捷径洞穴。需要叛教之钥和雪灵披风。
-ZH	n305	长椅
-ZH	h305	
-ZH	n306	沉甸甸的念珠项链
+ZH	n297	育母之眼
+ZH	h297	由育母掉落，它只在心愿「哀嚎母体」进行中出现在罪石牢狱。 · 育母出现之前
+ZH	n298	面具碎片
+ZH	h298	罪石牢狱东北。需要叛教之钥和雪灵披风（有灵丝升腾可跳过挑战）。 · 关在笼子里：打破笼子
+ZH	n299	朽损念珠串
+ZH	h299	击打它，让它掉出念珠。
+ZH	n300	罪石牢狱地图
+ZH	h300	在此房间调查即可获得。
+ZH	n301	长椅
+ZH	h301	
+ZH	n302	朽损念珠串
+ZH	h302	击打它，让它掉出念珠。
+ZH	n303	忆境纪念盒
+ZH	h303	罪石牢狱：钟道站区域与上层区域之间的捷径洞穴。需要叛教之钥和雪灵披风。
+ZH	n304	长椅
+ZH	h304	
+ZH	n305	沉甸甸的念珠项链
+ZH	h305	击打它，让它掉出念珠。
+ZH	n306	念珠项链
 ZH	h306	击打它，让它掉出念珠。
-ZH	n307	念珠项链
-ZH	h307	击打它，让它掉出念珠。
-ZH	n308	面具碎片
-ZH	h308	机枢核心西侧，一波敌人之后。击败机枢舞者后可到达。
-ZH	n309	念珠项链
-ZH	h309	击打它，让它掉出念珠。
-ZH	n310	长椅
-ZH	h310	
+ZH	n307	面具碎片
+ZH	h307	机枢核心西侧，一波敌人之后。击败机枢舞者后可到达。
+ZH	n308	念珠项链
+ZH	h308	击打它，让它掉出念珠。
+ZH	n309	长椅
+ZH	h309	
+ZH	n310	走失的跳蚤
+ZH	h310	圣咏殿：一段平台跳跃之后。 · 沉睡的跳蚤：叫醒它
 ZH	n311	走失的跳蚤
-ZH	h311	圣咏殿：一段平台跳跃之后。 · 沉睡的跳蚤：叫醒它
-ZH	n312	走失的跳蚤
-ZH	h312	圣咏殿：可破坏的墙后。有飘泊者披风可启动下方机关（在另一道可破坏的墙后）；否则踩锯片弹上去。 · 关在笼子里：打破笼子
-ZH	n313	长椅
-ZH	h313	
-ZH	n314	灵丝轴碎片
-ZH	h314	巨扉圣门顶部。从下方过来时，向上攻击天平使其倾斜。无条件。
-ZH	n315	机心部件
-ZH	h315	机心碎片：圣咏殿西侧，通往罪石牢狱的高大房间旁。按钟声响起的顺序敲钟，解开钟之谜题。集齐3块可在机枢核心重新启动次席戍卫。
-ZH	n316	长椅
-ZH	h316	
-ZH	n317	白愈钥匙
-ZH	h317	圣歌盟地最右端的外科医生尸体上（尚未成为城镇时）。若已成为城镇，完成「失踪商人」后向朱比拉娜以220念珠购买。
-ZH	n318	丝之心
-ZH	h318	在摇篮圣所击败蕾丝后出现（前往需要城堡的三段旋律）；触碰它并通过平台记忆。 · 击败房间首领后出现
+ZH	h311	圣咏殿：可破坏的墙后。有飘泊者披风可启动下方机关（在另一道可破坏的墙后）；否则踩锯片弹上去。 · 关在笼子里：打破笼子
+ZH	n312	长椅
+ZH	h312	
+ZH	n313	灵丝轴碎片
+ZH	h313	巨扉圣门顶部。从下方过来时，向上攻击天平使其倾斜。无条件。
+ZH	n314	机心部件
+ZH	h314	机心碎片：圣咏殿西侧，通往罪石牢狱的高大房间旁。按钟声响起的顺序敲钟，解开钟之谜题。集齐3块可在机枢核心重新启动次席戍卫。
+ZH	n315	长椅
+ZH	h315	
+ZH	n316	白愈钥匙
+ZH	h316	圣歌盟地最右端的外科医生尸体上（尚未成为城镇时）。若已成为城镇，完成「失踪商人」后向朱比拉娜以220念珠购买。
+ZH	n317	丝之心
+ZH	h317	在摇篮圣所击败蕾丝后出现（前往需要城堡的三段旋律）；触碰它并通过平台记忆。 · 击败房间首领后出现
+ZH	n318	长椅
+ZH	h318	
 ZH	n319	长椅
 ZH	h319	
-ZH	n320	长椅
-ZH	h320	
-ZH	n321	摇篮圣所地图
-ZH	h321	在此房间调查即可获得。
-ZH	n322	朽损念珠串
-ZH	h322	击打它，让它掉出念珠。
+ZH	n320	摇篮圣所地图
+ZH	h320	在此房间调查即可获得。
+ZH	n321	朽损念珠串
+ZH	h321	击打它，让它掉出念珠。
+ZH	n322	长椅
+ZH	h322	
 ZH	n323	长椅
 ZH	h323	
-ZH	n324	长椅
-ZH	h324	
-ZH	n325	萨满
-ZH	h325	仅第3幕：苔藓洞穴的颓败教堂。在萨满议事厅的石板前用灵丝升腾飞上隐藏区域，打破墙壁直到巨大的蜗牛壳。
-ZH	n326	深邃挽歌
-ZH	h326	从深渊回来后，由苔藓洞穴的蜗牛萨满传授。
-ZH	n327	长椅
-ZH	h327	
-ZH	n328	碎片包
-ZH	h328	圣堡工厂西部，可破坏的墙后。
-ZH	n329	长椅
-ZH	h329	
-ZH	n330	朽损念珠串
-ZH	h330	击打它，让它掉出念珠。
-ZH	n331	圣咏音筒
-ZH	h331	圣堡工厂：与失缚怨魂战斗的房间下方。
-ZH	n332	忆境纪念盒
-ZH	h332	圣堡工厂：告解室旁长椅上方的假天花板后。无条件。
-ZH	n333	长椅
-ZH	h333	
-ZH	n334	灵丝轴碎片
-ZH	h334	圣堡工厂中部：从圣脉枢管站向南，再向西，打败一波敌人后继续向西。无条件。
-ZH	n335	朽损念珠串
-ZH	h335	击打它，让它掉出念珠。
-ZH	n336	掘洞钻
-ZH	h336	圣堡工厂西南的桌子上。
-ZH	n337	骨卷轴
-ZH	h337	圣堡工厂西部。
-ZH	n338	圣堡工厂地图
-ZH	h338	在此房间调查即可获得。
-ZH	n339	长椅
-ZH	h339	此房间需要使用飞针冲刺
-ZH	n340	纯净核心
-ZH	h340	买下第十二席建筑师的全部商品并取得其旋律；最后再和它说一次话，到远处的长椅休息，回来时它已死去，物品在其遗体上。 · 此房间需要使用飞针冲刺
-ZH	n341	飞针冲刺
-ZH	h341	大熔釜中央房间、熔岩路段之后的织者祠堂。经白愈厅的侧道或击败特罗比奥后开启的升降机前往，从东侧的单向门进入。
-ZH	n342	碎片包
-ZH	h342	在大熔釜顶部的平台上。 · 此房间需要使用飞针冲刺
-ZH	n343	制造金属
-ZH	h343	在圣堡工厂东部隧道尽头，飞针冲刺所在位置的正南方。
-ZH	n344	建筑师
-ZH	h344	圣堡工厂的建筑师礼拜堂：用建筑师钥匙打开，集齐25件工具后第十二席建筑师才会出售。
+ZH	n324	萨满
+ZH	h324	仅第3幕：苔藓洞穴的颓败教堂。在萨满议事厅的石板前用灵丝升腾飞上隐藏区域，打破墙壁直到巨大的蜗牛壳。
+ZH	n325	深邃挽歌
+ZH	h325	从深渊回来后，由苔藓洞穴的蜗牛萨满传授。
+ZH	n326	长椅
+ZH	h326	
+ZH	n327	碎片包
+ZH	h327	圣堡工厂西部，可破坏的墙后。
+ZH	n328	长椅
+ZH	h328	
+ZH	n329	朽损念珠串
+ZH	h329	击打它，让它掉出念珠。
+ZH	n330	圣咏音筒
+ZH	h330	圣堡工厂：与失缚怨魂战斗的房间下方。
+ZH	n331	忆境纪念盒
+ZH	h331	圣堡工厂：告解室旁长椅上方的假天花板后。无条件。
+ZH	n332	长椅
+ZH	h332	
+ZH	n333	灵丝轴碎片
+ZH	h333	圣堡工厂中部：从圣脉枢管站向南，再向西，打败一波敌人后继续向西。无条件。
+ZH	n334	朽损念珠串
+ZH	h334	击打它，让它掉出念珠。
+ZH	n335	掘洞钻
+ZH	h335	圣堡工厂西南的桌子上。
+ZH	n336	骨卷轴
+ZH	h336	圣堡工厂西部。
+ZH	n337	圣堡工厂地图
+ZH	h337	在此房间调查即可获得。
+ZH	n338	长椅
+ZH	h338	此房间需要使用飞针冲刺
+ZH	n339	纯净核心
+ZH	h339	买下第十二席建筑师的全部商品并取得其旋律；最后再和它说一次话，到远处的长椅休息，回来时它已死去，物品在其遗体上。 · 此房间需要使用飞针冲刺
+ZH	n340	飞针冲刺
+ZH	h340	大熔釜中央房间、熔岩路段之后的织者祠堂。经白愈厅的侧道或击败特罗比奥后开启的升降机前往，从东侧的单向门进入。
+ZH	n341	碎片包
+ZH	h341	在大熔釜顶部的平台上。 · 此房间需要使用飞针冲刺
+ZH	n342	制造金属
+ZH	h342	在圣堡工厂东部隧道尽头，飞针冲刺所在位置的正南方。
+ZH	n343	建筑师
+ZH	h343	圣堡工厂的建筑师礼拜堂：用建筑师钥匙打开，集齐25件工具后第十二席建筑师才会出售。
+ZH	n344	走失的跳蚤
+ZH	h344	圣堡工厂：有多台机枢搬运工的房间另一侧。 · 在木桶里：打破木桶
 ZH	n345	走失的跳蚤
-ZH	h345	圣堡工厂：有多台机枢搬运工的房间另一侧。 · 在木桶里：打破木桶
-ZH	n346	走失的跳蚤
-ZH	h346	无法从圣堡工厂到达：从火灵竹丛穿过可破坏的天花板，再经过一些平台。需要蛛攀术和雪灵披风。 · 在木桶里：打破木桶
-ZH	n347	长椅
-ZH	h347	
-ZH	n348	灵丝轴碎片
-ZH	h348	白愈厅，升降机下方：用顶部按钮叫来升降机，跳进井道，躲进侧边通道让它经过，再一路下到底部。需要白愈钥匙。
-ZH	n349	丝之心
-ZH	h349	在白愈厅击败失缚怨魂后出现；触碰它并通过平台记忆。需要医师钥匙。 · 击败房间首领后出现
-ZH	n350	圣咏诫律
-ZH	h350	白愈厅：房间左侧。拾取时会遭到残丝躯壳伏击。
-ZH	n351	注丝套针
-ZH	h351	白愈厅东侧下方，殡葬师所在通道的上方。
-ZH	n352	圣咏诫律
-ZH	h352	白愈厅：房间右侧的尸体之间，入口藏在可破坏的墙后。需要灵丝升腾，或用雪灵披风精准跳跃。
-ZH	n353	医师钥匙
-ZH	h353	白愈厅：从殡葬师区域上方天花板的隐藏通道上去，在西侧房间用飞针冲刺打开竖井，会掉下拿着钥匙的外科医生尸体。 · 此房间需要使用飞针冲刺
-ZH	n354	织光仪
-ZH	h354	在阿特拉织巢击败苔藓之母们后。 · 击败房间首领后出现
-ZH	n355	面具碎片
-ZH	h355	阿特拉织巢东侧，可破坏的墙后。需要织忆弦针。
-ZH	n356	长椅
-ZH	h356	
-ZH	n357	符文竖琴
-ZH	h357	阿特拉织巢：从升降机井右侧进入的房间的左上岩架。需要织忆弦针。
-ZH	n358	猎手
-ZH	h358	开局即有。阿特拉织巢的伊娃可将其升级（用织忆弦针打开苔藓洞穴最东端的门）；解锁其他纹章共27个槽位后可完全升级。
-ZH	n359	风灵谣
-ZH	h359	纹章解锁的槽位合计达到32个（猎人纹章不计）后，伊娃会请你束缚她，化为这段旋律。
-ZH	n360	灵丝轴碎片
-ZH	h360	阿特拉织巢：乘传送装置到下层后爬上东墙，向西走到第一只髓渊兽处，跳进上方通道，越过第二只后跳下。需要织忆弦针来打开巢穴。
-ZH	n361	阿特拉织巢地图
-ZH	h361	在此房间调查即可获得。
-ZH	n362	陷阱设置器
-ZH	h362	阿特拉织巢的隐藏房间：爬上伊娃隧道入口上方的墙，向西走到绿色水池边二段跳。需要雪灵披风。
-ZH	n363	念珠项链
+ZH	h345	无法从圣堡工厂到达：从火灵竹丛穿过可破坏的天花板，再经过一些平台。需要蛛攀术和雪灵披风。 · 在木桶里：打破木桶
+ZH	n346	长椅
+ZH	h346	
+ZH	n347	灵丝轴碎片
+ZH	h347	白愈厅，升降机下方：用顶部按钮叫来升降机，跳进井道，躲进侧边通道让它经过，再一路下到底部。需要白愈钥匙。
+ZH	n348	丝之心
+ZH	h348	在白愈厅击败失缚怨魂后出现；触碰它并通过平台记忆。需要医师钥匙。 · 击败房间首领后出现
+ZH	n349	圣咏诫律
+ZH	h349	白愈厅：房间左侧。拾取时会遭到残丝躯壳伏击。
+ZH	n350	注丝套针
+ZH	h350	白愈厅东侧下方，殡葬师所在通道的上方。
+ZH	n351	圣咏诫律
+ZH	h351	白愈厅：房间右侧的尸体之间，入口藏在可破坏的墙后。需要灵丝升腾，或用雪灵披风精准跳跃。
+ZH	n352	医师钥匙
+ZH	h352	白愈厅：从殡葬师区域上方天花板的隐藏通道上去，在西侧房间用飞针冲刺打开竖井，会掉下拿着钥匙的外科医生尸体。 · 此房间需要使用飞针冲刺
+ZH	n353	织光仪
+ZH	h353	在阿特拉织巢击败苔藓之母们后。 · 击败房间首领后出现
+ZH	n354	面具碎片
+ZH	h354	阿特拉织巢东侧，可破坏的墙后。需要织忆弦针。
+ZH	n355	长椅
+ZH	h355	
+ZH	n356	符文竖琴
+ZH	h356	阿特拉织巢：从升降机井右侧进入的房间的左上岩架。需要织忆弦针。
+ZH	n357	猎手
+ZH	h357	开局即有。阿特拉织巢的伊娃可将其升级（用织忆弦针打开苔藓洞穴最东端的门）；解锁其他纹章共27个槽位后可完全升级。
+ZH	n358	风灵谣
+ZH	h358	纹章解锁的槽位合计达到32个（猎人纹章不计）后，伊娃会请你束缚她，化为这段旋律。
+ZH	n359	灵丝轴碎片
+ZH	h359	阿特拉织巢：乘传送装置到下层后爬上东墙，向西走到第一只髓渊兽处，跳进上方通道，越过第二只后跳下。需要织忆弦针来打开巢穴。
+ZH	n360	阿特拉织巢地图
+ZH	h360	在此房间调查即可获得。
+ZH	n361	陷阱设置器
+ZH	h361	阿特拉织巢的隐藏房间：爬上伊娃隧道入口上方的墙，向西走到绿色水池边二段跳。需要雪灵披风。
+ZH	n362	念珠项链
+ZH	h362	击打它，让它掉出念珠。
+ZH	n363	朽损念珠串
 ZH	h363	击打它，让它掉出念珠。
-ZH	n364	朽损念珠串
-ZH	h364	击打它，让它掉出念珠。
-ZH	n365	女巫
-ZH	h365	完成「重生仪式」：把腐汁泽的畸芽交给壳木林的灰根（会被诅咒）。再完成「寄生手术」：此门后的雅纳碧需要克鲁尔和班金的钢棘（160念珠；第3幕免费）。 · 事件或角色的奖励
-ZH	n366	长椅
-ZH	h366	
-ZH	n367	制造金属
-ZH	h367	在火灵竹丛一处可破坏的天花板后。需要雪灵披风。
-ZH	n368	爆燃囊
-ZH	h368	雅纳碧家上方的工作台：用1个制造金属制作爆燃囊。
-ZH	n369	面具碎片
-ZH	h369	火灵竹丛东侧。需要雪灵披风。
-ZH	n370	骨卷轴
-ZH	h370	火灵竹丛：长椅以东的房间。
+ZH	n364	女巫
+ZH	h364	完成「重生仪式」：把腐汁泽的畸芽交给壳木林的灰根（会被诅咒）。再完成「寄生手术」：此门后的雅纳碧需要克鲁尔和班金的钢棘（160念珠；第3幕免费）。 · 事件或角色的奖励
+ZH	n365	长椅
+ZH	h365	
+ZH	n366	制造金属
+ZH	h366	在火灵竹丛一处可破坏的天花板后。需要雪灵披风。
+ZH	n367	爆燃囊
+ZH	h367	雅纳碧家上方的工作台：用1个制造金属制作爆燃囊。
+ZH	n368	面具碎片
+ZH	h368	火灵竹丛东侧。需要雪灵披风。
+ZH	n369	骨卷轴
+ZH	h369	火灵竹丛：长椅以东的房间。
 ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
@@ -8606,151 +8586,149 @@ ZH_TW	n295	長椅
 ZH_TW	h295	
 ZH_TW	n296	異端之鑰
 ZH_TW	h296	罪石牢獄西北：一波敵人中的最後一個掉落。
-ZH_TW	n297	叛教之鑰
-ZH_TW	h297	通過戰鬥競技場
-ZH_TW	n298	育母之眼
-ZH_TW	h298	由育母掉落，牠只在心願「哀嚎母體」進行中出現在罪石牢獄。 · 育母出現之前
-ZH_TW	n299	面具碎片
-ZH_TW	h299	罪石牢獄東北。需要叛教之鑰和雪靈斗篷（有靈絲升騰可跳過挑戰）。 · 關在籠子裡：打破籠子
-ZH_TW	n300	殘破念珠串
-ZH_TW	h300	擊打它，讓它掉出念珠。
-ZH_TW	n301	罪石牢獄地圖
-ZH_TW	h301	在此房間調查即可獲得。
-ZH_TW	n302	長椅
-ZH_TW	h302	
-ZH_TW	n303	殘破念珠串
-ZH_TW	h303	擊打它，讓它掉出念珠。
-ZH_TW	n304	回憶掛墜盒
-ZH_TW	h304	罪石牢獄：鐘道站區域與上層區域之間的捷徑洞穴。需要叛教之鑰和雪靈斗篷。
-ZH_TW	n305	長椅
-ZH_TW	h305	
-ZH_TW	n306	沉甸甸的念珠項鍊
+ZH_TW	n297	育母之眼
+ZH_TW	h297	由育母掉落，牠只在心願「哀嚎母體」進行中出現在罪石牢獄。 · 育母出現之前
+ZH_TW	n298	面具碎片
+ZH_TW	h298	罪石牢獄東北。需要叛教之鑰和雪靈斗篷（有靈絲升騰可跳過挑戰）。 · 關在籠子裡：打破籠子
+ZH_TW	n299	殘破念珠串
+ZH_TW	h299	擊打它，讓它掉出念珠。
+ZH_TW	n300	罪石牢獄地圖
+ZH_TW	h300	在此房間調查即可獲得。
+ZH_TW	n301	長椅
+ZH_TW	h301	
+ZH_TW	n302	殘破念珠串
+ZH_TW	h302	擊打它，讓它掉出念珠。
+ZH_TW	n303	回憶掛墜盒
+ZH_TW	h303	罪石牢獄：鐘道站區域與上層區域之間的捷徑洞穴。需要叛教之鑰和雪靈斗篷。
+ZH_TW	n304	長椅
+ZH_TW	h304	
+ZH_TW	n305	沉甸甸的念珠項鍊
+ZH_TW	h305	擊打它，讓它掉出念珠。
+ZH_TW	n306	念珠項鍊
 ZH_TW	h306	擊打它，讓它掉出念珠。
-ZH_TW	n307	念珠項鍊
-ZH_TW	h307	擊打它，讓它掉出念珠。
-ZH_TW	n308	面具碎片
-ZH_TW	h308	機樞核心西側，一波敵人之後。擊敗機樞舞者後可到達。
-ZH_TW	n309	念珠項鍊
-ZH_TW	h309	擊打它，讓它掉出念珠。
-ZH_TW	n310	長椅
-ZH_TW	h310	
+ZH_TW	n307	面具碎片
+ZH_TW	h307	機樞核心西側，一波敵人之後。擊敗機樞舞者後可到達。
+ZH_TW	n308	念珠項鍊
+ZH_TW	h308	擊打它，讓它掉出念珠。
+ZH_TW	n309	長椅
+ZH_TW	h309	
+ZH_TW	n310	走失的跳蚤
+ZH_TW	h310	聖詠殿：一段平台跳躍之後。 · 沉睡的跳蚤：叫醒牠
 ZH_TW	n311	走失的跳蚤
-ZH_TW	h311	聖詠殿：一段平台跳躍之後。 · 沉睡的跳蚤：叫醒牠
-ZH_TW	n312	走失的跳蚤
-ZH_TW	h312	聖詠殿：可破壞的牆後。有飄泊者斗篷可啟動下方機關（在另一道可破壞的牆後）；否則踩鋸片彈上去。 · 關在籠子裡：打破籠子
-ZH_TW	n313	長椅
-ZH_TW	h313	
-ZH_TW	n314	靈絲軸碎片
-ZH_TW	h314	宏偉聖門頂部。從下方過來時，向上攻擊天平使其傾斜。無條件。
-ZH_TW	n315	機心部件
-ZH_TW	h315	機心碎片：聖詠殿西側，通往罪石牢獄的高大房間旁。按鐘聲響起的順序敲鐘，解開鐘之謎題。集齊3塊可在機樞核心重新啟動第二戍衛。
-ZH_TW	n316	長椅
-ZH_TW	h316	
-ZH_TW	n317	白色鑰匙
-ZH_TW	h317	聖歌飛地最右端的外科醫生屍體上（尚未成為城鎮時）。若已成為城鎮，完成「迷途商販」後向朱比拉娜以220念珠購買。
-ZH_TW	n318	絲之心
-ZH_TW	h318	在搖籃聖所擊敗蕾絲後出現（前往需要城堡的三段旋律）；觸碰它並通過平台記憶。 · 擊敗房間首領後出現
+ZH_TW	h311	聖詠殿：可破壞的牆後。有飄泊者斗篷可啟動下方機關（在另一道可破壞的牆後）；否則踩鋸片彈上去。 · 關在籠子裡：打破籠子
+ZH_TW	n312	長椅
+ZH_TW	h312	
+ZH_TW	n313	靈絲軸碎片
+ZH_TW	h313	宏偉聖門頂部。從下方過來時，向上攻擊天平使其傾斜。無條件。
+ZH_TW	n314	機心部件
+ZH_TW	h314	機心碎片：聖詠殿西側，通往罪石牢獄的高大房間旁。按鐘聲響起的順序敲鐘，解開鐘之謎題。集齊3塊可在機樞核心重新啟動第二戍衛。
+ZH_TW	n315	長椅
+ZH_TW	h315	
+ZH_TW	n316	白色鑰匙
+ZH_TW	h316	聖歌飛地最右端的外科醫生屍體上（尚未成為城鎮時）。若已成為城鎮，完成「迷途商販」後向朱比拉娜以220念珠購買。
+ZH_TW	n317	絲之心
+ZH_TW	h317	在搖籃聖所擊敗蕾絲後出現（前往需要城堡的三段旋律）；觸碰它並通過平台記憶。 · 擊敗房間首領後出現
+ZH_TW	n318	長椅
+ZH_TW	h318	
 ZH_TW	n319	長椅
 ZH_TW	h319	
-ZH_TW	n320	長椅
-ZH_TW	h320	
-ZH_TW	n321	搖籃聖所地圖
-ZH_TW	h321	在此房間調查即可獲得。
-ZH_TW	n322	殘破念珠串
-ZH_TW	h322	擊打它，讓它掉出念珠。
+ZH_TW	n320	搖籃聖所地圖
+ZH_TW	h320	在此房間調查即可獲得。
+ZH_TW	n321	殘破念珠串
+ZH_TW	h321	擊打它，讓它掉出念珠。
+ZH_TW	n322	長椅
+ZH_TW	h322	
 ZH_TW	n323	長椅
 ZH_TW	h323	
-ZH_TW	n324	長椅
-ZH_TW	h324	
-ZH_TW	n325	薩滿
-ZH_TW	h325	僅第3幕：苔蘚洞窟的頹敗教堂。在薩滿議事廳的石板前用靈絲升騰飛上隱藏區域，打破牆壁直到巨大的蝸牛殼。
-ZH_TW	n326	深邃輓歌
-ZH_TW	h326	從深淵回來後，由苔蘚洞窟的蝸牛薩滿傳授。
-ZH_TW	n327	長椅
-ZH_TW	h327	
-ZH_TW	n328	碎片包
-ZH_TW	h328	下層工廠西部，可破壞的牆後。
-ZH_TW	n329	長椅
-ZH_TW	h329	
-ZH_TW	n330	殘破念珠串
-ZH_TW	h330	擊打它，讓它掉出念珠。
-ZH_TW	n331	聖詠音筒
-ZH_TW	h331	下層工廠：與失縛怨魂戰鬥的房間下方。
-ZH_TW	n332	回憶掛墜盒
-ZH_TW	h332	下層工廠：告解室旁長椅上方的假天花板後。無條件。
-ZH_TW	n333	長椅
-ZH_TW	h333	
-ZH_TW	n334	靈絲軸碎片
-ZH_TW	h334	下層工廠中部：從聖脈樞管站向南，再向西，打敗一波敵人後繼續向西。無條件。
-ZH_TW	n335	殘破念珠串
-ZH_TW	h335	擊打它，讓它掉出念珠。
-ZH_TW	n336	掘洞鑽
-ZH_TW	h336	下層工廠西南的桌子上。
-ZH_TW	n337	骸骨卷軸
-ZH_TW	h337	下層工廠西部。
-ZH_TW	n338	下層工廠地圖
-ZH_TW	h338	在此房間調查即可獲得。
-ZH_TW	n339	長椅
-ZH_TW	h339	此房間需要使用飛針衝刺
-ZH_TW	n340	純淨核心
-ZH_TW	h340	買下第十二建築師的全部商品並取得其旋律；最後再和它說一次話，到遠處的長椅休息，回來時它已死去，物品在其遺體上。 · 此房間需要使用飛針衝刺
-ZH_TW	n341	飛針衝刺
-ZH_TW	h341	大熔釜中央房間、熔岩路段之後的織者祠堂。經白色療養所的側道或擊敗特羅比奧後開啟的升降機前往，從東側的單向門進入。
-ZH_TW	n342	碎片包
-ZH_TW	h342	在大熔釜頂部的平台上。 · 此房間需要使用飛針衝刺
-ZH_TW	n343	工匠金屬
-ZH_TW	h343	在下層工廠東部隧道盡頭，飛針衝刺所在位置的正南方。
-ZH_TW	n344	建築師
-ZH_TW	h344	下層工廠的建築師禮拜堂：用建築師鑰匙打開，集齊25件工具後第十二建築師才會出售。
+ZH_TW	n324	薩滿
+ZH_TW	h324	僅第3幕：苔蘚洞窟的頹敗教堂。在薩滿議事廳的石板前用靈絲升騰飛上隱藏區域，打破牆壁直到巨大的蝸牛殼。
+ZH_TW	n325	深邃輓歌
+ZH_TW	h325	從深淵回來後，由苔蘚洞窟的蝸牛薩滿傳授。
+ZH_TW	n326	長椅
+ZH_TW	h326	
+ZH_TW	n327	碎片包
+ZH_TW	h327	下層工廠西部，可破壞的牆後。
+ZH_TW	n328	長椅
+ZH_TW	h328	
+ZH_TW	n329	殘破念珠串
+ZH_TW	h329	擊打它，讓它掉出念珠。
+ZH_TW	n330	聖詠音筒
+ZH_TW	h330	下層工廠：與失縛怨魂戰鬥的房間下方。
+ZH_TW	n331	回憶掛墜盒
+ZH_TW	h331	下層工廠：告解室旁長椅上方的假天花板後。無條件。
+ZH_TW	n332	長椅
+ZH_TW	h332	
+ZH_TW	n333	靈絲軸碎片
+ZH_TW	h333	下層工廠中部：從聖脈樞管站向南，再向西，打敗一波敵人後繼續向西。無條件。
+ZH_TW	n334	殘破念珠串
+ZH_TW	h334	擊打它，讓它掉出念珠。
+ZH_TW	n335	掘洞鑽
+ZH_TW	h335	下層工廠西南的桌子上。
+ZH_TW	n336	骸骨卷軸
+ZH_TW	h336	下層工廠西部。
+ZH_TW	n337	下層工廠地圖
+ZH_TW	h337	在此房間調查即可獲得。
+ZH_TW	n338	長椅
+ZH_TW	h338	此房間需要使用飛針衝刺
+ZH_TW	n339	純淨核心
+ZH_TW	h339	買下第十二建築師的全部商品並取得其旋律；最後再和它說一次話，到遠處的長椅休息，回來時它已死去，物品在其遺體上。 · 此房間需要使用飛針衝刺
+ZH_TW	n340	飛針衝刺
+ZH_TW	h340	大熔釜中央房間、熔岩路段之後的織者祠堂。經白色療養所的側道或擊敗特羅比奧後開啟的升降機前往，從東側的單向門進入。
+ZH_TW	n341	碎片包
+ZH_TW	h341	在大熔釜頂部的平台上。 · 此房間需要使用飛針衝刺
+ZH_TW	n342	工匠金屬
+ZH_TW	h342	在下層工廠東部隧道盡頭，飛針衝刺所在位置的正南方。
+ZH_TW	n343	建築師
+ZH_TW	h343	下層工廠的建築師禮拜堂：用建築師鑰匙打開，集齊25件工具後第十二建築師才會出售。
+ZH_TW	n344	走失的跳蚤
+ZH_TW	h344	下層工廠：有多台機樞搬運工的房間另一側。 · 在木桶裡：打破木桶
 ZH_TW	n345	走失的跳蚤
-ZH_TW	h345	下層工廠：有多台機樞搬運工的房間另一側。 · 在木桶裡：打破木桶
-ZH_TW	n346	走失的跳蚤
-ZH_TW	h346	無法從下層工廠到達：從火靈竹叢穿過可破壞的天花板，再經過一些平台。需要蛛攀術和雪靈斗篷。 · 在木桶裡：打破木桶
-ZH_TW	n347	長椅
-ZH_TW	h347	
-ZH_TW	n348	靈絲軸碎片
-ZH_TW	h348	白色療養所，升降機下方：用頂部按鈕叫來升降機，跳進井道，躲進側邊通道讓它經過，再一路下到底部。需要白色鑰匙。
-ZH_TW	n349	絲之心
-ZH_TW	h349	在白色療養所擊敗失縛怨魂後出現；觸碰它並通過平台記憶。需要醫師鑰匙。 · 擊敗房間首領後出現
-ZH_TW	n350	聖詠誡律
-ZH_TW	h350	白色療養所：房間左側。拾取時會遭到殘絲軀殼伏擊。
-ZH_TW	n351	注絲套針
-ZH_TW	h351	白色療養所東側下方，殯葬師所在通道的上方。
-ZH_TW	n352	聖詠誡律
-ZH_TW	h352	白色療養所：房間右側的屍體之間，入口藏在可破壞的牆後。需要靈絲升騰，或用雪靈斗篷精準跳躍。
-ZH_TW	n353	醫師鑰匙
-ZH_TW	h353	白色療養所：從殯葬師區域上方天花板的隱藏通道上去，在西側房間用飛針衝刺打開豎井，會掉下拿著鑰匙的外科醫生屍體。 · 此房間需要使用飛針衝刺
-ZH_TW	n354	織光儀
-ZH_TW	h354	在阿特拉織巢擊敗苔蘚之母們後。 · 擊敗房間首領後出現
-ZH_TW	n355	面具碎片
-ZH_TW	h355	阿特拉織巢東側，可破壞的牆後。需要織憶弦針。
-ZH_TW	n356	長椅
-ZH_TW	h356	
-ZH_TW	n357	符文豎琴
-ZH_TW	h357	阿特拉織巢：從升降機井右側進入的房間的左上岩架。需要織憶弦針。
-ZH_TW	n358	獵手
-ZH_TW	h358	開局即有。阿特拉織巢的伊娃可將其升級（用織憶弦針打開苔蘚洞窟最東端的門）；解鎖其他紋章共27個槽位後可完全升級。
-ZH_TW	n359	風靈謠
-ZH_TW	h359	紋章解鎖的槽位合計達到32個（獵人紋章不計）後，伊娃會請你束縛她，化為這段旋律。
-ZH_TW	n360	靈絲軸碎片
-ZH_TW	h360	阿特拉織巢：乘傳送裝置到下層後爬上東牆，向西走到第一隻髓淵獸處，跳進上方通道，越過第二隻後跳下。需要織憶弦針來打開巢穴。
-ZH_TW	n361	阿特拉織巢地圖
-ZH_TW	h361	在此房間調查即可獲得。
-ZH_TW	n362	陷阱機關
-ZH_TW	h362	阿特拉織巢的隱藏房間：爬上伊娃隧道入口上方的牆，向西走到綠色水池邊二段跳。需要雪靈斗篷。
-ZH_TW	n363	念珠項鍊
+ZH_TW	h345	無法從下層工廠到達：從火靈竹叢穿過可破壞的天花板，再經過一些平台。需要蛛攀術和雪靈斗篷。 · 在木桶裡：打破木桶
+ZH_TW	n346	長椅
+ZH_TW	h346	
+ZH_TW	n347	靈絲軸碎片
+ZH_TW	h347	白色療養所，升降機下方：用頂部按鈕叫來升降機，跳進井道，躲進側邊通道讓它經過，再一路下到底部。需要白色鑰匙。
+ZH_TW	n348	絲之心
+ZH_TW	h348	在白色療養所擊敗失縛怨魂後出現；觸碰它並通過平台記憶。需要醫師鑰匙。 · 擊敗房間首領後出現
+ZH_TW	n349	聖詠誡律
+ZH_TW	h349	白色療養所：房間左側。拾取時會遭到殘絲軀殼伏擊。
+ZH_TW	n350	注絲套針
+ZH_TW	h350	白色療養所東側下方，殯葬師所在通道的上方。
+ZH_TW	n351	聖詠誡律
+ZH_TW	h351	白色療養所：房間右側的屍體之間，入口藏在可破壞的牆後。需要靈絲升騰，或用雪靈斗篷精準跳躍。
+ZH_TW	n352	醫師鑰匙
+ZH_TW	h352	白色療養所：從殯葬師區域上方天花板的隱藏通道上去，在西側房間用飛針衝刺打開豎井，會掉下拿著鑰匙的外科醫生屍體。 · 此房間需要使用飛針衝刺
+ZH_TW	n353	織光儀
+ZH_TW	h353	在阿特拉織巢擊敗苔蘚之母們後。 · 擊敗房間首領後出現
+ZH_TW	n354	面具碎片
+ZH_TW	h354	阿特拉織巢東側，可破壞的牆後。需要織憶弦針。
+ZH_TW	n355	長椅
+ZH_TW	h355	
+ZH_TW	n356	符文豎琴
+ZH_TW	h356	阿特拉織巢：從升降機井右側進入的房間的左上岩架。需要織憶弦針。
+ZH_TW	n357	獵手
+ZH_TW	h357	開局即有。阿特拉織巢的伊娃可將其升級（用織憶弦針打開苔蘚洞窟最東端的門）；解鎖其他紋章共27個槽位後可完全升級。
+ZH_TW	n358	風靈謠
+ZH_TW	h358	紋章解鎖的槽位合計達到32個（獵人紋章不計）後，伊娃會請你束縛她，化為這段旋律。
+ZH_TW	n359	靈絲軸碎片
+ZH_TW	h359	阿特拉織巢：乘傳送裝置到下層後爬上東牆，向西走到第一隻髓淵獸處，跳進上方通道，越過第二隻後跳下。需要織憶弦針來打開巢穴。
+ZH_TW	n360	阿特拉織巢地圖
+ZH_TW	h360	在此房間調查即可獲得。
+ZH_TW	n361	陷阱機關
+ZH_TW	h361	阿特拉織巢的隱藏房間：爬上伊娃隧道入口上方的牆，向西走到綠色水池邊二段跳。需要雪靈斗篷。
+ZH_TW	n362	念珠項鍊
+ZH_TW	h362	擊打它，讓它掉出念珠。
+ZH_TW	n363	殘破念珠串
 ZH_TW	h363	擊打它，讓它掉出念珠。
-ZH_TW	n364	殘破念珠串
-ZH_TW	h364	擊打它，讓它掉出念珠。
-ZH_TW	n365	女巫
-ZH_TW	h365	完成「重生儀式」：把腐汁澤的畸芽交給殼木林的灰根（會被詛咒）。再完成「寄生手術」：此門後的雅納碧需要克魯爾和班金的鋼棘（160念珠；第3幕免費）。 · 事件或角色的獎勵
-ZH_TW	n366	長椅
-ZH_TW	h366	
-ZH_TW	n367	工匠金屬
-ZH_TW	h367	在火靈竹叢一處可破壞的天花板後。需要雪靈斗篷。
-ZH_TW	n368	爆彈囊
-ZH_TW	h368	雅納碧家上方的工作台：用1個工匠金屬製作爆彈囊。
-ZH_TW	n369	面具碎片
-ZH_TW	h369	火靈竹叢東側。需要雪靈斗篷。
-ZH_TW	n370	骸骨卷軸
-ZH_TW	h370	火靈竹叢：長椅以東的房間。
+ZH_TW	n364	女巫
+ZH_TW	h364	完成「重生儀式」：把腐汁澤的畸芽交給殼木林的灰根（會被詛咒）。再完成「寄生手術」：此門後的雅納碧需要克魯爾和班金的鋼棘（160念珠；第3幕免費）。 · 事件或角色的獎勵
+ZH_TW	n365	長椅
+ZH_TW	h365	
+ZH_TW	n366	工匠金屬
+ZH_TW	h366	在火靈竹叢一處可破壞的天花板後。需要雪靈斗篷。
+ZH_TW	n367	爆彈囊
+ZH_TW	h367	雅納碧家上方的工作台：用1個工匠金屬製作爆彈囊。
+ZH_TW	n368	面具碎片
+ZH_TW	h368	火靈竹叢東側。需要雪靈斗篷。
+ZH_TW	n369	骸骨卷軸
+ZH_TW	h369	火靈竹叢：長椅以東的房間。

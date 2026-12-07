@@ -84,7 +84,7 @@
 | Папка | Содержимое |
 |---|---|
 | `web/` | Интерактивная карта (HTML и JS, без зависимостей), устанавливается как приложение. |
-| `web/data/` | `items.json` (371 места), `rooms.json`, `map.json`, `shops.json` и `i18n/` (11 языков). |
+| `web/data/` | `items.json` (370 места), `rooms.json`, `map.json`, `shops.json` и `i18n/` (11 языков). |
 | `web/img/` | `map.webp` (карта игры) и `icons/`. |
 | `mod/` | Плагин BepInEx 5: `powershell -File mod/build.ps1` собирает его через `csc.exe` из .NET Framework (SDK не нужен). |
 | `tools/` | Скрипты, читающие файлы игры; `readme.py` пишет эти README. |

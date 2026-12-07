@@ -162,6 +162,8 @@ for i in out:
 json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # Hero's Memento has a pickup in 4 Blasted Steps rooms, but Lost Garmond is fought (and drops it) in the one west of the Bellway
 out = [i for i in out if i["name"] != "Memento Garmond" or i["id"].startswith("coral_43:")]
+# the wiki has the Key of Apostate only in the Putrified Ducts; the copy in the Slab gauntlet room is a leftover
+out = [i for i in out if i["id"] != "slab_16b:Collectable Item Pickup"]
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

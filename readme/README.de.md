@@ -84,7 +84,7 @@ Alles stammt aus dem installierten Spiel: Die Skripte in `tools/` (Python, Unity
 | Ordner | Inhalt |
 |---|---|
 | `web/` | Die interaktive Karte (HTML und JS, ohne Abhängigkeiten), als App installierbar. |
-| `web/data/` | `items.json` (371 Orte), `rooms.json`, `map.json`, `shops.json` und `i18n/` (11 Sprachen). |
+| `web/data/` | `items.json` (370 Orte), `rooms.json`, `map.json`, `shops.json` und `i18n/` (11 Sprachen). |
 | `web/img/` | `map.webp` (die Spielkarte) und `icons/`. |
 | `mod/` | Das BepInEx-5-Plugin: `powershell -File mod/build.ps1` baut es mit dem `csc.exe` von .NET Framework (kein SDK nötig). |
 | `tools/` | Die Skripte, die die Spieldateien lesen; `readme.py` schreibt diese READMEs. |
