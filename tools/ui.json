@@ -1,6 +1,6 @@
 {
 "ES": {
- "langName": "Español", "title": "Silksong 100% — Mapa interactivo", "sub": "Datos extraídos de los archivos del juego. Progreso guardado en este navegador.",
+ "langName": "Español", "title": "Mapa Silksong 100% — Guía interactiva de coleccionables", "desc": "Mapa interactivo de Hollow Knight: Silksong para el 100%: todos los fragmentos de máscara, carretes, pulgas, herramientas, emblemas, reliquias y más, con iconos del juego, cómo conseguir cada uno y progreso guardado. Gratis, sin anuncios, en 11 idiomas.", "sub": "Datos extraídos de los archivos del juego. Progreso guardado en este navegador.",
  "tabMap": "Mapa", "tabShops": "Tiendas", "search": "Buscar", "searchPh": "Nombre, escena o zona…", "progress": "Progreso", "options": "Opciones",
  "hideDone": "Ocultar recogidos", "all": "Todo", "none": "Nada", "export": "Exportar", "import": "Importar",
  "shopsTitle": "Objetos de tienda", "shopsSub": "Lo que no está en el suelo: máscaras, carretes, herramientas y mejoras que se compran.",
@@ -21,7 +21,7 @@
  "mod.pending": "Silksong 100% — pendiente en {x} ({n})  [F9 cierra]"
 },
 "EN": {
- "langName": "English", "title": "Silksong 100% — Interactive map", "sub": "Data extracted from the game files. Progress is saved in this browser.",
+ "langName": "English", "title": "Silksong 100% Map — Interactive Collectibles Guide", "desc": "Interactive Hollow Knight: Silksong map for 100% completion: every mask shard, spool fragment, lost flea, tool, crest, relic and more, with in-game icons, how to get each one and saved progress. Free, no ads, in 11 languages.", "sub": "Data extracted from the game files. Progress is saved in this browser.",
  "tabMap": "Map", "tabShops": "Shops", "search": "Search", "searchPh": "Name, scene or area…", "progress": "Progress", "options": "Options",
  "hideDone": "Hide collected", "all": "All", "none": "None", "export": "Export", "import": "Import",
  "shopsTitle": "Shop items", "shopsSub": "What isn't on the ground: masks, spools, tools and upgrades you buy.",
@@ -42,7 +42,7 @@
  "mod.pending": "Silksong 100% — missing in {x} ({n})  [F9 closes]"
 },
 "FR": {
- "langName": "Français", "title": "Silksong 100 % — Carte interactive", "sub": "Données extraites des fichiers du jeu. Progression enregistrée dans ce navigateur.",
+ "langName": "Français", "title": "Carte Silksong 100 % — Guide interactif des objets", "desc": "Carte interactive de Hollow Knight: Silksong pour le 100 % : tous les fragments de masque, de bobine, puces, outils, emblèmes, reliques et plus, avec les icônes du jeu, comment obtenir chacun et la progression sauvegardée. Gratuit, sans pub, en 11 langues.", "sub": "Données extraites des fichiers du jeu. Progression enregistrée dans ce navigateur.",
  "tabMap": "Carte", "tabShops": "Boutiques", "search": "Rechercher", "searchPh": "Nom, scène ou zone…", "progress": "Progression", "options": "Options",
  "hideDone": "Masquer les objets récupérés", "all": "Tout", "none": "Rien", "export": "Exporter", "import": "Importer",
  "shopsTitle": "Objets en boutique", "shopsSub": "Ce qui n'est pas au sol : masques, bobines, outils et améliorations à acheter.",
@@ -63,7 +63,7 @@
  "mod.pending": "Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]"
 },
 "DE": {
- "langName": "Deutsch", "title": "Silksong 100 % — Interaktive Karte", "sub": "Daten aus den Spieldateien extrahiert. Fortschritt wird in diesem Browser gespeichert.",
+ "langName": "Deutsch", "title": "Silksong 100 % Karte — Interaktiver Sammelobjekt-Guide", "desc": "Interaktive Karte zu Hollow Knight: Silksong für 100 %: alle Maskenscherben, Spulenfragmente, Flöhe, Werkzeuge, Wappen, Relikte und mehr, mit Spiel-Icons, Fundort-Tipps und gespeichertem Fortschritt. Kostenlos, ohne Werbung, in 11 Sprachen.", "sub": "Daten aus den Spieldateien extrahiert. Fortschritt wird in diesem Browser gespeichert.",
  "tabMap": "Karte", "tabShops": "Läden", "search": "Suche", "searchPh": "Name, Szene oder Gebiet…", "progress": "Fortschritt", "options": "Optionen",
  "hideDone": "Gesammeltes ausblenden", "all": "Alle", "none": "Keine", "export": "Exportieren", "import": "Importieren",
  "shopsTitle": "Ladenartikel", "shopsSub": "Was nicht am Boden liegt: Masken, Spulen, Werkzeuge und Verbesserungen zum Kaufen.",
@@ -84,7 +84,7 @@
  "mod.pending": "Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]"
 },
 "IT": {
- "langName": "Italiano", "title": "Silksong 100% — Mappa interattiva", "sub": "Dati estratti dai file del gioco. Progressi salvati in questo browser.",
+ "langName": "Italiano", "title": "Mappa Silksong 100% — Guida interattiva ai collezionabili", "desc": "Mappa interattiva di Hollow Knight: Silksong per il 100%: tutti i frammenti di maschera e di rocchetto, pulci, strumenti, stemmi, reliquie e altro, con le icone del gioco, come ottenerli e progressi salvati. Gratis, senza pubblicità, in 11 lingue.", "sub": "Dati estratti dai file del gioco. Progressi salvati in questo browser.",
  "tabMap": "Mappa", "tabShops": "Negozi", "search": "Cerca", "searchPh": "Nome, scena o zona…", "progress": "Progressi", "options": "Opzioni",
  "hideDone": "Nascondi raccolti", "all": "Tutto", "none": "Niente", "export": "Esporta", "import": "Importa",
  "shopsTitle": "Oggetti dei negozi", "shopsSub": "Ciò che non si trova a terra: maschere, rocchetti, strumenti e potenziamenti da comprare.",
@@ -105,7 +105,7 @@
  "mod.pending": "Silksong 100% — mancanti in {x} ({n})  [F9 chiude]"
 },
 "PT": {
- "langName": "Português (Brasil)", "title": "Silksong 100% — Mapa interativo", "sub": "Dados extraídos dos arquivos do jogo. Progresso salvo neste navegador.",
+ "langName": "Português (Brasil)", "title": "Mapa Silksong 100% — Guia interativo de colecionáveis", "desc": "Mapa interativo de Hollow Knight: Silksong para 100%: todos os fragmentos de máscara e de carretel, pulgas, ferramentas, brasões, relíquias e mais, com ícones do jogo, como conseguir cada um e progresso salvo. Grátis, sem anúncios, em 11 idiomas.", "sub": "Dados extraídos dos arquivos do jogo. Progresso salvo neste navegador.",
  "tabMap": "Mapa", "tabShops": "Lojas", "search": "Buscar", "searchPh": "Nome, cena ou área…", "progress": "Progresso", "options": "Opções",
  "hideDone": "Ocultar coletados", "all": "Tudo", "none": "Nada", "export": "Exportar", "import": "Importar",
  "shopsTitle": "Itens de loja", "shopsSub": "O que não está no chão: máscaras, carretéis, ferramentas e melhorias compradas.",
@@ -126,7 +126,7 @@
  "mod.pending": "Silksong 100% — faltando em {x} ({n})  [F9 fecha]"
 },
 "RU": {
- "langName": "Русский", "title": "Silksong 100% — Интерактивная карта", "sub": "Данные извлечены из файлов игры. Прогресс сохраняется в этом браузере.",
+ "langName": "Русский", "title": "Карта Silksong 100% — интерактивный гайд по предметам", "desc": "Интерактивная карта Hollow Knight: Silksong для прохождения на 100%: все осколки маски, фрагменты катушки, блохи, инструменты, гербы, реликвии и другое, с иконками из игры, способами получения и сохранением прогресса. Бесплатно, без рекламы, на 11 языках.", "sub": "Данные извлечены из файлов игры. Прогресс сохраняется в этом браузере.",
  "tabMap": "Карта", "tabShops": "Магазины", "search": "Поиск", "searchPh": "Название, сцена или область…", "progress": "Прогресс", "options": "Настройки",
  "hideDone": "Скрыть собранное", "all": "Всё", "none": "Ничего", "export": "Экспорт", "import": "Импорт",
  "shopsTitle": "Товары в магазинах", "shopsSub": "То, что не лежит на земле: маски, катушки, инструменты и улучшения за покупку.",
@@ -147,7 +147,7 @@
  "mod.pending": "Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]"
 },
 "JA": {
- "langName": "日本語", "title": "Silksong 100% — インタラクティブマップ", "sub": "ゲームファイルから抽出したデータ。進行状況はこのブラウザに保存されます。",
+ "langName": "日本語", "title": "Silksong 100% マップ — 収集物インタラクティブガイド", "desc": "Hollow Knight: Silksong の100%攻略用インタラクティブマップ。仮面の欠片、スプールの欠片、ノミ、ツール、紋章、遺物などすべてをゲーム内アイコンと入手方法つきで表示し、進行状況も保存。無料・広告なし・11言語対応。", "sub": "ゲームファイルから抽出したデータ。進行状況はこのブラウザに保存されます。",
  "tabMap": "マップ", "tabShops": "ショップ", "search": "検索", "searchPh": "名前・シーン・エリア…", "progress": "進行状況", "options": "オプション",
  "hideDone": "入手済みを隠す", "all": "すべて", "none": "なし", "export": "エクスポート", "import": "インポート",
  "shopsTitle": "ショップのアイテム", "shopsSub": "地面に落ちていないもの：購入するマスク、スプール、ツール、強化。",
@@ -168,7 +168,7 @@
  "mod.pending": "Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]"
 },
 "KO": {
- "langName": "한국어", "title": "Silksong 100% — 인터랙티브 지도", "sub": "게임 파일에서 추출한 데이터. 진행 상황은 이 브라우저에 저장됩니다.",
+ "langName": "한국어", "title": "Silksong 100% 지도 — 수집품 인터랙티브 가이드", "desc": "Hollow Knight: Silksong 100% 달성을 위한 인터랙티브 지도: 모든 가면 파편, 실패 조각, 벼룩, 도구, 문장, 유물 등을 게임 아이콘과 획득 방법으로 표시하고 진행도를 저장합니다. 무료, 광고 없음, 11개 언어.", "sub": "게임 파일에서 추출한 데이터. 진행 상황은 이 브라우저에 저장됩니다.",
  "tabMap": "지도", "tabShops": "상점", "search": "검색", "searchPh": "이름, 장면 또는 지역…", "progress": "진행도", "options": "옵션",
  "hideDone": "획득한 항목 숨기기", "all": "전체", "none": "없음", "export": "내보내기", "import": "가져오기",
  "shopsTitle": "상점 아이템", "shopsSub": "바닥에 없는 것들: 구매하는 가면, 실패, 도구, 강화.",
@@ -189,7 +189,7 @@
  "mod.pending": "Silksong 100% — {x} 미획득 ({n})  [F9 닫기]"
 },
 "ZH": {
- "langName": "简体中文", "title": "Silksong 100% — 互动地图", "sub": "数据提取自游戏文件。进度保存在此浏览器中。",
+ "langName": "简体中文", "title": "丝之歌 100% 地图 — 收集品互动指南", "desc": "空洞骑士：丝之歌 100% 完成度互动地图：所有面具碎片、丝轴碎片、跳蚤、工具、纹章、遗物等，附游戏内图标和获取方法，并保存进度。免费、无广告、支持 11 种语言。", "sub": "数据提取自游戏文件。进度保存在此浏览器中。",
  "tabMap": "地图", "tabShops": "商店", "search": "搜索", "searchPh": "名称、场景或区域…", "progress": "进度", "options": "选项",
  "hideDone": "隐藏已收集", "all": "全部", "none": "无", "export": "导出", "import": "导入",
  "shopsTitle": "商店物品", "shopsSub": "不在地上的东西：需要购买的面具、丝轴、工具和升级。",
@@ -210,7 +210,7 @@
  "mod.pending": "Silksong 100% — {x} 未收集 ({n})  [F9 关闭]"
 },
 "ZH_TW": {
- "langName": "繁體中文", "title": "Silksong 100% — 互動地圖", "sub": "資料擷取自遊戲檔案。進度儲存在此瀏覽器中。",
+ "langName": "繁體中文", "title": "絲之歌 100% 地圖 — 收集品互動指南", "desc": "空洞騎士：絲之歌 100% 完成度互動地圖：所有面具碎片、絲軸碎片、跳蚤、工具、紋章、遺物等，附遊戲內圖示和取得方法，並儲存進度。免費、無廣告、支援 11 種語言。", "sub": "資料擷取自遊戲檔案。進度儲存在此瀏覽器中。",
  "tabMap": "地圖", "tabShops": "商店", "search": "搜尋", "searchPh": "名稱、場景或區域…", "progress": "進度", "options": "選項",
  "hideDone": "隱藏已收集", "all": "全部", "none": "無", "export": "匯出", "import": "匯入",
  "shopsTitle": "商店物品", "shopsSub": "不在地上的東西：需要購買的面具、絲軸、工具和升級。",

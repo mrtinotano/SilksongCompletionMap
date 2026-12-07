@@ -1,4 +1,24 @@
-# Silksong 100% — Mapa interactivo
+# Silksong 100% Map — Interactive Map, Completion Guide & In-Game Mod
+
+**Hollow Knight: Silksong 100% completion map**: every mask shard, spool fragment, lost flea, tool, crest, ability, silk heart, locket, relic, memento, map and key, drawn on **the game's own map** with **the game's own item icons**, plus how to get each one. Free, no ads, in **all 11 languages the game supports**, and an **in-game mod** that shows the same markers inside Silksong's map and hides what you already collected.
+
+**🗺️ Open the interactive map:** https://mrtinotano.github.io/SilksongCompletionMap/web/ · **⬇️ Mod download:** [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases/latest)
+
+![Silksong 100% Map](web/img/og.png)
+
+- **Interactive map / checklist (web + installable app):** zoom and pan the full Silksong world map, filter by category, search, tick items off; progress is saved in your browser and can be exported. Works offline after the first visit.
+- **Exact locations:** every position is extracted from the game files (scenes + map prefab), not copied from wikis.
+- **How to get it:** boss/arena/cage hints, required abilities (Clawline, Silk Soar, Cling Grip…), Act 3-only items and other conditions.
+- **Shops:** what each vendor sells and the price.
+- **Languages:** English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, 日本語, 한국어, 简体中文, 繁體中文 — official item, area and character names from the game.
+- **In-game mod (BepInEx 5):** item icons on the in-game map, collected items hidden automatically from your save, **F9** lists what is still missing in your current area in your game language.
+- **Updates and DLC:** the data is regenerated from the installed game with the scripts in `tools/`, so new areas and items from patches or DLC can be added by re-running them.
+
+Keywords: Silksong map, Silksong 100%, Silksong guide, Silksong interactive map, Silksong collectibles, Silksong mask shards, Silksong spool fragments, Silksong fleas, Silksong crests, Silksong tools, Silksong DLC, Silksong mod.
+
+---
+
+## Español
 
 Mapa interactivo para completar **Hollow Knight: Silksong** al 100%, con web/app instalable y un mod que pinta los coleccionables dentro del mapa del propio juego.
 
@@ -52,7 +72,7 @@ pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
 python build_data.py .; python shops.py .
-python mapimg.py; python icons.py; python i18n.py .
+python mapimg.py; python icons.py; python i18n.py .; python ogimage.py
 ```
 
 ## Limitaciones conocidas

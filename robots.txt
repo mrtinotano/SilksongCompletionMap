@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrtinotano.github.io/SilksongCompletionMap/sitemap.xml
