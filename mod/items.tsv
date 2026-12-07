@@ -55,7 +55,6 @@ bellway	13.719	-11.125	Estación de Vía Campana	Bellway_03	bell_toll_machine			
 bench	13.722	-11.232	Banco							Wilds
 bellway	-14.257	-0.439	Estación de Vía Campana	Bellway_08	bell_toll_machine					Blasted_Steps
 bench	-14.253	-0.548	Banco							Blasted_Steps
-memento	-15.091	-0.582	Memento Garmond				Memento Garmond	item		Blasted_Steps
 bellway	16.947	9.013	Estación de Vía Campana	Bellway_Aqueduct	bell_toll_machine					Aqueduct
 bench	16.951	8.906	Banco							Aqueduct
 bench	6.702	4.030	Banco							Song
@@ -138,9 +137,7 @@ flea	-14.559	2.314	Pulga perdida			SavedFlea_Coral_24				Coral_Caves
 tool	-15.025	4.023	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Tras derrotar a zap core enemy	Coral_Caves
 craftmetal	-11.758	-0.649	Tool Metal	Coral_32	Collectable Item Pickup - Tool Metal		Tool Metal			Blasted_Steps
 tool	-18.243	-0.869	Magnetite Dice	Coral_33	Collectable Item Pickup		Magnetite Dice	item		Blasted_Steps
-memento	-17.980	-0.869	Memento Garmond				Memento Garmond	item		Blasted_Steps
 flea	-15.541	1.323	Pulga perdida			SavedFlea_Coral_35			Pulga dormida: despiértala	Blasted_Steps
-memento	-15.254	-0.587	Memento Garmond				Memento Garmond	item		Blasted_Steps
 shards	-14.826	0.551	Great Shard	Coral_36	Shell Shard Collectable Item Pickup Instant		Great Shard			Blasted_Steps
 memento	-20.525	1.315	Grey Memento				Grey Memento	item		Coral_Caves
 mapper	-16.357	1.901	Shakra (mapas)	Coral_40	Mapper Sit NPC					Coral_Caves
