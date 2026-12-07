@@ -1,91 +1,136 @@
-"""Joins the raw extraction (scenes.json, named.json, map.json) into data/items.json + data/rooms.json."""
-import json,re,sys,os
-RAW=sys.argv[1] if len(sys.argv)>1 else "."
-OUT=os.path.join(os.path.dirname(__file__),"..","web","data")
-scenes=json.load(open(os.path.join(RAW,"scenes.json")))
-named=json.load(open(os.path.join(RAW,"named.json")))
-gmap=json.load(open(os.path.join(RAW,"map.json")))
+"""Joins the raw extraction (scenes.json, map.json) into web/data/items.json + rooms.json and mod/items.tsv."""
+import json, re, sys, os
+RAW = sys.argv[1] if len(sys.argv) > 1 else "."
+HERE = os.path.dirname(__file__)
+OUT = os.path.join(HERE, "..", "web", "data")
+scenes = json.load(open(os.path.join(RAW, "scenes.json")))
+gmap = json.load(open(os.path.join(RAW, "map.json")))
+sizes = {k: v["size"] for k, v in scenes.items()}
 
-AREA={"Abyss":"El Abismo","Ant":"Marcha del Cazador","Aqueduct":"Conductos Putrefactos","Arborium":"Memorium","Belltown":"Campanilla","Blasted_Steps":"Escalones Ajados","Bone":"La Médula","Bonetown":"Valle Óseo","Clover":"Verdania","Cog":"Núcleo Mecánico","Coral_Caves":"Arenas de Karak","Cradle":"La Cuna","Crawl":"Gusaneras","Dock":"Muelles Profundos","Dust":"Camino del Pecador","Dust Maze":"Camino del Pecador (laberinto)","Greymoor":"Páramo Gris","Hang":"Altos Salones","Library":"Bóvedas Susurrantes","Peak":"Monte Fay","Shellwood":"Bosque Coraza","Slab":"La Losa","Song":"Cámaras Corales","Song_Gate":"Gran Vía Campana","Surface":"Superficie","Swamp":"Aguas Biliares","Tut":"Gruta de Musgo","Under":"Talleres Inferiores","Ward":"Ala Blanca","Weavehome":"Nido de Tejedora Atla","Wilds":"Campos Lejanos","Wisp":"Espesura de Fuegos Fatuos"}
+AREA = {"Abyss":"El Abismo","Ant":"Marcha del Cazador","Aqueduct":"Conductos Putrefactos","Arborium":"Memorium","Belltown":"Campanilla","Blasted_Steps":"Escalones Ajados","Bone":"La Médula","Bonetown":"Valle Óseo","Clover":"Verdania","Cog":"Núcleo Mecánico","Coral_Caves":"Arenas de Karak","Cradle":"La Cuna","Crawl":"Gusaneras","Dock":"Muelles Profundos","Dust":"Camino del Pecador","Dust Maze":"Camino del Pecador (laberinto)","Greymoor":"Páramo Gris","Hang":"Altos Salones","Library":"Bóvedas Susurrantes","Peak":"Monte Fay","Shellwood":"Bosque Coraza","Slab":"La Losa","Song":"Cámaras Corales","Song_Gate":"Gran Vía Campana","Surface":"Superficie","Swamp":"Aguas Biliares","Tut":"Gruta de Musgo","Under":"Talleres Inferiores","Ward":"Ala Blanca","Weavehome":"Nido de Tejedora Atla","Wilds":"Campos Lejanos","Wisp":"Espesura de Fuegos Fatuos"}
 
-rooms={}
-for name,v in gmap.items():
-    if isinstance(v["b"],list) and v["b"][2]>0.05: rooms[name]={"area":v["path"][1],"b":v["b"]}
+ABIL_NAME = {"hasNeedleThrow": "Silkspear", "hasDash": "Swift Step (carrera)", "hasThreadSphere": "Thread Storm", "hasWalljump": "Cling Grip (agarre a paredes)",
+             "hasSilkCharge": "Sharpdart", "hasHarpoonDash": "Clawline (garfio)", "hasSuperJump": "Silk Soar (supersalto)", "hasNeedolin": "Needolin",
+             "hasBrolly": "Capa (planear)", "hasDoubleJump": "Faydown Cloak (doble salto)", "hasSilkBossNeedle": "Pale Nails"}
+# Weaver shrine "Ability" enum (GlobalEnums.WeaverSpireAbility) read from each scene's FSM -> PlayerData bool + icon item.
+SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("hasDash", None), "greymoor_22": ("hasThreadSphere", "Thread Sphere"),
+          "shellwood_10": ("hasWalljump", None), "crawl_05": ("hasSilkCharge", "Silk Charge"), "under_18": ("hasHarpoonDash", None),
+          "abyss_08": ("hasSuperJump", None)}
+CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c": ("Reaper", "Emblema del Segador"), "ant_19": ("Warrior", "Emblema de la Bestia"),
+         "under_20": ("Toolmaster", "Emblema del Arquitecto"), "tut_04": ("Spell", "Emblema del Chamán"), "tut_05": ("Spell", "Emblema del Chamán")}
+SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower"}
+MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover Map": "HasCloverMap", "Cog Map": "HasCogMap",
+          "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap"}
+HINT = {"boss": "Aparece al derrotar al jefe de la sala", "arena": "Supera la arena de combate", "cage": "Está en una jaula: rómpela",
+        "reward": "Recompensa de un evento o personaje", "hanging": "Cuelga de un hilo: golpéalo para que caiga", "sleeping": "Pulga dormida: despiértala",
+        "barrel": "Dentro de un barril: rómpelo", "branches": "Atrapada entre ramas: córtalas", "blackthread": "Envuelta en seda negra",
+        "chest": "Dentro de un cofre", "wall": "Tras una pared o suelo rompible"}
+
+
+def words(s):
+    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", s).lower()
+
+
+def readable(cond):
+    neg, b = cond.startswith("!"), cond.lstrip("!")
+    if b == "blackThreadWorld": return "Antes del Acto 3" if neg else "Solo en el Acto 3"
+    if b in ABIL_NAME: return ("Antes de conseguir " if neg else "Requiere ") + ABIL_NAME[b]
+    m = re.match(r"(?i)defeated(.+)", b)
+    if m: return ("Antes de derrotar a " if neg else "Tras derrotar a ") + words(m.group(1))
+    return ("No: " if neg else "Condición: ") + words(b)
+
+
+rooms = {}
+for name, v in gmap.items():
+    if isinstance(v["b"], list) and v["b"][2] > 0.05: rooms[name] = {"area": v["path"][1], "b": v["b"]}
     else:
         # no map sprite (shrines, small rooms): estimate from scene size; median map scale is 1/60.5 units, centred pivot
-        sz=scenes.get(name.lower(),{}).get("size")
+        sz = sizes.get(name.lower())
         if sz and sz[0]:
-            w,h=sz[0]/60.5,sz[1]/60.5
-            rooms[name]={"area":v["path"][1],"b":[round(v["pos"][0]-w/2,3),round(v["pos"][1]-h/2,3),round(w,3),round(h,3)],"est":1}
-lower={k.lower():k for k in rooms}
+            w, h = sz[0] / 60.5, sz[1] / 60.5
+            rooms[name] = {"area": v["path"][1], "b": [round(v["pos"][0] - w / 2, 3), round(v["pos"][1] - h / 2, 3), round(w, 3), round(h, 3)], "est": 1}
+lower = {k.lower(): k for k in rooms}
+
 
 def room_for(scene):
     if scene in lower: return lower[scene], rooms[lower[scene]]["b"]
-    parts=[k for k in rooms if k.lower().startswith(scene+"_")]
-    if not parts: return None,None
-    xs=[rooms[p]["b"] for p in parts]
-    x0=min(b[0] for b in xs); y0=min(b[1] for b in xs); x1=max(b[0]+b[2] for b in xs); y1=max(b[1]+b[3] for b in xs)
-    return parts[0],[x0,y0,x1-x0,y1-y0]
+    parts = [k for k in rooms if k.lower().startswith(scene + "_")]
+    if not parts: return None, None
+    xs = [rooms[p]["b"] for p in parts]
+    x0 = min(b[0] for b in xs); y0 = min(b[1] for b in xs); x1 = max(b[0] + b[2] for b in xs); y1 = max(b[1] + b[3] for b in xs)
+    return parts[0], [x0, y0, x1 - x0, y1 - y0]
 
-CREST={"chapel_wanderer":"Emblema del Errante (Wanderer)","greymoor_20c":"Emblema del Segador (Reaper)","ant_19":"Emblema de la Bestia (Beast)","under_20":"Emblema del Arquitecto (Architect)","tut_04":"Emblema del Chamán (Shaman)"}
-ABIL={"mosstown_02":"Silkspear","shellwood_10":"Cling Grip (agarre a paredes)","under_18":"Clawline (garfio)"}
 
-def cat_from_item(name,klass):
+def cat_from_item(name, klass):
     if klass.startswith("ToolItem"): return "tool"
-    if klass=="CollectableRelic": return "relic"
-    if klass=="CollectableItemMemento": return "memento"
-    if name=="Crest Socket Unlocker": return "locket"
-    if name.endswith(" Map") and klass=="PlayerDataCollectable": return "map"
-    if name=="Cog Heart Pieces": return "mask"
-    if name=="Tool Metal": return "craftmetal"
-    if name=="Pale_Oil": return "paleoil"
+    if klass == "CollectableRelic": return "relic"
+    if klass == "CollectableItemMemento": return "memento"
+    if name == "Crest Socket Unlocker": return "locket"
+    if name.endswith(" Map") and klass == "PlayerDataCollectable": return "map"
+    if name == "Cog Heart Pieces": return "mask"
+    if name == "Tool Metal": return "craftmetal"
+    if name == "Pale_Oil": return "paleoil"
     if name.startswith("Rosary_Set"): return "rosary"
-    if name in("Shard Pouch","Great Shard"): return "shards"
+    if name in ("Shard Pouch", "Great Shard"): return "shards"
     if "Key" in name: return "key"
     return "misc"
 
-items=[]
-def add(scene,cat,name,pos,src):
-    size=scenes.get(scene,{}).get("size")
-    room,b=room_for(scene)
-    if not size or not room or not size[0]: return
-    u=pos[0]/size[0]; v=pos[1]/size[1]
-    items.append({"id":f"{scene}:{src}","cat":cat,"name":name,"scene":scene,"room":room,"area":rooms[room]["area"],
-                  "u":round(u,4),"v":round(v,4),"x":round(b[0]+u*b[2],3),"y":round(b[1]+v*b[3],3)})
 
-for scene,v in scenes.items():
-    for e in v["objs"]:
-        c=e["c"]
-        if c=="CollectableItemPickup" and "item" in e and len(e["item"])==2:
-            n,k=e["item"]
-            if k=="Quest": continue
-            add(scene,cat_from_item(n,k),n.replace("_"," "),e["pos"],e["go"])
-        elif c=="RestBench": add(scene,"bench","Banco",e["pos"],e["go"])
-        elif c=="BellBench": add(scene,"bellway","Estación de Campanovía",e["pos"],e["go"])
-        elif c in("RosaryCache","RosaryCacheShrine"): add(scene,"rosary","Alijo de rosarios",e["pos"],e["go"])
-for scene,lst in named.items():
-    if scene=="menu_title": continue
-    for e in lst:
-        leaf=re.sub(r" \(\d+\)$","",e["go"].split("/")[-1]); go=e["go"]
-        if leaf=="Heart Piece": add(scene,"mask","Fragmento de máscara",e["pos"],go)
-        elif leaf=="Silk Spool": add(scene,"spool","Fragmento de carrete",e["pos"],go)
-        elif leaf.startswith(("Flea Rescue","Lost Flea","Giant Flea Cage")): add(scene,"flea","Pulga perdida",e["pos"],go)
-        elif leaf=="Crest Get Shrine": add(scene,"crest",CREST.get(scene,"Emblema"),e["pos"],go)
-        elif leaf=="Crest Upgrade Shrine": add(scene,"crest","Mejora del Emblema del Cazador",e["pos"],go)
-        elif leaf=="Shrine Weaver Ability": add(scene,"ability",ABIL.get(scene,"Santuario tejedor (habilidad / hechizo de seda)"),e["pos"],go)
-        elif leaf=="Silk Needle Spell Get": add(scene,"ability","Pale Nails (hechizo de seda)",e["pos"],go)
-        elif leaf=="Silk Heart": add(scene,"silkheart","Corazón de seda",e["pos"],go)
-        elif leaf.startswith("Mapper") and "NPC" in leaf: add(scene,"mapper","Shakra (mapas)",e["pos"],go)
-        elif leaf in("Craft Pickup","Ladybug Craft Pickup"): add(scene,"craftmetal","Material de fabricación",e["pos"],go)
-# dedupe identical scene/cat/position (variants of same scene object)
-seen=set(); out=[]
-for i in items:
-    k=(i["scene"],i["cat"],round(i["u"],2),round(i["v"],2))
+ONE_OFF = {"tool", "relic", "memento", "map", "crest", "ability"}  # unique items: "collected" = the game no longer offers it
+items = []
+for scene, sv in scenes.items():
+    real = sv["scene"]
+    for e in sv["objs"]:
+        c, go = e["c"], re.sub(r" \(\d+\)$", "", e["go"])
+        icon = pd = None
+        if c == "CollectableItemPickup":
+            n, k = e["item"]
+            if k == "Quest": continue
+            cat, name, icon, pd = cat_from_item(n, k), n.replace("_", " "), n, e.get("pd")
+            if cat == "map": pd = MAP_PD.get(n, pd)
+        elif c == "RestBench": cat, name = "bench", "Banco"
+        elif c == "BellBench": cat, name = "bellway", "Estación de Vía Campana"
+        elif c.startswith("RosaryCache"): cat, name = "rosary", "Alijo de rosarios"
+        elif go == "Heart Piece": cat, name, icon = "mask", "Fragmento de máscara", "Heart Piece"
+        elif go == "Silk Spool": cat, name, icon = "spool", "Fragmento de carrete", "Silk Spool"
+        elif go == "Giant Flea Cage": cat, name, pd = "flea", "Pulga gigante", "uncagedGiantFlea"
+        elif go.startswith(("Flea Rescue", "Lost Flea")): cat, name, pd = "flea", "Pulga perdida", "SavedFlea_" + real
+        elif go == "Crest Get Shrine":
+            icon, name = CREST.get(scene, (None, "Emblema")); cat = "crest"
+        elif go == "Crest Upgrade Shrine": cat, name, icon = "crest", "Mejora del Emblema del Cazador", "Hunter_v3"
+        elif go == "Shrine Weaver Ability":
+            pd, icon = SHRINE.get(scene, (None, None)); cat = "ability"
+            name = "Santuario: " + ABIL_NAME[pd] if pd else "Santuario tejedor"
+        elif go == "Silk Needle Spell Get": cat, name, pd, icon = "ability", "Pale Nails", "hasSilkBossNeedle", "Silk Boss Needle"
+        elif go == "Silk Heart": cat, name, pd, icon = "silkheart", "Corazón de seda", SILK_HEART.get(scene), "Silk Heart"
+        elif go.startswith("Mapper"): cat, name = "mapper", "Shakra (mapas)"
+        elif go in ("Craft Pickup", "Ladybug Craft Pickup"): cat, name = "craftmetal", "Material de fabricación"
+        else: continue
+        size = sv["size"]; room, b = room_for(scene)
+        if not size or not room or not size[0] or "IsDemoMode" in e["req"]: continue
+        u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
+        req = [readable(x) for x in e["req"]] + ["En esta sala se usa " + ABIL_NAME[a] for a in sv["room_abil"]]
+        items.append({"id": f'{scene}:{e["go"]}', "cat": cat, "name": name, "scene": real, "room": room, "area": rooms[room]["area"],
+                      "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
+                      "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,
+                      "req": req, "hint": [HINT[h] for h in e["hint"]]})
+
+seen, out = set(), []
+for i in items:  # dedupe variants of the same scene object
+    k = (i["scene"], i["cat"], round(i["u"], 2), round(i["v"], 2))
     if k not in seen: seen.add(k); out.append(i)
-json.dump({"areas":AREA,"rooms":rooms},open(os.path.join(OUT,"rooms.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
-json.dump(out,open(os.path.join(OUT,"items.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=0)
-import collections; print(len(rooms),"rooms",len(out),"items",collections.Counter(i["cat"] for i in out))
+json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+json.dump(out, open(os.path.join(OUT, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
 # Mod data: positions local to the Game_Map_Hornet root (its prefab position is subtracted).
-RX,RY=-394.048,66.756
-with open(os.path.join(os.path.dirname(__file__),"..","mod","items.tsv"),"w",encoding="utf-8",newline="\n") as f:
-    for i in out: f.write(f'{i["cat"]}\t{i["x"]-RX:.3f}\t{i["y"]-RY:.3f}\t{i["name"]}\n')
+RX, RY = -394.048, 66.756
+with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", newline="\n") as f:
+    for i in out:
+        key = i["key"] or ["", ""]
+        f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
+                           i["icon"] or "", i["check"] or "", " · ".join(i["hint"] + i["req"]), AREA.get(i["area"], i["area"])]) + "\n")
+with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone, for the F9 panel
+    for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{AREA.get(r["area"], r["area"])}\n')
+import collections
+print(len(rooms), "rooms", len(out), "items", collections.Counter(i["cat"] for i in out))
+print("sin forma de detectar recogido:", collections.Counter(i["cat"] for i in out if not (i["key"] or i["pd"] or i["check"])))

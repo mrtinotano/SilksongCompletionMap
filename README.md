@@ -30,10 +30,12 @@ La pestaña **Tiendas** lista lo que se compra (máscaras, carretes, herramienta
 ## Mod (en el juego)
 
 1. Instala [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) en la carpeta del juego y arranca el juego una vez.
-2. Descarga `Silksong100Map.zip` de [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases) y descomprímelo en `BepInEx/plugins/Silksong100Map/` (`Silksong100Map.dll` + `items.tsv`).
+2. Descarga `Silksong100Map.zip` de [Releases](https://github.com/mrtinotano/SilksongCompletionMap/releases) y descomprímelo en `BepInEx/plugins/Silksong100Map/` (`Silksong100Map.dll`, `items.tsv` y `areas.tsv`).
 3. Abre el mapa del inventario.
 
-Teclas: **F6** muestra/oculta los puntos · **F7** alterna extras (bancos, rosarios…) · **F8** escribe un diagnóstico en el log.
+Cada objeto se dibuja con **su propio icono del juego** (o un punto de color si no tiene) y **lo que ya tienes se oculta solo**, leyendo tu partida: banderas de cada sala, variables de PlayerData (pulgas, habilidades, mapas) y el estado de herramientas, emblemas, reliquias y recuerdos.
+
+Teclas: **F6** muestra/oculta los marcadores · **F7** alterna extras (bancos, rosarios…) · **F8** escribe un diagnóstico en el log · **F9** panel con lo pendiente en tu zona y cómo conseguirlo · **F10** muestra también lo ya recogido.
 
 Compilar: `powershell -File mod/build.ps1` (usa el `csc.exe` de .NET Framework; no necesita SDK).
 
@@ -42,16 +44,16 @@ Compilar: `powershell -File mod/build.ps1` (usa el `csc.exe` de .NET Framework; 
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI
 cd tools
-python index_assets.py; python extract.py; python extract2.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py
 python build_data.py .; python shops.py .
 ```
 
 ## Limitaciones conocidas
 
 - Los objetos que se obtienen por misiones, jefes o diálogos sin un objeto físico en la escena no aparecen en el mapa (las compras sí, en la pestaña Tiendas).
-- Algunos santuarios de habilidad y emblemas no tienen nombre concreto porque el juego asigna la recompensa dentro de la FSM.
+- Las pistas de «Cómo conseguirlo» salen de los datos del juego (jefe de la sala, arena, jaula, condiciones de activación, anillas de garfio o plataformas de supersalto en la sala); no son una guía escrita a mano.
 - Las salas sin sprite de mapa (santuarios, salas pequeñas) se dibujan con tamaño estimado (borde discontinuo).
 - Los nombres de objetos son los internos del juego (en inglés); las zonas usan los nombres oficiales en español.
-- El mod aún no detecta qué has recogido: muestra todos los puntos.
+- Dos corazones de seda, bancos, alijos de rosarios y Shakra no tienen forma de detectarse como recogidos y siempre se ven.
 
 Proyecto de fans sin relación con Team Cherry. No incluye ningún recurso gráfico ni de audio del juego.

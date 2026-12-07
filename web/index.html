@@ -125,7 +125,9 @@ function drawCats(){
 }
 function show(i){
   const b=$("#info");b.style.display="block";
+  const tips=[...(i.hint||[]),...(i.req||[])];
   b.innerHTML=`<h3>${i.name}</h3><div class="sub">${CATS[i.cat][0]} · ${areas[i.area]||i.area}<br>Escena: <code>${i.scene}</code></div>
+  ${tips.length?`<div style="margin-top:8px"><b>Cómo conseguirlo</b><ul style="margin:4px 0 0 18px;padding:0">${tips.map(t=>`<li>${t}</li>`).join("")}</ul></div>`:""}
   <div class="row" style="margin-top:10px"><button id="tg">${done.has(i.id)?"Desmarcar":"Marcar como recogido"}</button><button id="cl">Cerrar</button></div>`;
   $("#tg").onclick=()=>{toggle(i);show(i)};$("#cl").onclick=()=>b.style.display="none";
 }

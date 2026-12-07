@@ -1,15 +1,22 @@
 // Silksong 100% Map — BepInEx 5 plugin.
-// Draws a coloured dot for every 100% collectible on the in-game map (inventory map pane).
-// F6: show / hide markers. F7: toggle "100% only" vs every category (benches, rosaries...). F8: log diagnostics.
+// Draws every 100% collectible on the in-game map with the item's own icon and hides what you already have.
+// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints. F10: also show collected.
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
+using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.0.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.1.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
-    struct Item { public string cat, name; public Vector2 pos; }
+    class Item
+    {
+        public string cat, name, keyScene, keyId, pd, icon, check, hint, area;
+        public Vector2 pos;
+        public GameObject marker;
+    }
 
     static readonly Dictionary<string, Color> Colors = new Dictionary<string, Color> {
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
@@ -17,14 +24,24 @@ public class Silksong100Map : BaseUnityPlugin
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
         {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)},
     };
+    static readonly Dictionary<string, string> CatNames = new Dictionary<string, string> {
+        {"mask", "Fragmento de máscara"}, {"spool", "Fragmento de carrete"}, {"flea", "Pulga"}, {"tool", "Herramienta"}, {"crest", "Emblema"},
+        {"ability", "Habilidad"}, {"silkheart", "Corazón de seda"}, {"locket", "Medallón"}, {"relic", "Reliquia"}, {"memento", "Recuerdo"},
+        {"map", "Mapa"}, {"craftmetal", "Metal"}, {"paleoil", "Aceite pálido"}, {"key", "Llave"},
+    };
     // Categories hidden unless F7 is pressed (not needed for 100%).
     static readonly HashSet<string> Extra = new HashSet<string> { "bench", "rosary", "shards", "bellway", "mapper", "misc" };
+    const float DotSize = 0.35f, IconSize = 0.5f;
 
     readonly List<Item> items = new List<Item>();
+    readonly Dictionary<string, string> roomArea = new Dictionary<string, string>();
+    GUIStyle style;
+    Dictionary<string, SavedItem> savedItems;
     GameMap map;
     GameObject root;
-    bool show = true, showExtra;
-    float nextSearch;
+    bool show = true, showExtra, showList, showCollected;
+    float nextSearch, nextRefresh;
+    Vector2 scroll;
 
     void Awake()
     {
@@ -32,12 +49,17 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (string line in File.ReadAllLines(path))
         {
             string[] p = line.Split('\t');
-            if (p.Length < 4) continue;
+            if (p.Length < 10) continue;
             items.Add(new Item {
-                cat = p[0], name = p[3],
-                pos = new Vector2(float.Parse(p[1], System.Globalization.CultureInfo.InvariantCulture),
-                                  float.Parse(p[2], System.Globalization.CultureInfo.InvariantCulture))
+                cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
+                area = p.Length > 10 ? p[10] : "",
+                pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture))
             });
+        }
+        foreach (string line in File.ReadAllLines(Path.Combine(Path.GetDirectoryName(path), "areas.tsv")))
+        {
+            string[] p = line.Split('\t');
+            if (p.Length == 2) roomArea[p[0]] = p[1];
         }
         Debug.Log("[Silksong100Map] loaded " + items.Count + " markers");
     }
@@ -45,8 +67,10 @@ public class Silksong100Map : BaseUnityPlugin
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.F6)) { show = !show; if (root) root.SetActive(show); }
-        if (Input.GetKeyDown(KeyCode.F8)) Diag();
         if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
+        if (Input.GetKeyDown(KeyCode.F8)) Diag();
+        if (Input.GetKeyDown(KeyCode.F9)) showList = !showList;
+        if (Input.GetKeyDown(KeyCode.F10)) { showCollected = !showCollected; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
         if (map == null && Time.unscaledTime > nextSearch)
@@ -56,52 +80,170 @@ public class Silksong100Map : BaseUnityPlugin
             root = null;
         }
         if (map != null && root == null) Build();
+        // Save data changes while playing; refresh what is hidden once a second while the map is visible.
+        if (root != null && map.gameObject.activeInHierarchy && Time.unscaledTime > nextRefresh)
+        {
+            nextRefresh = Time.unscaledTime + 1f;
+            foreach (Item it in items)
+                if (it.marker) it.marker.SetActive(showCollected || !Collected(it));
+        }
     }
 
     void Build()
     {
-        // Use the room sprites' layer/sorting so the map camera renders our dots on top of them.
+        // Use the room sprites' layer/sorting so the map camera renders our markers on top of them.
         SpriteRenderer roomSr = map.GetComponentInChildren<SpriteRenderer>(true);
         root = new GameObject("Silksong100Map Markers");
         root.layer = map.gameObject.layer;
         root.transform.SetParent(map.transform, false);
         root.SetActive(show);
         Sprite dot = MakeDot();
+        LoadSavedItems();
 
         foreach (Item it in items)
         {
+            it.marker = null;
             if (!showExtra && Extra.Contains(it.cat)) continue;
-            var go = new GameObject(it.cat + ": " + it.name);
-            go.layer = root.layer;
-            go.transform.SetParent(root.transform, false);
-            go.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
-            var sr = go.AddComponent<SpriteRenderer>();
-            sr.sprite = dot;
             Color c;
-            sr.color = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
-            if (roomSr != null) { sr.sortingLayerID = roomSr.sortingLayerID; sr.sortingOrder = roomSr.sortingOrder + 100; }
+            Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
+            it.marker = Sprite(root.transform, it.cat + ": " + it.name, dot, col, roomSr, 100);
+            it.marker.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
+            it.marker.transform.localScale = Vector3.one * DotSize;
+
+            Sprite icon = Icon(it);
+            if (icon != null)
+            {
+                // Icon on top of a dimmed category disc; scaled so its longest side is IconSize map units.
+                it.marker.GetComponent<SpriteRenderer>().color = new Color(col.r * 0.5f, col.g * 0.5f, col.b * 0.5f, 0.9f);
+                GameObject ic = Sprite(it.marker.transform, "icon", icon, Color.white, roomSr, 101);
+                float side = Mathf.Max(icon.bounds.size.x, icon.bounds.size.y);
+                ic.transform.localScale = Vector3.one * (IconSize / DotSize / side);
+                ic.transform.localPosition = new Vector3(0, 0, -0.01f);
+            }
+            it.marker.SetActive(showCollected || !Collected(it));
         }
     }
 
-    // Logs where the map, a known room, a marker and the cameras are (F8 repeats it).
+    static GameObject Sprite(Transform parent, string name, Sprite sprite, Color color, SpriteRenderer like, int order)
+    {
+        var go = new GameObject(name);
+        go.layer = parent.gameObject.layer;
+        go.transform.SetParent(parent, false);
+        var sr = go.AddComponent<SpriteRenderer>();
+        sr.sprite = sprite;
+        sr.color = color;
+        if (like != null) { sr.sortingLayerID = like.sortingLayerID; sr.sortingOrder = like.sortingOrder + order; }
+        return go;
+    }
+
+    void LoadSavedItems()
+    {
+        savedItems = new Dictionary<string, SavedItem>();
+        foreach (SavedItem s in Resources.FindObjectsOfTypeAll<SavedItem>())
+            if (s != null && !savedItems.ContainsKey(s.name)) savedItems[s.name] = s;
+    }
+
+    Sprite Icon(Item it)
+    {
+        SavedItem s;
+        if (string.IsNullOrEmpty(it.icon) || !savedItems.TryGetValue(it.icon, out s)) return null;
+        try { return s.GetPopupIcon(); } catch { return null; }
+    }
+
+    // Collected if any source says so: its PlayerData bool, its scene save flag, or (unique items) the item's own save data.
+    bool Collected(Item it)
+    {
+        if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
+        if (!string.IsNullOrEmpty(it.keyId))
+        {
+            PersistentItemData<bool> data;
+            SceneData sd = SceneData.instance;
+            if (sd != null && sd.PersistentBools.TryGetValue(it.keyScene, it.keyId, out data) && data.Value) return true;
+        }
+        SavedItem s;
+        return it.check == "item" && savedItems != null && savedItems.TryGetValue(it.icon, out s) && ItemOwned(s);
+    }
+
+    static bool ItemOwned(SavedItem s)
+    {
+        try
+        {
+            var tool = s as ToolItem; if (tool != null) return tool.IsUnlocked;
+            var crest = s as ToolCrest; if (crest != null) return crest.IsUnlocked;
+            if (s.GetSavedAmount() > 0) return true;
+            // Relics and mementos keep IsCollected / IsDeposited in their save struct (still true after handing them in).
+            PropertyInfo p = s.GetType().GetProperty("SavedData", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)
+                          ?? s.GetType().GetProperty("SaveData", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+            object data = p != null ? p.GetValue(s, null) : null;
+            if (data == null) return false;
+            foreach (string f in new[] { "IsCollected", "IsDeposited" })
+            {
+                FieldInfo fi = data.GetType().GetField(f);
+                if (fi != null && (bool)fi.GetValue(data)) return true;
+            }
+        }
+        catch { }
+        return false;
+    }
+
+    static readonly Dictionary<string, FieldInfo> pdFields = new Dictionary<string, FieldInfo>();
+    static bool PdBool(string name)
+    {
+        PlayerData pd = PlayerData.instance;
+        if (pd == null) return false;
+        FieldInfo f;
+        if (!pdFields.TryGetValue(name, out f)) pdFields[name] = f = typeof(PlayerData).GetField(name, BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+        return f != null && f.FieldType == typeof(bool) && (bool)f.GetValue(pd);
+    }
+
+    // F9: what is still missing in the area you are standing in, with the hints from the game data.
+    void OnGUI()
+    {
+        if (!showList) return;
+        // Zone of the current scene: its map room, or the room of a shorter prefix (Bone_05_boss -> Bone_05).
+        string scene = GameManager.instance != null ? GameManager.instance.sceneName.ToLowerInvariant() : "", area = null;
+        while (area == null && scene.Length > 0)
+        {
+            if (!roomArea.TryGetValue(scene, out area)) area = null;
+            int cut = scene.LastIndexOf('_');
+            scene = cut > 0 ? scene.Substring(0, cut) : "";
+        }
+        if (area == null) area = "?";
+        if (style == null) style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
+        style.fontSize = Mathf.Max(14, Screen.height / 50);
+        var pending = new List<Item>();
+        foreach (Item it in items)
+            if (!Extra.Contains(it.cat) && it.area == area && !Collected(it)) pending.Add(it);
+
+        GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), GUI.skin.box);
+        GUILayout.Label("<b>Silksong 100% — pendiente en " + area + " (" + pending.Count + ")</b>  [F9 cierra]", style);
+        scroll = GUILayout.BeginScrollView(scroll);
+        foreach (Item it in pending)
+        {
+            string cat;
+            GUILayout.Label("<b>" + (CatNames.TryGetValue(it.cat, out cat) ? cat : it.cat) + "</b> · " + it.name + "  <i>(" + it.keyScene + ")</i>" +
+                            (it.hint.Length > 0 ? "\n    " + it.hint : ""), style);
+        }
+        GUILayout.EndScrollView();
+        GUILayout.EndArea();
+    }
+
+    // Logs where the map, a known room, a marker and the cameras are.
     void Diag()
     {
         if (map == null || root == null) { Debug.Log("[Silksong100Map] diag: no map"); return; }
         Transform t = map.transform;
-        Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " layer=" + map.gameObject.layer +
-                  " pos=" + t.position.ToString("F3") + " lossy=" + t.lossyScale.ToString("F3") + " children=" + t.childCount + " markers=" + root.transform.childCount);
-        foreach (SpriteRenderer s in map.GetComponentsInChildren<SpriteRenderer>(true))
-            if (s.name == "Song_02" || s.name == "Bone_01")
-                Debug.Log("[Silksong100Map] room " + s.name + " local=" + t.InverseTransformPoint(s.transform.position).ToString("F3") +
-                          " bounds=" + s.bounds.ToString("F3") + " sortL=" + s.sortingLayerName + " order=" + s.sortingOrder + " layer=" + s.gameObject.layer + " enabled=" + s.enabled);
-        if (root.transform.childCount > 0)
-        {
-            Transform m = root.transform.GetChild(0);
-            Debug.Log("[Silksong100Map] marker0 " + m.name + " world=" + m.position.ToString("F3") + " active=" + m.gameObject.activeInHierarchy);
-        }
+        int hidden = 0, icons = 0;
+        foreach (Item it in items) { if (it.marker && !it.marker.activeSelf) hidden++; if (it.marker && it.marker.transform.childCount > 0) icons++; }
+        Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " pos=" + t.position.ToString("F3") +
+                  " lossy=" + t.lossyScale.ToString("F3") + " markers=" + root.transform.childCount + " withIcon=" + icons + " collected=" + hidden +
+                  " savedItems=" + (savedItems == null ? 0 : savedItems.Count));
+        foreach (Item it in items)
+            if (it.marker && it.marker.activeSelf)
+                Debug.Log("[Silksong100Map] visible " + it.cat + " | " + it.name + " | " + it.keyScene + "/" + it.keyId + " | pd=" + it.pd + " | icon=" + it.icon + " | check=" + it.check);
         foreach (Camera c in Camera.allCameras)
-            Debug.Log("[Silksong100Map] cam " + c.name + " ortho=" + c.orthographic + " size=" + c.orthographicSize + " pos=" + c.transform.position.ToString("F3") +
-                      " near=" + c.nearClipPlane + " far=" + c.farClipPlane + " seesMapLayer=" + ((c.cullingMask & (1 << map.gameObject.layer)) != 0));
+            Debug.Log("[Silksong100Map] cam " + c.name + " pos=" + c.transform.position.ToString("F3") + " near=" + c.nearClipPlane + " far=" + c.farClipPlane +
+                      " seesMapLayer=" + ((c.cullingMask & (1 << map.gameObject.layer)) != 0));
     }
 
     static Sprite MakeDot()
@@ -116,7 +258,7 @@ public class Silksong100Map : BaseUnityPlugin
                 tex.SetPixel(x, y, d > 1f ? Color.clear : d > 0.75f ? new Color(0, 0, 0, 1) : Color.white);
             }
         tex.Apply();
-        return Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), n / 0.35f); // ~0.35 map units wide
+        return UnityEngine.Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), n); // 1 unit wide, scaled by DotSize
     }
 
     static Color Hex(int rgb) { return new Color((rgb >> 16 & 255) / 255f, (rgb >> 8 & 255) / 255f, (rgb & 255) / 255f); }
