@@ -189,7 +189,7 @@ function drawCats(){
 }
 function show(i){
   const b=$("#info");b.style.display="block";
-  const tips=[...i.hint.map(h=>t("hint."+h)),...i.req.map(cond)];
+  const tips=[...new Set([...i.hint.map(h=>t("hint."+h)),...i.req.map(cond)])];
   b.innerHTML=`<h3>${i.img?`<img src="img/icons/${i.img}.png" alt="">`:""}${esc(nameOf(i))}</h3><div class="sub">${esc(t("cat."+i.cat))} · ${esc(zone(i.area))}</div>
   ${tips.length?`<div style="margin-top:8px"><b>${t("howTo")}</b><ul style="margin:4px 0 0 18px;padding:0">${tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
   <div class="row" style="margin-top:10px"><button id="tg">${t(done.has(i.id)?"unmark":"mark")}</button><button id="cl">${t("close")}</button></div>`;

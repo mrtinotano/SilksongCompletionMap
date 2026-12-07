@@ -107,7 +107,7 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         rows += [("z" + a, d["zones"][k]) for a, k in area_key.items()]
         for n, i in enumerate(items):
             rows += [(f"n{n}", T[i["nk"][3:]] if i["nk"].startswith("ui:") else d["names"][i["nk"]]),
-                     (f"h{n}", " · ".join([T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]]))]
+                     (f"h{n}", " · ".join(dict.fromkeys([T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
 json.dump(items, open(os.path.join(D, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(shops, open(os.path.join(D, "shops.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

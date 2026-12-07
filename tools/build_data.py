@@ -1,5 +1,5 @@
 """Joins the raw extraction (scenes.json, map.json) into web/data/items.json + rooms.json and mod/items.tsv."""
-import json, re, sys, os
+import json, math, re, sys, os
 RAW = sys.argv[1] if len(sys.argv) > 1 else "."
 HERE = os.path.dirname(__file__)
 OUT = os.path.join(HERE, "..", "web", "data")
@@ -23,7 +23,7 @@ MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover 
           "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap"}
 HINT = {"boss": "Aparece al derrotar al jefe de la sala", "arena": "Supera la arena de combate", "cage": "Está en una jaula: rómpela",
         "reward": "Recompensa de un evento o personaje", "hanging": "Cuelga de un hilo: golpéalo para que caiga", "sleeping": "Pulga dormida: despiértala",
-        "barrel": "Dentro de un barril: rómpelo", "branches": "Atrapada entre ramas: córtalas", "blackthread": "Envuelta en seda negra",
+        "barrel": "Dentro de un barril: rómpelo", "branches": "Atrapada entre ramas: córtalas", "blackthread": "Envuelta en seda negra", "sleepingAct3": "Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)",
         "chest": "Dentro de un cofre", "wall": "Tras una pared o suelo rompible"}
 
 
@@ -116,10 +116,26 @@ for scene, sv in scenes.items():
                       "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,
                       "req": req, "hint": e["hint"]})
 
-seen, out = set(), []
-for i in items:  # dedupe variants of the same scene object
-    k = (i["scene"], i["cat"], round(i["u"], 2), round(i["v"], 2))
-    if k not in seen: seen.add(k); out.append(i)
+# Pickups that only exist until you own them: "before you get <this item>" tells the player nothing.
+SELF = {"gotPickledRoachEgg", "HasSlabKeyC", "HasCradleMap"}
+out = []
+for i in items:
+    # The game places one collectible as several objects, one per state (before/after a boss, Act 3, a re-entry copy...).
+    # Same item at the same spot = one entry; only conditions shared by every copy are real requirements.
+    twin = next((o for o in out if (o["scene"], o["cat"]) == (i["scene"], i["cat"]) and (
+        (round(o["u"], 2), round(o["v"], 2)) == (round(i["u"], 2), round(i["v"], 2))
+        or o["name"] == i["name"] and math.hypot(o["x"] - i["x"], o["y"] - i["y"]) < .6)), None)
+    if twin:
+        twin["req"] = [r for r in twin["req"] if r in i["req"]]
+        twin["hint"] += [h for h in i["hint"] if h not in twin["hint"]]
+    else: out.append(i)
+for i in out:
+    opp = lambda r: r[1:] if r[0] == "!" else "!" + r  # "x" and "!x" on one entry: true either way
+    i["req"] = [r for r in i["req"] if opp(r) not in i["req"] and not (r[0] == "!" and r[1:] in SELF)]
+    if {"sleeping", "blackthread"} <= set(i["hint"]):  # one flea, asleep until Act 3 wraps it in black silk
+        i["hint"] = ["sleepingAct3" if h == "sleeping" else h for h in i["hint"] if h != "blackthread"]
+    if any(re.search(r"(?i)defeated|killed", r) and r[0] != "!" for r in i["req"]):  # "after defeating X" already says it
+        i["hint"] = [h for h in i["hint"] if h != "boss"]
 json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(out, open(os.path.join(OUT, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
@@ -129,7 +145,7 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]]), i["area"]]) + "\n")
+                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"]]) + "\n")
 with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone folder, for the F9 panel
     for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{r["area"]}\n')
 import collections

@@ -471,9 +471,7 @@
 "pd": null,
 "icon": "Slab Key C",
 "check": null,
-"req": [
-"!HasSlabKeyC"
-],
+"req": [],
 "hint": [
 "cage"
 ],
@@ -925,49 +923,6 @@
 "v": 0.3149,
 "x": -394.698,
 "y": 60.502,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "Titles/MAPPER_MAIN",
-"img": "Abyss Map"
-},
-{
-"id": "belltown:Mapper Sit NPC",
-"cat": "mapper",
-"name": "Shakra (mapas)",
-"scene": "Belltown",
-"room": "Belltown",
-"area": "Belltown",
-"u": 0.9382,
-"v": 0.3047,
-"x": -394.692,
-"y": 60.489,
-"key": [
-"Belltown",
-"Mapper Sit NPC"
-],
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "Titles/MAPPER_MAIN",
-"img": "Abyss Map"
-},
-{
-"id": "belltown:Mapper Rest NPC",
-"cat": "mapper",
-"name": "Shakra (mapas)",
-"scene": "Belltown",
-"room": "Belltown",
-"area": "Belltown",
-"u": 0.9541,
-"v": 0.3023,
-"x": -394.662,
-"y": 60.486,
 "key": null,
 "pd": null,
 "icon": null,
@@ -1660,26 +1615,6 @@
 "img": "pin_bench"
 },
 {
-"id": "bone_10:RestBench",
-"cat": "bench",
-"name": "Banco",
-"scene": "Bone_10",
-"room": "Bone_10",
-"area": "Bone",
-"u": 0.2238,
-"v": 0.2168,
-"x": -399.872,
-"y": 56.244,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/KEY_BENCH",
-"img": "pin_bench"
-},
-{
 "id": "bone_10:rosary_shrine_small",
 "cat": "rosary",
 "name": "Alijo de rosarios",
@@ -1789,26 +1724,6 @@
 "img": "pin_bench"
 },
 {
-"id": "bone_12:RestBench (1)",
-"cat": "bench",
-"name": "Banco",
-"scene": "Bone_12",
-"room": "Bone_12",
-"area": "Bone",
-"u": 0.2722,
-"v": 0.0823,
-"x": -396.018,
-"y": 56.207,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/KEY_BENCH",
-"img": "pin_bench"
-},
-{
 "id": "bone_12:Collectable Item Pickup Pin",
 "cat": "tool",
 "name": "Straight Pin",
@@ -1873,39 +1788,9 @@
 "icon": "Skull King Fragment",
 "check": null,
 "req": [
-"!blackThreadWorld",
 "skullKingDefeated"
 ],
-"hint": [
-"boss"
-],
-"nk": "UI/INV_NAME_SK_FRAGMENT",
-"img": "Skull King Fragment"
-},
-{
-"id": "bone_15:Collectable Item Pickup",
-"cat": "misc",
-"name": "Skull King Fragment",
-"scene": "Bone_15",
-"room": "Bone_15",
-"area": "Bone",
-"u": 0.8724,
-"v": 0.4703,
-"x": -396.951,
-"y": 56.572,
-"key": [
-"Bone_15",
-"Collectable Item Pickup"
-],
-"pd": null,
-"icon": "Skull King Fragment",
-"check": null,
-"req": [
-"skullKingDefeated"
-],
-"hint": [
-"boss"
-],
+"hint": [],
 "nk": "UI/INV_NAME_SK_FRAGMENT",
 "img": "Skull King Fragment"
 },
@@ -1950,10 +1835,7 @@
 "pd": null,
 "icon": "Crest Socket Unlocker",
 "check": null,
-"req": [
-"!blackThreadWorld",
-"hasWalljump"
-],
+"req": [],
 "hint": [
 "arena"
 ],
@@ -2109,29 +1991,7 @@
 "check": null,
 "req": [],
 "hint": [
-"blackthread"
-],
-"nk": "ui:one.flea",
-"img": "pin_flea"
-},
-{
-"id": "bone_east_10_church:Flea Rescue Sleeping",
-"cat": "flea",
-"name": "Pulga perdida",
-"scene": "Bone_East_10_Church",
-"room": "Bone_East_10_Church",
-"area": "Wilds",
-"u": 0.9097,
-"v": 0.74,
-"x": -378.273,
-"y": 57.301,
-"key": null,
-"pd": "SavedFlea_Bone_East_10_Church",
-"icon": null,
-"check": null,
-"req": [],
-"hint": [
-"sleeping"
+"sleepingAct3"
 ],
 "nk": "ui:one.flea",
 "img": "pin_flea"
@@ -2674,32 +2534,6 @@
 "img": "Abyss Map"
 },
 {
-"id": "bonetown:Mapper Sit NPC",
-"cat": "mapper",
-"name": "Shakra (mapas)",
-"scene": "Bonetown",
-"room": "Bonetown",
-"area": "Bonetown",
-"u": 0.9388,
-"v": 0.276,
-"x": -405.334,
-"y": 55.725,
-"key": [
-"Bonetown",
-"Mapper Sit NPC"
-],
-"pd": null,
-"icon": null,
-"check": null,
-"req": [
-"!skullKingInvaded",
-"!skullKingWillInvade"
-],
-"hint": [],
-"nk": "Titles/MAPPER_MAIN",
-"img": "Abyss Map"
-},
-{
 "id": "bonetown:Collectable Item Pickup",
 "cat": "relic",
 "name": "Weaver Totem Bonetown upper room",
@@ -3113,39 +2947,9 @@
 "icon": "Zap Imbuement",
 "check": "item",
 "req": [
-"!defeatedZapCoreEnemy",
 "defeatedZapCoreEnemy"
 ],
-"hint": [
-"boss"
-],
-"nk": "Tools/ZAP_IMBUEMENT_NAME",
-"img": "Zap Imbuement"
-},
-{
-"id": "coral_29:Collectable Item Pickup",
-"cat": "tool",
-"name": "Zap Imbuement",
-"scene": "Coral_29",
-"room": "Coral_29",
-"area": "Coral_Caves",
-"u": 0.5821,
-"v": 0.2523,
-"x": -409.046,
-"y": 70.64,
-"key": [
-"Coral_29",
-"Collectable Item Pickup"
-],
-"pd": null,
-"icon": "Zap Imbuement",
-"check": "item",
-"req": [
-"defeatedZapCoreEnemy"
-],
-"hint": [
-"boss"
-],
+"hint": [],
 "nk": "Tools/ZAP_IMBUEMENT_NAME",
 "img": "Zap Imbuement"
 },
@@ -3206,26 +3010,6 @@
 "v": 0.8143,
 "x": -412.028,
 "y": 65.887,
-"key": null,
-"pd": null,
-"icon": "Memento Garmond",
-"check": "item",
-"req": [],
-"hint": [],
-"nk": "UI/INV_NAME_MEMENTO_GARMOND",
-"img": "Memento Garmond"
-},
-{
-"id": "coral_33:Memento Pickup",
-"cat": "memento",
-"name": "Memento Garmond",
-"scene": "Coral_33",
-"room": "Coral_33",
-"area": "Blasted_Steps",
-"u": 0.9267,
-"v": 0.8422,
-"x": -411.684,
-"y": 65.925,
 "key": null,
 "pd": null,
 "icon": "Memento Garmond",
@@ -3316,28 +3100,6 @@
 "icon": "Grey Memento",
 "check": "item",
 "req": [],
-"hint": [],
-"nk": "UI/INV_NAME_MEMENTO_GREY",
-"img": "Grey Memento"
-},
-{
-"id": "coral_39:Collectable Item Pickup",
-"cat": "memento",
-"name": "Grey Memento",
-"scene": "Coral_39",
-"room": "Coral_39",
-"area": "Coral_Caves",
-"u": 0.6571,
-"v": 0.1495,
-"x": -414.293,
-"y": 68.133,
-"key": null,
-"pd": null,
-"icon": "Grey Memento",
-"check": "item",
-"req": [
-"defeatedGreyWarrior"
-],
 "hint": [],
 "nk": "UI/INV_NAME_MEMENTO_GREY",
 "img": "Grey Memento"
@@ -3491,57 +3253,7 @@
 "pd": null,
 "icon": "Coral Heart",
 "check": "item",
-"req": [
-"coralKingHeartAppeared"
-],
-"hint": [],
-"nk": "UI/INV_NAME_HEART_CORAL",
-"img": "Coral Heart"
-},
-{
-"id": "coral_tower_01:Collectable Item Pickup Fling",
-"cat": "tool",
-"name": "Conch Drill",
-"scene": "Coral_Tower_01",
-"room": "Coral_Tower_01",
-"area": "Coral_Caves",
-"u": 0.586,
-"v": 0.3459,
-"x": -413.857,
-"y": 70.518,
-"key": [
-"Coral_Tower_01",
-"Collectable Item Pickup Fling"
-],
-"pd": null,
-"icon": "Conch Drill",
-"check": "item",
 "req": [],
-"hint": [],
-"nk": "Tools/CONCH_DRILL_NAME",
-"img": "Conch Drill"
-},
-{
-"id": "coral_tower_01:Collectable Item Pickup Heart",
-"cat": "memento",
-"name": "Coral Heart",
-"scene": "Coral_Tower_01",
-"room": "Coral_Tower_01",
-"area": "Coral_Caves",
-"u": 0.5861,
-"v": 0.4595,
-"x": -413.857,
-"y": 70.559,
-"key": [
-"Coral_Tower_01",
-"Collectable Item Pickup Heart"
-],
-"pd": null,
-"icon": "Coral Heart",
-"check": "item",
-"req": [
-"!coralKingHeartAppeared"
-],
 "hint": [],
 "nk": "UI/INV_NAME_HEART_CORAL",
 "img": "Coral Heart"
@@ -4028,35 +3740,9 @@
 "pd": "SavedFlea_Dock_16",
 "icon": null,
 "check": null,
-"req": [
-"blackThreadWorld"
-],
+"req": [],
 "hint": [
-"blackthread"
-],
-"nk": "ui:one.flea",
-"img": "pin_flea"
-},
-{
-"id": "dock_16:Flea Rescue Sleeping",
-"cat": "flea",
-"name": "Pulga perdida",
-"scene": "Dock_16",
-"room": "Dock_16",
-"area": "Dock",
-"u": 0.6789,
-"v": 0.52,
-"x": -392.619,
-"y": 54.95,
-"key": null,
-"pd": "SavedFlea_Dock_16",
-"icon": null,
-"check": null,
-"req": [
-"!blackThreadWorld"
-],
-"hint": [
-"sleeping"
+"sleepingAct3"
 ],
 "nk": "ui:one.flea",
 "img": "pin_flea"
@@ -4303,9 +3989,7 @@
 "pd": "gotPickledRoachEgg",
 "icon": "Pickled Roach Egg",
 "check": null,
-"req": [
-"!gotPickledRoachEgg"
-],
+"req": [],
 "hint": [
 "arena"
 ],
@@ -5378,29 +5062,6 @@
 "key": [
 "Library_13",
 "Re-Entry Pickup Upgrade"
-],
-"pd": null,
-"icon": "Dazzle Bind Upgraded",
-"check": "item",
-"req": [],
-"hint": [],
-"nk": "Tools/DAZZLE_BIND_UPG_NAME",
-"img": "Dazzle Bind Upgraded"
-},
-{
-"id": "library_13:Collectable Item Pickup",
-"cat": "tool",
-"name": "Dazzle Bind Upgraded",
-"scene": "Library_13",
-"room": "Library_13",
-"area": "Library",
-"u": 0.5955,
-"v": 0.2363,
-"x": -387.321,
-"y": 71.543,
-"key": [
-"Library_13",
-"Collectable Item Pickup"
 ],
 "pd": null,
 "icon": "Dazzle Bind Upgraded",
@@ -6778,29 +6439,6 @@
 "img": "Slab Key B"
 },
 {
-"id": "slab_16:Collectable Item Pickup Return",
-"cat": "key",
-"name": "Slab Key B",
-"scene": "Slab_16",
-"room": "Slab_16",
-"area": "Slab",
-"u": 0.2545,
-"v": 0.2275,
-"x": -405.203,
-"y": 74.918,
-"key": [
-"Slab_16",
-"Collectable Item Pickup Return"
-],
-"pd": null,
-"icon": "Slab Key B",
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/INV_NAME_SLAB_KEY_B",
-"img": "Slab Key B"
-},
-{
 "id": "slab_16b:Collectable Item Pickup",
 "cat": "key",
 "name": "Slab Key C",
@@ -7346,9 +6984,7 @@
 "pd": "HasCradleMap",
 "icon": "Cradle Map",
 "check": "item",
-"req": [
-"!HasCradleMap"
-],
+"req": [],
 "hint": [],
 "nk": "Inspect/CRADLE_MAP_GET_MSG",
 "img": "Cradle Map"
@@ -7447,26 +7083,6 @@
 "v": 0.1885,
 "x": -399.064,
 "y": 65.556,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/KEY_BENCH",
-"img": "pin_bench"
-},
-{
-"id": "under_01b:RestBench",
-"cat": "bench",
-"name": "Banco",
-"scene": "Under_01b",
-"room": "Under_01b",
-"area": "Under",
-"u": 0.6229,
-"v": 0.0515,
-"x": -398.885,
-"y": 65.514,
 "key": null,
 "pd": null,
 "icon": null,
@@ -7598,46 +7214,6 @@
 "u": 0.6177,
 "v": 0.2881,
 "x": -395.082,
-"y": 68.061,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/KEY_BENCH",
-"img": "pin_bench"
-},
-{
-"id": "under_08:RestBench",
-"cat": "bench",
-"name": "Banco",
-"scene": "Under_08",
-"room": "Under_08",
-"area": "Under",
-"u": 0.5882,
-"v": 0.2881,
-"x": -395.15,
-"y": 68.061,
-"key": null,
-"pd": null,
-"icon": null,
-"check": null,
-"req": [],
-"hint": [],
-"nk": "UI/KEY_BENCH",
-"img": "pin_bench"
-},
-{
-"id": "under_08:RestBench (2)",
-"cat": "bench",
-"name": "Banco",
-"scene": "Under_08",
-"room": "Under_08",
-"area": "Under",
-"u": 0.6476,
-"v": 0.2881,
-"x": -395.012,
 "y": 68.061,
 "key": null,
 "pd": null,
@@ -8101,31 +7677,6 @@
 "img": "Ward Boss Key"
 },
 {
-"id": "ward_07:Collectable Item Pickup",
-"cat": "key",
-"name": "Ward Boss Key",
-"scene": "Ward_07",
-"room": "Ward_07",
-"area": "Ward",
-"u": 0.1402,
-"v": 0.3485,
-"x": -390.239,
-"y": 70.366,
-"key": [
-"Ward_07",
-"Collectable Item Pickup"
-],
-"pd": null,
-"icon": "Ward Boss Key",
-"check": null,
-"req": [
-"room:hasHarpoonDash"
-],
-"hint": [],
-"nk": "UI/INV_NAME_WARD_BOSS_KEY",
-"img": "Ward Boss Key"
-},
-{
 "id": "weave_03:Collectable Item Pickup",
 "cat": "tool",
 "name": "White Ring",
@@ -8136,31 +7687,6 @@
 "v": 0.8177,
 "x": -409.498,
 "y": 53.136,
-"key": [
-"Weave_03",
-"Collectable Item Pickup"
-],
-"pd": null,
-"icon": "White Ring",
-"check": "item",
-"req": [],
-"hint": [
-"boss"
-],
-"nk": "Tools/WHITE_RING_NAME",
-"img": "White Ring"
-},
-{
-"id": "weave_03:Collectable Item Pickup",
-"cat": "tool",
-"name": "White Ring",
-"scene": "Weave_03",
-"room": "Weave_03",
-"area": "Weavehome",
-"u": 0.0508,
-"v": 0.5526,
-"x": -409.497,
-"y": 52.987,
 "key": [
 "Weave_03",
 "Collectable Item Pickup"

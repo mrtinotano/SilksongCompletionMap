@@ -18,7 +18,7 @@ tool	6.498	-7.476	Curve Claws	Ant_21	Collectable Item Pickup		Curve Claws	item	C
 tool	5.472	-7.906	Fractured Mask	Ant_Merchant	Collectable Item Pickup		Fractured Mask	item		Ant
 memento	19.083	-7.709	Hunter Heart	Ant_Queen	Collectable Item Pickup		Hunter Heart	item		Wilds
 rosary	15.468	8.785	Rosary Set Frayed	Aqueduct_01	Collectable Item Pickup		Rosary_Set_Frayed			Aqueduct
-key	12.909	7.574	Slab Key C	Aueduct_04	Collectable Item Pickup Slab Key		Slab Key C		Está en una jaula: rómpela · No: has slab key c	Aqueduct
+key	12.909	7.574	Slab Key C	Aueduct_04	Collectable Item Pickup Slab Key		Slab Key C		Está en una jaula: rómpela	Aqueduct
 craftmetal	25.761	7.408	Tool Metal	Aqueduct_05	Collectable Item Pickup - Tool Metal		Tool Metal			Aqueduct
 tool	19.181	7.996	Maggot Charm	Aqueduct_06	Collectable Item Pickup		Maggot Charm	item		Aqueduct
 map	15.453	8.318	Aqueduct Map			HasAqueductMap	Aqueduct Map	item		Aqueduct
@@ -40,8 +40,6 @@ key	-9.041	2.303	Simple Key	Bellshrine_Coral	Collectable Item Pickup		Simple Key
 bench	8.772	7.673	Banco							Song
 bench	-1.219	-6.545	Banco							Belltown
 mapper	-0.650	-6.254	Shakra (mapas)							Belltown
-mapper	-0.644	-6.267	Shakra (mapas)	Belltown	Mapper Sit NPC					Belltown
-mapper	-0.614	-6.270	Shakra (mapas)							Belltown
 locket	-1.387	-5.539	Crest Socket Unlocker	Belltown	Collectable Item Pickup		Crest Socket Unlocker			Belltown
 rosary	-0.911	-4.158	Alijo de rosarios							Belltown
 flea	-2.139	-3.447	Pulga perdida			SavedFlea_Belltown_04				Belltown
@@ -74,27 +72,23 @@ silkheart	-9.285	-9.255	Corazón de seda			defeatedBellBeast	Silk Heart			Bone
 flea	-6.491	-8.146	Pulga perdida			SavedFlea_Bone_06			Atrapada entre ramas: córtalas	Bone
 craftmetal	-3.089	-9.650	Tool Metal	Bone_07	Collectable Item Pickup - Tool Metal		Tool Metal			Bone
 bench	-5.840	-10.504	Banco							Bone
-bench	-5.824	-10.512	Banco							Bone
 rosary	-6.093	-10.059	Alijo de rosarios							Bone
 locket	-5.928	-10.492	Crest Socket Unlocker	Bone_10	Collectable Item Pickup Locket		Crest Socket Unlocker			Bone
 rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_Set_Frayed			Bone
 spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown
 bench	-1.924	-10.549	Banco							Bone
-bench	-1.970	-10.549	Banco							Bone
 tool	-1.551	-10.148	Straight Pin	Bone_12	Collectable Item Pickup Pin		Straight Pin	item		Bone
 craftmetal	-1.850	-10.520	Material de fabricación	Bone_12	Ladybug Craft Pickup					Bone
-misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Aparece al derrotar al jefe de la sala · Antes del Acto 3 · Condición: skull king defeated	Bone
-misc	-2.903	-10.184	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Aparece al derrotar al jefe de la sala · Condición: skull king defeated	Bone
+misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Condición: skull king defeated	Bone
 tool	-7.166	-10.160	Bone Necklace	Bone_17	Collectable Item Pickup		Bone Necklace	item		Bone
-locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate · Antes del Acto 3 · Requiere Cling Grip (agarre a paredes)	Bone
+locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate	Bone
 mapper	3.191	-11.697	Shakra (mapas)							Dock
 rosary	6.261	-9.689	Rosary Set Frayed	Bone_East_04b	Collectable Item Pickup		Rosary_Set_Frayed			Dock
 ability	4.637	-10.318	Santuario: Swift Step (carrera)			hasDash		item		Dock
 flea	3.474	-9.909	Pulga perdida			SavedFlea_Bone_East_05			Dentro de un barril: rómpelo	Dock
 tool	12.424	-10.837	Weighted Anklet	Bone_East_07	Collectable Item Pickup		Weighted Anklet	item	Condición: mort kept weighted anklet	Wilds
 silkheart	14.220	-12.468	Corazón de seda				Silk Heart		Aparece al derrotar al jefe de la sala	Wilds
-flea	15.767	-9.439	Pulga perdida			SavedFlea_Bone_East_10_Church			Envuelta en seda negra	Wilds
-flea	15.775	-9.455	Pulga perdida			SavedFlea_Bone_East_10_Church			Pulga dormida: despiértala	Wilds
+flea	15.767	-9.439	Pulga perdida			SavedFlea_Bone_East_10_Church			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Wilds
 bench	13.579	-9.736	Banco							Wilds
 spool	4.214	-13.068	Fragmento de carrete	Bone_East_13	Silk Spool		Silk Spool			Dock
 relic	17.698	-12.300	Bone Record Bone East 14	Bone_East_14	Collectable Item Pickup (1)		Bone Record Bone_East_14	item		Wilds
@@ -119,7 +113,6 @@ tool	23.971	-12.827	Sprintmaster	Bone_East_Weavehome	Collectable Item Pickup		Sp
 bench	-12.306	-11.343	Banco							Bonetown
 rosary	-13.831	-10.249	Alijo de rosarios							Bonetown
 mapper	-11.245	-11.018	Shakra (mapas)							Bonetown
-mapper	-11.286	-11.031	Shakra (mapas)	Bonetown	Mapper Sit NPC				No: skull king invaded · No: skull king will invade	Bonetown
 relic	-14.205	-10.378	Weaver Totem Bonetown upper room	Bonetown	Collectable Item Pickup		Weaver Totem Bonetown_upper_room	item		Bonetown
 crest	-18.724	-11.726	Emblema del Errante				Wanderer	item		Bonetown
 memento	20.783	-5.058	Clover Heart	Clover_01	Collectable Item Pickup		Clover Heart	item		Clover
@@ -138,26 +131,21 @@ mapper	-11.918	-2.918	Shakra (mapas)							Blasted_Steps
 mask	-18.272	-2.761	Fragmento de máscara	Coral_19b	Heart Piece		Heart Piece			Blasted_Steps
 locket	-19.447	0.922	Crest Socket Unlocker	Coral_23	Collectable Item Pickup		Crest Socket Unlocker			Coral_Caves
 flea	-14.559	2.314	Pulga perdida			SavedFlea_Coral_24				Coral_Caves
-tool	-15.025	4.023	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Aparece al derrotar al jefe de la sala · Antes de derrotar a zap core enemy · Tras derrotar a zap core enemy	Coral_Caves
-tool	-14.998	3.884	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Aparece al derrotar al jefe de la sala · Tras derrotar a zap core enemy	Coral_Caves
+tool	-15.025	4.023	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Tras derrotar a zap core enemy	Coral_Caves
 craftmetal	-11.758	-0.649	Tool Metal	Coral_32	Collectable Item Pickup - Tool Metal		Tool Metal			Blasted_Steps
 tool	-18.243	-0.869	Magnetite Dice	Coral_33	Collectable Item Pickup		Magnetite Dice	item		Blasted_Steps
 memento	-17.980	-0.869	Memento Garmond				Memento Garmond	item		Blasted_Steps
-memento	-17.636	-0.831	Memento Garmond				Memento Garmond	item		Blasted_Steps
 flea	-15.541	1.323	Pulga perdida			SavedFlea_Coral_35			Pulga dormida: despiértala	Blasted_Steps
 memento	-15.254	-0.587	Memento Garmond				Memento Garmond	item		Blasted_Steps
 shards	-14.826	0.551	Great Shard	Coral_36	Shell Shard Collectable Item Pickup Instant		Great Shard			Blasted_Steps
 memento	-20.525	1.315	Grey Memento				Grey Memento	item		Coral_Caves
-memento	-20.245	1.377	Grey Memento				Grey Memento	item	Tras derrotar a grey warrior	Coral_Caves
 mapper	-16.357	1.901	Shakra (mapas)	Coral_40	Mapper Sit NPC					Coral_Caves
 misc	-18.028	2.706	Coral Ingredient	Coral_41	Collectable Item Pickup		Coral Ingredient			Coral_Caves
 memento	-15.805	-0.863	Memento Garmond				Memento Garmond	item		Blasted_Steps
 bench	-9.845	0.612	Banco						Tras derrotar a last judge	Blasted_Steps
 bench	-19.055	3.777	Banco							Coral_Caves
 tool	-19.809	3.757	Conch Drill	Coral_Tower_01	Collectable Item Pickup Stand		Conch Drill	item		Coral_Caves
-memento	-19.781	3.741	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item	Condición: coral king heart appeared	Coral_Caves
-tool	-19.809	3.762	Conch Drill	Coral_Tower_01	Collectable Item Pickup Fling		Conch Drill	item		Coral_Caves
-memento	-19.809	3.803	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item	No: coral king heart appeared	Coral_Caves
+memento	-19.781	3.741	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item		Coral_Caves
 ability	2.796	15.927	Pale Nails			hasSilkBossNeedle	Silk Boss Needle	item		Cradle
 mapper	-15.998	-7.918	Shakra (mapas)							Crawl
 tool	-15.622	-7.477	Shell Satchel	Crawl_01	Collectable Item Pickup - Satchel		Shell Satchel	item		Crawl
@@ -179,8 +167,7 @@ mask	1.358	-11.099	Fragmento de máscara	Dock_08	Heart Piece		Heart Piece			Dock
 bench	3.760	-14.097	Banco							Dock
 shards	6.196	-15.749	Great Shard	Dock_11	Collectable Item Pickup		Great Shard			Dock
 locket	3.819	-15.467	Crest Socket Unlocker	Dock_13	Collectable Item Pickup		Crest Socket Unlocker			Dock
-flea	1.450	-11.764	Pulga perdida			SavedFlea_Dock_16			Envuelta en seda negra · Solo en el Acto 3	Dock
-flea	1.429	-11.806	Pulga perdida			SavedFlea_Dock_16			Pulga dormida: despiértala · Antes del Acto 3	Dock
+flea	1.450	-11.764	Pulga perdida			SavedFlea_Dock_16			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Dock
 rosary	9.243	-3.490	Rosary Set Frayed	Dust_01	Collectable Item Pickup		Rosary_Set_Frayed			Dust
 key	14.150	0.139	Simple Key	Dust_06	Collectable Item SimpleKey	CollectedDustCageKey	Simple Key		No: collected dust cage key	Dust
 shards	14.572	-1.177	Shard Pouch	Dust_06	Collectable Item Pickup		Shard Pouch			Dust
@@ -191,7 +178,7 @@ bench	9.935	-2.238	Banco							Dust
 bench	16.416	-2.778	Banco							Dust
 flea	15.021	-1.855	Pulga perdida			SavedFlea_Dust_12			Pulga dormida: despiértala	Dust
 tool	13.281	-3.968	Barbed Wire	Dust_Barb	Collectable Item Pickup		Barbed Wire	item		Dust
-misc	13.666	-2.262	Pickled Roach Egg	Dust_Chef	Return Pickup	gotPickledRoachEgg	Pickled Roach Egg		Supera la arena de combate · No: got pickled roach egg	Dust
+misc	13.666	-2.262	Pickled Roach Egg	Dust_Chef	Return Pickup	gotPickledRoachEgg	Pickled Roach Egg		Supera la arena de combate	Dust
 bench	7.559	-1.177	Banco							Dust Maze
 tool	12.521	-1.920	Tack	Dust_Shack	Collectable Item Dustpilo		Tack	item		Dust
 bench	14.508	-5.335	Banco							Greymoor
@@ -239,8 +226,7 @@ bench	11.421	4.035	Banco							Library
 relic	10.014	4.022	Librarian Melody Cylinder	Library_10	Collectable Item Pickup - Melody		Librarian Melody Cylinder	item		Library
 spool	5.964	-0.321	Fragmento de carrete	Library_11b	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Under
 shards	10.192	1.681	Shard Pouch	Library_12	Collectable Item Pickup		Shard Pouch			Under
-tool	6.725	4.787	Dazzle Bind Upgraded	Library_13	Re-Entry Pickup Upgrade		Dazzle Bind Upgraded	item		Library
-tool	6.727	4.787	Dazzle Bind Upgraded	Library_13	Collectable Item Pickup		Dazzle Bind Upgraded	item	Aparece al derrotar al jefe de la sala	Library
+tool	6.725	4.787	Dazzle Bind Upgraded	Library_13	Re-Entry Pickup Upgrade		Dazzle Bind Upgraded	item	Aparece al derrotar al jefe de la sala	Library
 misc	7.847	5.188	Trobbio Quill Red	Library_13b	Collectable Item Pickup - Quill Red		Trobbio Quill Red			Library
 mask	8.343	4.564	Cog Heart Pieces	Library_16	Collectable Item Pickup		Cog Heart Pieces			Library
 ability	-11.391	-8.374	Santuario: Silkspear			hasNeedleThrow	Silk Spear	item		Bonetown
@@ -303,7 +289,6 @@ key	-11.354	7.024	Slab Key A	Slab_14	Collectable Item Pickup (1)		Slab Key A			S
 bench	-11.284	8.758	Banco							Slab
 bench	-10.490	8.168	Banco							Slab
 key	-11.153	8.252	Slab Key B	Slab_16	Collectable Item Pickup		Slab Key B			Slab
-key	-11.155	8.162	Slab Key B	Slab_16	Collectable Item Pickup Return		Slab Key B			Slab
 key	-10.655	8.290	Slab Key C	Slab_16b	Collectable Item Pickup		Slab Key C		Supera la arena de combate	Slab
 misc	-10.629	8.115	Broodmother Remains			broodMotherEyeCollected	Broodmother Remains		No: tiny brood mother appeared	Slab
 mask	-9.115	9.048	Fragmento de máscara	Slab_17	Heart Piece		Heart Piece		Está en una jaula: rómpela	Slab
@@ -328,21 +313,18 @@ key	9.238	7.742	Ward Key	Song_Enclave	Collectable Item Pickup	collectedWardKey	W
 silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart		Aparece al derrotar al jefe de la sala	Cradle
 bench	22.172	-9.201	Banco							Wilds
 bench	4.785	13.112	Banco							Cradle
-map	3.507	12.962	Cradle Map	Tube_Hub	Collectable Item Pickup	HasCradleMap	Cradle Map	item	No: has cradle map	Cradle
+map	3.507	12.962	Cradle Map	Tube_Hub	Collectable Item Pickup	HasCradleMap	Cradle Map	item		Cradle
 rosary	-13.351	-13.182	Rosary Set Frayed	Tut_01	Collectable Item Pickup		Rosary_Set_Frayed			Tut
 bench	-14.611	-11.944	Banco							Tut
 bench	-15.859	-11.850	Banco							Tut
 crest	-15.866	-11.842	Emblema del Chamán				Spell	item		Tut
 bench	-5.016	-1.200	Banco							Under
-bench	-4.837	-1.242	Banco							Under
 shards	-3.363	-0.263	Shard Pouch	Under_03	Collectable Item Pickup		Shard Pouch			Under
 bench	-3.228	2.696	Banco							Song
 rosary	-2.598	2.108	Rosary Set Frayed	Under_07c	Collectable Item Pickup		Rosary_Set_Frayed			Under
 relic	-1.309	1.846	Psalm Cylinder Ward	Under_08	Collectable Item Pickup (1)		Psalm Cylinder Ward	item		Under
 locket	-1.419	1.301	Crest Socket Unlocker	Under_08	Collectable Item Pickup		Crest Socket Unlocker			Under
 bench	-1.034	1.305	Banco							Under
-bench	-1.102	1.305	Banco							Under
-bench	-0.964	1.305	Banco							Under
 spool	1.041	-0.075	Fragmento de carrete	Under_10	Silk Spool		Silk Spool			Under
 rosary	1.223	0.575	Rosary Set Frayed	Under_12	Collectable Item Pickup		Rosary_Set_Frayed			Under
 tool	-2.879	-2.091	Screw Attack	Under_14	Collectable Item Pickup		Screw Attack	item		Under
@@ -363,9 +345,7 @@ relic	-1.227	3.448	Seal Chit Ward Corpse	Ward_02b	Collectable Item Pickup		Seal 
 tool	3.297	3.236	Quickbind	Ward_03	Collectable Item Pickup		Quickbind	item		Ward
 relic	3.922	3.887	Seal Chit Silk Siphon	Ward_05	Collectable Item Pickup		Seal Chit Silk Siphon	item		Ward
 key	3.719	3.614	Ward Boss Key	Ward_07	Collectable Item Pickup		Ward Boss Key		En esta sala se usa Clawline (garfio)	Ward
-key	3.809	3.610	Ward Boss Key	Ward_07	Collectable Item Pickup		Ward Boss Key		En esta sala se usa Clawline (garfio)	Ward
 tool	-15.450	-13.620	White Ring	Weave_03	Collectable Item Pickup		White Ring	item	Aparece al derrotar al jefe de la sala	Weavehome
-tool	-15.449	-13.769	White Ring	Weave_03	Collectable Item Pickup		White Ring	item	Aparece al derrotar al jefe de la sala	Weavehome
 mask	-6.732	-12.817	Fragmento de máscara	Weave_05b	Heart Piece		Heart Piece			Weavehome
 bench	-10.565	-13.706	Banco							Weavehome
 relic	-8.155	-12.504	Weaver Record Weave 08	Weave_08	Collectable Item Pickup		Weaver Record Weave_08	item		Weavehome
