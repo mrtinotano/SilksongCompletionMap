@@ -3305,7 +3305,7 @@
 {
 "id": "crawl_01:Collectable Item Pickup - Satchel",
 "cat": "tool",
-"name": "Shell Satchel",
+"name": "Dead Mans Purse",
 "scene": "Crawl_01",
 "room": "Crawl_01",
 "area": "Crawl",
@@ -3318,12 +3318,12 @@
 "Collectable Item Pickup - Satchel"
 ],
 "pd": null,
-"icon": "Shell Satchel",
+"icon": "Dead Mans Purse|Shell Satchel",
 "check": "item",
 "req": [],
 "hint": [],
-"nk": "Tools/SHELL_SATCHEL_NAME",
-"img": "Shell Satchel"
+"nk": "Tools/DEAD_MANS_PURSE_NAME",
+"img": null
 },
 {
 "id": "crawl_02:Heart Piece",
@@ -7021,9 +7021,7 @@
 "icon": "Silk Heart",
 "check": null,
 "req": [],
-"hint": [
-"boss"
-],
+"hint": [],
 "nk": "Prompts/MEMORY_MSG_TITLE_SILKHEART",
 "img": "Silk Heart"
 },
@@ -7691,13 +7689,11 @@
 "x": -395.276,
 "y": 68.973,
 "key": null,
-"pd": null,
+"pd": "wardBossDefeated",
 "icon": "Silk Heart",
 "check": null,
 "req": [],
-"hint": [
-"boss"
-],
+"hint": [],
 "nk": "Prompts/MEMORY_MSG_TITLE_SILKHEART",
 "img": "Silk Heart"
 },

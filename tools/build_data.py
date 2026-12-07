@@ -38,7 +38,7 @@ CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c":
          "under_20": ("Toolmaster", "Emblema del Arquitecto"), "tut_04": ("Spell", "Emblema del Chamán"), "tut_05": ("Spell", "Emblema del Chamán")}
 # only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
 CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
-SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower"}
+SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower", "ward_02": "wardBossDefeated"}
 MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover Map": "HasCloverMap", "Cog Map": "HasCogMap",
           "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap"}
 HINT = {"boss": "Aparece al derrotar al jefe de la sala", "arena": "Supera la arena de combate", "cage": "Está en una jaula: rómpela",
@@ -157,13 +157,16 @@ for i in out:
     i["req"] = [r for r in i["req"] if opp(r) not in i["req"] and not (r[0] == "!" and r[1:] in SELF) and r != "room:" + str(i["pd"])]
     if {"sleeping", "blackthread"} <= set(i["hint"]):  # one flea, asleep until Act 3 wraps it in black silk
         i["hint"] = ["sleepingAct3" if h == "sleeping" else h for h in i["hint"] if h != "blackthread"]
-    if any(re.search(r"(?i)defeated|killed", r) and r[0] != "!" for r in i["req"]):  # "after defeating X" already says it
+    if any(re.search(r"(?i)defeated|killed", r) and r[0] != "!" for r in i["req"] + [i["pd"] or ""]):  # "after defeating X" already says it
         i["hint"] = [h for h in i["hint"] if h != "boss"]
 json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # Hero's Memento has a pickup in 4 Blasted Steps rooms, but Lost Garmond is fought (and drops it) in the one west of the Bellway
 out = [i for i in out if i["name"] != "Memento Garmond" or i["id"].startswith("coral_43:")]
 # the wiki has the Key of Apostate only in the Putrified Ducts; the copy in the Slab gauntlet room is a leftover
 out = [i for i in out if i["id"] != "slab_16b:Collectable Item Pickup"]
+# this spot gives Dead Man's Purse, or the Shell Satchel in Steel Soul mode: either one counts
+for i in out:
+    if i["id"] == "crawl_01:Collectable Item Pickup - Satchel": i["name"], i["icon"] = "Dead Mans Purse", "Dead Mans Purse|Shell Satchel"
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

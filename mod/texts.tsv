@@ -352,7 +352,7 @@ ES	n148	Uñas pálidas
 ES	h148	Solo en el Acto 3: vuelve a La Cuna volando con Vuelo sedeño y ata el brazo cortado de la Gran Madre Seda.
 ES	n149	Shakra
 ES	h149	
-ES	n150	Saquito de coraza
+ES	n150	Bolsa de bicho muerto
 ES	h150	Solo en el modo Alma de acero: sobre un cadáver al noreste de Gusaneras. En el modo normal, aquí está la Bolsa de bicho muerto.
 ES	n151	Fragmento de máscara
 ES	h151	Parte baja de Gusaneras, entrando desde Hogar Musgoso: tras una pared rompible justo delante de la puerta que pide una Llave sencilla.
@@ -687,7 +687,7 @@ ES	h315
 ES	n316	Llave blanca
 ES	h316	Sobre el cadáver de un cirujano en el extremo derecho de Enclave Cancioneril, si aún no se ha convertido en pueblo. Si ya lo es, cómprasela a Jubilana por 220 rosarios tras completar «La comerciante ambulante».
 ES	n317	Corazón de seda
-ES	h317	Aparece al derrotar a Lace en La Cuna (para subir hay que haber aprendido las tres melodías de la Ciudadela); tócalo y supera el recuerdo de plataformas. · Aparece al derrotar al jefe de la sala
+ES	h317	Aparece al derrotar a Lace en La Cuna (para subir hay que haber aprendido las tres melodías de la Ciudadela); tócalo y supera el recuerdo de plataformas.
 ES	n318	Banco
 ES	h318	
 ES	n319	Banco
@@ -749,7 +749,7 @@ ES	h346
 ES	n347	Fragmento de carrete
 ES	h347	Ala Blanca, bajo el ascensor: llámalo con los botones de arriba, salta al hueco, métete en un pasadizo lateral para dejarlo pasar y baja hasta el fondo. Necesitas la Llave blanca.
 ES	n348	Corazón de seda
-ES	h348	Aparece al derrotar a Los Desentrañados en Ala Blanca; tócalo y supera el recuerdo de plataformas. Necesitas Llave del cirujano. · Aparece al derrotar al jefe de la sala
+ES	h348	Aparece al derrotar a Los Desentrañados en Ala Blanca; tócalo y supera el recuerdo de plataformas. Necesitas Llave del cirujano.
 ES	n349	Mandamiento coral
 ES	h349	Ala Blanca: lado izquierdo de la sala. Al cogerla te embosca una Cáscara de restos.
 ES	n350	Banda inyectora
@@ -1146,7 +1146,7 @@ EN	n148	Pale Nails
 EN	h148	Act 3 only: fly back to The Cradle with Silk Soar and bind the severed arm of Grand Mother Silk.
 EN	n149	Shakra
 EN	h149	
-EN	n150	Shell Satchel
+EN	n150	Dead Bug’s Purse
 EN	h150	Steel Soul mode only: on a corpse in northeast Wormways. In normal mode, the Dead Bug’s Purse is here instead.
 EN	n151	Mask Shard
 EN	h151	Lower Wormways, entered from Mosshome: behind a breakable wall right in front of the door that needs a Simple Key.
@@ -1481,7 +1481,7 @@ EN	h315
 EN	n316	White Key
 EN	h316	On a surgeon's corpse at the far right of Songclave, while it is not yet a town. If it is, buy it from Jubilana for 220 rosaries after completing “The Wandering Merchant”.
 EN	n317	Silk Heart
-EN	h317	Appears after defeating Lace in The Cradle (reaching it takes all three Citadel melodies); touch it and clear the platforming memory. · Appears after defeating the room's boss
+EN	h317	Appears after defeating Lace in The Cradle (reaching it takes all three Citadel melodies); touch it and clear the platforming memory.
 EN	n318	Bench
 EN	h318	
 EN	n319	Bench
@@ -1543,7 +1543,7 @@ EN	h346
 EN	n347	Spool Fragment
 EN	h347	Whiteward, under the lift: call it with the buttons at the top, jump down the shaft, duck into a side passage to let it pass and dive to the bottom. Needs the White Key.
 EN	n348	Silk Heart
-EN	h348	Appears after defeating The Unravelled in Whiteward; touch it and clear the platforming memory. Needs Surgeon’s Key. · Appears after defeating the room's boss
+EN	h348	Appears after defeating The Unravelled in Whiteward; touch it and clear the platforming memory. Needs Surgeon’s Key.
 EN	n349	Choral Commandment
 EN	h349	Whiteward: left side of the room. Picking it up triggers a Dreg Husk ambush.
 EN	n350	Injector Band
@@ -1940,7 +1940,7 @@ FR	n148	Griffes pâles
 FR	h148	Seulement à l'acte 3 : retourne à Le Berceau avec Élan de soie et lie le bras tranché de la Mère Supérieure Soie.
 FR	n149	Shakra
 FR	h149	
-FR	n150	Sacoche en carapace
+FR	n150	Sac d’un insecte mort
 FR	h150	Uniquement en mode Âme d’acier : sur un cadavre au nord-est de Vermiterres. En mode normal, c'est la Sac d’un insecte mort qui s'y trouve.
 FR	n151	Fragment de masque
 FR	h151	Bas de Vermiterres, accès par Verdoison : derrière un mur cassable juste devant la porte qui demande une Clé simple.
@@ -2275,7 +2275,7 @@ FR	h315
 FR	n316	Clé blanche
 FR	h316	Sur le cadavre d'un chirurgien à l'extrême droite de Chantsoir, tant que ce n'est pas encore un village. Sinon, achète-la à Jubilana pour 220 chapelets après « La marchande vagabonde ».
 FR	n317	Cœur de Soie
-FR	h317	Apparaît après avoir vaincu Lace dans Le Berceau (il faut les trois mélodies de la Citadelle pour y monter) ; touche-le et termine le souvenir de plateformes. · Apparaît après avoir vaincu le boss de la salle
+FR	h317	Apparaît après avoir vaincu Lace dans Le Berceau (il faut les trois mélodies de la Citadelle pour y monter) ; touche-le et termine le souvenir de plateformes.
 FR	n318	Banc
 FR	h318	
 FR	n319	Banc
@@ -2337,7 +2337,7 @@ FR	h346
 FR	n347	Fragment de bobine
 FR	h347	Aile Blanche, sous l'ascenseur : appelle-le avec les boutons du haut, saute dans le puits, abrite-toi dans un passage latéral pour le laisser passer et plonge jusqu'au fond. Nécessite la Clé blanche.
 FR	n348	Cœur de Soie
-FR	h348	Apparaît après avoir vaincu Les Tissés dans Aile Blanche ; touche-le et termine le souvenir de plateformes. Nécessite Clé du chirurgien. · Apparaît après avoir vaincu le boss de la salle
+FR	h348	Apparaît après avoir vaincu Les Tissés dans Aile Blanche ; touche-le et termine le souvenir de plateformes. Nécessite Clé du chirurgien.
 FR	n349	Commandement de la chorale
 FR	h349	Aile Blanche : côté gauche de la salle. La ramasser déclenche une embuscade de Carapace de Résidus.
 FR	n350	Ceinture d’injection
@@ -2734,7 +2734,7 @@ DE	n148	Bleiche Nägel
 DE	h148	Nur in Akt 3: flieg mit Seidenaufschwung zurück nach Die Wiege und binde den abgetrennten Arm der Große Mutter Seide.
 DE	n149	Shakra
 DE	h149	
-DE	n150	Panzerbeutel
+DE	n150	Totentreue Tasche
 DE	h150	Nur im Modus Seele aus Stahl: bei einer Leiche im Nordosten von Wurmwege. Im normalen Modus liegt hier stattdessen Totentreue Tasche.
 DE	n151	Maskenscherbe
 DE	h151	Unteres Wurmwege, Zugang über Moosheim: hinter einer zerbrechlichen Wand direkt vor der Tür, die einen Einfacher Schlüssel braucht.
@@ -3069,7 +3069,7 @@ DE	h315
 DE	n316	Weißer Schlüssel
 DE	h316	Bei einer Chirurgenleiche ganz rechts in Sangesloge, solange es noch kein Dorf ist. Sonst bei Jubilana für 220 Rosenkränze kaufen, nachdem du „Die umherziehende Händlerin“ erfüllt hast.
 DE	n317	Seidenherz
-DE	h317	Erscheint nach dem Sieg über Lace in Die Wiege (der Aufstieg braucht alle drei Melodien der Zitadelle); berühre es und schaffe die Plattform-Erinnerung. · Erscheint nach dem Sieg über den Boss des Raums
+DE	h317	Erscheint nach dem Sieg über Lace in Die Wiege (der Aufstieg braucht alle drei Melodien der Zitadelle); berühre es und schaffe die Plattform-Erinnerung.
 DE	n318	Bank
 DE	h318	
 DE	n319	Bank
@@ -3131,7 +3131,7 @@ DE	h346
 DE	n347	Spulenfragment
 DE	h347	Weißstation, unter dem Aufzug: ruf ihn mit den Knöpfen oben, spring in den Schacht, weiche in einen Seitengang aus, um ihn vorbeizulassen, und lass dich bis ganz nach unten fallen. Benötigt den Weißer Schlüssel.
 DE	n348	Seidenherz
-DE	h348	Erscheint nach dem Sieg über Der Aufgelöste in Weißstation; berühre es und schaffe die Plattform-Erinnerung. Benötigt Chirurgenschlüssel. · Erscheint nach dem Sieg über den Boss des Raums
+DE	h348	Erscheint nach dem Sieg über Der Aufgelöste in Weißstation; berühre es und schaffe die Plattform-Erinnerung. Benötigt Chirurgenschlüssel.
 DE	n349	Chorgebot
 DE	h349	Weißstation: linke Seite des Raums. Beim Aufheben greift dich eine Fetzenhülle an.
 DE	n350	Injektorenband
@@ -3528,7 +3528,7 @@ IT	n148	Artigli Pallidi
 IT	h148	Solo nell'Atto 3: torna a La Culla con Seta Planante e lega il braccio mozzato della Grande Madre Seta.
 IT	n149	Shakra
 IT	h149	
-IT	n150	Borsa di carapace
+IT	n150	Borsa di insetto morto
 IT	h150	Solo in modalità Anima d’acciaio: su un cadavere a nord-est di Vie dei Vermi. In modalità normale qui c'è invece Borsa di insetto morto.
 IT	n151	Frammento di maschera
 IT	h151	Parte bassa di Vie dei Vermi, entrando da Borgomuschio: dietro un muro distruttibile proprio davanti alla porta che richiede una Chiave semplice.
@@ -3863,7 +3863,7 @@ IT	h315
 IT	n316	Chiave bianca
 IT	h316	Sul cadavere di un chirurgo all'estrema destra di Suonclave, finché non è ancora un villaggio. Altrimenti comprala da Jubilana per 220 rosari dopo «La mercantessa errante».
 IT	n317	Cuor di Seta
-IT	h317	Appare dopo aver sconfitto Merletta in La Culla (per salirci servono le tre melodie della Cittadella); toccalo e supera il ricordo di piattaforme. · Appare dopo aver sconfitto il boss della stanza
+IT	h317	Appare dopo aver sconfitto Merletta in La Culla (per salirci servono le tre melodie della Cittadella); toccalo e supera il ricordo di piattaforme.
 IT	n318	Panchina
 IT	h318	
 IT	n319	Panchina
@@ -3925,7 +3925,7 @@ IT	h346
 IT	n347	Frammento di spola
 IT	h347	Corsia Bianca, sotto l'ascensore: chiamalo con i pulsanti in alto, salta nel pozzo, infilati in un passaggio laterale per lasciarlo passare e scendi fino in fondo. Richiede la Chiave bianca.
 IT	n348	Cuor di Seta
-IT	h348	Appare dopo aver sconfitto I Rimasugli in Corsia Bianca; toccalo e supera il ricordo di piattaforme. Richiede Chiave del Chirurgo. · Appare dopo aver sconfitto il boss della stanza
+IT	h348	Appare dopo aver sconfitto I Rimasugli in Corsia Bianca; toccalo e supera il ricordo di piattaforme. Richiede Chiave del Chirurgo.
 IT	n349	Comandamento corale
 IT	h349	Corsia Bianca: lato sinistro della stanza. Raccoglierla fa scattare un agguato di Relitto Residuale.
 IT	n350	Fascia di iniettori
@@ -4322,7 +4322,7 @@ PT	n148	Ferrões Pálidos
 PT	h148	Só no Ato 3: volta a O Berço com Impulso de Seda e prende o braço decepado da Grande Mãe Seda.
 PT	n149	Shakra
 PT	h149	
-PT	n150	Mochila de Carapaça
+PT	n150	Bolsa do Inseto Morto
 PT	h150	Só no modo Alma de Aço: sobre um cadáver a nordeste de Covil dos Vermes. No modo normal, aqui está Bolsa do Inseto Morto.
 PT	n151	Fragmento de Máscara
 PT	h151	Parte baixa de Covil dos Vermes, entrando por Musgália: atrás de uma parede quebrável logo em frente à porta que pede uma Chave Simples.
@@ -4657,7 +4657,7 @@ PT	h315
 PT	n316	Chave Branca
 PT	h316	Sobre o cadáver de um cirurgião no extremo direito de Cantoclave, enquanto ainda não é uma vila. Se já for, compra-a a Jubilana por 220 rosários após «A Mercadora Errante».
 PT	n317	Coração de Seda
-PT	h317	Aparece ao derrotar Tessela em O Berço (para subir são precisas as três melodias da Cidadela); toca-lhe e supera a memória de plataformas. · Aparece ao derrotar o chefe da sala
+PT	h317	Aparece ao derrotar Tessela em O Berço (para subir são precisas as três melodias da Cidadela); toca-lhe e supera a memória de plataformas.
 PT	n318	Banco
 PT	h318	
 PT	n319	Banco
@@ -4719,7 +4719,7 @@ PT	h346
 PT	n347	Fragmento de Carretel
 PT	h347	Ala Branca, sob o elevador: chama-o com os botões de cima, salta no poço, entra numa passagem lateral para deixá-lo passar e desce até o fundo. Requer a Chave Branca.
 PT	n348	Coração de Seda
-PT	h348	Aparece ao derrotar Sepulcro de Seda em Ala Branca; toca-lhe e supera a memória de plataformas. Requer Chave do Cirurgião.. · Aparece ao derrotar o chefe da sala
+PT	h348	Aparece ao derrotar Sepulcro de Seda em Ala Branca; toca-lhe e supera a memória de plataformas. Requer Chave do Cirurgião..
 PT	n349	Decreto Harmônico
 PT	h349	Ala Branca: lado esquerdo da sala. Ao apanhá-la és emboscado por Carcaça Residual.
 PT	n350	Conjunto Injetor
@@ -5116,7 +5116,7 @@ RU	n148	Бледные коготки
 RU	h148	Только в акте 3: вернись в локацию Колыбель с помощью «Окрыляющий Шёлк» и свяжи отрубленную руку босса «Верховная матерь Шёлка».
 RU	n149	Шакра
 RU	h149	
-RU	n150	Панцирная сумка
+RU	n150	Кошелёк мёртвого жука
 RU	h150	Только в режиме «Стальная душа»: на трупе на северо-востоке локации Червоточины. В обычном режиме здесь лежит «Кошелёк мёртвого жука».
 RU	n151	Обломок маски
 RU	h151	Нижняя часть локации Червоточины, вход из локации Мохоум: за разрушаемой стеной прямо перед дверью, для которой нужен предмет «Простой ключ».
@@ -5451,7 +5451,7 @@ RU	h315
 RU	n316	Белый ключ
 RU	h316	На трупе хирурга у правого края локации Уголок Песни, пока она ещё не стала городком. Иначе купи у персонажа «Юбилана» за 220 чёток после желания «Странствующая торговка».
 RU	n317	Шёлковое сердце
-RU	h317	Появляется после победы над боссом «Лейс» (Колыбель; чтобы туда подняться, нужны все три мелодии Цитадели); коснись его и пройди платформенное воспоминание. · Появляется после победы над боссом комнаты
+RU	h317	Появляется после победы над боссом «Лейс» (Колыбель; чтобы туда подняться, нужны все три мелодии Цитадели); коснись его и пройди платформенное воспоминание.
 RU	n318	Скамейка
 RU	h318	
 RU	n319	Скамейка
@@ -5513,7 +5513,7 @@ RU	h346
 RU	n347	Обломок катушки
 RU	h347	Белые покои, под лифтом: вызови его кнопками наверху, прыгни в шахту, пережди его в боковом проходе и спустись на самое дно. Нужно: Белый ключ.
 RU	n348	Шёлковое сердце
-RU	h348	Появляется после победы над боссом «Распутыватель» (Белые покои); коснись его и пройди платформенное воспоминание. Нужно: Ключ Хирурга. · Появляется после победы над боссом комнаты
+RU	h348	Появляется после победы над боссом «Распутыватель» (Белые покои); коснись его и пройди платформенное воспоминание. Нужно: Ключ Хирурга.
 RU	n349	Приказ для Хора
 RU	h349	Белые покои: левая часть комнаты. Когда подберёшь, нападёт «Ошмёточная оболочка».
 RU	n350	Инъекторная повязка
@@ -5910,7 +5910,7 @@ JA	n148	蒼白の爪
 JA	h148	第3幕のみ：シルクの跳躍で揺り籠へ戻り、大いなる母シルクの切り落とされた腕を縛る。
 JA	n149	シャクラ
 JA	h149	
-JA	n150	殻のサチェル
+JA	n150	死んだムシの財布
 JA	h150	スティールソウルモードのみ：地虫の穴北東の死骸のそば。通常モードでは代わりに死んだムシの財布がある。
 JA	n151	仮面の破片
 JA	h151	苔の里から入る地虫の穴下層：単純な鍵が必要な扉のすぐ手前、壊せる壁の奥。
@@ -6245,7 +6245,7 @@ JA	h315
 JA	n316	白い鍵
 JA	h316	歌の集落の右端、外科医の死骸の上（まだ町になっていない場合）。町になっていたら「放浪のよろず屋」達成後にジュビラナから220ロザリーで購入。
 JA	n317	シルクの心
-JA	h317	揺り籠でレースを倒すと現れる（行くには城塞の3つの旋律が必要）。触れて足場の記憶を突破する。 · 部屋のボスを倒すと現れる
+JA	h317	揺り籠でレースを倒すと現れる（行くには城塞の3つの旋律が必要）。触れて足場の記憶を突破する。
 JA	n318	ベンチ
 JA	h318	
 JA	n319	ベンチ
@@ -6307,7 +6307,7 @@ JA	h346
 JA	n347	糸巻の破片
 JA	h347	白色の棟、昇降機の下：上のボタンで呼び、縦穴へ飛び降り、横の通路に入ってやり過ごしてから底まで降りる。白い鍵が必要。
 JA	n348	シルクの心
-JA	h348	白色の棟で糸解かれし者を倒すと現れる。触れて足場の記憶を突破する。外科医の鍵が必要。 · 部屋のボスを倒すと現れる
+JA	h348	白色の棟で糸解かれし者を倒すと現れる。触れて足場の記憶を突破する。外科医の鍵が必要。
 JA	n349	合唱者への指令
 JA	h349	白色の棟：部屋の左側。拾うとクズイトノカラが奇襲してくる。
 JA	n350	注入バンド
@@ -6704,7 +6704,7 @@ KO	n148	창백한 손톱
 KO	h148	3막 전용: 솟구치는 실크(으)로 요람에 돌아가 위대한 어머니 실크의 잘린 팔을 묶는다.
 KO	n149	샤크라
 KO	h149	
-KO	n150	껍질 가방
+KO	n150	죽은 벌레의 지갑
 KO	h150	강철 영혼 모드 전용: 벌레의 길 북동쪽 시체 위. 일반 모드에서는 대신 죽은 벌레의 지갑이(가) 있다.
 KO	n151	가면 조각
 KO	h151	이끼 집에서 들어가는 벌레의 길 아래쪽: 단순한 열쇠이(가) 필요한 문 바로 앞, 부술 수 있는 벽 뒤.
@@ -7039,7 +7039,7 @@ KO	h315
 KO	n316	흰색 열쇠
 KO	h316	노래 부르는 자들 오른쪽 끝 외과의 시체 위(아직 마을이 아닐 때). 이미 마을이면 「방랑하는 장사꾼」 완료 후 주빌라나에게서 220 묵주에 구매.
 KO	n317	실크 심장
-KO	h317	요람에서 레이스을(를) 처치하면 나타난다(올라가려면 성채의 세 선율이 모두 필요). 만져서 플랫폼 기억을 통과한다. · 방의 보스를 쓰러뜨리면 나타남
+KO	h317	요람에서 레이스을(를) 처치하면 나타난다(올라가려면 성채의 세 선율이 모두 필요). 만져서 플랫폼 기억을 통과한다.
 KO	n318	의자
 KO	h318	
 KO	n319	의자
@@ -7101,7 +7101,7 @@ KO	h346
 KO	n347	실타래 조각
 KO	h347	백색 병동, 승강기 아래: 위의 버튼으로 부른 뒤 통로로 뛰어내려 옆 통로에서 지나가게 하고 바닥까지 내려간다. 흰색 열쇠 필요.
 KO	n348	실크 심장
-KO	h348	백색 병동에서 풀려난 자을(를) 처치하면 나타난다. 만져서 플랫폼 기억을 통과한다.외과의사의 열쇠 필요. · 방의 보스를 쓰러뜨리면 나타남
+KO	h348	백색 병동에서 풀려난 자을(를) 처치하면 나타난다. 만져서 플랫폼 기억을 통과한다.외과의사의 열쇠 필요.
 KO	n349	합창 계명
 KO	h349	백색 병동: 방 왼쪽. 주우면 찌꺼기 껍데기이(가) 기습한다.
 KO	n350	주사기 끈
@@ -7498,7 +7498,7 @@ ZH	n148	苍白之爪
 ZH	h148	仅第3幕：用灵丝升腾回到摇篮圣所，束缚崇高圣母 灵丝被斩断的手臂。
 ZH	n149	沙克拉
 ZH	h149	
-ZH	n150	壳囊
+ZH	n150	亡虫囊
 ZH	h150	仅限钢铁之魂模式：沙噬虫道东北的一具尸体上。普通模式下这里是亡虫囊。
 ZH	n151	面具碎片
 ZH	h151	从苔栖乡进入的沙噬虫道下层：需要简易钥匙的门正前方，可破坏的墙后。
@@ -7833,7 +7833,7 @@ ZH	h315
 ZH	n316	白愈钥匙
 ZH	h316	圣歌盟地最右端的外科医生尸体上（尚未成为城镇时）。若已成为城镇，完成「失踪商人」后向朱比拉娜以220念珠购买。
 ZH	n317	丝之心
-ZH	h317	在摇篮圣所击败蕾丝后出现（前往需要城堡的三段旋律）；触碰它并通过平台记忆。 · 击败房间首领后出现
+ZH	h317	在摇篮圣所击败蕾丝后出现（前往需要城堡的三段旋律）；触碰它并通过平台记忆。
 ZH	n318	长椅
 ZH	h318	
 ZH	n319	长椅
@@ -7895,7 +7895,7 @@ ZH	h346
 ZH	n347	灵丝轴碎片
 ZH	h347	白愈厅，升降机下方：用顶部按钮叫来升降机，跳进井道，躲进侧边通道让它经过，再一路下到底部。需要白愈钥匙。
 ZH	n348	丝之心
-ZH	h348	在白愈厅击败失缚怨魂后出现；触碰它并通过平台记忆。需要医师钥匙。 · 击败房间首领后出现
+ZH	h348	在白愈厅击败失缚怨魂后出现；触碰它并通过平台记忆。需要医师钥匙。
 ZH	n349	圣咏诫律
 ZH	h349	白愈厅：房间左侧。拾取时会遭到残丝躯壳伏击。
 ZH	n350	注丝套针
@@ -8292,7 +8292,7 @@ ZH_TW	n148	蒼白之爪
 ZH_TW	h148	僅第3幕：用靈絲升騰回到搖籃聖所，束縛聖母靈絲被斬斷的手臂。
 ZH_TW	n149	沙克拉
 ZH_TW	h149	
-ZH_TW	n150	甲殼包
+ZH_TW	n150	逝者錢包
 ZH_TW	h150	僅限鋼鐵之魂模式：蠕蟲甬道東北的一具屍體上。普通模式下這裡是逝者錢包。
 ZH_TW	n151	面具碎片
 ZH_TW	h151	從苔棲鄉進入的蠕蟲甬道下層：需要簡易鑰匙的門正前方，可破壞的牆後。
@@ -8627,7 +8627,7 @@ ZH_TW	h315
 ZH_TW	n316	白色鑰匙
 ZH_TW	h316	聖歌飛地最右端的外科醫生屍體上（尚未成為城鎮時）。若已成為城鎮，完成「迷途商販」後向朱比拉娜以220念珠購買。
 ZH_TW	n317	絲之心
-ZH_TW	h317	在搖籃聖所擊敗蕾絲後出現（前往需要城堡的三段旋律）；觸碰它並通過平台記憶。 · 擊敗房間首領後出現
+ZH_TW	h317	在搖籃聖所擊敗蕾絲後出現（前往需要城堡的三段旋律）；觸碰它並通過平台記憶。
 ZH_TW	n318	長椅
 ZH_TW	h318	
 ZH_TW	n319	長椅
@@ -8689,7 +8689,7 @@ ZH_TW	h346
 ZH_TW	n347	靈絲軸碎片
 ZH_TW	h347	白色療養所，升降機下方：用頂部按鈕叫來升降機，跳進井道，躲進側邊通道讓它經過，再一路下到底部。需要白色鑰匙。
 ZH_TW	n348	絲之心
-ZH_TW	h348	在白色療養所擊敗失縛怨魂後出現；觸碰它並通過平台記憶。需要醫師鑰匙。 · 擊敗房間首領後出現
+ZH_TW	h348	在白色療養所擊敗失縛怨魂後出現；觸碰它並通過平台記憶。需要醫師鑰匙。
 ZH_TW	n349	聖詠誡律
 ZH_TW	h349	白色療養所：房間左側。拾取時會遭到殘絲軀殼伏擊。
 ZH_TW	n350	注絲套針

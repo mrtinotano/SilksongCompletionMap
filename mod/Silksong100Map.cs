@@ -8,7 +8,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.14")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.15")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -150,7 +150,7 @@ public class Silksong100Map : BaseUnityPlugin
     Sprite Icon(Item it)
     {
         SavedItem s;
-        if (string.IsNullOrEmpty(it.icon) || !savedItems.TryGetValue(it.icon, out s)) return null;
+        if (string.IsNullOrEmpty(it.icon) || !savedItems.TryGetValue(it.icon.Split('|')[0], out s)) return null;
         try { return s.GetPopupIcon(); } catch { return null; }
     }
 
@@ -164,8 +164,10 @@ public class Silksong100Map : BaseUnityPlugin
             SceneData sd = SceneData.instance;
             if (sd != null && sd.PersistentBools.TryGetValue(it.keyScene, it.keyId, out data) && data.Value) return true;
         }
-        SavedItem s;
-        return it.check == "item" && savedItems != null && savedItems.TryGetValue(it.icon, out s) && ItemOwned(s);
+        if (it.check != "item" || savedItems == null || string.IsNullOrEmpty(it.icon)) return false;
+        SavedItem s;  // "A|B": the spot gives A or B depending on the game mode
+        foreach (string n in it.icon.Split('|')) if (savedItems.TryGetValue(n, out s) && ItemOwned(s)) return true;
+        return false;
     }
 
     static bool ItemOwned(SavedItem s)
@@ -174,17 +176,10 @@ public class Silksong100Map : BaseUnityPlugin
         {
             var tool = s as ToolItem; if (tool != null) return tool.IsUnlocked;
             var crest = s as ToolCrest; if (crest != null) return crest.IsUnlocked;
-            if (s.GetSavedAmount() > 0) return true;
-            // Relics and mementos keep IsCollected / IsDeposited in their save struct (still true after handing them in).
-            PropertyInfo p = s.GetType().GetProperty("SavedData", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)
-                          ?? s.GetType().GetProperty("SaveData", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
-            object data = p != null ? p.GetValue(s, null) : null;
-            if (data == null) return false;
-            foreach (string f in new[] { "IsCollected", "IsDeposited" })
-            {
-                FieldInfo fi = data.GetType().GetField(f);
-                if (fi != null && (bool)fi.GetValue(data)) return true;
-            }
+            // relics and handed-in mementos keep their own save data; SavedItem.GetSavedAmount() is not implemented for relics (logs an error)
+            var relic = s as CollectableRelic; if (relic != null) return relic.SavedData.IsCollected || relic.SavedData.IsDeposited;
+            if (s is CollectableItemMemento && PlayerData.instance.MementosDeposited.GetData(s.name).IsDeposited) return true;
+            return (s is CollectableItem || s is PlayerDataCollectable) && s.GetSavedAmount() > 0;
         }
         catch { }
         return false;

@@ -148,7 +148,7 @@ tool	-19.809	3.757	Conch Drill	Coral_Tower_01	Collectable Item Pickup Stand		Con
 memento	-19.781	3.741	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item		Coral_Caves
 ability	2.796	15.927	Pale Nails			hasSilkBossNeedle	Silk Boss Needle	item		Cradle
 mapper	-15.998	-7.918	Shakra (mapas)							Crawl
-tool	-15.622	-7.477	Shell Satchel	Crawl_01	Collectable Item Pickup - Satchel		Shell Satchel	item		Crawl
+tool	-15.622	-7.477	Dead Mans Purse	Crawl_01	Collectable Item Pickup - Satchel		Dead Mans Purse|Shell Satchel	item		Crawl
 mask	-16.626	-9.693	Fragmento de máscara	Crawl_02	Heart Piece		Heart Piece			Crawl
 rosary	-16.957	-7.382	Rosary Set Frayed	Crawl_02	Collectable Item Pickup		Rosary_Set_Frayed			Crawl
 ability	-23.310	-8.753	Santuario: Sharpdart			hasSilkCharge	Silk Charge	item		Crawl
@@ -315,7 +315,7 @@ spool	-7.057	2.164	Fragmento de carrete	Song_19_entrance	Silk Spool		Silk Spool	
 misc	-3.722	6.892	Cog Heart Pieces	Song_26	Collectable Item Pickup		Cog Heart Pieces			Song
 bench	8.205	7.749	Banco							Song
 key	9.238	7.742	Ward Key	Song_Enclave	Collectable Item Pickup	collectedWardKey	Ward Key			Song
-silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart		Aparece al derrotar al jefe de la sala	Cradle
+silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart			Cradle
 bench	22.172	-9.201	Banco							Wilds
 bench	4.785	13.112	Banco							Cradle
 map	3.507	12.962	Cradle Map	Tube_Hub	Collectable Item Pickup	HasCradleMap	Cradle Map	item		Cradle
@@ -346,7 +346,7 @@ flea	0.836	-0.404	Pulga perdida			SavedFlea_Under_21			Dentro de un barril: róm
 flea	-2.194	-0.623	Pulga perdida			SavedFlea_Under_23			Dentro de un barril: rómpelo	Under
 bench	1.400	4.228	Banco							Ward
 spool	0.895	2.718	Fragmento de carrete	Ward_01	Silk Spool		Silk Spool			Ward
-silkheart	-1.228	2.217	Corazón de seda				Silk Heart		Aparece al derrotar al jefe de la sala	Ward
+silkheart	-1.228	2.217	Corazón de seda			wardBossDefeated	Silk Heart			Ward
 relic	-1.227	3.448	Seal Chit Ward Corpse	Ward_02b	Collectable Item Pickup		Seal Chit Ward Corpse	item		Ward
 tool	3.297	3.236	Quickbind	Ward_03	Collectable Item Pickup		Quickbind	item		Ward
 relic	3.922	3.887	Seal Chit Silk Siphon	Ward_05	Collectable Item Pickup		Seal Chit Silk Siphon	item		Ward
