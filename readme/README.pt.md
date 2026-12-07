@@ -66,7 +66,7 @@ Projeto de fã, sem afiliação nem aprovação da Team Cherry. O desenho do map
 
 O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pulgas, habilidades, mapas, ferramentas, brasões, relíquias e lembranças). O painel F9 segue o idioma do jogo.
 
-**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico no log · **F9** o que falta nesta área e como conseguir · **F10** mostrar também os coletados
+**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico no log · **F9** o que falta nesta área e como conseguir
 
 ## Limitações conhecidas
 - Itens dados por missões, chefes ou diálogos sem um objeto na sala não estão no mapa (as compras estão, na aba Lojas).

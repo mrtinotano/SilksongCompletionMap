@@ -66,7 +66,7 @@ Fan-made, not affiliated with or endorsed by Team Cherry. The map art, icons and
 
 What you already have hides on its own: the mod reads your save (room flags, fleas, abilities, maps, tools, crests, relics and mementos). The F9 panel follows the game's language.
 
-**F6** markers on/off · **F7** extras · **F8** diagnostics in the log · **F9** what is missing in this area and how to get it · **F10** show collected items too
+**F6** markers on/off · **F7** extras · **F8** diagnostics in the log · **F9** what is missing in this area and how to get it
 
 ## Known limitations
 - Items given by quests, bosses or dialogue with no object in the room are not on the map (purchases are, in the Shops tab).

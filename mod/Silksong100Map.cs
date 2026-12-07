@@ -1,6 +1,6 @@
 // Silksong 100% Map — BepInEx 5 plugin.
-// Draws every 100% collectible on the in-game map with the item's own icon and hides what you already have.
-// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints. F10: also show collected.
+// Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
+// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints.
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -8,12 +8,12 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.16")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.17")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
     {
-        public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id;
+        public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id, room;
         public Vector2 pos;
         public GameObject marker;
     }
@@ -36,7 +36,8 @@ public class Silksong100Map : BaseUnityPlugin
     Dictionary<string, SavedItem> savedItems;
     GameMap map;
     GameObject root;
-    bool show = true, showExtra, showList, showCollected;
+    bool show = true, showExtra, showList;
+    HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
     float nextSearch, nextRefresh;
     Vector2 scroll;
 
@@ -49,7 +50,7 @@ public class Silksong100Map : BaseUnityPlugin
             if (p.Length < 10) continue;
             items.Add(new Item {
                 cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
-                area = p.Length > 10 ? p[10] : "", id = items.Count.ToString(),
+                area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", id = items.Count.ToString(),
                 pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture))
             });
         }
@@ -74,7 +75,6 @@ public class Silksong100Map : BaseUnityPlugin
         if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
         if (Input.GetKeyDown(KeyCode.F8)) Diag();
         if (Input.GetKeyDown(KeyCode.F9)) showList = !showList;
-        if (Input.GetKeyDown(KeyCode.F10)) { showCollected = !showCollected; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
         if (map == null && Time.unscaledTime > nextSearch)
@@ -88,9 +88,22 @@ public class Silksong100Map : BaseUnityPlugin
         if (root != null && map.gameObject.activeInHierarchy && Time.unscaledTime > nextRefresh)
         {
             nextRefresh = Time.unscaledTime + 1f;
+            LoadMapped();
             foreach (Item it in items)
-                if (it.marker) it.marker.SetActive(showCollected || !Collected(it));
+                if (it.marker) it.marker.SetActive(Pending(it));
         }
+    }
+
+    // On the map only while you lack it and its room is on your map.
+    bool Pending(Item it)
+    {
+        return !Collected(it) && (string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
+    }
+
+    void LoadMapped()
+    {
+        PlayerData pd = PlayerData.instance;
+        mapped = pd != null && pd.scenesMapped != null ? new HashSet<string>(pd.scenesMapped, System.StringComparer.OrdinalIgnoreCase) : null;
     }
 
     void Build()
@@ -103,6 +116,7 @@ public class Silksong100Map : BaseUnityPlugin
         root.SetActive(show);
         Sprite dot = MakeDot();
         LoadSavedItems();
+        LoadMapped();
 
         foreach (Item it in items)
         {
@@ -124,7 +138,7 @@ public class Silksong100Map : BaseUnityPlugin
                 ic.transform.localScale = Vector3.one * (IconSize / DotSize / side);
                 ic.transform.localPosition = new Vector3(0, 0, -0.01f);
             }
-            it.marker.SetActive(showCollected || !Collected(it));
+            it.marker.SetActive(Pending(it));
         }
     }
 
@@ -240,7 +254,7 @@ public class Silksong100Map : BaseUnityPlugin
         style.fontSize = Mathf.Max(14, Screen.height / 50);
         var pending = new List<Item>();
         foreach (Item it in items)
-            if (!Extra.Contains(it.cat) && it.area == area && !Collected(it)) pending.Add(it);
+            if (!Extra.Contains(it.cat) && it.area == area && Pending(it)) pending.Add(it);
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), GUI.skin.box);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>", style);

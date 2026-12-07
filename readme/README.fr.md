@@ -66,7 +66,7 @@ Projet de fan, non affilié à Team Cherry ni approuvé par eux. Le dessin de la
 
 Ce que vous avez déjà se masque tout seul : le mod lit votre sauvegarde (drapeaux des salles, puces, capacités, cartes, outils, emblèmes, reliques et souvenirs). Le panneau F9 suit la langue du jeu.
 
-**F6** afficher/masquer les marqueurs · **F7** extras · **F8** diagnostic dans le log · **F9** ce qui manque dans cette zone et comment l'obtenir · **F10** afficher aussi les objets récupérés
+**F6** afficher/masquer les marqueurs · **F7** extras · **F8** diagnostic dans le log · **F9** ce qui manque dans cette zone et comment l'obtenir
 
 ## Limites connues
 - Les objets donnés par des quêtes, des boss ou des dialogues sans objet dans la salle ne sont pas sur la carte (les achats oui, dans l'onglet Boutiques).

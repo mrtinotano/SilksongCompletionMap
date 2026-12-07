@@ -66,7 +66,7 @@ Proyecto de fans, sin relación con Team Cherry ni respaldado por ellos. El dibu
 
 Lo que ya tienes se oculta solo: el mod lee tu partida (banderas de sala, pulgas, habilidades, mapas, herramientas, emblemas, reliquias y recuerdos). El panel F9 sale en el idioma del juego.
 
-**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico en el log · **F9** lo que falta en esta zona y cómo conseguirlo · **F10** mostrar también lo recogido
+**F6** mostrar/ocultar marcadores · **F7** extras · **F8** diagnóstico en el log · **F9** lo que falta en esta zona y cómo conseguirlo
 
 ## Limitaciones conocidas
 - Los objetos que dan misiones, jefes o diálogos sin un objeto en la sala no están en el mapa (las compras sí, en la pestaña Tiendas).
