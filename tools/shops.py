@@ -14,7 +14,7 @@ for f in set(v[2] for v in idx.values() if v[1]=="ShopItem"):
             d=o.read_typetree(); n=d["m_Name"]; it=idx.get(str((d.get("savedItem") or d.get("item") or {}).get("m_PathID")),[None,None])
             v=next((k for k in VEND if n.startswith(k)),None)
             cat="tool" if (it[1] or "").startswith("ToolItem") else CAT.get(it[0],"map" if v=="Mapper" else "misc")
-            out.append({"vendor":VEND.get(v,"?"),"shopItem":n,"item":it[0] or n.split(" ",1)[1],"cat":cat,"cost":d.get("cost")})
+            out.append({"vendor":VEND.get(v,"?"),"shopItem":n,"item":it[0] or n.split(" ",1)[1],"cat":cat,"cost":d.get("cost"),"pd":d.get("playerDataBoolName") or None})
 out.sort(key=lambda x:(x["vendor"],x["cost"] or 0))
 json.dump(out,open(os.path.join(os.path.dirname(__file__),"..","web","data","shops.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(out))

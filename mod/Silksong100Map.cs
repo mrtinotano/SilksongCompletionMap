@@ -9,7 +9,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.2")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.3")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -41,6 +41,9 @@ public class Silksong100Map : BaseUnityPlugin
     GameMap map;
     GameObject root;
     bool show = true, showExtra, showList, showUnmapped;
+    // buyable 100% items: zones, category, save bool set on purchase, tools to check when there is none
+    class Buy { public int n; public string pd; public string[] areas, tools; }
+    readonly List<Buy> buys = new List<Buy>();
     readonly List<Wish> wishes = new List<Wish>(), active = new List<Wish>();
     readonly HashSet<int> wishItems = new HashSet<int>(), activeItems = new HashSet<int>();
     HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
@@ -80,6 +83,11 @@ public class Silksong100Map : BaseUnityPlugin
             if (texts.TryGetValue("*\tqi" + n, out si)) w.items = System.Array.ConvertAll(si.Split(','), int.Parse);
             wishes.Add(w); wishItems.UnionWith(w.items);
         }
+        for (int n = 0; texts.TryGetValue("*\tsh" + n, out st); n++)
+        {
+            string[] p = st.Split('|');
+            buys.Add(new Buy { n = n, areas = p[0].Split(','), pd = p[2], tools = p[3].Split(',') });
+        }
         Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + wishes.Count + " wishes, " + texts.Count + " texts");
     }
 
@@ -99,6 +107,8 @@ public class Silksong100Map : BaseUnityPlugin
             root = null;
         }
         if (map != null && root == null) Build();
+        // zooming the map out and in hides the map's children, ours too: keep the markers as F6 left them
+        if (root != null && root.activeSelf != show) root.SetActive(show);
         // Save data changes while playing; refresh wishes once a second, and what is hidden while the map is visible.
         if (Time.unscaledTime > nextRefresh)
         {
@@ -146,6 +156,14 @@ public class Silksong100Map : BaseUnityPlugin
     {
         PlayerData pd = PlayerData.instance;
         mapped = pd != null && pd.scenesMapped != null ? new HashSet<string>(pd.scenesMapped, System.StringComparer.OrdinalIgnoreCase) : null;
+        // a bought zone map shows all its rooms, which are not in scenesMapped until visited: ask the game
+        if (mapped != null && map != null)
+            foreach (Item it in items)
+            {
+                bool sprite;
+                if (!string.IsNullOrEmpty(it.room) && !mapped.Contains(it.room))
+                    try { if (map.HasMapForScene(it.room, out sprite)) mapped.Add(it.room); } catch { }
+            }
     }
 
     void Build()
@@ -244,6 +262,14 @@ public class Silksong100Map : BaseUnityPlugin
         return false;
     }
 
+    bool Bought(Buy b)
+    {
+        if (b.pd.Length > 0) return PdBool(b.pd);
+        SavedItem s;
+        foreach (string t in b.tools) if (savedItems != null && savedItems.TryGetValue(t, out s) && ItemOwned(s)) return true;
+        return false;
+    }
+
     static bool ItemOwned(SavedItem s)
     {
         try
@@ -308,6 +334,10 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (Item it in items)
             if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.area == area && Pending(it)) pending.Add(it);
 
+        if (savedItems == null) LoadSavedItems();  // the map may not have been opened yet
+        var shop = new List<Buy>();
+        foreach (Buy b in buys) if (System.Array.IndexOf(b.areas, area) >= 0 && !Bought(b)) shop.Add(b);
+
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>\n<size=" + (style.fontSize * 4 / 5) + "><i>" +
                         (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")) + "</i></size>", style);
@@ -318,6 +348,8 @@ public class Silksong100Map : BaseUnityPlugin
             GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) +
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
+        if (shop.Count > 0) GUILayout.Label("\n<b>" + T("shop", "In shops ({n})").Replace("{n}", shop.Count.ToString()) + "</b>", style);
+        foreach (Buy b in shop) GUILayout.Label(T("s" + b.n, ""), style);
         if (active.Count > 0) GUILayout.Label("\n<b>" + T("wishes", "Wishes ({n})").Replace("{n}", active.Count.ToString()) + "</b>", style);
         foreach (Wish w in active)
             GUILayout.Label("<b>" + T("q" + w.n, w.steps[w.steps.Length - 1]) + "</b>\n    " + T("qh" + w.n, ""), style);
@@ -335,7 +367,7 @@ public class Silksong100Map : BaseUnityPlugin
         Debug.Log("[Silksong100Map] lang=" + T("pending", "?"));
         Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " pos=" + t.position.ToString("F3") +
                   " lossy=" + t.lossyScale.ToString("F3") + " markers=" + root.transform.childCount + " withIcon=" + icons + " collected=" + hidden +
-                  " savedItems=" + (savedItems == null ? 0 : savedItems.Count));
+                  " savedItems=" + (savedItems == null ? 0 : savedItems.Count) + " mapped=" + (mapped == null ? -1 : mapped.Count));
         foreach (Item it in items)
             if (it.marker && it.marker.activeSelf)
                 Debug.Log("[Silksong100Map] visible " + it.cat + " | " + it.name + " | " + it.keyScene + "/" + it.keyId + " | pd=" + it.pd + " | icon=" + it.icon + " | check=" + it.check);

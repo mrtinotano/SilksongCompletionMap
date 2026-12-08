@@ -5,6 +5,7 @@
 "item": "Shard Pouch",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_SHARD_POUCH",
 "img": "Shard Pouch"
 },
@@ -14,6 +15,7 @@
 "item": "Architect Key",
 "cat": "misc",
 "cost": 110,
+"pd": "PurchasedArchitectKey",
 "nk": "UI/INV_NAME_ARCHITECT_KEY",
 "img": "Architect Key"
 },
@@ -23,6 +25,7 @@
 "item": "WebShot Architect",
 "cat": "tool",
 "cost": 130,
+"pd": null,
 "nk": "Tools/SILKSHOT_NAME",
 "img": "WebShot Architect"
 },
@@ -32,6 +35,7 @@
 "item": "Scuttlebrace",
 "cat": "tool",
 "cost": 140,
+"pd": null,
 "nk": "Tools/SCUTTLEBRACE_NAME",
 "img": "Scuttlebrace"
 },
@@ -41,6 +45,7 @@
 "item": "Brolly Spike",
 "cat": "tool",
 "cost": 230,
+"pd": null,
 "nk": "Tools/BROLLYSPIKE_NAME",
 "img": "Brolly Spike"
 },
@@ -50,6 +55,7 @@
 "item": "Cogwork Saw",
 "cat": "tool",
 "cost": 360,
+"pd": null,
 "nk": "Tools/COGWORK_SAW_NAME",
 "img": "Cogwork Saw"
 },
@@ -59,6 +65,7 @@
 "item": "Tool Kit Pickup",
 "cat": "kit",
 "cost": 450,
+"pd": "PurchasedArchitectToolKit",
 "nk": "UI/INV_MSG_TOOLKIT",
 "img": "Tool Kit Pickup"
 },
@@ -68,6 +75,7 @@
 "item": "Multibind",
 "cat": "tool",
 "cost": 120,
+"pd": null,
 "nk": "Tools/MULTIBIND_NAME",
 "img": "Multibind"
 },
@@ -77,6 +85,7 @@
 "item": "Furnishing Lights",
 "cat": "misc",
 "cost": 320,
+"pd": "BelltownFurnishingFairyLights",
 "nk": "Belltown/SHOP_ITEM_FURNISHING_LIGHTS_NAME",
 "img": "Bellhart Furnishing Lights"
 },
@@ -86,6 +95,7 @@
 "item": "Crest Socket Unlocker",
 "cat": "locket",
 "cost": 330,
+"pd": "PurchasedBelltownMemoryLocket",
 "nk": "UI/INV_NAME_CREST_SOCKET",
 "img": "Crest Socket Unlocker"
 },
@@ -95,6 +105,7 @@
 "item": "Furnishing Desk",
 "cat": "misc",
 "cost": 380,
+"pd": "BelltownFurnishingDesk",
 "nk": "Belltown/SHOP_ITEM_FURNISHING_DESK_NAME",
 "img": "Bellhart Furnishing Desk"
 },
@@ -104,6 +115,7 @@
 "item": "Furnishing Gramaphone",
 "cat": "misc",
 "cost": 490,
+"pd": "BelltownFurnishingGramaphone",
 "nk": "Belltown/SHOP_ITEM_FURNISHING_GRAMAPHONE_NAME",
 "img": "Bellhart Furnishing Gramaphone"
 },
@@ -113,6 +125,7 @@
 "item": "Furnishing Paint",
 "cat": "misc",
 "cost": 520,
+"pd": null,
 "nk": "Belltown/SHOP_ITEM_FURNISHING_PAINT_NAME",
 "img": "Bellhart Furnishing Paint"
 },
@@ -122,6 +135,7 @@
 "item": "Furnishing Spa",
 "cat": "misc",
 "cost": 1100,
+"pd": "BelltownFurnishingSpa",
 "nk": "Belltown/SHOP_ITEM_FURNISHING_SPA_NAME",
 "img": "Bellhart Furnishing Spa"
 },
@@ -131,6 +145,7 @@
 "item": "Tack",
 "cat": "tool",
 "cost": 90,
+"pd": null,
 "nk": "Tools/TACK_NAME",
 "img": "Tack"
 },
@@ -140,6 +155,7 @@
 "item": "Shard Pouch",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_SHARD_POUCH",
 "img": "Shard Pouch"
 },
@@ -149,6 +165,7 @@
 "item": "Lava Charm",
 "cat": "tool",
 "cost": 110,
+"pd": null,
 "nk": "Tools/LAVA_CHARM_NAME",
 "img": "Lava Charm"
 },
@@ -158,6 +175,7 @@
 "item": "Sting Shard",
 "cat": "tool",
 "cost": 140,
+"pd": null,
 "nk": "Tools/STING_SHARD_NAME",
 "img": "Sting Shard"
 },
@@ -167,6 +185,7 @@
 "item": "Tool Kit Pickup",
 "cat": "kit",
 "cost": 180,
+"pd": "PurchasedForgeToolKit",
 "nk": "UI/INV_MSG_TOOLKIT",
 "img": "Tool Kit Pickup"
 },
@@ -176,6 +195,7 @@
 "item": "WebShot Forge",
 "cat": "tool",
 "cost": 240,
+"pd": null,
 "nk": "Tools/SILKSHOT_NAME",
 "img": "WebShot Forge"
 },
@@ -185,6 +205,7 @@
 "item": "Rosary_Set_Medium",
 "cat": "misc",
 "cost": 50,
+"pd": null,
 "nk": "UI/INV_NAME_COIN_SET_M",
 "img": "Rosary_Set_Medium"
 },
@@ -194,6 +215,7 @@
 "item": "Shard Pouch",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_SHARD_POUCH",
 "img": "Shard Pouch"
 },
@@ -203,6 +225,7 @@
 "item": "Tool Pouch Pickup",
 "cat": "pouch",
 "cost": 250,
+"pd": "PurchasedBelltownToolPouch",
 "nk": "UI/INV_NAME_TOOLPOUCH",
 "img": "Tool Pouch Pickup"
 },
@@ -212,6 +235,7 @@
 "item": "Silk Spool",
 "cat": "spool",
 "cost": 270,
+"pd": "PurchasedBelltownSpoolSegment",
 "nk": "UI/SHOP_SPOOL_SEGMENT_NAME",
 "img": "Silk Spool"
 },
@@ -221,6 +245,7 @@
 "item": "Rosary_Set_Small",
 "cat": "misc",
 "cost": 50,
+"pd": null,
 "nk": "UI/INV_NAME_COIN_SET_S",
 "img": "Rosary_Set_Small"
 },
@@ -230,6 +255,7 @@
 "item": "Tool Metal",
 "cat": "craftmetal",
 "cost": 120,
+"pd": "PurchasedBonebottomToolMetal",
 "nk": "UI/INV_NAME_TOOL_METAL",
 "img": "Tool Metal"
 },
@@ -239,6 +265,7 @@
 "item": "Rosary Magnet",
 "cat": "tool",
 "cost": 220,
+"pd": null,
 "nk": "Tools/ROSARY_MAGNET_NAME",
 "img": "Rosary Magnet"
 },
@@ -248,6 +275,7 @@
 "item": "Tool Pouch Pickup",
 "cat": "pouch",
 "cost": 220,
+"pd": "PurchasedPilgrimsRestToolPouch",
 "nk": "UI/INV_NAME_TOOLPOUCH",
 "img": "Tool Pouch Pickup"
 },
@@ -257,6 +285,7 @@
 "item": "Psalm Cylinder Grindle",
 "cat": "misc",
 "cost": 240,
+"pd": null,
 "nk": "UI/INV_NAME_R_PSALM_CYL",
 "img": "Psalm Cylinder Grindle"
 },
@@ -266,6 +295,7 @@
 "item": "Crest Socket Unlocker",
 "cat": "locket",
 "cost": 250,
+"pd": "PurchasedPilgrimsRestMemoryLocket",
 "nk": "UI/INV_NAME_CREST_SOCKET",
 "img": "Crest Socket Unlocker"
 },
@@ -275,6 +305,7 @@
 "item": "Magnetite Dice",
 "cat": "tool",
 "cost": 300,
+"pd": null,
 "nk": "Tools/MAGNETITE_DICE_NAME",
 "img": "Magnetite Dice"
 },
@@ -284,6 +315,7 @@
 "item": "Heart Piece",
 "cat": "mask",
 "cost": 320,
+"pd": "PurchasedBonebottomHeartPiece",
 "nk": "UI/SHOP_SHELLFRAG_NAME",
 "img": "Heart Piece"
 },
@@ -293,6 +325,7 @@
 "item": "Thief Charm",
 "cat": "tool",
 "cost": 350,
+"pd": null,
 "nk": "Tools/THIEF_CHARM_NAME",
 "img": "Thief Charm"
 },
@@ -302,6 +335,7 @@
 "item": "Simple Key",
 "cat": "misc",
 "cost": 600,
+"pd": "PurchasedBonebottomFaithToken",
 "nk": "UI/INV_NAME_TOKEN_FAITH",
 "img": "Simple Key"
 },
@@ -311,6 +345,7 @@
 "item": "Silk Spool",
 "cat": "spool",
 "cost": 680,
+"pd": "purchasedGrindleSpoolPiece",
 "nk": "UI/SHOP_SPOOL_SEGMENT_NAME",
 "img": "Silk Spool"
 },
@@ -320,6 +355,7 @@
 "item": "Tool Kit Pickup",
 "cat": "kit",
 "cost": 700,
+"pd": "purchasedGrindleToolKit",
 "nk": "UI/INV_MSG_TOOLKIT",
 "img": "Tool Kit Pickup"
 },
@@ -329,6 +365,7 @@
 "item": "Thief Claw",
 "cat": "tool",
 "cost": 740,
+"pd": null,
 "nk": "Tools/THIEF_CLAW_NAME",
 "img": "Thief Claw"
 },
@@ -338,6 +375,7 @@
 "item": "Reserve Bind",
 "cat": "tool",
 "cost": 800,
+"pd": null,
 "nk": "Tools/RESERVE_BIND_NAME",
 "img": "Reserve Bind"
 },
@@ -347,6 +385,7 @@
 "item": "Rosary_Set_Small",
 "cat": "misc",
 "cost": 50,
+"pd": null,
 "nk": "UI/INV_NAME_COIN_SET_S",
 "img": "Rosary_Set_Small"
 },
@@ -356,6 +395,7 @@
 "item": "Seal Chit City Merchant",
 "cat": "misc",
 "cost": 180,
+"pd": null,
 "nk": "UI/INV_NAME_R_SEAL_CHIT",
 "img": "Seal Chit City Merchant"
 },
@@ -365,6 +405,7 @@
 "item": "Tool Metal",
 "cat": "craftmetal",
 "cost": 180,
+"pd": "MerchantEnclaveToolMetal",
 "nk": "UI/INV_NAME_TOOL_METAL",
 "img": "Tool Metal"
 },
@@ -374,6 +415,7 @@
 "item": "Ward Key",
 "cat": "misc",
 "cost": 220,
+"pd": "MerchantEnclaveWardKey",
 "nk": "UI/INV_NAME_WARD_KEY",
 "img": "Ward Key"
 },
@@ -383,6 +425,7 @@
 "item": "Musician Charm",
 "cat": "tool",
 "cost": 320,
+"pd": null,
 "nk": "Tools/MUSICIAN_CHARM_NAME",
 "img": "Musician Charm"
 },
@@ -392,6 +435,7 @@
 "item": "Wallcling",
 "cat": "tool",
 "cost": 350,
+"pd": null,
 "nk": "Tools/WALLCLING_NAME",
 "img": "Wallcling"
 },
@@ -401,6 +445,7 @@
 "item": "Silk Spool",
 "cat": "spool",
 "cost": 500,
+"pd": "MerchantEnclaveSpoolPiece",
 "nk": "UI/SHOP_SPOOL_SEGMENT_NAME",
 "img": "Silk Spool"
 },
@@ -410,6 +455,7 @@
 "item": "Simple Key",
 "cat": "misc",
 "cost": 650,
+"pd": "MerchantEnclaveSimpleKey",
 "nk": "UI/INV_NAME_TOKEN_FAITH",
 "img": "Simple Key"
 },
@@ -419,6 +465,7 @@
 "item": "Spool Extender",
 "cat": "tool",
 "cost": 720,
+"pd": null,
 "nk": "Tools/SPOOL_EXTENDER_NAME",
 "img": "Spool Extender"
 },
@@ -428,6 +475,7 @@
 "item": "Heart Piece",
 "cat": "mask",
 "cost": 750,
+"pd": "MerchantEnclaveShellFragment",
 "nk": "UI/SHOP_SHELLFRAG_NAME",
 "img": "Heart Piece"
 },
@@ -437,6 +485,7 @@
 "item": "Shard Pouch",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_SHARD_POUCH",
 "img": "Shard Pouch"
 },
@@ -446,6 +495,7 @@
 "item": "Curve Claws",
 "cat": "tool",
 "cost": 140,
+"pd": null,
 "nk": "Tools/CURVE_CLAWS_NAME",
 "img": "Curve Claws"
 },
@@ -455,6 +505,7 @@
 "item": "Fractured Mask",
 "cat": "tool",
 "cost": 260,
+"pd": null,
 "nk": "Tools/FRACTURED_MASK_NAME",
 "img": "Fractured Mask"
 },
@@ -464,6 +515,7 @@
 "item": "Rosary_Set_Small",
 "cat": "misc",
 "cost": 50,
+"pd": null,
 "nk": "UI/INV_NAME_COIN_SET_S",
 "img": "Rosary_Set_Small"
 },
@@ -473,6 +525,7 @@
 "item": "Shard Pouch",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_SHARD_POUCH",
 "img": "Shard Pouch"
 },
@@ -482,6 +535,7 @@
 "item": "Crest Socket Unlocker",
 "cat": "locket",
 "cost": 150,
+"pd": "PurchasedPilgrimsRestMemoryLocket",
 "nk": "UI/INV_NAME_CREST_SOCKET",
 "img": "Crest Socket Unlocker"
 },
@@ -491,6 +545,7 @@
 "item": "Weighted Anklet",
 "cat": "tool",
 "cost": 160,
+"pd": null,
 "nk": "Tools/WEIGHTED_ANKLET_NAME",
 "img": "Weighted Anklet"
 },
@@ -500,6 +555,7 @@
 "item": "Tool Pouch Pickup",
 "cat": "pouch",
 "cost": 220,
+"pd": "PurchasedPilgrimsRestToolPouch",
 "nk": "UI/INV_NAME_TOOLPOUCH",
 "img": "Tool Pouch Pickup"
 },
@@ -509,6 +565,7 @@
 "item": "Tool Metal",
 "cat": "craftmetal",
 "cost": 60,
+"pd": "PurchasedBonebottomToolMetal",
 "nk": "UI/INV_NAME_TOOL_METAL",
 "img": "Tool Metal"
 },
@@ -518,6 +575,7 @@
 "item": "Rosary_Set_Small",
 "cat": "misc",
 "cost": 100,
+"pd": null,
 "nk": "UI/INV_NAME_COIN_SET_S",
 "img": "Rosary_Set_Small"
 },
@@ -527,6 +585,7 @@
 "item": "Rosary Magnet",
 "cat": "tool",
 "cost": 120,
+"pd": null,
 "nk": "Tools/ROSARY_MAGNET_NAME",
 "img": "Rosary Magnet"
 },
@@ -536,6 +595,7 @@
 "item": "Heart Piece",
 "cat": "mask",
 "cost": 300,
+"pd": "PurchasedBonebottomHeartPiece",
 "nk": "UI/SHOP_SHELLFRAG_NAME",
 "img": "Heart Piece"
 },
@@ -545,6 +605,7 @@
 "item": "Simple Key",
 "cat": "misc",
 "cost": 500,
+"pd": "PurchasedBonebottomFaithToken",
 "nk": "UI/INV_NAME_TOKEN_FAITH",
 "img": "Simple Key"
 },
@@ -554,6 +615,7 @@
 "item": "Bellhart Map",
 "cat": "map",
 "cost": 40,
+"pd": "HasBellhartMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_BELLHART_NAME",
 "img": "Mapper Bellhart Map"
 },
@@ -563,6 +625,7 @@
 "item": "Map Marker B",
 "cat": "map",
 "cost": 40,
+"pd": "hasMarker_b",
 "nk": "Wanderers/MAPPER_ITEM_MARKER_B_NAME",
 "img": "Mapper Map Marker B"
 },
@@ -572,6 +635,7 @@
 "item": "Moss Grotto Map",
 "cat": "map",
 "cost": 40,
+"pd": "HasMossGrottoMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_MOSSGROTTO_NAME",
 "img": "Mapper Moss Grotto Map"
 },
@@ -581,6 +645,7 @@
 "item": "Peak Map",
 "cat": "map",
 "cost": 40,
+"pd": "HasPeakMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_PEAK_NAME",
 "img": "Mapper Peak Map"
 },
@@ -590,6 +655,7 @@
 "item": "Map Marker A",
 "cat": "map",
 "cost": 40,
+"pd": "hasMarker_a",
 "nk": "Wanderers/MAPPER_ITEM_MARKER_A_NAME",
 "img": "Mapper Map Marker A"
 },
@@ -599,6 +665,7 @@
 "item": "Wilds Map",
 "cat": "map",
 "cost": 50,
+"pd": "HasWildsMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_WILDS_NAME",
 "img": "Mapper Wilds Map"
 },
@@ -608,6 +675,7 @@
 "item": "Quill",
 "cat": "map",
 "cost": 50,
+"pd": "hasQuill",
 "nk": "Wanderers/MAPPER_ITEM_QUILL_NAME",
 "img": "Quill"
 },
@@ -617,6 +685,7 @@
 "item": "Docks Map",
 "cat": "map",
 "cost": 50,
+"pd": "HasDocksMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_DOCKS_NAME",
 "img": "Mapper Docks Map"
 },
@@ -626,6 +695,7 @@
 "item": "Boneforest Map",
 "cat": "map",
 "cost": 50,
+"pd": "HasBoneforestMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_BONEFOREST_NAME",
 "img": "Mapper Boneforest Map"
 },
@@ -635,6 +705,7 @@
 "item": "Bench Map Pin",
 "cat": "map",
 "cost": 60,
+"pd": "hasPinBench",
 "nk": "Wanderers/MAPPER_ITEM_PIN_BENCH_NAME",
 "img": "Mapper Bench Map Pin"
 },
@@ -644,6 +715,7 @@
 "item": "Bellway Map Pin",
 "cat": "map",
 "cost": 60,
+"pd": "hasPinStag",
 "nk": "Wanderers/MAPPER_ITEM_PIN_BELLWAY_NAME",
 "img": "Mapper Bellway Map Pin"
 },
@@ -653,6 +725,7 @@
 "item": "Map Marker C",
 "cat": "map",
 "cost": 60,
+"pd": "hasMarker_c",
 "nk": "Wanderers/MAPPER_ITEM_MARKER_C_NAME",
 "img": "Mapper Map Marker C"
 },
@@ -662,6 +735,7 @@
 "item": "Greymoor Map",
 "cat": "map",
 "cost": 70,
+"pd": "HasGreymoorMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_GREYMOOR_NAME",
 "img": "Mapper Greymoor Map"
 },
@@ -671,6 +745,7 @@
 "item": "Shellwood Map",
 "cat": "map",
 "cost": 70,
+"pd": "HasShellwoodMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_SHELLWOOD_NAME",
 "img": "Mapper Shellwood Map"
 },
@@ -680,6 +755,7 @@
 "item": "Crawl Map",
 "cat": "map",
 "cost": 70,
+"pd": "HasCrawlMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_CRAWL_NAME",
 "img": "Mapper Crawl Map"
 },
@@ -689,6 +765,7 @@
 "item": "Hunters Nest Map",
 "cat": "map",
 "cost": 70,
+"pd": "HasHuntersNestMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_HUNTERSNEST_NAME",
 "img": "Mapper Hunters Nest Map"
 },
@@ -698,6 +775,7 @@
 "item": "JudgeSteps Map",
 "cat": "map",
 "cost": 70,
+"pd": "HasJudgeStepsMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_JUDGESTEPS_NAME",
 "img": "Mapper JudgeSteps Map"
 },
@@ -707,6 +785,7 @@
 "item": "Compass",
 "cat": "tool",
 "cost": 70,
+"pd": null,
 "nk": "Tools/COMPASS_NAME",
 "img": "Compass"
 },
@@ -716,6 +795,7 @@
 "item": "Tube Map Pin",
 "cat": "map",
 "cost": 80,
+"pd": "hasPinTube",
 "nk": "Wanderers/MAPPER_ITEM_TUBE_PIN_NAME",
 "img": "Mapper Tube Map Pin"
 },
@@ -725,6 +805,7 @@
 "item": "Shop Map Pin",
 "cat": "map",
 "cost": 80,
+"pd": "hasPinShop",
 "nk": "Wanderers/MAPPER_ITEM_PIN_SHOP_NAME",
 "img": "Mapper Shop Map Pin"
 },
@@ -734,6 +815,7 @@
 "item": "Coral Caverns Map",
 "cat": "map",
 "cost": 90,
+"pd": "HasCoralMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_CORALCAVERNS_NAME",
 "img": "Mapper Coral Caverns Map"
 },
@@ -743,6 +825,7 @@
 "item": "Shadow Map",
 "cat": "map",
 "cost": 90,
+"pd": "HasSwampMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_SHADOW_NAME",
 "img": "Mapper Shadow Map"
 },
@@ -752,6 +835,7 @@
 "item": "Dustpens Map",
 "cat": "map",
 "cost": 90,
+"pd": "HasDustpensMap",
 "nk": "Wanderers/MAPPER_ITEM_MAP_DUSTPENS_NAME",
 "img": "Mapper Dustpens Map"
 },
@@ -761,6 +845,7 @@
 "item": "Map Marker D",
 "cat": "map",
 "cost": 90,
+"pd": "hasMarker_d",
 "nk": "Wanderers/MAPPER_ITEM_MARKER_D_NAME",
 "img": "Mapper Map Marker D"
 },
@@ -770,6 +855,7 @@
 "item": "Map Marker E",
 "cat": "map",
 "cost": 120,
+"pd": "hasMarker_e",
 "nk": "Wanderers/MAPPER_ITEM_MARKER_E_NAME",
 "img": "Mapper Map Marker E"
 }

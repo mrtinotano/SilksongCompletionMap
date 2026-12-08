@@ -900,6 +900,47 @@ ES	q52	Cambio de era
 ES	qh52	Con Vuelo sedeño, lee la tablilla de Conductos Putrefactos (sobre Pulgatopía). Toca el Agujolín junto a las setas en orden: bajo Capilla en Ruinas, sobre Valle Óseo, borde este de Campos Lejanos, Páramo Gris bajo Espesura Fatua, junto a la arena de Pecadora Original en La Losa, Monte Fay y Cuevas Fronterizas.
 ES	q53	Vasallo perdido
 ES	qh53	Solo en Alma de acero. Zi está en Escalones Ajados. Visita 3 de los 6 lugares de descanso: Valle Óseo, Campos Lejanos, Bosque Coraza, Altos Salones, Arenas de Karak y Conductos Putrefactos; luego vuelve con Zi. · Recompensa: Piedra de brote
+ES	s0	Honda sedeña · Duodécimo Arquitecto · 130 rosarios
+ES	s1	Brazada de desliz · Duodécimo Arquitecto · 140 rosarios
+ES	s2	Anillo de dientes de sierra · Duodécimo Arquitecto · 230 rosarios
+ES	s3	Rueda mecánica · Duodécimo Arquitecto · 360 rosarios
+ES	s4	Kit de fabricación · Duodécimo Arquitecto · 450 rosarios
+ES	s5	Multihuso · Campanilla · 120 rosarios
+ES	s6	Relicario de memorias · Campanilla · 330 rosarios
+ES	s7	Tachuelas · Hija de la Forja · 90 rosarios
+ES	s8	Campana magmática · Hija de la Forja · 110 rosarios
+ES	s9	Aguijón cortante · Hija de la Forja · 140 rosarios
+ES	s10	Kit de fabricación · Hija de la Forja · 180 rosarios
+ES	s11	Honda sedeña · Hija de la Forja · 240 rosarios
+ES	s12	Bolsa de herramientas · Frey · 250 rosarios
+ES	s13	Fragmento de carrete · Frey · 270 rosarios
+ES	s14	Metal artesano · Grindle · 120 rosarios
+ES	s15	Broche de magnetita · Grindle · 220 rosarios
+ES	s16	Bolsa de herramientas · Grindle · 220 rosarios
+ES	s17	Relicario de memorias · Grindle · 250 rosarios
+ES	s18	Dados de magnetita · Grindle · 300 rosarios
+ES	s19	Fragmento de máscara · Grindle · 320 rosarios
+ES	s20	Marca de ladrón · Grindle · 350 rosarios
+ES	s21	Fragmento de carrete · Grindle · 680 rosarios
+ES	s22	Kit de fabricación · Grindle · 700 rosarios
+ES	s23	Pico hurgón · Grindle · 740 rosarios
+ES	s24	Reserva sedeña · Grindle · 800 rosarios
+ES	s25	Metal artesano · Jubilana · 180 rosarios
+ES	s26	Cuerdas arácnidas · Jubilana · 320 rosarios
+ES	s27	Agarre del ascendente · Jubilana · 350 rosarios
+ES	s28	Fragmento de carrete · Jubilana · 500 rosarios
+ES	s29	Extensor de carrete · Jubilana · 720 rosarios
+ES	s30	Fragmento de máscara · Jubilana · 750 rosarios
+ES	s31	Garracurva · Skarr Moteado · 140 rosarios
+ES	s32	Máscara fracturada · Skarr Moteado · 260 rosarios
+ES	s33	Relicario de memorias · Mort · 150 rosarios
+ES	s34	Cinturón lastrado · Mort · 160 rosarios
+ES	s35	Bolsa de herramientas · Mort · 220 rosarios
+ES	s36	Metal artesano · Pebb · 60 rosarios
+ES	s37	Broche de magnetita · Pebb · 120 rosarios
+ES	s38	Fragmento de máscara · Pebb · 300 rosarios
+ES	s39	Brújula · Shakra · 70 rosarios
+ES	shop	En tienda ({n})
 ES	wishes	Deseos en curso ({n})
 ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
 ES	f10off	F10: mostrar también salas que aún no has descubierto (desactivado)
@@ -1805,6 +1846,47 @@ EN	q52	Passing of the Age
 EN	qh52	With Silk Soar, read the tablet in Putrified Ducts (above Fleatopia). Play the Needolin by the mushrooms in order: below Ruined Chapel, above Bone Bottom, east edge of Far Fields, Greymoor below Wisp Thicket, outside the First Sinner arena in The Slab, Mount Fay and Border Caves.
 EN	q53	A Vassal Lost
 EN	qh53	Steel Soul only. Zi is in Blasted Steps. Visit 3 of the 6 resting sites: Bone Bottom, Far Fields, Shellwood, High Halls, Sands of Karak and Putrified Ducts; then return to Zi. · Reward: Growstone
+EN	s0	Silkshot · Twelfth Architect · 130 rosaries
+EN	s1	Scuttlebrace · Twelfth Architect · 140 rosaries
+EN	s2	Sawtooth Circlet · Twelfth Architect · 230 rosaries
+EN	s3	Cogwork Wheel · Twelfth Architect · 360 rosaries
+EN	s4	Crafting Kit · Twelfth Architect · 450 rosaries
+EN	s5	Multibinder · Bellhart · 120 rosaries
+EN	s6	Memory Locket · Bellhart · 330 rosaries
+EN	s7	Tacks · Forge Daughter · 90 rosaries
+EN	s8	Magma Bell · Forge Daughter · 110 rosaries
+EN	s9	Sting Shard · Forge Daughter · 140 rosaries
+EN	s10	Crafting Kit · Forge Daughter · 180 rosaries
+EN	s11	Silkshot · Forge Daughter · 240 rosaries
+EN	s12	Tool Pouch · Frey · 250 rosaries
+EN	s13	Spool Fragment · Frey · 270 rosaries
+EN	s14	Craftmetal · Grindle · 120 rosaries
+EN	s15	Magnetite Brooch · Grindle · 220 rosaries
+EN	s16	Tool Pouch · Grindle · 220 rosaries
+EN	s17	Memory Locket · Grindle · 250 rosaries
+EN	s18	Magnetite Dice · Grindle · 300 rosaries
+EN	s19	Mask Shard · Grindle · 320 rosaries
+EN	s20	Thief’s Mark · Grindle · 350 rosaries
+EN	s21	Spool Fragment · Grindle · 680 rosaries
+EN	s22	Crafting Kit · Grindle · 700 rosaries
+EN	s23	Snitch Pick · Grindle · 740 rosaries
+EN	s24	Reserve Bind · Grindle · 800 rosaries
+EN	s25	Craftmetal · Jubilana · 180 rosaries
+EN	s26	Spider Strings · Jubilana · 320 rosaries
+EN	s27	Ascendant’s Grip · Jubilana · 350 rosaries
+EN	s28	Spool Fragment · Jubilana · 500 rosaries
+EN	s29	Spool Extender · Jubilana · 720 rosaries
+EN	s30	Mask Shard · Jubilana · 750 rosaries
+EN	s31	Curveclaw · Mottled Skarr · 140 rosaries
+EN	s32	Fractured Mask · Mottled Skarr · 260 rosaries
+EN	s33	Memory Locket · Mort · 150 rosaries
+EN	s34	Weighted Belt · Mort · 160 rosaries
+EN	s35	Tool Pouch · Mort · 220 rosaries
+EN	s36	Craftmetal · Pebb · 60 rosaries
+EN	s37	Magnetite Brooch · Pebb · 120 rosaries
+EN	s38	Mask Shard · Pebb · 300 rosaries
+EN	s39	Compass · Shakra · 70 rosaries
+EN	shop	In shops ({n})
 EN	wishes	Wishes in progress ({n})
 EN	f10on	F10: also showing rooms you have not discovered yet (on)
 EN	f10off	F10: also show rooms you have not discovered yet (off)
@@ -2710,6 +2792,47 @@ FR	q52	Passage des âges
 FR	qh52	Avec Élan de soie, lis la tablette de Conduits Putrides (au-dessus de Pucetopie). Joue de l'Aiguilline près des champignons dans l'ordre : sous Ancienne Chapelle, au-dessus de Gouffre d’os, bord est de Terres Lointaines, Sombrevale sous Bosquet de Feu Follet, devant l'arène de Péché Originel à Le Bloc, Mont Fay et Lisière des Cavernes.
 FR	q53	Le serviteur disparu
 FR	qh53	Uniquement en Âme d’acier. Zi est à Marches Érodées. Visite 3 des 6 lieux de repos : Gouffre d’os, Terres Lointaines, Coquibois, Grandes Galeries, Sables Karak et Conduits Putrides ; puis retourne voir Zi. · Récompense: Pierre régénérante
+FR	s0	Tire-soie · Douzième Architecte · 130 chapelets
+FR	s1	Broclet · Douzième Architecte · 140 chapelets
+FR	s2	Ceinture à dents-de-scie · Douzième Architecte · 230 chapelets
+FR	s3	Roue mécanique · Douzième Architecte · 360 chapelets
+FR	s4	Kit de fabrication · Douzième Architecte · 450 chapelets
+FR	s5	Multisoie · Clochelle · 120 chapelets
+FR	s6	Médaillon de souvenir · Clochelle · 330 chapelets
+FR	s7	Pointes d’acier · Fille De La Forge · 90 chapelets
+FR	s8	Cloche de magma · Fille De La Forge · 110 chapelets
+FR	s9	Mortaille · Fille De La Forge · 140 chapelets
+FR	s10	Kit de fabrication · Fille De La Forge · 180 chapelets
+FR	s11	Tire-soie · Fille De La Forge · 240 chapelets
+FR	s12	Sac à outils · Frey · 250 chapelets
+FR	s13	Fragment de bobine · Frey · 270 chapelets
+FR	s14	Métal artisanal · Grindle · 120 chapelets
+FR	s15	Broche magnétite · Grindle · 220 chapelets
+FR	s16	Sac à outils · Grindle · 220 chapelets
+FR	s17	Médaillon de souvenir · Grindle · 250 chapelets
+FR	s18	Dés de magnétite · Grindle · 300 chapelets
+FR	s19	Fragment de masque · Grindle · 320 chapelets
+FR	s20	Marque du voleur · Grindle · 350 chapelets
+FR	s21	Fragment de bobine · Grindle · 680 chapelets
+FR	s22	Kit de fabrication · Grindle · 700 chapelets
+FR	s23	Serrepince · Grindle · 740 chapelets
+FR	s24	Réserve de soie · Grindle · 800 chapelets
+FR	s25	Métal artisanal · Jubilana · 180 chapelets
+FR	s26	Fil d’araignée · Jubilana · 320 chapelets
+FR	s27	Griffe du grimpeur · Jubilana · 350 chapelets
+FR	s28	Fragment de bobine · Jubilana · 500 chapelets
+FR	s29	Extenseur de bobine · Jubilana · 720 chapelets
+FR	s30	Fragment de masque · Jubilana · 750 chapelets
+FR	s31	Courbe-serre · Skarr Tacheté · 140 chapelets
+FR	s32	Masque fissuré · Skarr Tacheté · 260 chapelets
+FR	s33	Médaillon de souvenir · Mott · 150 chapelets
+FR	s34	Anneau lourd · Mott · 160 chapelets
+FR	s35	Sac à outils · Mott · 220 chapelets
+FR	s36	Métal artisanal · Pebb · 60 chapelets
+FR	s37	Broche magnétite · Pebb · 120 chapelets
+FR	s38	Fragment de masque · Pebb · 300 chapelets
+FR	s39	Boussole · Shakra · 70 chapelets
+FR	shop	En boutique ({n})
 FR	wishes	Vœux en cours ({n})
 FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
 FR	f10off	F10 : afficher aussi les salles pas encore découvertes (désactivé)
@@ -3615,6 +3738,47 @@ DE	q52	Das Ende einer Ära
 DE	qh52	Mit Seidenaufschwung lies die Tafel in Verseuchtes Aquädukt (über Flohtopia). Spiel die Nadoline der Reihe nach bei den Pilzen: unter Ruinierte Kapelle, über Knochengrund, Ostrand von Weite Felder, Graumoor unter Irrwisch- Dickicht, vor der Arena von Ursünderin in Der Brocken, Feiberg und Grenzhöhlen.
 DE	q53	Ein verlorener Vasall
 DE	qh53	Nur in Seele aus Stahl. Zi ist in Windgepeitschte Stufen. Besuche 3 der 6 Ruhestätten: Knochengrund, Weite Felder, Schalenwald, Hohe Hallen, Sande von Karak und Verseuchtes Aquädukt; dann kehr zu Zi zurück. · Belohnung: Wuchsstein
+DE	s0	Seidenschuss · Zwölfter Architekt · 130 Rosenkränze
+DE	s1	Krabbelklammer · Zwölfter Architekt · 140 Rosenkränze
+DE	s2	Sägezahn-Reif · Zwölfter Architekt · 230 Rosenkränze
+DE	s3	Räderwerk-Säge · Zwölfter Architekt · 360 Rosenkränze
+DE	s4	Fertigungssatz · Zwölfter Architekt · 450 Rosenkränze
+DE	s5	Multibinder · Glockenherz · 120 Rosenkränze
+DE	s6	Erinnerungsmedaillon · Glockenherz · 330 Rosenkränze
+DE	s7	Reißzwecken · Schmiedetochter · 90 Rosenkränze
+DE	s8	Magmaglocke · Schmiedetochter · 110 Rosenkränze
+DE	s9	Stachelsplitter · Schmiedetochter · 140 Rosenkränze
+DE	s10	Fertigungssatz · Schmiedetochter · 180 Rosenkränze
+DE	s11	Seidenschuss · Schmiedetochter · 240 Rosenkränze
+DE	s12	Werkzeugtasche · Frey · 250 Rosenkränze
+DE	s13	Spulenfragment · Frey · 270 Rosenkränze
+DE	s14	Fertigungsmetall · Grindle · 120 Rosenkränze
+DE	s15	Magnetit-Brosche · Grindle · 220 Rosenkränze
+DE	s16	Werkzeugtasche · Grindle · 220 Rosenkränze
+DE	s17	Erinnerungsmedaillon · Grindle · 250 Rosenkränze
+DE	s18	Magnetit-Würfel · Grindle · 300 Rosenkränze
+DE	s19	Maskenscherbe · Grindle · 320 Rosenkränze
+DE	s20	Diebeszeichen · Grindle · 350 Rosenkränze
+DE	s21	Spulenfragment · Grindle · 680 Rosenkränze
+DE	s22	Fertigungssatz · Grindle · 700 Rosenkränze
+DE	s23	Stibitzhacke · Grindle · 740 Rosenkränze
+DE	s24	Reservebinde · Grindle · 800 Rosenkränze
+DE	s25	Fertigungsmetall · Jubilana · 180 Rosenkränze
+DE	s26	Spinnenfäden · Jubilana · 320 Rosenkränze
+DE	s27	Aufsteigergriff · Jubilana · 350 Rosenkränze
+DE	s28	Spulenfragment · Jubilana · 500 Rosenkränze
+DE	s29	Spulen-Verlängerung · Jubilana · 720 Rosenkränze
+DE	s30	Maskenscherbe · Jubilana · 750 Rosenkränze
+DE	s31	Kurvenkralle · Gefleckter Skarr · 140 Rosenkränze
+DE	s32	Gebrochene Maske · Gefleckter Skarr · 260 Rosenkränze
+DE	s33	Erinnerungsmedaillon · Mort · 150 Rosenkränze
+DE	s34	Beschwerter Gürtel · Mort · 160 Rosenkränze
+DE	s35	Werkzeugtasche · Mort · 220 Rosenkränze
+DE	s36	Fertigungsmetall · Pebb · 60 Rosenkränze
+DE	s37	Magnetit-Brosche · Pebb · 120 Rosenkränze
+DE	s38	Maskenscherbe · Pebb · 300 Rosenkränze
+DE	s39	Kompass · Shakra · 70 Rosenkränze
+DE	shop	Im Laden ({n})
 DE	wishes	Laufende Wünsche ({n})
 DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
 DE	f10off	F10: auch noch nicht entdeckte Räume zeigen (aus)
@@ -4520,6 +4684,47 @@ IT	q52	Fine di un’era
 IT	qh52	Con Seta Planante, leggi la tavoletta di Dotti Putridi (sopra Salteria). Suona l'Aghironda vicino ai funghi in ordine: sotto Cappella in Rovina, sopra Bossopiano, bordo est di Campi Ermi, Terruggiosa sotto Fratta Fatua, fuori dall'arena di Prima Peccatrice a La Lastra, Monte Fatato e Caverne di Confine.
 IT	q53	Vassallo perduto
 IT	qh53	Solo in Anima d’acciaio. Zi è a Gradini Distrutti. Visita 3 dei 6 luoghi di riposo: Bossopiano, Campi Ermi, Carapiano, Sale Eccelse, Sabbie di Karak e Dotti Putridi; poi torna da Zi. · Ricompensa: Pietra della crescita
+IT	s0	Sparaseta · Artefice-12 · 130 rosari
+IT	s1	Velosupporto · Artefice-12 · 140 rosari
+IT	s2	Cinta seghettata · Artefice-12 · 230 rosari
+IT	s3	Ruota meccanica · Artefice-12 · 360 rosari
+IT	s4	Corredo per creazione · Artefice-12 · 450 rosari
+IT	s5	Multilegante · Cuorcampana · 120 rosari
+IT	s6	Medaglione del ricordo · Cuorcampana · 330 rosari
+IT	s7	Puntine · Figlia della Forgia · 90 rosari
+IT	s8	Campagma · Figlia della Forgia · 110 rosari
+IT	s9	Scheggia pungente · Figlia della Forgia · 140 rosari
+IT	s10	Corredo per creazione · Figlia della Forgia · 180 rosari
+IT	s11	Sparaseta · Figlia della Forgia · 240 rosari
+IT	s12	Sacca per strumenti · Frey · 250 rosari
+IT	s13	Frammento di spola · Frey · 270 rosari
+IT	s14	Metallo artigiano · Grindle · 120 rosari
+IT	s15	Spilla di magnetite · Grindle · 220 rosari
+IT	s16	Sacca per strumenti · Grindle · 220 rosari
+IT	s17	Medaglione del ricordo · Grindle · 250 rosari
+IT	s18	Dadi di magnetite · Grindle · 300 rosari
+IT	s19	Frammento di maschera · Grindle · 320 rosari
+IT	s20	Segno del ladro · Grindle · 350 rosari
+IT	s21	Frammento di spola · Grindle · 680 rosari
+IT	s22	Corredo per creazione · Grindle · 700 rosari
+IT	s23	Rubaldello · Grindle · 740 rosari
+IT	s24	Legatura di riserva · Grindle · 800 rosari
+IT	s25	Metallo artigiano · Jubilana · 180 rosari
+IT	s26	Aracnocorde · Jubilana · 320 rosari
+IT	s27	Stretta dell’ascendente · Jubilana · 350 rosari
+IT	s28	Frammento di spola · Jubilana · 500 rosari
+IT	s29	Estensore di spola · Jubilana · 720 rosari
+IT	s30	Frammento di maschera · Jubilana · 750 rosari
+IT	s31	Curvartiglio · Mirmede Chiazzato · 140 rosari
+IT	s32	Maschera fratturata · Mirmede Chiazzato · 260 rosari
+IT	s33	Medaglione del ricordo · Mort · 150 rosari
+IT	s34	Fascia zavorrata · Mort · 160 rosari
+IT	s35	Sacca per strumenti · Mort · 220 rosari
+IT	s36	Metallo artigiano · Pebb · 60 rosari
+IT	s37	Spilla di magnetite · Pebb · 120 rosari
+IT	s38	Frammento di maschera · Pebb · 300 rosari
+IT	s39	Bussola · Shakra · 70 rosari
+IT	shop	Nei negozi ({n})
 IT	wishes	Desideri in corso ({n})
 IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
 IT	f10off	F10: mostra anche le stanze non ancora scoperte (disattivo)
@@ -5425,6 +5630,47 @@ PT	q52	Passagem da Era
 PT	qh52	Com Impulso de Seda, leia a tabuleta de Canais Pestilentos (acima de Pulgatopia). Toque o Agulino junto aos cogumelos em ordem: abaixo de Capela Arruinada, acima de Vale dos Ossos, borda leste de Campos Longínquos, Pântano Cinzento abaixo de Bosque dos Lumes, fora da arena de Primeira Pecadora em O Rochedo, Monte Plumídio e Cavernas da Borda.
 PT	q53	Um Vassalo Perdido
 PT	qh53	Só em Alma de Aço. Zi está em Degraus Devastados. Visite 3 dos 6 locais de descanso: Vale dos Ossos, Campos Longínquos, Cascomadeira, Salões Supremos, Areias de Karak e Canais Pestilentos; depois volte a Zi. · Recompensa: Regenelita
+PT	s0	Tiro de Seda · Duodécimo Arquiteto · 130 rosários
+PT	s1	Braçaranha · Duodécimo Arquiteto · 140 rosários
+PT	s2	Bainha Serrilhada · Duodécimo Arquiteto · 230 rosários
+PT	s3	Roda Mecânica · Duodécimo Arquiteto · 360 rosários
+PT	s4	Conjunto de Fabricação · Duodécimo Arquiteto · 450 rosários
+PT	s5	Multivinculador · Campânula · 120 rosários
+PT	s6	Medalhão Memorial · Campânula · 330 rosários
+PT	s7	Tachinhas · Filha da Forja · 90 rosários
+PT	s8	Sino de Magma · Filha da Forja · 110 rosários
+PT	s9	Fragmento de Ferrão · Filha da Forja · 140 rosários
+PT	s10	Conjunto de Fabricação · Filha da Forja · 180 rosários
+PT	s11	Tiro de Seda · Filha da Forja · 240 rosários
+PT	s12	Bolsa de Ferramentas · Frey · 250 rosários
+PT	s13	Fragmento de Carretel · Frey · 270 rosários
+PT	s14	Metal Artesanal · Grindle · 120 rosários
+PT	s15	Broche de Magnetita · Grindle · 220 rosários
+PT	s16	Bolsa de Ferramentas · Grindle · 220 rosários
+PT	s17	Medalhão Memorial · Grindle · 250 rosários
+PT	s18	Dados de Magnetita · Grindle · 300 rosários
+PT	s19	Fragmento de Máscara · Grindle · 320 rosários
+PT	s20	Marca do Ladrão · Grindle · 350 rosários
+PT	s21	Fragmento de Carretel · Grindle · 680 rosários
+PT	s22	Conjunto de Fabricação · Grindle · 700 rosários
+PT	s23	Catassaque · Grindle · 740 rosários
+PT	s24	Vínculo Reserva · Grindle · 800 rosários
+PT	s25	Metal Artesanal · Jubilana · 180 rosários
+PT	s26	Cordões de Aranha · Jubilana · 320 rosários
+PT	s27	Empunhadura de Subida · Jubilana · 350 rosários
+PT	s28	Fragmento de Carretel · Jubilana · 500 rosários
+PT	s29	Extensor de Carretel · Jubilana · 720 rosários
+PT	s30	Fragmento de Máscara · Jubilana · 750 rosários
+PT	s31	Curvagarra · Skarr Manchado · 140 rosários
+PT	s32	Máscara Fraturada · Skarr Manchado · 260 rosários
+PT	s33	Medalhão Memorial · Mort · 150 rosários
+PT	s34	Cinto Pesado · Mort · 160 rosários
+PT	s35	Bolsa de Ferramentas · Mort · 220 rosários
+PT	s36	Metal Artesanal · Pebb · 60 rosários
+PT	s37	Broche de Magnetita · Pebb · 120 rosários
+PT	s38	Fragmento de Máscara · Pebb · 300 rosários
+PT	s39	Bússola · Shakra · 70 rosários
+PT	shop	Nas lojas ({n})
 PT	wishes	Desejos em andamento ({n})
 PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
 PT	f10off	F10: mostrar também salas ainda não descobertas (desligado)
@@ -6330,6 +6576,47 @@ RU	q52	Закат эпохи
 RU	qh52	С «Окрыляющий Шёлк» прочитай табличку в локации Гнилые стоки (над локацией Блошетопия). Сыграй на инструменте «Иглончель» у грибов по порядку: под Старая капелла, над Костяная Низина, восточный край Дальние поля, Мрачная топь под Трутовая чаща, у арены босса «Первая грешница» в Плита, Гора Фей и Пограничные пещеры.
 RU	q53	Пропавший вассал
 RU	qh53	Только в режиме «Стальная душа». «Цзы» в локации Подточенные ступени. Посети 3 из 6 мест отдыха: Костяная Низина, Дальние поля, Панцирный лес, Верхние палаты, Пески Карака и Гнилые стоки; затем вернись к «Цзы». · Награда: Камень роста
+RU	s0	Шёлкострел · Двенадцатый Архитектор · 130 чётки
+RU	s1	Панцирный корсет · Двенадцатый Архитектор · 140 чётки
+RU	s2	Зубчатый обод · Двенадцатый Архитектор · 230 чётки
+RU	s3	Заводное колесо · Двенадцатый Архитектор · 360 чётки
+RU	s4	Набор умельца · Двенадцатый Архитектор · 450 чётки
+RU	s5	Мультисвязыватель · Звонвилль · 120 чётки
+RU	s6	Медальон на память · Звонвилль · 330 чётки
+RU	s7	Колючки · Дочь Кузни · 90 чётки
+RU	s8	Магмовый колокольчик · Дочь Кузни · 110 чётки
+RU	s9	Осколок жала · Дочь Кузни · 140 чётки
+RU	s10	Набор умельца · Дочь Кузни · 180 чётки
+RU	s11	Шёлкострел · Дочь Кузни · 240 чётки
+RU	s12	Сумка с инструментами · Фрея · 250 чётки
+RU	s13	Обломок катушки · Фрея · 270 чётки
+RU	s14	Ремесленный металл · Гриндл · 120 чётки
+RU	s15	Магнетитовая брошь · Гриндл · 220 чётки
+RU	s16	Сумка с инструментами · Гриндл · 220 чётки
+RU	s17	Медальон на память · Гриндл · 250 чётки
+RU	s18	Магнетитовые кубики · Гриндл · 300 чётки
+RU	s19	Обломок маски · Гриндл · 320 чётки
+RU	s20	Метка вора · Гриндл · 350 чётки
+RU	s21	Обломок катушки · Гриндл · 680 чётки
+RU	s22	Набор умельца · Гриндл · 700 чётки
+RU	s23	Доставатель · Гриндл · 740 чётки
+RU	s24	Резерв для связывания · Гриндл · 800 чётки
+RU	s25	Ремесленный металл · Юбилана · 180 чётки
+RU	s26	Паучьи струны · Юбилана · 320 чётки
+RU	s27	Зацеп скалолаза · Юбилана · 350 чётки
+RU	s28	Обломок катушки · Юбилана · 500 чётки
+RU	s29	Удлинитель катушки · Юбилана · 720 чётки
+RU	s30	Обломок маски · Юбилана · 750 чётки
+RU	s31	Загнутый коготь · Пятнистый скарр · 140 чётки
+RU	s32	Потрескавшаяся маска · Пятнистый скарр · 260 чётки
+RU	s33	Медальон на память · Морт · 150 чётки
+RU	s34	Увесистая обвязка · Морт · 160 чётки
+RU	s35	Сумка с инструментами · Морт · 220 чётки
+RU	s36	Ремесленный металл · Пебб · 60 чётки
+RU	s37	Магнетитовая брошь · Пебб · 120 чётки
+RU	s38	Обломок маски · Пебб · 300 чётки
+RU	s39	Компас · Шакра · 70 чётки
+RU	shop	В лавках ({n})
 RU	wishes	Желания в процессе ({n})
 RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
 RU	f10off	F10: показывать и ещё не открытые комнаты (выкл.)
@@ -7235,6 +7522,47 @@ JA	q52	時代の流れ
 JA	qh52	シルクの跳躍を持ち、悪臭の水路（ノミの楽園の上）の石板を読む。順番にキノコのそばでニードリンを奏でる：朽ちたチャペルの下、骨溜まりの麓の上、遠景の地の東端、ウィスプの 茂みの下の灰色の丘陵、巨石の牢の最初の罪に問われし者の闘技場の外、フェイの山、境界の洞穴。
 JA	q53	行方不明の配下
 JA	qh53	スティールソウルのみ。ズィーは暴風の石段にいる。6か所の休息地のうち3か所を訪れる：骨溜まりの麓、遠景の地、殻木の森、高貴の広間、カラクの砂、悪臭の水路。その後ズィーのもとへ戻る。 · 報酬: 成長する石
+JA	s0	シルクショット · 十二番目の 設計者 · 130 ロザリオ
+JA	s1	クモ走りの装具 · 十二番目の 設計者 · 140 ロザリオ
+JA	s2	鋸歯の サークレット · 十二番目の 設計者 · 230 ロザリオ
+JA	s3	カラクリの円盤 · 十二番目の 設計者 · 360 ロザリオ
+JA	s4	作成キット · 十二番目の 設計者 · 450 ロザリオ
+JA	s5	紡ぎの触媒 · ベルハート · 120 ロザリオ
+JA	s6	記憶のロケット · ベルハート · 330 ロザリオ
+JA	s7	足止めの鋲 · 炉の娘 · 90 ロザリオ
+JA	s8	マグマの鈴 · 炉の娘 · 110 ロザリオ
+JA	s9	刺殺のトゲ · 炉の娘 · 140 ロザリオ
+JA	s10	作成キット · 炉の娘 · 180 ロザリオ
+JA	s11	シルクショット · 炉の娘 · 240 ロザリオ
+JA	s12	ポーチ · フレイ · 250 ロザリオ
+JA	s13	糸巻の破片 · フレイ · 270 ロザリオ
+JA	s14	素材金属 · グリンドル · 120 ロザリオ
+JA	s15	マグネタイトの ブローチ · グリンドル · 220 ロザリオ
+JA	s16	ポーチ · グリンドル · 220 ロザリオ
+JA	s17	記憶のロケット · グリンドル · 250 ロザリオ
+JA	s18	サイコロ · グリンドル · 300 ロザリオ
+JA	s19	仮面の破片 · グリンドル · 320 ロザリオ
+JA	s20	盗賊の証 · グリンドル · 350 ロザリオ
+JA	s21	糸巻の破片 · グリンドル · 680 ロザリオ
+JA	s22	作成キット · グリンドル · 700 ロザリオ
+JA	s23	強奪のピック · グリンドル · 740 ロザリオ
+JA	s24	予備のシルク · グリンドル · 800 ロザリオ
+JA	s25	素材金属 · ジュビラナ · 180 ロザリオ
+JA	s26	クモの弦 · ジュビラナ · 320 ロザリオ
+JA	s27	登攀者の爪 · ジュビラナ · 350 ロザリオ
+JA	s28	糸巻の破片 · ジュビラナ · 500 ロザリオ
+JA	s29	糸巻拡張器 · ジュビラナ · 720 ロザリオ
+JA	s30	仮面の破片 · ジュビラナ · 750 ロザリオ
+JA	s31	湾曲した爪 · まだらのスカール · 140 ロザリオ
+JA	s32	割れた仮面 · まだらのスカール · 260 ロザリオ
+JA	s33	記憶のロケット · モート · 150 ロザリオ
+JA	s34	重いベルト · モート · 160 ロザリオ
+JA	s35	ポーチ · モート · 220 ロザリオ
+JA	s36	素材金属 · ペブ · 60 ロザリオ
+JA	s37	マグネタイトの ブローチ · ペブ · 120 ロザリオ
+JA	s38	仮面の破片 · ペブ · 300 ロザリオ
+JA	s39	コンパス · シャクラ · 70 ロザリオ
+JA	shop	ショップ ({n})
 JA	wishes	進行中の願い（{n}）
 JA	f10on	F10：未発見の部屋も表示中（オン）
 JA	f10off	F10：未発見の部屋も表示（オフ）
@@ -8140,6 +8468,47 @@ KO	q52	시대의 소멸
 KO	qh52	솟구치는 실크이(가) 있을 때 부패한 송수로(벼룩의 낙원 위)의 석판을 읽는다. 순서대로 버섯 옆에서 바늘의 선율을(를) 연주한다: 황폐한 예배당 아래, 뼈의 바닥 위, 머나먼 들판 동쪽 끝, 정령의 덤불 아래의 회색 황야, 석판의 첫 번째 죄인 경기장 밖, 페이 산지, 경계의 동굴.
 KO	q53	사라진 신하
 KO	qh53	강철 영혼 전용. 지은(는) 풍화된 계단에 있다. 휴식처 6곳 중 3곳을 방문한다: 뼈의 바닥, 머나먼 들판, 갑목의 숲, 왕의 궁정, 카라크의 모래밭, 부패한 송수로. 그다음 지에게 돌아간다. · 보상: 성장의 돌
+KO	s0	실크샷 · 열두 번째 설계자 · 130 묵주
+KO	s1	종종걸음 교정기 · 열두 번째 설계자 · 140 묵주
+KO	s2	톱니 관 · 열두 번째 설계자 · 230 묵주
+KO	s3	톱니바퀴 톱날 · 열두 번째 설계자 · 360 묵주
+KO	s4	제작 키트 · 열두 번째 설계자 · 450 묵주
+KO	s5	다중 감개 · 종의 심장부 · 120 묵주
+KO	s6	기억 로켓 · 종의 심장부 · 330 묵주
+KO	s7	압정 · 화로의 여식 · 90 묵주
+KO	s8	용암 종 · 화로의 여식 · 110 묵주
+KO	s9	침 파편 · 화로의 여식 · 140 묵주
+KO	s10	제작 키트 · 화로의 여식 · 180 묵주
+KO	s11	실크샷 · 화로의 여식 · 240 묵주
+KO	s12	도구 주머니 · 프레이 · 250 묵주
+KO	s13	실타래 조각 · 프레이 · 270 묵주
+KO	s14	제작금속 · 그린들 · 120 묵주
+KO	s15	자철석 브로치 · 그린들 · 220 묵주
+KO	s16	도구 주머니 · 그린들 · 220 묵주
+KO	s17	기억 로켓 · 그린들 · 250 묵주
+KO	s18	자철석 주사위 · 그린들 · 300 묵주
+KO	s19	가면 조각 · 그린들 · 320 묵주
+KO	s20	도둑의 표식 · 그린들 · 350 묵주
+KO	s21	실타래 조각 · 그린들 · 680 묵주
+KO	s22	제작 키트 · 그린들 · 700 묵주
+KO	s23	밀고의 갈고리 · 그린들 · 740 묵주
+KO	s24	결속의 비축구 · 그린들 · 800 묵주
+KO	s25	제작금속 · 주빌라나 · 180 묵주
+KO	s26	거미의 현 · 주빌라나 · 320 묵주
+KO	s27	등반의 쇠못 · 주빌라나 · 350 묵주
+KO	s28	실타래 조각 · 주빌라나 · 500 묵주
+KO	s29	실타래 확장기 · 주빌라나 · 720 묵주
+KO	s30	가면 조각 · 주빌라나 · 750 묵주
+KO	s31	곡선 발톱 · 얼룩덜룩한 스카르 · 140 묵주
+KO	s32	갈라진 가면 · 얼룩덜룩한 스카르 · 260 묵주
+KO	s33	기억 로켓 · 모트 · 150 묵주
+KO	s34	가중 허리끈 · 모트 · 160 묵주
+KO	s35	도구 주머니 · 모트 · 220 묵주
+KO	s36	제작금속 · 펩 · 60 묵주
+KO	s37	자철석 브로치 · 펩 · 120 묵주
+KO	s38	가면 조각 · 펩 · 300 묵주
+KO	s39	나침반 · 샤크라 · 70 묵주
+KO	shop	상점 ({n})
 KO	wishes	진행 중인 소원 ({n})
 KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
 KO	f10off	F10: 아직 발견하지 않은 방도 표시 (꺼짐)
@@ -9045,6 +9414,47 @@ ZH	q52	时代的终结
 ZH	qh52	拥有灵丝升腾后，阅读腐殖渠（蚤托邦上方）的石板。按顺序在蘑菇旁演奏织忆弦针：颓败教堂下方、骸底镇上方、远野东端、火灵竹丛下方的灰沼、罪石牢狱中原初罪者竞技场外、雪灵山和边陲岩洞。
 ZH	q53	失踪侍从
 ZH	qh53	仅限钢铁之魂。梓在风蚀长阶。造访6处休憩地中的3处：骸底镇、远野、壳木林、高庭、卡拉卡沙川和腐殖渠；然后回到梓处。 · 奖励: 生衍石
+ZH	s0	丝弹 · 第十二席 建筑师 · 130 念珠
+ZH	s1	迅捷脊锁 · 第十二席 建筑师 · 140 念珠
+ZH	s2	锯齿环 · 第十二席 建筑师 · 230 念珠
+ZH	s3	机轮刃 · 第十二席 建筑师 · 360 念珠
+ZH	s4	制作匣 · 第十二席 建筑师 · 450 念珠
+ZH	s5	多重缚丝器 · 钟心镇 · 120 念珠
+ZH	s6	忆境纪念盒 · 钟心镇 · 330 念珠
+ZH	s7	钉刺 · 熔炉之女 · 90 念珠
+ZH	s8	熔岩钟 · 熔炉之女 · 110 念珠
+ZH	s9	蜇刺碎片 · 熔炉之女 · 140 念珠
+ZH	s10	制作匣 · 熔炉之女 · 180 念珠
+ZH	s11	丝弹 · 熔炉之女 · 240 念珠
+ZH	s12	工具袋 · 芙蕾 · 250 念珠
+ZH	s13	灵丝轴碎片 · 芙蕾 · 270 念珠
+ZH	s14	制造金属 · 格林德尔 · 120 念珠
+ZH	s15	磁石胸针 · 格林德尔 · 220 念珠
+ZH	s16	工具袋 · 格林德尔 · 220 念珠
+ZH	s17	忆境纪念盒 · 格林德尔 · 250 念珠
+ZH	s18	磁石骰 · 格林德尔 · 300 念珠
+ZH	s19	面具碎片 · 格林德尔 · 320 念珠
+ZH	s20	窃贼印记 · 格林德尔 · 350 念珠
+ZH	s21	灵丝轴碎片 · 格林德尔 · 680 念珠
+ZH	s22	制作匣 · 格林德尔 · 700 念珠
+ZH	s23	撬赃钩 · 格林德尔 · 740 念珠
+ZH	s24	储备缚丝 · 格林德尔 · 800 念珠
+ZH	s25	制造金属 · 朱比拉娜 · 180 念珠
+ZH	s26	蛛丝弦 · 朱比拉娜 · 320 念珠
+ZH	s27	登极握爪 · 朱比拉娜 · 350 念珠
+ZH	s28	灵丝轴碎片 · 朱比拉娜 · 500 念珠
+ZH	s29	丝轴延展器 · 朱比拉娜 · 720 念珠
+ZH	s30	面具碎片 · 朱比拉娜 · 750 念珠
+ZH	s31	弧爪 · 白斑 斯卡尔 · 140 念珠
+ZH	s32	裂痕面具 · 白斑 斯卡尔 · 260 念珠
+ZH	s33	忆境纪念盒 · 莫特 · 150 念珠
+ZH	s34	负重环带 · 莫特 · 160 念珠
+ZH	s35	工具袋 · 莫特 · 220 念珠
+ZH	s36	制造金属 · 佩珀 · 60 念珠
+ZH	s37	磁石胸针 · 佩珀 · 120 念珠
+ZH	s38	面具碎片 · 佩珀 · 300 念珠
+ZH	s39	罗盘 · 沙克拉 · 70 念珠
+ZH	shop	商店 ({n})
 ZH	wishes	进行中的愿望（{n}）
 ZH	f10on	F10：同时显示尚未发现的房间（开）
 ZH	f10off	F10：同时显示尚未发现的房间（关）
@@ -9950,6 +10360,47 @@ ZH_TW	q52	時代的終結
 ZH_TW	qh52	擁有靈絲升騰後，閱讀腐敗溝渠（蚤托邦上方）的石板。按順序在蘑菇旁演奏織憶弦針：頹敗教堂下方、骸底鎮上方、遠野東端、火靈竹叢下方的灰沼、罪石牢獄中最初罪徒競技場外、雪靈山和邊陲洞窟。
 ZH_TW	q53	失蹤僕從
 ZH_TW	qh53	僅限鋼鐵之魂。梓在風蝕長階。造訪6處休憩地中的3處：骸底鎮、遠野、殼木林、高庭、卡拉克沙地和腐敗溝渠；然後回到梓處。 · 獎勵: 生衍石
+ZH_TW	s0	絲彈 · 第十二 建築師 · 130 念珠
+ZH_TW	s1	迅捷脊架 · 第十二 建築師 · 140 念珠
+ZH_TW	s2	鋸齒環 · 第十二 建築師 · 230 念珠
+ZH_TW	s3	機輪刃 · 第十二 建築師 · 360 念珠
+ZH_TW	s4	製作匣 · 第十二 建築師 · 450 念珠
+ZH_TW	s5	多重縛絲器 · 鐘心鎮 · 120 念珠
+ZH_TW	s6	回憶掛墜盒 · 鐘心鎮 · 330 念珠
+ZH_TW	s7	釘刺 · 熔爐之女 · 90 念珠
+ZH_TW	s8	熔岩鐘 · 熔爐之女 · 110 念珠
+ZH_TW	s9	蜇刺碎片 · 熔爐之女 · 140 念珠
+ZH_TW	s10	製作匣 · 熔爐之女 · 180 念珠
+ZH_TW	s11	絲彈 · 熔爐之女 · 240 念珠
+ZH_TW	s12	工具袋 · 芙蕾 · 250 念珠
+ZH_TW	s13	靈絲軸碎片 · 芙蕾 · 270 念珠
+ZH_TW	s14	工匠金屬 · 格林德爾 · 120 念珠
+ZH_TW	s15	磁石胸針 · 格林德爾 · 220 念珠
+ZH_TW	s16	工具袋 · 格林德爾 · 220 念珠
+ZH_TW	s17	回憶掛墜盒 · 格林德爾 · 250 念珠
+ZH_TW	s18	磁石骰子 · 格林德爾 · 300 念珠
+ZH_TW	s19	面具碎片 · 格林德爾 · 320 念珠
+ZH_TW	s20	竊賊印記 · 格林德爾 · 350 念珠
+ZH_TW	s21	靈絲軸碎片 · 格林德爾 · 680 念珠
+ZH_TW	s22	製作匣 · 格林德爾 · 700 念珠
+ZH_TW	s23	扒手鉤 · 格林德爾 · 740 念珠
+ZH_TW	s24	儲備縛絲 · 格林德爾 · 800 念珠
+ZH_TW	s25	工匠金屬 · 朱比拉娜 · 180 念珠
+ZH_TW	s26	蛛絲弦 · 朱比拉娜 · 320 念珠
+ZH_TW	s27	登峰之爪 · 朱比拉娜 · 350 念珠
+ZH_TW	s28	靈絲軸碎片 · 朱比拉娜 · 500 念珠
+ZH_TW	s29	絲軸擴充器 · 朱比拉娜 · 720 念珠
+ZH_TW	s30	面具碎片 · 朱比拉娜 · 750 念珠
+ZH_TW	s31	弧爪 · 白斑 斯卡爾 · 140 念珠
+ZH_TW	s32	裂痕面具 · 白斑 斯卡爾 · 260 念珠
+ZH_TW	s33	回憶掛墜盒 · 莫特 · 150 念珠
+ZH_TW	s34	負重腰帶 · 莫特 · 160 念珠
+ZH_TW	s35	工具袋 · 莫特 · 220 念珠
+ZH_TW	s36	工匠金屬 · 佩珀 · 60 念珠
+ZH_TW	s37	磁石胸針 · 佩珀 · 120 念珠
+ZH_TW	s38	面具碎片 · 佩珀 · 300 念珠
+ZH_TW	s39	羅盤 · 沙克拉 · 70 念珠
+ZH_TW	shop	商店 ({n})
 ZH_TW	wishes	進行中的願望（{n}）
 ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）
 ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
@@ -10322,6 +10773,46 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i367	Pimpilo
 *	i368	Heart Piece
 *	i369	Bone Record Wisp Top
+*	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver
+*	sh1	Under|tool||Scuttlebrace
+*	sh2	Under|tool||Brolly Spike
+*	sh3	Under|tool||Cogwork Saw
+*	sh4	Under|kit|PurchasedArchitectToolKit|Tool Kit Pickup
+*	sh5	Belltown|tool||Multibind
+*	sh6	Belltown|locket|PurchasedBelltownMemoryLocket|Crest Socket Unlocker
+*	sh7	Dock|tool||Tack
+*	sh8	Dock|tool||Lava Charm
+*	sh9	Dock|tool||Sting Shard
+*	sh10	Dock|kit|PurchasedForgeToolKit|Tool Kit Pickup
+*	sh11	Dock|tool||WebShot Architect,WebShot Forge,WebShot Weaver
+*	sh12	Belltown|pouch|PurchasedBelltownToolPouch|Tool Pouch Pickup
+*	sh13	Belltown|spool|PurchasedBelltownSpoolSegment|Silk Spool
+*	sh14	Blasted_Steps|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
+*	sh15	Blasted_Steps|tool||Rosary Magnet
+*	sh16	Blasted_Steps|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
+*	sh17	Blasted_Steps|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
+*	sh18	Blasted_Steps|tool||Magnetite Dice
+*	sh19	Blasted_Steps|mask|PurchasedBonebottomHeartPiece|Heart Piece
+*	sh20	Blasted_Steps|tool||Thief Charm
+*	sh21	Blasted_Steps|spool|purchasedGrindleSpoolPiece|Silk Spool
+*	sh22	Blasted_Steps|kit|purchasedGrindleToolKit|Tool Kit Pickup
+*	sh23	Blasted_Steps|tool||Thief Claw
+*	sh24	Blasted_Steps|tool||Reserve Bind
+*	sh25	Song|craftmetal|MerchantEnclaveToolMetal|Tool Metal
+*	sh26	Song|tool||Musician Charm
+*	sh27	Song|tool||Wallcling
+*	sh28	Song|spool|MerchantEnclaveSpoolPiece|Silk Spool
+*	sh29	Song|tool||Spool Extender
+*	sh30	Song|mask|MerchantEnclaveShellFragment|Heart Piece
+*	sh31	Ant|tool||Curve Claws
+*	sh32	Ant|tool||Fractured Mask
+*	sh33	Wilds|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
+*	sh34	Wilds|tool||Weighted Anklet
+*	sh35	Wilds|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
+*	sh36	Bonetown|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
+*	sh37	Bonetown|tool||Rosary Magnet
+*	sh38	Bonetown|mask|PurchasedBonebottomHeartPiece|Heart Piece
+*	sh39	Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood|tool||Compass
 *	qs0	Save the Fleas Pre|Save the Fleas
 *	qs1	A Pinsmiths Tools
 *	qi1	214

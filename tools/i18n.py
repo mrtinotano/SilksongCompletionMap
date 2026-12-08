@@ -116,6 +116,12 @@ for lang, u in ui.items():
     out[lang] = {"ui": u, "names": names, "how": how, "wish": wish, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
     json.dump(out[lang], open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # Mod texts: lang, key, text. n<i> / h<i> = name / hints of line i of items.tsv (same order as items.json).
+# Shop items that count for 100%, with the zone(s) their vendor is in
+SHOP_AREA = {"Pebb": "Bonetown", "Frey": "Belltown", "Bellhart (mobiliario)": "Belltown", "Jubilana": "Song", "Forja": "Dock", "Arquitecto": "Under",
+             "Grindle": "Blasted_Steps", "Mort": "Wilds", "Mercader de la Senda del Cazador": "Ant",
+             # Shakra: every zone with a spot of hers (scenes with her "MAPPER CALL" FSM)
+             "Shakra": "Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood"}
+buy = [e for e in shops if e["vendor"] in SHOP_AREA and e["cat"] in ("mask", "spool", "tool", "locket", "craftmetal", "kit", "pouch")]
 with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
     for lang, d in out.items():
         T = d["ui"]
@@ -135,10 +141,14 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         for n, q in enumerate(quests):
             r = q["reward"] and d["names"].get(q["reward"]["nk"])
             rows += [(f"q{n}", d["names"][q["name"]]), (f"qh{n}", " · ".join(filter(None, [d["wish"].get(q["id"]), r and f"{T['reward']}: {r}"])))]
-        rows += [("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"])]
+        # s<i> = name · vendor · cost of buyable 100% item i (same order as the "*\tsh<i>" rows below)
+        rows += [(f"s{n}", f"{d['names'].get(e['nk']) or e['item']} · {d['vendors'][e['vendor']]} · {e['cost']} {T['cat.rosary'] if lang == 'DE' else T['cat.rosary'].lower()}") for n, e in enumerate(buy)]
+        rows += [("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"])]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])
+    # sh<i> = zone|cat|save bool set on purchase, or the tool to check if there is none
+    mod.writelines(f"*\tsh{n}\t{SHOP_AREA[e['vendor']]}|{e['cat']}|{e['pd'] or ''}|{'WebShot Architect,WebShot Forge,WebShot Weaver' if e['item'].startswith('WebShot') else e['item']}\n" for n, e in enumerate(buy))
     # qs<i> = save names of wish i's steps; qi<i> = lines of items.tsv that are its objectives (shown while it is in progress)
     row = {i["id"]: n for n, i in enumerate(items)}
     for n, q in enumerate(quests):
