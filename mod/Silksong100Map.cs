@@ -9,7 +9,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.1")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -36,7 +36,7 @@ public class Silksong100Map : BaseUnityPlugin
     readonly Dictionary<string, string> roomArea = new Dictionary<string, string>();
     // texts.tsv: "<LANG>\t<key>" -> text, in every language the game has (names from the game's own localisation).
     readonly Dictionary<string, string> texts = new Dictionary<string, string>();
-    GUIStyle style;
+    GUIStyle style, panel;
     Dictionary<string, SavedItem> savedItems;
     GameMap map;
     GameObject root;
@@ -293,19 +293,26 @@ public class Silksong100Map : BaseUnityPlugin
             scene = cut > 0 ? scene.Substring(0, cut) : "";
         }
         if (area == null) area = "?";
-        if (style == null) style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
+        if (style == null)
+        {
+            style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
+            // opaque dark panel: the default box is see-through and the game shows behind the text
+            var tex = new Texture2D(1, 1); tex.SetPixel(0, 0, new Color(0.04f, 0.04f, 0.06f, 0.92f)); tex.Apply();
+            panel = new GUIStyle(GUI.skin.box) { padding = new RectOffset(14, 14, 12, 12) };
+            panel.normal.background = tex;
+        }
         style.fontSize = Mathf.Max(14, Screen.height / 50);
         var pending = new List<Item>();
         foreach (Item it in items)
             if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.area == area && Pending(it)) pending.Add(it);
 
-        GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), GUI.skin.box);
+        GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>", style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)
         {
             string hint = T("h" + it.id, it.hint);
-            GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) + "  <i>(" + it.keyScene + ")</i>" +
+            GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) +
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
         if (active.Count > 0) GUILayout.Label("\n<b>" + T("wishes", "Wishes ({n})").Replace("{n}", active.Count.ToString()) + "</b>", style);
