@@ -105,6 +105,7 @@ td:last-child{text-align:right;color:var(--dim)}
   <div class="hint" data-i="help"></div>
 </main>
 <script>
+const GATE_COL={hasHarpoonDash:"#26c6da",hasNeedolin:"#ff7043",hasBrolly:"#b388ff"};  // ring colour by ability
 const COL={mask:"#ff5d73",spool:"#f0e6ff",flea:"#ffb347",tool:"#4fc3f7",crest:"#c792ea",ability:"#ffd54f",melody:"#7fdbff",silkheart:"#e53935",
  locket:"#80cbc4",relic:"#a1887f",memento:"#f48fb1",map:"#aed581",mapper:"#9ccc65",craftmetal:"#90a4ae",paleoil:"#fff59d",key:"#ffcc80",
  shards:"#b0bec5",rosary:"#bcaaa4",bench:"#8d6e63",bellway:"#6d9eeb",misc:"#9e9e9e",gate:"#26c6da"};
@@ -181,7 +182,7 @@ function render(){
     if(!on.has(i.cat)||(hide&&done.has(i.id)))continue;
     if(q&&!`${nameOf(i)} ${zone(i.area)} ${t("cat."+i.cat)}`.toLowerCase().includes(q))continue;
     const g=el("g",{class:"mk"+(done.has(i.id)?" done":""),transform:`translate(${i.x} ${-i.y})`});
-    if(i.cat=="gate")g.append(el("circle",{r:s*.5,fill:"rgba(0,0,0,.55)",style:`stroke:${COL.gate};stroke-width:${s*.09}`,"stroke-dasharray":`${s*.2} ${s*.12}`}),
+    if(i.cat=="gate")g.append(el("circle",{r:s*.5,fill:"rgba(0,0,0,.55)",style:`stroke:${GATE_COL[i.pd]||COL.gate};stroke-width:${s*.09}`,"stroke-dasharray":`${s*.2} ${s*.12}`}),
       el("image",{href:`img/icons/${i.img}.png`,x:-s*.3,y:-s*.3,width:s*.6,height:s*.6,opacity:.85}));  // a hint, not a pickup: dashed ring, small icon
     else g.append(i.img?el("image",{href:`img/icons/${i.img}.png`,x:-s/2,y:-s/2,width:s,height:s}):el("circle",{r:s/3,fill:COL[i.cat]}));
     g.onclick=e=>{e.stopPropagation();show(i)};g.ondblclick=e=>{e.stopPropagation();toggle(i)};M.append(g);

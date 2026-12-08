@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.4.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.4.1")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -28,6 +28,10 @@ public class Silksong100Map : BaseUnityPlugin
         {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"melody", Hex(0x7fdbff)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
         {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)},
+    };
+    // gate ring colour by ability, so the Clawline, Needolin and Drifter's Cloak (similar icons) tell apart
+    static readonly Dictionary<string, Color> GateColors = new Dictionary<string, Color> {
+        {"hasHarpoonDash", Hex(0x26c6da)}, {"hasNeedolin", Hex(0xff7043)}, {"hasBrolly", Hex(0xb388ff)},
     };
     // Categories hidden unless F7 is pressed (not needed for 100%).
     static readonly HashSet<string> Extra = new HashSet<string> { "bench", "rosary", "shards", "bellway", "mapper", "misc" };
@@ -214,6 +218,7 @@ public class Silksong100Map : BaseUnityPlugin
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
             bool gate = it.cat == "gate";
+            if (gate && it.pd != null && GateColors.TryGetValue(it.pd, out c)) col = c;
             float size = gate ? DotSize * 1.6f : DotSize;
             it.marker = Sprite(root.transform, it.cat + ": " + it.name, gate ? ring : dot, col, roomSr, 100);
             it.marker.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
