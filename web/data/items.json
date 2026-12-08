@@ -8609,6 +8609,28 @@
 "img": "Ability Harpoon Dash"
 },
 {
+"id": "aqueduct_05_caravan:gate:hasNeedolin",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Aqueduct_05_caravan",
+"room": "Aqueduct_05",
+"area": "Aqueduct",
+"u": 0.5,
+"v": 0.5,
+"x": -370.951,
+"y": 74.719,
+"key": null,
+"pd": "hasNeedolin",
+"icon": null,
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "UI/INV_NAME_SKILL_NEEDOLIN",
+"img": "Ability Needolin"
+},
+{
 "id": "arborium_03:gate:hasHarpoonDash",
 "cat": "gate",
 "name": "Clawline (garfio)",

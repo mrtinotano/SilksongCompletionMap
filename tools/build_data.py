@@ -170,9 +170,11 @@ for i in out:
 # Ability gates: one marker per room and ability, at its centre (Clawline anchors, Needolin weaver doors, Drifter's Cloak updrafts), from extract.py.
 # Not part of the 100%: they tell you which ability a room asks for, and hide in the mod once you have it.
 for scene, sv in scenes.items():
-    room, b = room_for(scene); size = sv["size"]
-    if not room or not size or not size[0]: continue
-    for pd, p in sv.get("gates", {}).items():
+    base = scene  # state copies of a room (aqueduct_05_caravan, _festival, _pre): the room without the suffix
+    while not room_for(base)[0] and "_" in base: base = base.rsplit("_", 1)[0]
+    room, b = room_for(base)
+    if not room: continue
+    for pd in sv.get("gates", {}):
         if any(i["cat"] == "gate" and i["room"] == room and i["pd"] == pd for i in out): continue
         u = v = 0.5  # the room's centre: the gate is "somewhere in this room", not a spot (one anchor's place read as "use it here")
         out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME[pd], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
