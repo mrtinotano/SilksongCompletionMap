@@ -167,14 +167,14 @@ out = [i for i in out if i["id"] != "slab_16b:Collectable Item Pickup"]
 # this spot gives Dead Man's Purse, or the Shell Satchel in Steel Soul mode: either one counts
 for i in out:
     if i["id"] == "crawl_01:Collectable Item Pickup - Satchel": i["name"], i["icon"] = "Dead Mans Purse", "Dead Mans Purse|Shell Satchel"
-# Ability gates: one marker per room and ability (Clawline anchors, Needolin weaver doors, Drifter's Cloak updrafts), from extract.py.
+# Ability gates: one marker per room and ability, at its centre (Clawline anchors, Needolin weaver doors, Drifter's Cloak updrafts), from extract.py.
 # Not part of the 100%: they tell you which ability a room asks for, and hide in the mod once you have it.
 for scene, sv in scenes.items():
     room, b = room_for(scene); size = sv["size"]
     if not room or not size or not size[0]: continue
     for pd, p in sv.get("gates", {}).items():
         if any(i["cat"] == "gate" and i["room"] == room and i["pd"] == pd for i in out): continue
-        u, v = p[0] / size[0], p[1] / size[1]
+        u = v = 0.5  # the room's centre: the gate is "somewhere in this room", not a spot (one anchor's place read as "use it here")
         out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME[pd], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
                     "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                     "key": None, "pd": pd, "icon": None, "check": None, "req": [pd], "hint": []})
