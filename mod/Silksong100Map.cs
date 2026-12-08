@@ -214,25 +214,19 @@ public class Silksong100Map : BaseUnityPlugin
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
             bool gate = it.cat == "gate";
-            float size = gate ? DotSize * 1.6f : DotSize, iconSize = IconSize * 0.55f;
+            float size = gate ? DotSize * 1.6f : DotSize;
             it.marker = Sprite(root.transform, it.cat + ": " + it.name, gate ? ring : dot, col, roomSr, 100);
             it.marker.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
             it.marker.transform.localScale = Vector3.one * size;
 
             Sprite icon = Icon(it);
-            if (icon != null && gate)
+            if (icon != null)
             {
-                GameObject ic = Sprite(it.marker.transform, "icon", icon, new Color(1, 1, 1, 0.85f), roomSr, 101);
-                ic.transform.localScale = Vector3.one * (iconSize / size / Mathf.Max(icon.bounds.size.x, icon.bounds.size.y));
-                ic.transform.localPosition = new Vector3(0, 0, -0.01f);
-            }
-            else if (icon != null)
-            {
-                // Icon on top of a dimmed category disc; scaled so its longest side is IconSize map units.
-                it.marker.GetComponent<SpriteRenderer>().color = new Color(col.r * 0.5f, col.g * 0.5f, col.b * 0.5f, 0.9f);
-                GameObject ic = Sprite(it.marker.transform, "icon", icon, Color.white, roomSr, 101);
+                // Icon on top of a dimmed category disc (gates: inside the ring, smaller); its longest side is IconSize map units.
+                if (!gate) it.marker.GetComponent<SpriteRenderer>().color = new Color(col.r * 0.5f, col.g * 0.5f, col.b * 0.5f, 0.9f);
+                GameObject ic = Sprite(it.marker.transform, "icon", icon, new Color(1, 1, 1, gate ? 0.85f : 1f), roomSr, 101);
                 float side = Mathf.Max(icon.bounds.size.x, icon.bounds.size.y);
-                ic.transform.localScale = Vector3.one * (IconSize / DotSize / side);
+                ic.transform.localScale = Vector3.one * ((gate ? IconSize * 0.55f : IconSize) / size / side);
                 ic.transform.localPosition = new Vector3(0, 0, -0.01f);
             }
             it.marker.SetActive(Visible(it));
