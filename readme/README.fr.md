@@ -73,6 +73,11 @@ Ce que vous avez déjà se masque tout seul : le mod lit votre sauvegarde (drape
 - **F9**: ouvre un panneau avec ce qui vous manque dans la zone où vous êtes et comment obtenir chaque objet. Appuyez à nouveau pour le fermer. En dessous, les vœux en cours, avec un conseil et leur récompense ; les objets qu'ils demandent apparaissent aussi sur la carte tant qu'ils sont en cours.
 - **F10**: affiche aussi ce qui vous manque dans les salles pas encore découvertes (normalement un objet apparaît quand sa salle est sur votre carte). Ce que vous avez déjà n'apparaît jamais. Se désactive à chaque lancement du jeu.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Limites connues
 - Les objets donnés par des quêtes, des boss ou des dialogues sans objet dans la salle ne sont pas sur la carte (les achats oui, dans l'onglet Boutiques).
 - La façon d'obtenir chaque objet est résumée depuis [hollowknight.wiki](https://hollowknight.wiki) ; les indices en plus (boss de la salle, arène, cage, conditions) viennent des données du jeu.

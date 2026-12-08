@@ -560,6 +560,11 @@ def page(lang):
 
 {t["keys"]}
 
+<p align="center">
+  <img src="{r}web/img/mod/map.jpg" width="49%" alt="F6"> <img src="{r}web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="{r}web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="{r}web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## {t["lim_h"]}
 ''' + "\n".join("- " + fmt(b) for b in t["lims"]) + f'''
 

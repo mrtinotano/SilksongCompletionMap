@@ -73,6 +73,11 @@ Was du schon hast, wird von selbst ausgeblendet: Der Mod liest deinen Spielstand
 - **F9**: öffnet ein Fenster mit dem, was dir im aktuellen Gebiet noch fehlt, und wie man es bekommt. Erneut drücken schließt es. Darunter die laufenden Wünsche mit Tipp und Belohnung; die verlangten Gegenstände erscheinen dann auch auf der Karte.
 - **F10**: zeigt auch, was in noch nicht entdeckten Räumen fehlt (normalerweise erscheint etwas, sobald sein Raum auf deiner Karte ist). Was du schon hast, wird nie angezeigt. Wird bei jedem Spielstart ausgeschaltet.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Bekannte Einschränkungen
 - Objekte aus Quests, von Bossen oder aus Dialogen ohne Objekt im Raum sind nicht auf der Karte (Käufe schon, im Tab Läden).
 - Wie man jeden Gegenstand bekommt, ist aus [hollowknight.wiki](https://hollowknight.wiki) zusammengefasst; die zusätzlichen Hinweise (Boss des Raums, Arena, Käfig, Bedingungen) stammen aus den Spieldaten.

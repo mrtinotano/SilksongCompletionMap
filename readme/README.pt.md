@@ -73,6 +73,11 @@ O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pu
 - **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar. Abaixo, os desejos em andamento, com uma dica e a recompensa; os itens que eles pedem também aparecem no mapa enquanto estão em andamento.
 - **F10**: mostra também o que falta em salas ainda não descobertas (normalmente um item aparece quando a sala dele já está no seu mapa). O que você já tem nunca aparece. Desliga toda vez que você abre o jogo.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Limitações conhecidas
 - Itens dados por missões, chefes ou diálogos sem um objeto na sala não estão no mapa (as compras estão, na aba Lojas).
 - Como conseguir cada item é resumido da [hollowknight.wiki](https://hollowknight.wiki); as dicas extras (chefe da sala, arena, jaula, condições) vêm dos dados do jogo.

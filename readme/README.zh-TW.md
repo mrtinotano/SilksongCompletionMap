@@ -73,6 +73,11 @@
 - **F9**: 開啟面板，列出你所在區域還缺的東西及取得方法。再按一次即可關閉。 下方列出進行中的願望，附提示和獎勵；進行中時，所需物品也會顯示在地圖上。
 - **F10**: 同時顯示尚未發現的房間裡缺的東西（通常房間出現在地圖上後才顯示）。已擁有的東西永遠不會顯示。每次啟動遊戲都會關閉。
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## 已知限制
 - 透過任務、頭目或對話取得、房間內沒有實體的物品不在地圖上（購買的物品在「商店」分頁中）。
 - 每件物品的取得方法摘自 [hollowknight.wiki](https://hollowknight.wiki)；額外提示（房間頭目、競技場、籠子、條件）來自遊戲資料。

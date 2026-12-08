@@ -73,6 +73,11 @@
 - **F9**: 현재 지역에서 아직 부족한 것과 얻는 방법을 보여 주는 패널을 엽니다. 다시 누르면 닫힙니다. 그 아래에는 진행 중인 소원이 팁과 보상과 함께 표시되며, 진행 중에는 필요한 아이템도 지도에 표시됩니다.
 - **F10**: 아직 발견하지 않은 방에서 부족한 것도 표시합니다(보통은 방이 지도에 나타나야 표시됩니다). 이미 가진 것은 절대 표시되지 않습니다. 게임을 시작할 때마다 꺼집니다.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## 알려진 제한
 - 퀘스트, 보스, 대화로 얻고 방에 물체가 없는 아이템은 지도에 없습니다 (구매품은 '상점' 탭에 있습니다).
 - 각 아이템의 획득 방법은 [hollowknight.wiki](https://hollowknight.wiki)를 요약한 것이며, 추가 힌트(방의 보스, 투기장, 우리, 조건)는 게임 데이터에서 가져왔습니다.

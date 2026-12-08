@@ -73,6 +73,11 @@ Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle s
 - **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo. Sotto, i desideri in corso, con un consiglio e la ricompensa; gli oggetti richiesti appaiono anche sulla mappa finché sono in corso.
 - **F10**: mostra anche ciò che manca nelle stanze non ancora scoperte (di solito un oggetto appare quando la sua stanza è sulla tua mappa). Ciò che hai già non appare mai. Si disattiva a ogni avvio del gioco.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Limiti noti
 - Gli oggetti dati da missioni, boss o dialoghi senza un oggetto nella stanza non sono sulla mappa (gli acquisti sì, nella scheda Negozi).
 - Come ottenere ogni oggetto è riassunto da [hollowknight.wiki](https://hollowknight.wiki); gli indizi extra (boss della stanza, arena, gabbia, condizioni) vengono dai dati del gioco.

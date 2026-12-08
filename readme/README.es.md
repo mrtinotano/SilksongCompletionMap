@@ -73,6 +73,11 @@ Lo que ya tienes se oculta solo: el mod lee tu partida (banderas de sala, pulgas
 - **F9**: abre un panel con lo que te falta en la zona en la que estás y cómo conseguir cada cosa. Púlsala otra vez para cerrarlo. Debajo, los deseos que tienes en curso, con un consejo y su recompensa; los objetos que piden también salen en el mapa mientras están en curso.
 - **F10**: muestra también lo que te falta en salas que aún no has descubierto (normalmente algo aparece cuando su sala ya está en tu mapa). Lo que ya tienes no sale nunca. Se desactiva cada vez que abres el juego.
 
+<p align="center">
+  <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="../web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="../web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Limitaciones conocidas
 - Los objetos que dan misiones, jefes o diálogos sin un objeto en la sala no están en el mapa (las compras sí, en la pestaña Tiendas).
 - Cómo conseguir cada objeto está resumido de [hollowknight.wiki](https://hollowknight.wiki); las pistas extra (jefe de la sala, arena, jaula, condiciones) salen de los datos del juego.

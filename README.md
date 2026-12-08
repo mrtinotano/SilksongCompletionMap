@@ -73,6 +73,11 @@ What you already have hides on its own: the mod reads your save (room flags, fle
 - **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it. Below it, the wishes you have in progress, with a tip and their reward; the items they ask for also show on the map while they are in progress.
 - **F10**: also show what you lack in rooms you have not discovered yet (normally an item appears once its room is on your map). What you already have never shows. It turns off every time you start the game.
 
+<p align="center">
+  <img src="web/img/mod/map.jpg" width="49%" alt="F6"> <img src="web/img/mod/panel.jpg" width="49%" alt="F9">
+  <img src="web/img/mod/shops.jpg" width="49%" alt="F9"> <img src="web/img/mod/wishes.jpg" width="49%" alt="F9">
+</p>
+
 ## Known limitations
 - Items given by quests, bosses or dialogue with no object in the room are not on the map (purchases are, in the Shops tab).
 - How to get each item is summarized from [hollowknight.wiki](https://hollowknight.wiki); the extra hints (room boss, arena, cage, conditions) come from the game's data.
