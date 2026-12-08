@@ -135,7 +135,7 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         for n, q in enumerate(quests):
             r = q["reward"] and d["names"].get(q["reward"]["nk"])
             rows += [(f"q{n}", d["names"][q["name"]]), (f"qh{n}", " · ".join(filter(None, [d["wish"].get(q["id"]), r and f"{T['reward']}: {r}"])))]
-        rows += [("wishes", T["mod.wishes"])]
+        rows += [("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"])]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])

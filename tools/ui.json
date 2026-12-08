@@ -19,7 +19,8 @@
  "req.defeated": "Tras derrotar a {x}", "req.beforeDefeat": "Antes de derrotar a {x}", "req.cond": "Condición: {x}", "req.not": "No: {x}", "req.room": "En esta sala se usa {x}",
  "c.appeared": "Ha aparecido {x}", "c.beforeAppeared": "Antes de que aparezca {x}", "c.newTool": "{x} ofrece una herramienta nueva", "c.kept": "{x} se ha quedado con {y}", "c.beforeCageKey": "Antes de recoger la llave de la jaula de {x}",
  "mod.pending": "Silksong 100% — pendiente en {x} ({n})  [F9 cierra]",
- "tabWishes": "Deseos", "wishesSub": "Todos los deseos (misiones secundarias): quién los da, qué piden, dónde están los objetivos y la recompensa. Marca los que completes.", "onMap": "Ver en el mapa", "mod.wishes": "Deseos en curso ({n})"
+ "tabWishes": "Deseos", "wishesSub": "Todos los deseos (misiones secundarias): quién los da, qué piden, dónde están los objetivos y la recompensa. Marca los que completes.", "onMap": "Ver en el mapa", "mod.wishes": "Deseos en curso ({n})",
+ "mod.f10on": "F10: mostrando también salas que aún no has descubierto (activado)", "mod.f10off": "F10: mostrar también salas que aún no has descubierto (desactivado)"
 },
 "EN": {
  "langName": "English", "title": "Silksong 100% Map — Interactive Collectibles Guide", "desc": "Interactive Hollow Knight: Silksong map for 100% completion: every mask shard, spool fragment, lost flea, tool, crest, relic and more, with in-game icons, how to get each one and saved progress. Free, no ads, in 11 languages.", "sub": "Data extracted from the game files. Progress is saved in this browser.",
@@ -41,7 +42,8 @@
  "req.defeated": "After defeating {x}", "req.beforeDefeat": "Before defeating {x}", "req.cond": "Condition: {x}", "req.not": "Not: {x}", "req.room": "This room uses {x}",
  "c.appeared": "{x} has appeared", "c.beforeAppeared": "Before {x} appears", "c.newTool": "{x} offers a new tool", "c.kept": "{x} kept the {y}", "c.beforeCageKey": "Before picking up the cage key in {x}",
  "mod.pending": "Silksong 100% — missing in {x} ({n})  [F9 closes]",
- "tabWishes": "Wishes", "wishesSub": "Every wish (side quest): who gives it, what it asks for, where the objectives are and the reward. Tick the ones you complete.", "onMap": "Show on map", "mod.wishes": "Wishes in progress ({n})"
+ "tabWishes": "Wishes", "wishesSub": "Every wish (side quest): who gives it, what it asks for, where the objectives are and the reward. Tick the ones you complete.", "onMap": "Show on map", "mod.wishes": "Wishes in progress ({n})",
+ "mod.f10on": "F10: also showing rooms you have not discovered yet (on)", "mod.f10off": "F10: also show rooms you have not discovered yet (off)"
 },
 "FR": {
  "langName": "Français", "title": "Carte Silksong 100 % — Guide interactif des objets", "desc": "Carte interactive de Hollow Knight: Silksong pour le 100 % : tous les fragments de masque, de bobine, puces, outils, emblèmes, reliques et plus, avec les icônes du jeu, comment obtenir chacun et la progression sauvegardée. Gratuit, sans pub, en 11 langues.", "sub": "Données extraites des fichiers du jeu. Progression enregistrée dans ce navigateur.",
@@ -63,7 +65,8 @@
  "req.defeated": "Après avoir vaincu {x}", "req.beforeDefeat": "Avant de vaincre {x}", "req.cond": "Condition : {x}", "req.not": "Non : {x}", "req.room": "Cette salle utilise {x}",
  "c.appeared": "{x} est apparu", "c.beforeAppeared": "Avant l'apparition de {x}", "c.newTool": "{x} propose un nouvel outil", "c.kept": "{x} a gardé {y}", "c.beforeCageKey": "Avant de ramasser la clé de la cage de {x}",
  "mod.pending": "Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]",
- "tabWishes": "Vœux", "wishesSub": "Tous les vœux (quêtes secondaires) : qui les donne, ce qu'ils demandent, où trouver les objectifs et la récompense. Coche ceux que tu termines.", "onMap": "Voir sur la carte", "mod.wishes": "Vœux en cours ({n})"
+ "tabWishes": "Vœux", "wishesSub": "Tous les vœux (quêtes secondaires) : qui les donne, ce qu'ils demandent, où trouver les objectifs et la récompense. Coche ceux que tu termines.", "onMap": "Voir sur la carte", "mod.wishes": "Vœux en cours ({n})",
+ "mod.f10on": "F10 : affiche aussi les salles pas encore découvertes (activé)", "mod.f10off": "F10 : afficher aussi les salles pas encore découvertes (désactivé)"
 },
 "DE": {
  "langName": "Deutsch", "title": "Silksong 100 % Karte — Interaktiver Sammelobjekt-Guide", "desc": "Interaktive Karte zu Hollow Knight: Silksong für 100 %: alle Maskenscherben, Spulenfragmente, Flöhe, Werkzeuge, Wappen, Relikte und mehr, mit Spiel-Icons, Fundort-Tipps und gespeichertem Fortschritt. Kostenlos, ohne Werbung, in 11 Sprachen.", "sub": "Daten aus den Spieldateien extrahiert. Fortschritt wird in diesem Browser gespeichert.",
@@ -85,7 +88,8 @@
  "req.defeated": "Nach dem Sieg über {x}", "req.beforeDefeat": "Vor dem Sieg über {x}", "req.cond": "Bedingung: {x}", "req.not": "Nicht: {x}", "req.room": "Dieser Raum erfordert {x}",
  "c.appeared": "{x} ist erschienen", "c.beforeAppeared": "Bevor {x} erscheint", "c.newTool": "{x} bietet ein neues Werkzeug an", "c.kept": "{x} hat {y} behalten", "c.beforeCageKey": "Bevor du den Käfigschlüssel in {x} aufhebst",
  "mod.pending": "Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]",
- "tabWishes": "Wünsche", "wishesSub": "Alle Wünsche (Nebenquests): wer sie vergibt, was sie verlangen, wo die Ziele sind und die Belohnung. Hake ab, was du erledigt hast.", "onMap": "Auf der Karte zeigen", "mod.wishes": "Laufende Wünsche ({n})"
+ "tabWishes": "Wünsche", "wishesSub": "Alle Wünsche (Nebenquests): wer sie vergibt, was sie verlangen, wo die Ziele sind und die Belohnung. Hake ab, was du erledigt hast.", "onMap": "Auf der Karte zeigen", "mod.wishes": "Laufende Wünsche ({n})",
+ "mod.f10on": "F10: zeigt auch noch nicht entdeckte Räume (an)", "mod.f10off": "F10: auch noch nicht entdeckte Räume zeigen (aus)"
 },
 "IT": {
  "langName": "Italiano", "title": "Mappa Silksong 100% — Guida interattiva ai collezionabili", "desc": "Mappa interattiva di Hollow Knight: Silksong per il 100%: tutti i frammenti di maschera e di rocchetto, pulci, strumenti, stemmi, reliquie e altro, con le icone del gioco, come ottenerli e progressi salvati. Gratis, senza pubblicità, in 11 lingue.", "sub": "Dati estratti dai file del gioco. Progressi salvati in questo browser.",
@@ -107,7 +111,8 @@
  "req.defeated": "Dopo aver sconfitto {x}", "req.beforeDefeat": "Prima di sconfiggere {x}", "req.cond": "Condizione: {x}", "req.not": "No: {x}", "req.room": "In questa stanza si usa {x}",
  "c.appeared": "È apparso {x}", "c.beforeAppeared": "Prima che appaia {x}", "c.newTool": "{x} offre un nuovo strumento", "c.kept": "{x} ha tenuto {y}", "c.beforeCageKey": "Prima di raccogliere la chiave della gabbia di {x}",
  "mod.pending": "Silksong 100% — mancanti in {x} ({n})  [F9 chiude]",
- "tabWishes": "Desideri", "wishesSub": "Tutti i desideri (missioni secondarie): chi li assegna, cosa chiedono, dove sono gli obiettivi e la ricompensa. Spunta quelli completati.", "onMap": "Mostra sulla mappa", "mod.wishes": "Desideri in corso ({n})"
+ "tabWishes": "Desideri", "wishesSub": "Tutti i desideri (missioni secondarie): chi li assegna, cosa chiedono, dove sono gli obiettivi e la ricompensa. Spunta quelli completati.", "onMap": "Mostra sulla mappa", "mod.wishes": "Desideri in corso ({n})",
+ "mod.f10on": "F10: mostra anche le stanze non ancora scoperte (attivo)", "mod.f10off": "F10: mostra anche le stanze non ancora scoperte (disattivo)"
 },
 "PT": {
  "langName": "Português (Brasil)", "title": "Mapa Silksong 100% — Guia interativo de colecionáveis", "desc": "Mapa interativo de Hollow Knight: Silksong para 100%: todos os fragmentos de máscara e de carretel, pulgas, ferramentas, brasões, relíquias e mais, com ícones do jogo, como conseguir cada um e progresso salvo. Grátis, sem anúncios, em 11 idiomas.", "sub": "Dados extraídos dos arquivos do jogo. Progresso salvo neste navegador.",
@@ -129,7 +134,8 @@
  "req.defeated": "Depois de derrotar {x}", "req.beforeDefeat": "Antes de derrotar {x}", "req.cond": "Condição: {x}", "req.not": "Não: {x}", "req.room": "Nesta sala se usa {x}",
  "c.appeared": "{x} apareceu", "c.beforeAppeared": "Antes de {x} aparecer", "c.newTool": "{x} oferece uma nova ferramenta", "c.kept": "{x} ficou com {y}", "c.beforeCageKey": "Antes de pegar a chave da jaula de {x}",
  "mod.pending": "Silksong 100% — faltando em {x} ({n})  [F9 fecha]",
- "tabWishes": "Desejos", "wishesSub": "Todos os desejos (missões secundárias): quem os dá, o que pedem, onde estão os objetivos e a recompensa. Marque os que concluir.", "onMap": "Ver no mapa", "mod.wishes": "Desejos em andamento ({n})"
+ "tabWishes": "Desejos", "wishesSub": "Todos os desejos (missões secundárias): quem os dá, o que pedem, onde estão os objetivos e a recompensa. Marque os que concluir.", "onMap": "Ver no mapa", "mod.wishes": "Desejos em andamento ({n})",
+ "mod.f10on": "F10: mostrando também salas ainda não descobertas (ligado)", "mod.f10off": "F10: mostrar também salas ainda não descobertas (desligado)"
 },
 "RU": {
  "langName": "Русский", "title": "Карта Silksong 100% — интерактивный гайд по предметам", "desc": "Интерактивная карта Hollow Knight: Silksong для прохождения на 100%: все осколки маски, фрагменты катушки, блохи, инструменты, гербы, реликвии и другое, с иконками из игры, способами получения и сохранением прогресса. Бесплатно, без рекламы, на 11 языках.", "sub": "Данные извлечены из файлов игры. Прогресс сохраняется в этом браузере.",
@@ -151,7 +157,8 @@
  "req.defeated": "После победы над: {x}", "req.beforeDefeat": "До победы над: {x}", "req.cond": "Условие: {x}", "req.not": "Не: {x}", "req.room": "В этой комнате нужно: {x}",
  "c.appeared": "Появилось: {x}", "c.beforeAppeared": "До появления: {x}", "c.newTool": "{x} предлагает новый инструмент", "c.kept": "{x} оставляет себе: {y}", "c.beforeCageKey": "До того как подобрать ключ от клетки ({x})",
  "mod.pending": "Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]",
- "tabWishes": "Желания", "wishesSub": "Все желания (побочные задания): кто их даёт, что нужно сделать, где искать цели и награда. Отмечай выполненные.", "onMap": "Показать на карте", "mod.wishes": "Желания в процессе ({n})"
+ "tabWishes": "Желания", "wishesSub": "Все желания (побочные задания): кто их даёт, что нужно сделать, где искать цели и награда. Отмечай выполненные.", "onMap": "Показать на карте", "mod.wishes": "Желания в процессе ({n})",
+ "mod.f10on": "F10: показываются и ещё не открытые комнаты (вкл.)", "mod.f10off": "F10: показывать и ещё не открытые комнаты (выкл.)"
 },
 "JA": {
  "langName": "日本語", "title": "Silksong 100% マップ — 収集物インタラクティブガイド", "desc": "Hollow Knight: Silksong の100%攻略用インタラクティブマップ。仮面の欠片、スプールの欠片、ノミ、ツール、紋章、遺物などすべてをゲーム内アイコンと入手方法つきで表示し、進行状況も保存。無料・広告なし・11言語対応。", "sub": "ゲームファイルから抽出したデータ。進行状況はこのブラウザに保存されます。",
@@ -173,7 +180,8 @@
  "req.defeated": "{x} を倒した後", "req.beforeDefeat": "{x} を倒す前", "req.cond": "条件：{x}", "req.not": "否：{x}", "req.room": "この部屋では {x} を使う",
  "c.appeared": "{x} が出現した", "c.beforeAppeared": "{x} が出現する前", "c.newTool": "{x} が新しいツールを売っている", "c.kept": "{x} が {y} を持っている", "c.beforeCageKey": "{x} の檻の鍵を拾う前",
  "mod.pending": "Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]",
- "tabWishes": "願い", "wishesSub": "すべての願い（サイドクエスト）：依頼主、内容、目標の場所、報酬。達成したものにチェックを付けよう。", "onMap": "地図で見る", "mod.wishes": "進行中の願い（{n}）"
+ "tabWishes": "願い", "wishesSub": "すべての願い（サイドクエスト）：依頼主、内容、目標の場所、報酬。達成したものにチェックを付けよう。", "onMap": "地図で見る", "mod.wishes": "進行中の願い（{n}）",
+ "mod.f10on": "F10：未発見の部屋も表示中（オン）", "mod.f10off": "F10：未発見の部屋も表示（オフ）"
 },
 "KO": {
  "langName": "한국어", "title": "Silksong 100% 지도 — 수집품 인터랙티브 가이드", "desc": "Hollow Knight: Silksong 100% 달성을 위한 인터랙티브 지도: 모든 가면 파편, 실패 조각, 벼룩, 도구, 문장, 유물 등을 게임 아이콘과 획득 방법으로 표시하고 진행도를 저장합니다. 무료, 광고 없음, 11개 언어.", "sub": "게임 파일에서 추출한 데이터. 진행 상황은 이 브라우저에 저장됩니다.",
@@ -195,7 +203,8 @@
  "req.defeated": "{x} 처치 후", "req.beforeDefeat": "{x} 처치 전", "req.cond": "조건: {x}", "req.not": "아님: {x}", "req.room": "이 방에서는 {x} 사용",
  "c.appeared": "{x} 등장 후", "c.beforeAppeared": "{x} 등장 전", "c.newTool": "{x}이(가) 새 도구를 판매", "c.kept": "{x}이(가) {y}을(를) 보관", "c.beforeCageKey": "{x}의 우리 열쇠를 줍기 전",
  "mod.pending": "Silksong 100% — {x} 미획득 ({n})  [F9 닫기]",
- "tabWishes": "소원", "wishesSub": "모든 소원(사이드 퀘스트): 의뢰인, 요구 사항, 목표 위치, 보상. 완료한 것은 체크하세요.", "onMap": "지도에서 보기", "mod.wishes": "진행 중인 소원 ({n})"
+ "tabWishes": "소원", "wishesSub": "모든 소원(사이드 퀘스트): 의뢰인, 요구 사항, 목표 위치, 보상. 완료한 것은 체크하세요.", "onMap": "지도에서 보기", "mod.wishes": "진행 중인 소원 ({n})",
+ "mod.f10on": "F10: 아직 발견하지 않은 방도 표시 중 (켜짐)", "mod.f10off": "F10: 아직 발견하지 않은 방도 표시 (꺼짐)"
 },
 "ZH": {
  "langName": "简体中文", "title": "丝之歌 100% 地图 — 收集品互动指南", "desc": "空洞骑士：丝之歌 100% 完成度互动地图：所有面具碎片、丝轴碎片、跳蚤、工具、纹章、遗物等，附游戏内图标和获取方法，并保存进度。免费、无广告、支持 11 种语言。", "sub": "数据提取自游戏文件。进度保存在此浏览器中。",
@@ -217,7 +226,8 @@
  "req.defeated": "击败{x}之后", "req.beforeDefeat": "击败{x}之前", "req.cond": "条件：{x}", "req.not": "非：{x}", "req.room": "此房间需要使用{x}",
  "c.appeared": "{x}已出现", "c.beforeAppeared": "{x}出现之前", "c.newTool": "{x}提供新工具", "c.kept": "{x}留下了{y}", "c.beforeCageKey": "拾取{x}的笼子钥匙之前",
  "mod.pending": "Silksong 100% — {x} 未收集 ({n})  [F9 关闭]",
- "tabWishes": "愿望", "wishesSub": "所有愿望（支线任务）：委托人、要求、目标位置和奖励。完成后打勾。", "onMap": "在地图上查看", "mod.wishes": "进行中的愿望（{n}）"
+ "tabWishes": "愿望", "wishesSub": "所有愿望（支线任务）：委托人、要求、目标位置和奖励。完成后打勾。", "onMap": "在地图上查看", "mod.wishes": "进行中的愿望（{n}）",
+ "mod.f10on": "F10：同时显示尚未发现的房间（开）", "mod.f10off": "F10：同时显示尚未发现的房间（关）"
 },
 "ZH_TW": {
  "langName": "繁體中文", "title": "絲之歌 100% 地圖 — 收集品互動指南", "desc": "空洞騎士：絲之歌 100% 完成度互動地圖：所有面具碎片、絲軸碎片、跳蚤、工具、紋章、遺物等，附遊戲內圖示和取得方法，並儲存進度。免費、無廣告、支援 11 種語言。", "sub": "資料擷取自遊戲檔案。進度儲存在此瀏覽器中。",
@@ -239,6 +249,7 @@
  "req.defeated": "擊敗{x}之後", "req.beforeDefeat": "擊敗{x}之前", "req.cond": "條件：{x}", "req.not": "非：{x}", "req.room": "此房間需要使用{x}",
  "c.appeared": "{x}已出現", "c.beforeAppeared": "{x}出現之前", "c.newTool": "{x}提供新工具", "c.kept": "{x}留下了{y}", "c.beforeCageKey": "拾取{x}的籠子鑰匙之前",
  "mod.pending": "Silksong 100% — {x} 未收集 ({n})  [F9 關閉]",
- "tabWishes": "願望", "wishesSub": "所有願望（支線任務）：委託人、要求、目標位置和獎勵。完成後打勾。", "onMap": "在地圖上查看", "mod.wishes": "進行中的願望（{n}）"
+ "tabWishes": "願望", "wishesSub": "所有願望（支線任務）：委託人、要求、目標位置和獎勵。完成後打勾。", "onMap": "在地圖上查看", "mod.wishes": "進行中的願望（{n}）",
+ "mod.f10on": "F10：同時顯示尚未發現的房間（開）", "mod.f10off": "F10：同時顯示尚未發現的房間（關）"
 }
 }

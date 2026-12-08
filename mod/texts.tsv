@@ -901,6 +901,8 @@ ES	qh52	Con Vuelo sedeño, lee la tablilla de Conductos Putrefactos (sobre Pulga
 ES	q53	Vasallo perdido
 ES	qh53	Solo en Alma de acero. Zi está en Escalones Ajados. Visita 3 de los 6 lugares de descanso: Valle Óseo, Campos Lejanos, Bosque Coraza, Altos Salones, Arenas de Karak y Conductos Putrefactos; luego vuelve con Zi. · Recompensa: Piedra de brote
 ES	wishes	Deseos en curso ({n})
+ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
+ES	f10off	F10: mostrar también salas que aún no has descubierto (desactivado)
 EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
@@ -1804,6 +1806,8 @@ EN	qh52	With Silk Soar, read the tablet in Putrified Ducts (above Fleatopia). Pl
 EN	q53	A Vassal Lost
 EN	qh53	Steel Soul only. Zi is in Blasted Steps. Visit 3 of the 6 resting sites: Bone Bottom, Far Fields, Shellwood, High Halls, Sands of Karak and Putrified Ducts; then return to Zi. · Reward: Growstone
 EN	wishes	Wishes in progress ({n})
+EN	f10on	F10: also showing rooms you have not discovered yet (on)
+EN	f10off	F10: also show rooms you have not discovered yet (off)
 FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
@@ -2707,6 +2711,8 @@ FR	qh52	Avec Élan de soie, lis la tablette de Conduits Putrides (au-dessus de P
 FR	q53	Le serviteur disparu
 FR	qh53	Uniquement en Âme d’acier. Zi est à Marches Érodées. Visite 3 des 6 lieux de repos : Gouffre d’os, Terres Lointaines, Coquibois, Grandes Galeries, Sables Karak et Conduits Putrides ; puis retourne voir Zi. · Récompense: Pierre régénérante
 FR	wishes	Vœux en cours ({n})
+FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
+FR	f10off	F10 : afficher aussi les salles pas encore découvertes (désactivé)
 DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
@@ -3610,6 +3616,8 @@ DE	qh52	Mit Seidenaufschwung lies die Tafel in Verseuchtes Aquädukt (über Floh
 DE	q53	Ein verlorener Vasall
 DE	qh53	Nur in Seele aus Stahl. Zi ist in Windgepeitschte Stufen. Besuche 3 der 6 Ruhestätten: Knochengrund, Weite Felder, Schalenwald, Hohe Hallen, Sande von Karak und Verseuchtes Aquädukt; dann kehr zu Zi zurück. · Belohnung: Wuchsstein
 DE	wishes	Laufende Wünsche ({n})
+DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
+DE	f10off	F10: auch noch nicht entdeckte Räume zeigen (aus)
 IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
@@ -4513,6 +4521,8 @@ IT	qh52	Con Seta Planante, leggi la tavoletta di Dotti Putridi (sopra Salteria).
 IT	q53	Vassallo perduto
 IT	qh53	Solo in Anima d’acciaio. Zi è a Gradini Distrutti. Visita 3 dei 6 luoghi di riposo: Bossopiano, Campi Ermi, Carapiano, Sale Eccelse, Sabbie di Karak e Dotti Putridi; poi torna da Zi. · Ricompensa: Pietra della crescita
 IT	wishes	Desideri in corso ({n})
+IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
+IT	f10off	F10: mostra anche le stanze non ancora scoperte (disattivo)
 PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
@@ -5416,6 +5426,8 @@ PT	qh52	Com Impulso de Seda, leia a tabuleta de Canais Pestilentos (acima de Pul
 PT	q53	Um Vassalo Perdido
 PT	qh53	Só em Alma de Aço. Zi está em Degraus Devastados. Visite 3 dos 6 locais de descanso: Vale dos Ossos, Campos Longínquos, Cascomadeira, Salões Supremos, Areias de Karak e Canais Pestilentos; depois volte a Zi. · Recompensa: Regenelita
 PT	wishes	Desejos em andamento ({n})
+PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
+PT	f10off	F10: mostrar também salas ainda não descobertas (desligado)
 RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
@@ -6319,6 +6331,8 @@ RU	qh52	С «Окрыляющий Шёлк» прочитай табличку �
 RU	q53	Пропавший вассал
 RU	qh53	Только в режиме «Стальная душа». «Цзы» в локации Подточенные ступени. Посети 3 из 6 мест отдыха: Костяная Низина, Дальние поля, Панцирный лес, Верхние палаты, Пески Карака и Гнилые стоки; затем вернись к «Цзы». · Награда: Камень роста
 RU	wishes	Желания в процессе ({n})
+RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
+RU	f10off	F10: показывать и ещё не открытые комнаты (выкл.)
 JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
@@ -7222,6 +7236,8 @@ JA	qh52	シルクの跳躍を持ち、悪臭の水路（ノミの楽園の上）
 JA	q53	行方不明の配下
 JA	qh53	スティールソウルのみ。ズィーは暴風の石段にいる。6か所の休息地のうち3か所を訪れる：骨溜まりの麓、遠景の地、殻木の森、高貴の広間、カラクの砂、悪臭の水路。その後ズィーのもとへ戻る。 · 報酬: 成長する石
 JA	wishes	進行中の願い（{n}）
+JA	f10on	F10：未発見の部屋も表示中（オン）
+JA	f10off	F10：未発見の部屋も表示（オフ）
 KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
@@ -8125,6 +8141,8 @@ KO	qh52	솟구치는 실크이(가) 있을 때 부패한 송수로(벼룩의 낙
 KO	q53	사라진 신하
 KO	qh53	강철 영혼 전용. 지은(는) 풍화된 계단에 있다. 휴식처 6곳 중 3곳을 방문한다: 뼈의 바닥, 머나먼 들판, 갑목의 숲, 왕의 궁정, 카라크의 모래밭, 부패한 송수로. 그다음 지에게 돌아간다. · 보상: 성장의 돌
 KO	wishes	진행 중인 소원 ({n})
+KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
+KO	f10off	F10: 아직 발견하지 않은 방도 표시 (꺼짐)
 ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
@@ -9028,6 +9046,8 @@ ZH	qh52	拥有灵丝升腾后，阅读腐殖渠（蚤托邦上方）的石板。
 ZH	q53	失踪侍从
 ZH	qh53	仅限钢铁之魂。梓在风蚀长阶。造访6处休憩地中的3处：骸底镇、远野、壳木林、高庭、卡拉卡沙川和腐殖渠；然后回到梓处。 · 奖励: 生衍石
 ZH	wishes	进行中的愿望（{n}）
+ZH	f10on	F10：同时显示尚未发现的房间（开）
+ZH	f10off	F10：同时显示尚未发现的房间（关）
 ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
@@ -9931,6 +9951,8 @@ ZH_TW	qh52	擁有靈絲升騰後，閱讀腐敗溝渠（蚤托邦上方）的石
 ZH_TW	q53	失蹤僕從
 ZH_TW	qh53	僅限鋼鐵之魂。梓在風蝕長階。造訪6處休憩地中的3處：骸底鎮、遠野、殼木林、高庭、卡拉克沙地和腐敗溝渠；然後回到梓處。 · 獎勵: 生衍石
 ZH_TW	wishes	進行中的願望（{n}）
+ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）
+ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i0	Memento Surface
 *	i1	Ancient Egg Abyss Middle
 *	i2	Ability Super Jump

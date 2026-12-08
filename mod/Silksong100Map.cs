@@ -9,7 +9,7 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.1")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.2")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -293,11 +293,13 @@ public class Silksong100Map : BaseUnityPlugin
             scene = cut > 0 ? scene.Substring(0, cut) : "";
         }
         if (area == null) area = "?";
-        if (style == null)
+        if (style == null) style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
+        // opaque dark panel (the default box is see-through). The game unloads unused assets on scene changes,
+        // which also frees a texture only a GUIStyle points to: keep it from unloading and rebuild it if it is gone.
+        if (panel == null || panel.normal.background == null)
         {
-            style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
-            // opaque dark panel: the default box is see-through and the game shows behind the text
-            var tex = new Texture2D(1, 1); tex.SetPixel(0, 0, new Color(0.04f, 0.04f, 0.06f, 0.92f)); tex.Apply();
+            var tex = new Texture2D(1, 1) { hideFlags = HideFlags.DontUnloadUnusedAsset };
+            tex.SetPixel(0, 0, new Color(0.04f, 0.04f, 0.06f, 0.92f)); tex.Apply();
             panel = new GUIStyle(GUI.skin.box) { padding = new RectOffset(14, 14, 12, 12) };
             panel.normal.background = tex;
         }
@@ -307,7 +309,8 @@ public class Silksong100Map : BaseUnityPlugin
             if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.area == area && Pending(it)) pending.Add(it);
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
-        GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>", style);
+        GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>\n<size=" + (style.fontSize * 4 / 5) + "><i>" +
+                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")) + "</i></size>", style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)
         {
