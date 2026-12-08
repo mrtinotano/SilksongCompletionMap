@@ -94,7 +94,7 @@
 | 文件夹 | 内容 |
 |---|---|
 | `web/` | 互动地图（HTML 和 JS，无依赖），可作为应用安装。 |
-| `web/data/` | `items.json`（370 处）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 种语言）。 |
+| `web/data/` | `items.json`（503 处）、`rooms.json`、`map.json`、`shops.json` 和 `i18n/`（11 种语言）。 |
 | `web/img/` | `map.webp`（游戏地图）和 `icons/`。 |
 | `mod/` | BepInEx 5 插件：`powershell -File mod/build.ps1` 使用 .NET Framework 的 `csc.exe` 构建（无需 SDK）。 |
 | `tools/` | 读取游戏文件的脚本；`readme.py` 生成这些 README。 |

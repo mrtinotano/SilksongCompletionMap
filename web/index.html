@@ -107,8 +107,9 @@ td:last-child{text-align:right;color:var(--dim)}
 <script>
 const COL={mask:"#ff5d73",spool:"#f0e6ff",flea:"#ffb347",tool:"#4fc3f7",crest:"#c792ea",ability:"#ffd54f",melody:"#7fdbff",silkheart:"#e53935",
  locket:"#80cbc4",relic:"#a1887f",memento:"#f48fb1",map:"#aed581",mapper:"#9ccc65",craftmetal:"#90a4ae",paleoil:"#fff59d",key:"#ffcc80",
- shards:"#b0bec5",rosary:"#bcaaa4",bench:"#8d6e63",bellway:"#6d9eeb",misc:"#9e9e9e"};
+ shards:"#b0bec5",rosary:"#bcaaa4",bench:"#8d6e63",bellway:"#6d9eeb",misc:"#9e9e9e",gate:"#26c6da"};
 const OFF_BY_DEFAULT=new Set(["bench","rosary","shards","bellway","mapper","misc"]);
+const NOT_100=new Set([...OFF_BY_DEFAULT,"gate"]);  // shown, but not counted in the progress total
 const LANGS={"ES": "Español", "EN": "English", "FR": "Français", "DE": "Deutsch", "IT": "Italiano", "PT": "Português (Brasil)", "RU": "Русский", "JA": "日本語", "KO": "한국어", "ZH": "简体中文", "ZH_TW": "繁體中文"};
 const $=s=>document.querySelector(s), NS="http://www.w3.org/2000/svg";
 const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
@@ -117,6 +118,9 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const store=(k,d)=>{try{const v=JSON.parse(localStorage["ss100."+k]??localStorage[k]??"null");return Array.isArray(v)?v:d}catch{return d}};
 let items=[],rooms={},gmap,shops=[],quests=[],T,done=new Set(store("done",[]));
 let on=new Set(store("on",Object.keys(COL).filter(c=>!OFF_BY_DEFAULT.has(c))));
+// categories added after a visit start on, like for a first visit
+{const known=store("known",Object.keys(COL).filter(c=>c!="gate"));for(const c in COL)if(!known.includes(c)&&!OFF_BY_DEFAULT.has(c))on.add(c)}
+localStorage["ss100.known"]=JSON.stringify(Object.keys(COL));
 const save=()=>{localStorage["ss100.done"]=JSON.stringify([...done]);localStorage["ss100.on"]=JSON.stringify([...on])};
 let vb;
 const nav=(navigator.language||"en").toLowerCase();
@@ -186,7 +190,7 @@ function drawCats(){
   const box=$("#cats");box.replaceChildren();let tt=0,td=0;
   for(const k in COL){
     const all=items.filter(i=>i.cat==k);if(!all.length)continue;const d=all.filter(i=>done.has(i.id)).length;
-    if(!OFF_BY_DEFAULT.has(k)){tt+=all.length;td+=d}
+    if(!NOT_100.has(k)){tt+=all.length;td+=d}
     const row=document.createElement("label");row.className="cat";
     row.innerHTML=`<input type="checkbox" ${on.has(k)?"checked":""} hidden><img class="cico${on.has(k)?"":" off"}" src="img/icons/${all.find(i=>i.img).img}.png" alt=""><span>${esc(t("cat."+k))}</span><span class="cnt">${d}/${all.length}</span><span class="bar"><i style="width:${100*d/all.length}%"></i></span>`;
     row.querySelector("input").onchange=e=>{e.target.checked?on.add(k):on.delete(k);save();render()};box.append(row);
@@ -195,9 +199,9 @@ function drawCats(){
 }
 function show(i){
   const b=$("#info");b.style.display="block";
-  const tips=[...new Set([...(T.how?.[i.id]?[T.how[i.id]]:[]),...i.hint.map(h=>t("hint."+h)),...i.req.map(cond)])];
+  const gate=i.cat=="gate",tips=gate?[t("gateNeeds").replace("{x}",nameOf(i))]:[...new Set([...(T.how?.[i.id]?[T.how[i.id]]:[]),...i.hint.map(h=>t("hint."+h)),...i.req.map(cond)])];
   b.innerHTML=`<h3>${i.img?`<img src="img/icons/${i.img}.png" alt="">`:""}${esc(nameOf(i))}</h3><div class="sub">${esc(t("cat."+i.cat))} · ${esc(zone(i.area))}</div>
-  ${tips.length?`<div style="margin-top:8px"><b>${t("howTo")}</b><ul style="margin:4px 0 0 18px;padding:0">${tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+  ${tips.length?`<div style="margin-top:8px">${gate?"":`<b>${t("howTo")}</b>`}<ul style="margin:4px 0 0 18px;padding:0">${tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
   <div class="row" style="margin-top:10px"><button id="tg">${t(done.has(i.id)?"unmark":"mark")}</button><button id="cl">${t("close")}</button></div>`;
   $("#tg").onclick=()=>{toggle(i);show(i)};$("#cl").onclick=()=>b.style.display="none";
 }

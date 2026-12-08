@@ -27,7 +27,7 @@ public class Silksong100Map : BaseUnityPlugin
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
         {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"melody", Hex(0x7fdbff)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
-        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)},
+        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)},
     };
     // Categories hidden unless F7 is pressed (not needed for 100%).
     static readonly HashSet<string> Extra = new HashSet<string> { "bench", "rosary", "shards", "bellway", "mapper", "misc" };
@@ -366,7 +366,8 @@ public class Silksong100Map : BaseUnityPlugin
         style.fontSize = Mathf.Max(14, Screen.height / 50);
         var pending = new List<Item>();
         foreach (Item it in items)
-            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.area == area && Pending(it)) pending.Add(it);
+            // ability gates ("gate") are map hints, not something you lack for 100%
+            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.cat != "gate" && it.area == area && Pending(it)) pending.Add(it);
 
         if (savedItems == null) LoadSavedItems();  // the map may not have been opened yet
         var shop = new List<Buy>();

@@ -8,6 +8,9 @@ NAMED = re.compile(r"^(Heart Piece|Silk Spool|Flea Rescue (?!Activation|Scene).*
 COMPS = ("CollectableItemPickup", "RestBench", "BellBench", "RosaryCache", "RosaryCacheShrine")
 # GameObject names in a room that need an ability to use (room-level hint).
 ROOM_ABIL = [(re.compile(r"^Harpoon Ring"), "hasHarpoonDash"), (re.compile(r"^Weaver_super_jump_pad$"), "hasSuperJump")]
+# Components that need an ability to get past (Clawline anchors, Needolin-opened weaver doors, Drifter's Cloak updrafts):
+# one map marker per room and ability, on the first one found.
+GATES = {"HarpoonHook": "hasHarpoonDash", "SongGateString": "hasNeedolin", "UmbrellaWindRegion": "hasBrolly"}
 HINTS = [(r"Breakable Wall|explode_wall|Secret|smash_floor|Collapser|One Way Wall", "wall"), (r"Battle Scene|Battle Gate", "arena"),
          (r"Boss Scene", "boss"), (r"[Cc]age", "cage"), (r"Chest", "chest"), (r"Reward", "reward"), (r"Hang Sack|string", "hanging"),
          (r"Black ?Silk|BlackThread|Black_Thread", "blackthread"), (r"Sleeping", "sleeping"), (r"Barrel", "barrel"), (r"Branches", "branches")]
@@ -72,12 +75,14 @@ def work(f):
         return sorted({h for rx, h in HINTS if re.search(rx, path)})
 
     room_abil = sorted({b for g in gos.values() for rx, b in ROOM_ABIL if rx.match(g.m_Name)})
-    size, out = None, []
+    size, out, gates = None, [], {}
     for gid, g in gos.items():
         if gid not in g2t: continue
         names = [c for c, _ in comps.get(gid, [])]
         if "tk2dTileMap" in names and not size:
             d = comp(gid, "tk2dTileMap").read_typetree(); size = [d["width"], d["height"]]
+        for c in names:
+            if c in GATES and GATES[c] not in gates: gates[GATES[c]] = pos(gid)
         hit = next((c for c in COMPS if c in names), None)
         if not hit and not NAMED.match(g.m_Name): continue
         e = {"go": g.m_Name, "c": hit or "named", "pos": pos(gid), "key": save_key(gid), "req": conditions(gid), "hint": hints(gid)}
@@ -88,11 +93,19 @@ def work(f):
             e["item"] = it[:2]
             if d.get("playerDataBool"): e["pd"] = d["playerDataBool"]
         out.append(e)
-    return f[:-7], {"scene": scene, "size": size, "room_abil": room_abil, "objs": out}
+    return f[:-7], {"scene": scene, "size": size, "room_abil": room_abil, "gates": gates, "objs": out}
 
 
 if __name__ == "__main__":
     from common import SC
+    import sys
+    if sys.argv[1:] == ["gates"]:  # only refresh "gates" in an existing scenes.json, from the scenes that have one
+        have = json.load(open("classes_by_scene.json")); r = json.load(open("scenes.json"))
+        todo = sorted(f for f, v in have.items() if set(v) & set(GATES))
+        with Pool(8) as p:
+            for k, v in p.map(work, todo, chunksize=2): r[k]["gates"] = v["gates"]
+        json.dump(r, open("scenes.json", "w"), indent=0)
+        sys.exit(print(len(todo), "scenes with gates"))
     cat = open(SC + "../../catalog.bin", "rb").read()
     real = {m.decode().lower(): m.decode() for m in re.findall(rb"([A-Za-z0-9_]+)\.unity", cat)}
     json.dump(real, open("scene_names.json", "w"))

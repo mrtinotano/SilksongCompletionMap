@@ -5,6 +5,7 @@ ES	cbench	Bancos
 ES	ccraftmetal	Metal de fabricación
 ES	ccrest	Emblemas
 ES	cflea	Pulgas perdidas
+ES	cgate	Pasos que piden habilidad
 ES	ckey	Llaves
 ES	clocket	Medallones
 ES	cmap	Mapas
@@ -792,6 +793,272 @@ ES	n368	Fragmento de máscara
 ES	h368	Este de Espesura Fatua. Necesitas Capa de fayforno.
 ES	n369	Pergamino óseo
 ES	h369	Espesura Fatua: en la sala al este del banco.
+ES	n370	Capa de flotador
+ES	h370	Requiere Capa de flotador
+ES	n371	Garra elongada
+ES	h371	Requiere Garra elongada
+ES	n372	Garra elongada
+ES	h372	Requiere Garra elongada
+ES	n373	Garra elongada
+ES	h373	Requiere Garra elongada
+ES	n374	Garra elongada
+ES	h374	Requiere Garra elongada
+ES	n375	Agujolín
+ES	h375	Requiere Agujolín
+ES	n376	Garra elongada
+ES	h376	Requiere Garra elongada
+ES	n377	Agujolín
+ES	h377	Requiere Agujolín
+ES	n378	Garra elongada
+ES	h378	Requiere Garra elongada
+ES	n379	Agujolín
+ES	h379	Requiere Agujolín
+ES	n380	Garra elongada
+ES	h380	Requiere Garra elongada
+ES	n381	Garra elongada
+ES	h381	Requiere Garra elongada
+ES	n382	Garra elongada
+ES	h382	Requiere Garra elongada
+ES	n383	Garra elongada
+ES	h383	Requiere Garra elongada
+ES	n384	Garra elongada
+ES	h384	Requiere Garra elongada
+ES	n385	Garra elongada
+ES	h385	Requiere Garra elongada
+ES	n386	Garra elongada
+ES	h386	Requiere Garra elongada
+ES	n387	Garra elongada
+ES	h387	Requiere Garra elongada
+ES	n388	Garra elongada
+ES	h388	Requiere Garra elongada
+ES	n389	Garra elongada
+ES	h389	Requiere Garra elongada
+ES	n390	Garra elongada
+ES	h390	Requiere Garra elongada
+ES	n391	Garra elongada
+ES	h391	Requiere Garra elongada
+ES	n392	Garra elongada
+ES	h392	Requiere Garra elongada
+ES	n393	Garra elongada
+ES	h393	Requiere Garra elongada
+ES	n394	Garra elongada
+ES	h394	Requiere Garra elongada
+ES	n395	Garra elongada
+ES	h395	Requiere Garra elongada
+ES	n396	Garra elongada
+ES	h396	Requiere Garra elongada
+ES	n397	Agujolín
+ES	h397	Requiere Agujolín
+ES	n398	Garra elongada
+ES	h398	Requiere Garra elongada
+ES	n399	Garra elongada
+ES	h399	Requiere Garra elongada
+ES	n400	Garra elongada
+ES	h400	Requiere Garra elongada
+ES	n401	Agujolín
+ES	h401	Requiere Agujolín
+ES	n402	Garra elongada
+ES	h402	Requiere Garra elongada
+ES	n403	Garra elongada
+ES	h403	Requiere Garra elongada
+ES	n404	Garra elongada
+ES	h404	Requiere Garra elongada
+ES	n405	Garra elongada
+ES	h405	Requiere Garra elongada
+ES	n406	Garra elongada
+ES	h406	Requiere Garra elongada
+ES	n407	Garra elongada
+ES	h407	Requiere Garra elongada
+ES	n408	Capa de flotador
+ES	h408	Requiere Capa de flotador
+ES	n409	Garra elongada
+ES	h409	Requiere Garra elongada
+ES	n410	Capa de flotador
+ES	h410	Requiere Capa de flotador
+ES	n411	Capa de flotador
+ES	h411	Requiere Capa de flotador
+ES	n412	Capa de flotador
+ES	h412	Requiere Capa de flotador
+ES	n413	Garra elongada
+ES	h413	Requiere Garra elongada
+ES	n414	Capa de flotador
+ES	h414	Requiere Capa de flotador
+ES	n415	Capa de flotador
+ES	h415	Requiere Capa de flotador
+ES	n416	Garra elongada
+ES	h416	Requiere Garra elongada
+ES	n417	Capa de flotador
+ES	h417	Requiere Capa de flotador
+ES	n418	Garra elongada
+ES	h418	Requiere Garra elongada
+ES	n419	Capa de flotador
+ES	h419	Requiere Capa de flotador
+ES	n420	Capa de flotador
+ES	h420	Requiere Capa de flotador
+ES	n421	Garra elongada
+ES	h421	Requiere Garra elongada
+ES	n422	Capa de flotador
+ES	h422	Requiere Capa de flotador
+ES	n423	Garra elongada
+ES	h423	Requiere Garra elongada
+ES	n424	Capa de flotador
+ES	h424	Requiere Capa de flotador
+ES	n425	Capa de flotador
+ES	h425	Requiere Capa de flotador
+ES	n426	Garra elongada
+ES	h426	Requiere Garra elongada
+ES	n427	Capa de flotador
+ES	h427	Requiere Capa de flotador
+ES	n428	Capa de flotador
+ES	h428	Requiere Capa de flotador
+ES	n429	Capa de flotador
+ES	h429	Requiere Capa de flotador
+ES	n430	Garra elongada
+ES	h430	Requiere Garra elongada
+ES	n431	Capa de flotador
+ES	h431	Requiere Capa de flotador
+ES	n432	Garra elongada
+ES	h432	Requiere Garra elongada
+ES	n433	Capa de flotador
+ES	h433	Requiere Capa de flotador
+ES	n434	Garra elongada
+ES	h434	Requiere Garra elongada
+ES	n435	Agujolín
+ES	h435	Requiere Agujolín
+ES	n436	Agujolín
+ES	h436	Requiere Agujolín
+ES	n437	Garra elongada
+ES	h437	Requiere Garra elongada
+ES	n438	Garra elongada
+ES	h438	Requiere Garra elongada
+ES	n439	Garra elongada
+ES	h439	Requiere Garra elongada
+ES	n440	Garra elongada
+ES	h440	Requiere Garra elongada
+ES	n441	Agujolín
+ES	h441	Requiere Agujolín
+ES	n442	Garra elongada
+ES	h442	Requiere Garra elongada
+ES	n443	Garra elongada
+ES	h443	Requiere Garra elongada
+ES	n444	Garra elongada
+ES	h444	Requiere Garra elongada
+ES	n445	Agujolín
+ES	h445	Requiere Agujolín
+ES	n446	Garra elongada
+ES	h446	Requiere Garra elongada
+ES	n447	Garra elongada
+ES	h447	Requiere Garra elongada
+ES	n448	Capa de flotador
+ES	h448	Requiere Capa de flotador
+ES	n449	Garra elongada
+ES	h449	Requiere Garra elongada
+ES	n450	Garra elongada
+ES	h450	Requiere Garra elongada
+ES	n451	Garra elongada
+ES	h451	Requiere Garra elongada
+ES	n452	Garra elongada
+ES	h452	Requiere Garra elongada
+ES	n453	Capa de flotador
+ES	h453	Requiere Capa de flotador
+ES	n454	Garra elongada
+ES	h454	Requiere Garra elongada
+ES	n455	Garra elongada
+ES	h455	Requiere Garra elongada
+ES	n456	Capa de flotador
+ES	h456	Requiere Capa de flotador
+ES	n457	Garra elongada
+ES	h457	Requiere Garra elongada
+ES	n458	Garra elongada
+ES	h458	Requiere Garra elongada
+ES	n459	Garra elongada
+ES	h459	Requiere Garra elongada
+ES	n460	Capa de flotador
+ES	h460	Requiere Capa de flotador
+ES	n461	Garra elongada
+ES	h461	Requiere Garra elongada
+ES	n462	Capa de flotador
+ES	h462	Requiere Capa de flotador
+ES	n463	Agujolín
+ES	h463	Requiere Agujolín
+ES	n464	Capa de flotador
+ES	h464	Requiere Capa de flotador
+ES	n465	Agujolín
+ES	h465	Requiere Agujolín
+ES	n466	Garra elongada
+ES	h466	Requiere Garra elongada
+ES	n467	Garra elongada
+ES	h467	Requiere Garra elongada
+ES	n468	Garra elongada
+ES	h468	Requiere Garra elongada
+ES	n469	Garra elongada
+ES	h469	Requiere Garra elongada
+ES	n470	Agujolín
+ES	h470	Requiere Agujolín
+ES	n471	Garra elongada
+ES	h471	Requiere Garra elongada
+ES	n472	Garra elongada
+ES	h472	Requiere Garra elongada
+ES	n473	Garra elongada
+ES	h473	Requiere Garra elongada
+ES	n474	Garra elongada
+ES	h474	Requiere Garra elongada
+ES	n475	Agujolín
+ES	h475	Requiere Agujolín
+ES	n476	Garra elongada
+ES	h476	Requiere Garra elongada
+ES	n477	Garra elongada
+ES	h477	Requiere Garra elongada
+ES	n478	Garra elongada
+ES	h478	Requiere Garra elongada
+ES	n479	Agujolín
+ES	h479	Requiere Agujolín
+ES	n480	Garra elongada
+ES	h480	Requiere Garra elongada
+ES	n481	Garra elongada
+ES	h481	Requiere Garra elongada
+ES	n482	Garra elongada
+ES	h482	Requiere Garra elongada
+ES	n483	Garra elongada
+ES	h483	Requiere Garra elongada
+ES	n484	Garra elongada
+ES	h484	Requiere Garra elongada
+ES	n485	Garra elongada
+ES	h485	Requiere Garra elongada
+ES	n486	Garra elongada
+ES	h486	Requiere Garra elongada
+ES	n487	Garra elongada
+ES	h487	Requiere Garra elongada
+ES	n488	Garra elongada
+ES	h488	Requiere Garra elongada
+ES	n489	Agujolín
+ES	h489	Requiere Agujolín
+ES	n490	Garra elongada
+ES	h490	Requiere Garra elongada
+ES	n491	Garra elongada
+ES	h491	Requiere Garra elongada
+ES	n492	Garra elongada
+ES	h492	Requiere Garra elongada
+ES	n493	Garra elongada
+ES	h493	Requiere Garra elongada
+ES	n494	Garra elongada
+ES	h494	Requiere Garra elongada
+ES	n495	Garra elongada
+ES	h495	Requiere Garra elongada
+ES	n496	Agujolín
+ES	h496	Requiere Agujolín
+ES	n497	Garra elongada
+ES	h497	Requiere Garra elongada
+ES	n498	Agujolín
+ES	h498	Requiere Agujolín
+ES	n499	Garra elongada
+ES	h499	Requiere Garra elongada
+ES	n500	Garra elongada
+ES	h500	Requiere Garra elongada
+ES	n501	Garra elongada
+ES	h501	Requiere Garra elongada
+ES	n502	Garra elongada
+ES	h502	Requiere Garra elongada
 ES	q0	Las pulgas perdidas
 ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
 ES	q1	Aceite de maestro alfilero
@@ -952,6 +1219,7 @@ EN	cbench	Benches
 EN	ccraftmetal	Craftmetal
 EN	ccrest	Crests
 EN	cflea	Lost fleas
+EN	cgate	Ability gates
 EN	ckey	Keys
 EN	clocket	Lockets
 EN	cmap	Maps
@@ -1739,6 +2007,272 @@ EN	n368	Mask Shard
 EN	h368	East Wisp Thicket. Needs Faydown Cloak.
 EN	n369	Bone Scroll
 EN	h369	Wisp Thicket: in the room east of the bench.
+EN	n370	Drifter’s Cloak
+EN	h370	Requires Drifter’s Cloak
+EN	n371	Clawline
+EN	h371	Requires Clawline
+EN	n372	Clawline
+EN	h372	Requires Clawline
+EN	n373	Clawline
+EN	h373	Requires Clawline
+EN	n374	Clawline
+EN	h374	Requires Clawline
+EN	n375	Needolin
+EN	h375	Requires Needolin
+EN	n376	Clawline
+EN	h376	Requires Clawline
+EN	n377	Needolin
+EN	h377	Requires Needolin
+EN	n378	Clawline
+EN	h378	Requires Clawline
+EN	n379	Needolin
+EN	h379	Requires Needolin
+EN	n380	Clawline
+EN	h380	Requires Clawline
+EN	n381	Clawline
+EN	h381	Requires Clawline
+EN	n382	Clawline
+EN	h382	Requires Clawline
+EN	n383	Clawline
+EN	h383	Requires Clawline
+EN	n384	Clawline
+EN	h384	Requires Clawline
+EN	n385	Clawline
+EN	h385	Requires Clawline
+EN	n386	Clawline
+EN	h386	Requires Clawline
+EN	n387	Clawline
+EN	h387	Requires Clawline
+EN	n388	Clawline
+EN	h388	Requires Clawline
+EN	n389	Clawline
+EN	h389	Requires Clawline
+EN	n390	Clawline
+EN	h390	Requires Clawline
+EN	n391	Clawline
+EN	h391	Requires Clawline
+EN	n392	Clawline
+EN	h392	Requires Clawline
+EN	n393	Clawline
+EN	h393	Requires Clawline
+EN	n394	Clawline
+EN	h394	Requires Clawline
+EN	n395	Clawline
+EN	h395	Requires Clawline
+EN	n396	Clawline
+EN	h396	Requires Clawline
+EN	n397	Needolin
+EN	h397	Requires Needolin
+EN	n398	Clawline
+EN	h398	Requires Clawline
+EN	n399	Clawline
+EN	h399	Requires Clawline
+EN	n400	Clawline
+EN	h400	Requires Clawline
+EN	n401	Needolin
+EN	h401	Requires Needolin
+EN	n402	Clawline
+EN	h402	Requires Clawline
+EN	n403	Clawline
+EN	h403	Requires Clawline
+EN	n404	Clawline
+EN	h404	Requires Clawline
+EN	n405	Clawline
+EN	h405	Requires Clawline
+EN	n406	Clawline
+EN	h406	Requires Clawline
+EN	n407	Clawline
+EN	h407	Requires Clawline
+EN	n408	Drifter’s Cloak
+EN	h408	Requires Drifter’s Cloak
+EN	n409	Clawline
+EN	h409	Requires Clawline
+EN	n410	Drifter’s Cloak
+EN	h410	Requires Drifter’s Cloak
+EN	n411	Drifter’s Cloak
+EN	h411	Requires Drifter’s Cloak
+EN	n412	Drifter’s Cloak
+EN	h412	Requires Drifter’s Cloak
+EN	n413	Clawline
+EN	h413	Requires Clawline
+EN	n414	Drifter’s Cloak
+EN	h414	Requires Drifter’s Cloak
+EN	n415	Drifter’s Cloak
+EN	h415	Requires Drifter’s Cloak
+EN	n416	Clawline
+EN	h416	Requires Clawline
+EN	n417	Drifter’s Cloak
+EN	h417	Requires Drifter’s Cloak
+EN	n418	Clawline
+EN	h418	Requires Clawline
+EN	n419	Drifter’s Cloak
+EN	h419	Requires Drifter’s Cloak
+EN	n420	Drifter’s Cloak
+EN	h420	Requires Drifter’s Cloak
+EN	n421	Clawline
+EN	h421	Requires Clawline
+EN	n422	Drifter’s Cloak
+EN	h422	Requires Drifter’s Cloak
+EN	n423	Clawline
+EN	h423	Requires Clawline
+EN	n424	Drifter’s Cloak
+EN	h424	Requires Drifter’s Cloak
+EN	n425	Drifter’s Cloak
+EN	h425	Requires Drifter’s Cloak
+EN	n426	Clawline
+EN	h426	Requires Clawline
+EN	n427	Drifter’s Cloak
+EN	h427	Requires Drifter’s Cloak
+EN	n428	Drifter’s Cloak
+EN	h428	Requires Drifter’s Cloak
+EN	n429	Drifter’s Cloak
+EN	h429	Requires Drifter’s Cloak
+EN	n430	Clawline
+EN	h430	Requires Clawline
+EN	n431	Drifter’s Cloak
+EN	h431	Requires Drifter’s Cloak
+EN	n432	Clawline
+EN	h432	Requires Clawline
+EN	n433	Drifter’s Cloak
+EN	h433	Requires Drifter’s Cloak
+EN	n434	Clawline
+EN	h434	Requires Clawline
+EN	n435	Needolin
+EN	h435	Requires Needolin
+EN	n436	Needolin
+EN	h436	Requires Needolin
+EN	n437	Clawline
+EN	h437	Requires Clawline
+EN	n438	Clawline
+EN	h438	Requires Clawline
+EN	n439	Clawline
+EN	h439	Requires Clawline
+EN	n440	Clawline
+EN	h440	Requires Clawline
+EN	n441	Needolin
+EN	h441	Requires Needolin
+EN	n442	Clawline
+EN	h442	Requires Clawline
+EN	n443	Clawline
+EN	h443	Requires Clawline
+EN	n444	Clawline
+EN	h444	Requires Clawline
+EN	n445	Needolin
+EN	h445	Requires Needolin
+EN	n446	Clawline
+EN	h446	Requires Clawline
+EN	n447	Clawline
+EN	h447	Requires Clawline
+EN	n448	Drifter’s Cloak
+EN	h448	Requires Drifter’s Cloak
+EN	n449	Clawline
+EN	h449	Requires Clawline
+EN	n450	Clawline
+EN	h450	Requires Clawline
+EN	n451	Clawline
+EN	h451	Requires Clawline
+EN	n452	Clawline
+EN	h452	Requires Clawline
+EN	n453	Drifter’s Cloak
+EN	h453	Requires Drifter’s Cloak
+EN	n454	Clawline
+EN	h454	Requires Clawline
+EN	n455	Clawline
+EN	h455	Requires Clawline
+EN	n456	Drifter’s Cloak
+EN	h456	Requires Drifter’s Cloak
+EN	n457	Clawline
+EN	h457	Requires Clawline
+EN	n458	Clawline
+EN	h458	Requires Clawline
+EN	n459	Clawline
+EN	h459	Requires Clawline
+EN	n460	Drifter’s Cloak
+EN	h460	Requires Drifter’s Cloak
+EN	n461	Clawline
+EN	h461	Requires Clawline
+EN	n462	Drifter’s Cloak
+EN	h462	Requires Drifter’s Cloak
+EN	n463	Needolin
+EN	h463	Requires Needolin
+EN	n464	Drifter’s Cloak
+EN	h464	Requires Drifter’s Cloak
+EN	n465	Needolin
+EN	h465	Requires Needolin
+EN	n466	Clawline
+EN	h466	Requires Clawline
+EN	n467	Clawline
+EN	h467	Requires Clawline
+EN	n468	Clawline
+EN	h468	Requires Clawline
+EN	n469	Clawline
+EN	h469	Requires Clawline
+EN	n470	Needolin
+EN	h470	Requires Needolin
+EN	n471	Clawline
+EN	h471	Requires Clawline
+EN	n472	Clawline
+EN	h472	Requires Clawline
+EN	n473	Clawline
+EN	h473	Requires Clawline
+EN	n474	Clawline
+EN	h474	Requires Clawline
+EN	n475	Needolin
+EN	h475	Requires Needolin
+EN	n476	Clawline
+EN	h476	Requires Clawline
+EN	n477	Clawline
+EN	h477	Requires Clawline
+EN	n478	Clawline
+EN	h478	Requires Clawline
+EN	n479	Needolin
+EN	h479	Requires Needolin
+EN	n480	Clawline
+EN	h480	Requires Clawline
+EN	n481	Clawline
+EN	h481	Requires Clawline
+EN	n482	Clawline
+EN	h482	Requires Clawline
+EN	n483	Clawline
+EN	h483	Requires Clawline
+EN	n484	Clawline
+EN	h484	Requires Clawline
+EN	n485	Clawline
+EN	h485	Requires Clawline
+EN	n486	Clawline
+EN	h486	Requires Clawline
+EN	n487	Clawline
+EN	h487	Requires Clawline
+EN	n488	Clawline
+EN	h488	Requires Clawline
+EN	n489	Needolin
+EN	h489	Requires Needolin
+EN	n490	Clawline
+EN	h490	Requires Clawline
+EN	n491	Clawline
+EN	h491	Requires Clawline
+EN	n492	Clawline
+EN	h492	Requires Clawline
+EN	n493	Clawline
+EN	h493	Requires Clawline
+EN	n494	Clawline
+EN	h494	Requires Clawline
+EN	n495	Clawline
+EN	h495	Requires Clawline
+EN	n496	Needolin
+EN	h496	Requires Needolin
+EN	n497	Clawline
+EN	h497	Requires Clawline
+EN	n498	Needolin
+EN	h498	Requires Needolin
+EN	n499	Clawline
+EN	h499	Requires Clawline
+EN	n500	Clawline
+EN	h500	Requires Clawline
+EN	n501	Clawline
+EN	h501	Requires Clawline
+EN	n502	Clawline
+EN	h502	Requires Clawline
 EN	q0	The Lost Fleas
 EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
 EN	q1	Pinmaster’s Oil
@@ -1899,6 +2433,7 @@ FR	cbench	Bancs
 FR	ccraftmetal	Métal d'artisanat
 FR	ccrest	Emblèmes
 FR	cflea	Puces perdues
+FR	cgate	Passages à capacité
 FR	ckey	Clés
 FR	clocket	Médaillons
 FR	cmap	Cartes
@@ -2686,6 +3221,272 @@ FR	n368	Fragment de masque
 FR	h368	Est de Bosquet de Feu Follet. Nécessite Cape de plumes.
 FR	n369	Manuscrit d’os
 FR	h369	Bosquet de Feu Follet : dans la salle à l'est du banc.
+FR	n370	Cape flottante
+FR	h370	Nécessite Cape flottante
+FR	n371	Serrefil
+FR	h371	Nécessite Serrefil
+FR	n372	Serrefil
+FR	h372	Nécessite Serrefil
+FR	n373	Serrefil
+FR	h373	Nécessite Serrefil
+FR	n374	Serrefil
+FR	h374	Nécessite Serrefil
+FR	n375	Aiguilline
+FR	h375	Nécessite Aiguilline
+FR	n376	Serrefil
+FR	h376	Nécessite Serrefil
+FR	n377	Aiguilline
+FR	h377	Nécessite Aiguilline
+FR	n378	Serrefil
+FR	h378	Nécessite Serrefil
+FR	n379	Aiguilline
+FR	h379	Nécessite Aiguilline
+FR	n380	Serrefil
+FR	h380	Nécessite Serrefil
+FR	n381	Serrefil
+FR	h381	Nécessite Serrefil
+FR	n382	Serrefil
+FR	h382	Nécessite Serrefil
+FR	n383	Serrefil
+FR	h383	Nécessite Serrefil
+FR	n384	Serrefil
+FR	h384	Nécessite Serrefil
+FR	n385	Serrefil
+FR	h385	Nécessite Serrefil
+FR	n386	Serrefil
+FR	h386	Nécessite Serrefil
+FR	n387	Serrefil
+FR	h387	Nécessite Serrefil
+FR	n388	Serrefil
+FR	h388	Nécessite Serrefil
+FR	n389	Serrefil
+FR	h389	Nécessite Serrefil
+FR	n390	Serrefil
+FR	h390	Nécessite Serrefil
+FR	n391	Serrefil
+FR	h391	Nécessite Serrefil
+FR	n392	Serrefil
+FR	h392	Nécessite Serrefil
+FR	n393	Serrefil
+FR	h393	Nécessite Serrefil
+FR	n394	Serrefil
+FR	h394	Nécessite Serrefil
+FR	n395	Serrefil
+FR	h395	Nécessite Serrefil
+FR	n396	Serrefil
+FR	h396	Nécessite Serrefil
+FR	n397	Aiguilline
+FR	h397	Nécessite Aiguilline
+FR	n398	Serrefil
+FR	h398	Nécessite Serrefil
+FR	n399	Serrefil
+FR	h399	Nécessite Serrefil
+FR	n400	Serrefil
+FR	h400	Nécessite Serrefil
+FR	n401	Aiguilline
+FR	h401	Nécessite Aiguilline
+FR	n402	Serrefil
+FR	h402	Nécessite Serrefil
+FR	n403	Serrefil
+FR	h403	Nécessite Serrefil
+FR	n404	Serrefil
+FR	h404	Nécessite Serrefil
+FR	n405	Serrefil
+FR	h405	Nécessite Serrefil
+FR	n406	Serrefil
+FR	h406	Nécessite Serrefil
+FR	n407	Serrefil
+FR	h407	Nécessite Serrefil
+FR	n408	Cape flottante
+FR	h408	Nécessite Cape flottante
+FR	n409	Serrefil
+FR	h409	Nécessite Serrefil
+FR	n410	Cape flottante
+FR	h410	Nécessite Cape flottante
+FR	n411	Cape flottante
+FR	h411	Nécessite Cape flottante
+FR	n412	Cape flottante
+FR	h412	Nécessite Cape flottante
+FR	n413	Serrefil
+FR	h413	Nécessite Serrefil
+FR	n414	Cape flottante
+FR	h414	Nécessite Cape flottante
+FR	n415	Cape flottante
+FR	h415	Nécessite Cape flottante
+FR	n416	Serrefil
+FR	h416	Nécessite Serrefil
+FR	n417	Cape flottante
+FR	h417	Nécessite Cape flottante
+FR	n418	Serrefil
+FR	h418	Nécessite Serrefil
+FR	n419	Cape flottante
+FR	h419	Nécessite Cape flottante
+FR	n420	Cape flottante
+FR	h420	Nécessite Cape flottante
+FR	n421	Serrefil
+FR	h421	Nécessite Serrefil
+FR	n422	Cape flottante
+FR	h422	Nécessite Cape flottante
+FR	n423	Serrefil
+FR	h423	Nécessite Serrefil
+FR	n424	Cape flottante
+FR	h424	Nécessite Cape flottante
+FR	n425	Cape flottante
+FR	h425	Nécessite Cape flottante
+FR	n426	Serrefil
+FR	h426	Nécessite Serrefil
+FR	n427	Cape flottante
+FR	h427	Nécessite Cape flottante
+FR	n428	Cape flottante
+FR	h428	Nécessite Cape flottante
+FR	n429	Cape flottante
+FR	h429	Nécessite Cape flottante
+FR	n430	Serrefil
+FR	h430	Nécessite Serrefil
+FR	n431	Cape flottante
+FR	h431	Nécessite Cape flottante
+FR	n432	Serrefil
+FR	h432	Nécessite Serrefil
+FR	n433	Cape flottante
+FR	h433	Nécessite Cape flottante
+FR	n434	Serrefil
+FR	h434	Nécessite Serrefil
+FR	n435	Aiguilline
+FR	h435	Nécessite Aiguilline
+FR	n436	Aiguilline
+FR	h436	Nécessite Aiguilline
+FR	n437	Serrefil
+FR	h437	Nécessite Serrefil
+FR	n438	Serrefil
+FR	h438	Nécessite Serrefil
+FR	n439	Serrefil
+FR	h439	Nécessite Serrefil
+FR	n440	Serrefil
+FR	h440	Nécessite Serrefil
+FR	n441	Aiguilline
+FR	h441	Nécessite Aiguilline
+FR	n442	Serrefil
+FR	h442	Nécessite Serrefil
+FR	n443	Serrefil
+FR	h443	Nécessite Serrefil
+FR	n444	Serrefil
+FR	h444	Nécessite Serrefil
+FR	n445	Aiguilline
+FR	h445	Nécessite Aiguilline
+FR	n446	Serrefil
+FR	h446	Nécessite Serrefil
+FR	n447	Serrefil
+FR	h447	Nécessite Serrefil
+FR	n448	Cape flottante
+FR	h448	Nécessite Cape flottante
+FR	n449	Serrefil
+FR	h449	Nécessite Serrefil
+FR	n450	Serrefil
+FR	h450	Nécessite Serrefil
+FR	n451	Serrefil
+FR	h451	Nécessite Serrefil
+FR	n452	Serrefil
+FR	h452	Nécessite Serrefil
+FR	n453	Cape flottante
+FR	h453	Nécessite Cape flottante
+FR	n454	Serrefil
+FR	h454	Nécessite Serrefil
+FR	n455	Serrefil
+FR	h455	Nécessite Serrefil
+FR	n456	Cape flottante
+FR	h456	Nécessite Cape flottante
+FR	n457	Serrefil
+FR	h457	Nécessite Serrefil
+FR	n458	Serrefil
+FR	h458	Nécessite Serrefil
+FR	n459	Serrefil
+FR	h459	Nécessite Serrefil
+FR	n460	Cape flottante
+FR	h460	Nécessite Cape flottante
+FR	n461	Serrefil
+FR	h461	Nécessite Serrefil
+FR	n462	Cape flottante
+FR	h462	Nécessite Cape flottante
+FR	n463	Aiguilline
+FR	h463	Nécessite Aiguilline
+FR	n464	Cape flottante
+FR	h464	Nécessite Cape flottante
+FR	n465	Aiguilline
+FR	h465	Nécessite Aiguilline
+FR	n466	Serrefil
+FR	h466	Nécessite Serrefil
+FR	n467	Serrefil
+FR	h467	Nécessite Serrefil
+FR	n468	Serrefil
+FR	h468	Nécessite Serrefil
+FR	n469	Serrefil
+FR	h469	Nécessite Serrefil
+FR	n470	Aiguilline
+FR	h470	Nécessite Aiguilline
+FR	n471	Serrefil
+FR	h471	Nécessite Serrefil
+FR	n472	Serrefil
+FR	h472	Nécessite Serrefil
+FR	n473	Serrefil
+FR	h473	Nécessite Serrefil
+FR	n474	Serrefil
+FR	h474	Nécessite Serrefil
+FR	n475	Aiguilline
+FR	h475	Nécessite Aiguilline
+FR	n476	Serrefil
+FR	h476	Nécessite Serrefil
+FR	n477	Serrefil
+FR	h477	Nécessite Serrefil
+FR	n478	Serrefil
+FR	h478	Nécessite Serrefil
+FR	n479	Aiguilline
+FR	h479	Nécessite Aiguilline
+FR	n480	Serrefil
+FR	h480	Nécessite Serrefil
+FR	n481	Serrefil
+FR	h481	Nécessite Serrefil
+FR	n482	Serrefil
+FR	h482	Nécessite Serrefil
+FR	n483	Serrefil
+FR	h483	Nécessite Serrefil
+FR	n484	Serrefil
+FR	h484	Nécessite Serrefil
+FR	n485	Serrefil
+FR	h485	Nécessite Serrefil
+FR	n486	Serrefil
+FR	h486	Nécessite Serrefil
+FR	n487	Serrefil
+FR	h487	Nécessite Serrefil
+FR	n488	Serrefil
+FR	h488	Nécessite Serrefil
+FR	n489	Aiguilline
+FR	h489	Nécessite Aiguilline
+FR	n490	Serrefil
+FR	h490	Nécessite Serrefil
+FR	n491	Serrefil
+FR	h491	Nécessite Serrefil
+FR	n492	Serrefil
+FR	h492	Nécessite Serrefil
+FR	n493	Serrefil
+FR	h493	Nécessite Serrefil
+FR	n494	Serrefil
+FR	h494	Nécessite Serrefil
+FR	n495	Serrefil
+FR	h495	Nécessite Serrefil
+FR	n496	Aiguilline
+FR	h496	Nécessite Aiguilline
+FR	n497	Serrefil
+FR	h497	Nécessite Serrefil
+FR	n498	Aiguilline
+FR	h498	Nécessite Aiguilline
+FR	n499	Serrefil
+FR	h499	Nécessite Serrefil
+FR	n500	Serrefil
+FR	h500	Nécessite Serrefil
+FR	n501	Serrefil
+FR	h501	Nécessite Serrefil
+FR	n502	Serrefil
+FR	h502	Nécessite Serrefil
 FR	q0	Les puces perdues
 FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
 FR	q1	Huile du maître aiguiseur
@@ -2846,6 +3647,7 @@ DE	cbench	Bänke
 DE	ccraftmetal	Handwerksmetall
 DE	ccrest	Wappen
 DE	cflea	Verlorene Flöhe
+DE	cgate	Fähigkeitssperren
 DE	ckey	Schlüssel
 DE	clocket	Medaillons
 DE	cmap	Karten
@@ -3633,6 +4435,272 @@ DE	n368	Maskenscherbe
 DE	h368	Östlich in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
 DE	n369	Knochenschriftrolle
 DE	h369	Irrwisch- Dickicht: im Raum östlich der Bank.
+DE	n370	Schwebeumhang
+DE	h370	Benötigt Schwebeumhang
+DE	n371	Greifschnur
+DE	h371	Benötigt Greifschnur
+DE	n372	Greifschnur
+DE	h372	Benötigt Greifschnur
+DE	n373	Greifschnur
+DE	h373	Benötigt Greifschnur
+DE	n374	Greifschnur
+DE	h374	Benötigt Greifschnur
+DE	n375	Nadoline
+DE	h375	Benötigt Nadoline
+DE	n376	Greifschnur
+DE	h376	Benötigt Greifschnur
+DE	n377	Nadoline
+DE	h377	Benötigt Nadoline
+DE	n378	Greifschnur
+DE	h378	Benötigt Greifschnur
+DE	n379	Nadoline
+DE	h379	Benötigt Nadoline
+DE	n380	Greifschnur
+DE	h380	Benötigt Greifschnur
+DE	n381	Greifschnur
+DE	h381	Benötigt Greifschnur
+DE	n382	Greifschnur
+DE	h382	Benötigt Greifschnur
+DE	n383	Greifschnur
+DE	h383	Benötigt Greifschnur
+DE	n384	Greifschnur
+DE	h384	Benötigt Greifschnur
+DE	n385	Greifschnur
+DE	h385	Benötigt Greifschnur
+DE	n386	Greifschnur
+DE	h386	Benötigt Greifschnur
+DE	n387	Greifschnur
+DE	h387	Benötigt Greifschnur
+DE	n388	Greifschnur
+DE	h388	Benötigt Greifschnur
+DE	n389	Greifschnur
+DE	h389	Benötigt Greifschnur
+DE	n390	Greifschnur
+DE	h390	Benötigt Greifschnur
+DE	n391	Greifschnur
+DE	h391	Benötigt Greifschnur
+DE	n392	Greifschnur
+DE	h392	Benötigt Greifschnur
+DE	n393	Greifschnur
+DE	h393	Benötigt Greifschnur
+DE	n394	Greifschnur
+DE	h394	Benötigt Greifschnur
+DE	n395	Greifschnur
+DE	h395	Benötigt Greifschnur
+DE	n396	Greifschnur
+DE	h396	Benötigt Greifschnur
+DE	n397	Nadoline
+DE	h397	Benötigt Nadoline
+DE	n398	Greifschnur
+DE	h398	Benötigt Greifschnur
+DE	n399	Greifschnur
+DE	h399	Benötigt Greifschnur
+DE	n400	Greifschnur
+DE	h400	Benötigt Greifschnur
+DE	n401	Nadoline
+DE	h401	Benötigt Nadoline
+DE	n402	Greifschnur
+DE	h402	Benötigt Greifschnur
+DE	n403	Greifschnur
+DE	h403	Benötigt Greifschnur
+DE	n404	Greifschnur
+DE	h404	Benötigt Greifschnur
+DE	n405	Greifschnur
+DE	h405	Benötigt Greifschnur
+DE	n406	Greifschnur
+DE	h406	Benötigt Greifschnur
+DE	n407	Greifschnur
+DE	h407	Benötigt Greifschnur
+DE	n408	Schwebeumhang
+DE	h408	Benötigt Schwebeumhang
+DE	n409	Greifschnur
+DE	h409	Benötigt Greifschnur
+DE	n410	Schwebeumhang
+DE	h410	Benötigt Schwebeumhang
+DE	n411	Schwebeumhang
+DE	h411	Benötigt Schwebeumhang
+DE	n412	Schwebeumhang
+DE	h412	Benötigt Schwebeumhang
+DE	n413	Greifschnur
+DE	h413	Benötigt Greifschnur
+DE	n414	Schwebeumhang
+DE	h414	Benötigt Schwebeumhang
+DE	n415	Schwebeumhang
+DE	h415	Benötigt Schwebeumhang
+DE	n416	Greifschnur
+DE	h416	Benötigt Greifschnur
+DE	n417	Schwebeumhang
+DE	h417	Benötigt Schwebeumhang
+DE	n418	Greifschnur
+DE	h418	Benötigt Greifschnur
+DE	n419	Schwebeumhang
+DE	h419	Benötigt Schwebeumhang
+DE	n420	Schwebeumhang
+DE	h420	Benötigt Schwebeumhang
+DE	n421	Greifschnur
+DE	h421	Benötigt Greifschnur
+DE	n422	Schwebeumhang
+DE	h422	Benötigt Schwebeumhang
+DE	n423	Greifschnur
+DE	h423	Benötigt Greifschnur
+DE	n424	Schwebeumhang
+DE	h424	Benötigt Schwebeumhang
+DE	n425	Schwebeumhang
+DE	h425	Benötigt Schwebeumhang
+DE	n426	Greifschnur
+DE	h426	Benötigt Greifschnur
+DE	n427	Schwebeumhang
+DE	h427	Benötigt Schwebeumhang
+DE	n428	Schwebeumhang
+DE	h428	Benötigt Schwebeumhang
+DE	n429	Schwebeumhang
+DE	h429	Benötigt Schwebeumhang
+DE	n430	Greifschnur
+DE	h430	Benötigt Greifschnur
+DE	n431	Schwebeumhang
+DE	h431	Benötigt Schwebeumhang
+DE	n432	Greifschnur
+DE	h432	Benötigt Greifschnur
+DE	n433	Schwebeumhang
+DE	h433	Benötigt Schwebeumhang
+DE	n434	Greifschnur
+DE	h434	Benötigt Greifschnur
+DE	n435	Nadoline
+DE	h435	Benötigt Nadoline
+DE	n436	Nadoline
+DE	h436	Benötigt Nadoline
+DE	n437	Greifschnur
+DE	h437	Benötigt Greifschnur
+DE	n438	Greifschnur
+DE	h438	Benötigt Greifschnur
+DE	n439	Greifschnur
+DE	h439	Benötigt Greifschnur
+DE	n440	Greifschnur
+DE	h440	Benötigt Greifschnur
+DE	n441	Nadoline
+DE	h441	Benötigt Nadoline
+DE	n442	Greifschnur
+DE	h442	Benötigt Greifschnur
+DE	n443	Greifschnur
+DE	h443	Benötigt Greifschnur
+DE	n444	Greifschnur
+DE	h444	Benötigt Greifschnur
+DE	n445	Nadoline
+DE	h445	Benötigt Nadoline
+DE	n446	Greifschnur
+DE	h446	Benötigt Greifschnur
+DE	n447	Greifschnur
+DE	h447	Benötigt Greifschnur
+DE	n448	Schwebeumhang
+DE	h448	Benötigt Schwebeumhang
+DE	n449	Greifschnur
+DE	h449	Benötigt Greifschnur
+DE	n450	Greifschnur
+DE	h450	Benötigt Greifschnur
+DE	n451	Greifschnur
+DE	h451	Benötigt Greifschnur
+DE	n452	Greifschnur
+DE	h452	Benötigt Greifschnur
+DE	n453	Schwebeumhang
+DE	h453	Benötigt Schwebeumhang
+DE	n454	Greifschnur
+DE	h454	Benötigt Greifschnur
+DE	n455	Greifschnur
+DE	h455	Benötigt Greifschnur
+DE	n456	Schwebeumhang
+DE	h456	Benötigt Schwebeumhang
+DE	n457	Greifschnur
+DE	h457	Benötigt Greifschnur
+DE	n458	Greifschnur
+DE	h458	Benötigt Greifschnur
+DE	n459	Greifschnur
+DE	h459	Benötigt Greifschnur
+DE	n460	Schwebeumhang
+DE	h460	Benötigt Schwebeumhang
+DE	n461	Greifschnur
+DE	h461	Benötigt Greifschnur
+DE	n462	Schwebeumhang
+DE	h462	Benötigt Schwebeumhang
+DE	n463	Nadoline
+DE	h463	Benötigt Nadoline
+DE	n464	Schwebeumhang
+DE	h464	Benötigt Schwebeumhang
+DE	n465	Nadoline
+DE	h465	Benötigt Nadoline
+DE	n466	Greifschnur
+DE	h466	Benötigt Greifschnur
+DE	n467	Greifschnur
+DE	h467	Benötigt Greifschnur
+DE	n468	Greifschnur
+DE	h468	Benötigt Greifschnur
+DE	n469	Greifschnur
+DE	h469	Benötigt Greifschnur
+DE	n470	Nadoline
+DE	h470	Benötigt Nadoline
+DE	n471	Greifschnur
+DE	h471	Benötigt Greifschnur
+DE	n472	Greifschnur
+DE	h472	Benötigt Greifschnur
+DE	n473	Greifschnur
+DE	h473	Benötigt Greifschnur
+DE	n474	Greifschnur
+DE	h474	Benötigt Greifschnur
+DE	n475	Nadoline
+DE	h475	Benötigt Nadoline
+DE	n476	Greifschnur
+DE	h476	Benötigt Greifschnur
+DE	n477	Greifschnur
+DE	h477	Benötigt Greifschnur
+DE	n478	Greifschnur
+DE	h478	Benötigt Greifschnur
+DE	n479	Nadoline
+DE	h479	Benötigt Nadoline
+DE	n480	Greifschnur
+DE	h480	Benötigt Greifschnur
+DE	n481	Greifschnur
+DE	h481	Benötigt Greifschnur
+DE	n482	Greifschnur
+DE	h482	Benötigt Greifschnur
+DE	n483	Greifschnur
+DE	h483	Benötigt Greifschnur
+DE	n484	Greifschnur
+DE	h484	Benötigt Greifschnur
+DE	n485	Greifschnur
+DE	h485	Benötigt Greifschnur
+DE	n486	Greifschnur
+DE	h486	Benötigt Greifschnur
+DE	n487	Greifschnur
+DE	h487	Benötigt Greifschnur
+DE	n488	Greifschnur
+DE	h488	Benötigt Greifschnur
+DE	n489	Nadoline
+DE	h489	Benötigt Nadoline
+DE	n490	Greifschnur
+DE	h490	Benötigt Greifschnur
+DE	n491	Greifschnur
+DE	h491	Benötigt Greifschnur
+DE	n492	Greifschnur
+DE	h492	Benötigt Greifschnur
+DE	n493	Greifschnur
+DE	h493	Benötigt Greifschnur
+DE	n494	Greifschnur
+DE	h494	Benötigt Greifschnur
+DE	n495	Greifschnur
+DE	h495	Benötigt Greifschnur
+DE	n496	Nadoline
+DE	h496	Benötigt Nadoline
+DE	n497	Greifschnur
+DE	h497	Benötigt Greifschnur
+DE	n498	Nadoline
+DE	h498	Benötigt Nadoline
+DE	n499	Greifschnur
+DE	h499	Benötigt Greifschnur
+DE	n500	Greifschnur
+DE	h500	Benötigt Greifschnur
+DE	n501	Greifschnur
+DE	h501	Benötigt Greifschnur
+DE	n502	Greifschnur
+DE	h502	Benötigt Greifschnur
 DE	q0	Die verirrten Flöhe
 DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
 DE	q1	Öl des Nadelmeisters
@@ -3793,6 +4861,7 @@ IT	cbench	Panchine
 IT	ccraftmetal	Metallo da forgia
 IT	ccrest	Stemmi
 IT	cflea	Pulci smarrite
+IT	cgate	Passaggi con abilità
 IT	ckey	Chiavi
 IT	clocket	Medaglioni
 IT	cmap	Mappe
@@ -4580,6 +5649,272 @@ IT	n368	Frammento di maschera
 IT	h368	Est di Fratta Fatua. Richiede Mantello fatato.
 IT	n369	Rotolo d’ossa
 IT	h369	Fratta Fatua: nella stanza a est della panchina.
+IT	n370	Mantello del nomade
+IT	h370	Richiede Mantello del nomade
+IT	n371	Pescartiglio
+IT	h371	Richiede Pescartiglio
+IT	n372	Pescartiglio
+IT	h372	Richiede Pescartiglio
+IT	n373	Pescartiglio
+IT	h373	Richiede Pescartiglio
+IT	n374	Pescartiglio
+IT	h374	Richiede Pescartiglio
+IT	n375	Aghironda
+IT	h375	Richiede Aghironda
+IT	n376	Pescartiglio
+IT	h376	Richiede Pescartiglio
+IT	n377	Aghironda
+IT	h377	Richiede Aghironda
+IT	n378	Pescartiglio
+IT	h378	Richiede Pescartiglio
+IT	n379	Aghironda
+IT	h379	Richiede Aghironda
+IT	n380	Pescartiglio
+IT	h380	Richiede Pescartiglio
+IT	n381	Pescartiglio
+IT	h381	Richiede Pescartiglio
+IT	n382	Pescartiglio
+IT	h382	Richiede Pescartiglio
+IT	n383	Pescartiglio
+IT	h383	Richiede Pescartiglio
+IT	n384	Pescartiglio
+IT	h384	Richiede Pescartiglio
+IT	n385	Pescartiglio
+IT	h385	Richiede Pescartiglio
+IT	n386	Pescartiglio
+IT	h386	Richiede Pescartiglio
+IT	n387	Pescartiglio
+IT	h387	Richiede Pescartiglio
+IT	n388	Pescartiglio
+IT	h388	Richiede Pescartiglio
+IT	n389	Pescartiglio
+IT	h389	Richiede Pescartiglio
+IT	n390	Pescartiglio
+IT	h390	Richiede Pescartiglio
+IT	n391	Pescartiglio
+IT	h391	Richiede Pescartiglio
+IT	n392	Pescartiglio
+IT	h392	Richiede Pescartiglio
+IT	n393	Pescartiglio
+IT	h393	Richiede Pescartiglio
+IT	n394	Pescartiglio
+IT	h394	Richiede Pescartiglio
+IT	n395	Pescartiglio
+IT	h395	Richiede Pescartiglio
+IT	n396	Pescartiglio
+IT	h396	Richiede Pescartiglio
+IT	n397	Aghironda
+IT	h397	Richiede Aghironda
+IT	n398	Pescartiglio
+IT	h398	Richiede Pescartiglio
+IT	n399	Pescartiglio
+IT	h399	Richiede Pescartiglio
+IT	n400	Pescartiglio
+IT	h400	Richiede Pescartiglio
+IT	n401	Aghironda
+IT	h401	Richiede Aghironda
+IT	n402	Pescartiglio
+IT	h402	Richiede Pescartiglio
+IT	n403	Pescartiglio
+IT	h403	Richiede Pescartiglio
+IT	n404	Pescartiglio
+IT	h404	Richiede Pescartiglio
+IT	n405	Pescartiglio
+IT	h405	Richiede Pescartiglio
+IT	n406	Pescartiglio
+IT	h406	Richiede Pescartiglio
+IT	n407	Pescartiglio
+IT	h407	Richiede Pescartiglio
+IT	n408	Mantello del nomade
+IT	h408	Richiede Mantello del nomade
+IT	n409	Pescartiglio
+IT	h409	Richiede Pescartiglio
+IT	n410	Mantello del nomade
+IT	h410	Richiede Mantello del nomade
+IT	n411	Mantello del nomade
+IT	h411	Richiede Mantello del nomade
+IT	n412	Mantello del nomade
+IT	h412	Richiede Mantello del nomade
+IT	n413	Pescartiglio
+IT	h413	Richiede Pescartiglio
+IT	n414	Mantello del nomade
+IT	h414	Richiede Mantello del nomade
+IT	n415	Mantello del nomade
+IT	h415	Richiede Mantello del nomade
+IT	n416	Pescartiglio
+IT	h416	Richiede Pescartiglio
+IT	n417	Mantello del nomade
+IT	h417	Richiede Mantello del nomade
+IT	n418	Pescartiglio
+IT	h418	Richiede Pescartiglio
+IT	n419	Mantello del nomade
+IT	h419	Richiede Mantello del nomade
+IT	n420	Mantello del nomade
+IT	h420	Richiede Mantello del nomade
+IT	n421	Pescartiglio
+IT	h421	Richiede Pescartiglio
+IT	n422	Mantello del nomade
+IT	h422	Richiede Mantello del nomade
+IT	n423	Pescartiglio
+IT	h423	Richiede Pescartiglio
+IT	n424	Mantello del nomade
+IT	h424	Richiede Mantello del nomade
+IT	n425	Mantello del nomade
+IT	h425	Richiede Mantello del nomade
+IT	n426	Pescartiglio
+IT	h426	Richiede Pescartiglio
+IT	n427	Mantello del nomade
+IT	h427	Richiede Mantello del nomade
+IT	n428	Mantello del nomade
+IT	h428	Richiede Mantello del nomade
+IT	n429	Mantello del nomade
+IT	h429	Richiede Mantello del nomade
+IT	n430	Pescartiglio
+IT	h430	Richiede Pescartiglio
+IT	n431	Mantello del nomade
+IT	h431	Richiede Mantello del nomade
+IT	n432	Pescartiglio
+IT	h432	Richiede Pescartiglio
+IT	n433	Mantello del nomade
+IT	h433	Richiede Mantello del nomade
+IT	n434	Pescartiglio
+IT	h434	Richiede Pescartiglio
+IT	n435	Aghironda
+IT	h435	Richiede Aghironda
+IT	n436	Aghironda
+IT	h436	Richiede Aghironda
+IT	n437	Pescartiglio
+IT	h437	Richiede Pescartiglio
+IT	n438	Pescartiglio
+IT	h438	Richiede Pescartiglio
+IT	n439	Pescartiglio
+IT	h439	Richiede Pescartiglio
+IT	n440	Pescartiglio
+IT	h440	Richiede Pescartiglio
+IT	n441	Aghironda
+IT	h441	Richiede Aghironda
+IT	n442	Pescartiglio
+IT	h442	Richiede Pescartiglio
+IT	n443	Pescartiglio
+IT	h443	Richiede Pescartiglio
+IT	n444	Pescartiglio
+IT	h444	Richiede Pescartiglio
+IT	n445	Aghironda
+IT	h445	Richiede Aghironda
+IT	n446	Pescartiglio
+IT	h446	Richiede Pescartiglio
+IT	n447	Pescartiglio
+IT	h447	Richiede Pescartiglio
+IT	n448	Mantello del nomade
+IT	h448	Richiede Mantello del nomade
+IT	n449	Pescartiglio
+IT	h449	Richiede Pescartiglio
+IT	n450	Pescartiglio
+IT	h450	Richiede Pescartiglio
+IT	n451	Pescartiglio
+IT	h451	Richiede Pescartiglio
+IT	n452	Pescartiglio
+IT	h452	Richiede Pescartiglio
+IT	n453	Mantello del nomade
+IT	h453	Richiede Mantello del nomade
+IT	n454	Pescartiglio
+IT	h454	Richiede Pescartiglio
+IT	n455	Pescartiglio
+IT	h455	Richiede Pescartiglio
+IT	n456	Mantello del nomade
+IT	h456	Richiede Mantello del nomade
+IT	n457	Pescartiglio
+IT	h457	Richiede Pescartiglio
+IT	n458	Pescartiglio
+IT	h458	Richiede Pescartiglio
+IT	n459	Pescartiglio
+IT	h459	Richiede Pescartiglio
+IT	n460	Mantello del nomade
+IT	h460	Richiede Mantello del nomade
+IT	n461	Pescartiglio
+IT	h461	Richiede Pescartiglio
+IT	n462	Mantello del nomade
+IT	h462	Richiede Mantello del nomade
+IT	n463	Aghironda
+IT	h463	Richiede Aghironda
+IT	n464	Mantello del nomade
+IT	h464	Richiede Mantello del nomade
+IT	n465	Aghironda
+IT	h465	Richiede Aghironda
+IT	n466	Pescartiglio
+IT	h466	Richiede Pescartiglio
+IT	n467	Pescartiglio
+IT	h467	Richiede Pescartiglio
+IT	n468	Pescartiglio
+IT	h468	Richiede Pescartiglio
+IT	n469	Pescartiglio
+IT	h469	Richiede Pescartiglio
+IT	n470	Aghironda
+IT	h470	Richiede Aghironda
+IT	n471	Pescartiglio
+IT	h471	Richiede Pescartiglio
+IT	n472	Pescartiglio
+IT	h472	Richiede Pescartiglio
+IT	n473	Pescartiglio
+IT	h473	Richiede Pescartiglio
+IT	n474	Pescartiglio
+IT	h474	Richiede Pescartiglio
+IT	n475	Aghironda
+IT	h475	Richiede Aghironda
+IT	n476	Pescartiglio
+IT	h476	Richiede Pescartiglio
+IT	n477	Pescartiglio
+IT	h477	Richiede Pescartiglio
+IT	n478	Pescartiglio
+IT	h478	Richiede Pescartiglio
+IT	n479	Aghironda
+IT	h479	Richiede Aghironda
+IT	n480	Pescartiglio
+IT	h480	Richiede Pescartiglio
+IT	n481	Pescartiglio
+IT	h481	Richiede Pescartiglio
+IT	n482	Pescartiglio
+IT	h482	Richiede Pescartiglio
+IT	n483	Pescartiglio
+IT	h483	Richiede Pescartiglio
+IT	n484	Pescartiglio
+IT	h484	Richiede Pescartiglio
+IT	n485	Pescartiglio
+IT	h485	Richiede Pescartiglio
+IT	n486	Pescartiglio
+IT	h486	Richiede Pescartiglio
+IT	n487	Pescartiglio
+IT	h487	Richiede Pescartiglio
+IT	n488	Pescartiglio
+IT	h488	Richiede Pescartiglio
+IT	n489	Aghironda
+IT	h489	Richiede Aghironda
+IT	n490	Pescartiglio
+IT	h490	Richiede Pescartiglio
+IT	n491	Pescartiglio
+IT	h491	Richiede Pescartiglio
+IT	n492	Pescartiglio
+IT	h492	Richiede Pescartiglio
+IT	n493	Pescartiglio
+IT	h493	Richiede Pescartiglio
+IT	n494	Pescartiglio
+IT	h494	Richiede Pescartiglio
+IT	n495	Pescartiglio
+IT	h495	Richiede Pescartiglio
+IT	n496	Aghironda
+IT	h496	Richiede Aghironda
+IT	n497	Pescartiglio
+IT	h497	Richiede Pescartiglio
+IT	n498	Aghironda
+IT	h498	Richiede Aghironda
+IT	n499	Pescartiglio
+IT	h499	Richiede Pescartiglio
+IT	n500	Pescartiglio
+IT	h500	Richiede Pescartiglio
+IT	n501	Pescartiglio
+IT	h501	Richiede Pescartiglio
+IT	n502	Pescartiglio
+IT	h502	Richiede Pescartiglio
 IT	q0	Le pulci perdute
 IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
 IT	q1	L’olio del Mastro Spillaio
@@ -4740,6 +6075,7 @@ PT	cbench	Bancos
 PT	ccraftmetal	Metal de criação
 PT	ccrest	Brasões
 PT	cflea	Pulgas perdidas
+PT	cgate	Passagens com habilidade
 PT	ckey	Chaves
 PT	clocket	Medalhões
 PT	cmap	Mapas
@@ -5527,6 +6863,272 @@ PT	n368	Fragmento de Máscara
 PT	h368	Leste de Bosque dos Lumes. Requer Manto de Plumídio.
 PT	n369	Pergaminho de Osso
 PT	h369	Bosque dos Lumes: na sala a leste do banco.
+PT	n370	Manto do Errante
+PT	h370	Requer Manto do Errante
+PT	n371	Garra de Seda
+PT	h371	Requer Garra de Seda
+PT	n372	Garra de Seda
+PT	h372	Requer Garra de Seda
+PT	n373	Garra de Seda
+PT	h373	Requer Garra de Seda
+PT	n374	Garra de Seda
+PT	h374	Requer Garra de Seda
+PT	n375	Agulino
+PT	h375	Requer Agulino
+PT	n376	Garra de Seda
+PT	h376	Requer Garra de Seda
+PT	n377	Agulino
+PT	h377	Requer Agulino
+PT	n378	Garra de Seda
+PT	h378	Requer Garra de Seda
+PT	n379	Agulino
+PT	h379	Requer Agulino
+PT	n380	Garra de Seda
+PT	h380	Requer Garra de Seda
+PT	n381	Garra de Seda
+PT	h381	Requer Garra de Seda
+PT	n382	Garra de Seda
+PT	h382	Requer Garra de Seda
+PT	n383	Garra de Seda
+PT	h383	Requer Garra de Seda
+PT	n384	Garra de Seda
+PT	h384	Requer Garra de Seda
+PT	n385	Garra de Seda
+PT	h385	Requer Garra de Seda
+PT	n386	Garra de Seda
+PT	h386	Requer Garra de Seda
+PT	n387	Garra de Seda
+PT	h387	Requer Garra de Seda
+PT	n388	Garra de Seda
+PT	h388	Requer Garra de Seda
+PT	n389	Garra de Seda
+PT	h389	Requer Garra de Seda
+PT	n390	Garra de Seda
+PT	h390	Requer Garra de Seda
+PT	n391	Garra de Seda
+PT	h391	Requer Garra de Seda
+PT	n392	Garra de Seda
+PT	h392	Requer Garra de Seda
+PT	n393	Garra de Seda
+PT	h393	Requer Garra de Seda
+PT	n394	Garra de Seda
+PT	h394	Requer Garra de Seda
+PT	n395	Garra de Seda
+PT	h395	Requer Garra de Seda
+PT	n396	Garra de Seda
+PT	h396	Requer Garra de Seda
+PT	n397	Agulino
+PT	h397	Requer Agulino
+PT	n398	Garra de Seda
+PT	h398	Requer Garra de Seda
+PT	n399	Garra de Seda
+PT	h399	Requer Garra de Seda
+PT	n400	Garra de Seda
+PT	h400	Requer Garra de Seda
+PT	n401	Agulino
+PT	h401	Requer Agulino
+PT	n402	Garra de Seda
+PT	h402	Requer Garra de Seda
+PT	n403	Garra de Seda
+PT	h403	Requer Garra de Seda
+PT	n404	Garra de Seda
+PT	h404	Requer Garra de Seda
+PT	n405	Garra de Seda
+PT	h405	Requer Garra de Seda
+PT	n406	Garra de Seda
+PT	h406	Requer Garra de Seda
+PT	n407	Garra de Seda
+PT	h407	Requer Garra de Seda
+PT	n408	Manto do Errante
+PT	h408	Requer Manto do Errante
+PT	n409	Garra de Seda
+PT	h409	Requer Garra de Seda
+PT	n410	Manto do Errante
+PT	h410	Requer Manto do Errante
+PT	n411	Manto do Errante
+PT	h411	Requer Manto do Errante
+PT	n412	Manto do Errante
+PT	h412	Requer Manto do Errante
+PT	n413	Garra de Seda
+PT	h413	Requer Garra de Seda
+PT	n414	Manto do Errante
+PT	h414	Requer Manto do Errante
+PT	n415	Manto do Errante
+PT	h415	Requer Manto do Errante
+PT	n416	Garra de Seda
+PT	h416	Requer Garra de Seda
+PT	n417	Manto do Errante
+PT	h417	Requer Manto do Errante
+PT	n418	Garra de Seda
+PT	h418	Requer Garra de Seda
+PT	n419	Manto do Errante
+PT	h419	Requer Manto do Errante
+PT	n420	Manto do Errante
+PT	h420	Requer Manto do Errante
+PT	n421	Garra de Seda
+PT	h421	Requer Garra de Seda
+PT	n422	Manto do Errante
+PT	h422	Requer Manto do Errante
+PT	n423	Garra de Seda
+PT	h423	Requer Garra de Seda
+PT	n424	Manto do Errante
+PT	h424	Requer Manto do Errante
+PT	n425	Manto do Errante
+PT	h425	Requer Manto do Errante
+PT	n426	Garra de Seda
+PT	h426	Requer Garra de Seda
+PT	n427	Manto do Errante
+PT	h427	Requer Manto do Errante
+PT	n428	Manto do Errante
+PT	h428	Requer Manto do Errante
+PT	n429	Manto do Errante
+PT	h429	Requer Manto do Errante
+PT	n430	Garra de Seda
+PT	h430	Requer Garra de Seda
+PT	n431	Manto do Errante
+PT	h431	Requer Manto do Errante
+PT	n432	Garra de Seda
+PT	h432	Requer Garra de Seda
+PT	n433	Manto do Errante
+PT	h433	Requer Manto do Errante
+PT	n434	Garra de Seda
+PT	h434	Requer Garra de Seda
+PT	n435	Agulino
+PT	h435	Requer Agulino
+PT	n436	Agulino
+PT	h436	Requer Agulino
+PT	n437	Garra de Seda
+PT	h437	Requer Garra de Seda
+PT	n438	Garra de Seda
+PT	h438	Requer Garra de Seda
+PT	n439	Garra de Seda
+PT	h439	Requer Garra de Seda
+PT	n440	Garra de Seda
+PT	h440	Requer Garra de Seda
+PT	n441	Agulino
+PT	h441	Requer Agulino
+PT	n442	Garra de Seda
+PT	h442	Requer Garra de Seda
+PT	n443	Garra de Seda
+PT	h443	Requer Garra de Seda
+PT	n444	Garra de Seda
+PT	h444	Requer Garra de Seda
+PT	n445	Agulino
+PT	h445	Requer Agulino
+PT	n446	Garra de Seda
+PT	h446	Requer Garra de Seda
+PT	n447	Garra de Seda
+PT	h447	Requer Garra de Seda
+PT	n448	Manto do Errante
+PT	h448	Requer Manto do Errante
+PT	n449	Garra de Seda
+PT	h449	Requer Garra de Seda
+PT	n450	Garra de Seda
+PT	h450	Requer Garra de Seda
+PT	n451	Garra de Seda
+PT	h451	Requer Garra de Seda
+PT	n452	Garra de Seda
+PT	h452	Requer Garra de Seda
+PT	n453	Manto do Errante
+PT	h453	Requer Manto do Errante
+PT	n454	Garra de Seda
+PT	h454	Requer Garra de Seda
+PT	n455	Garra de Seda
+PT	h455	Requer Garra de Seda
+PT	n456	Manto do Errante
+PT	h456	Requer Manto do Errante
+PT	n457	Garra de Seda
+PT	h457	Requer Garra de Seda
+PT	n458	Garra de Seda
+PT	h458	Requer Garra de Seda
+PT	n459	Garra de Seda
+PT	h459	Requer Garra de Seda
+PT	n460	Manto do Errante
+PT	h460	Requer Manto do Errante
+PT	n461	Garra de Seda
+PT	h461	Requer Garra de Seda
+PT	n462	Manto do Errante
+PT	h462	Requer Manto do Errante
+PT	n463	Agulino
+PT	h463	Requer Agulino
+PT	n464	Manto do Errante
+PT	h464	Requer Manto do Errante
+PT	n465	Agulino
+PT	h465	Requer Agulino
+PT	n466	Garra de Seda
+PT	h466	Requer Garra de Seda
+PT	n467	Garra de Seda
+PT	h467	Requer Garra de Seda
+PT	n468	Garra de Seda
+PT	h468	Requer Garra de Seda
+PT	n469	Garra de Seda
+PT	h469	Requer Garra de Seda
+PT	n470	Agulino
+PT	h470	Requer Agulino
+PT	n471	Garra de Seda
+PT	h471	Requer Garra de Seda
+PT	n472	Garra de Seda
+PT	h472	Requer Garra de Seda
+PT	n473	Garra de Seda
+PT	h473	Requer Garra de Seda
+PT	n474	Garra de Seda
+PT	h474	Requer Garra de Seda
+PT	n475	Agulino
+PT	h475	Requer Agulino
+PT	n476	Garra de Seda
+PT	h476	Requer Garra de Seda
+PT	n477	Garra de Seda
+PT	h477	Requer Garra de Seda
+PT	n478	Garra de Seda
+PT	h478	Requer Garra de Seda
+PT	n479	Agulino
+PT	h479	Requer Agulino
+PT	n480	Garra de Seda
+PT	h480	Requer Garra de Seda
+PT	n481	Garra de Seda
+PT	h481	Requer Garra de Seda
+PT	n482	Garra de Seda
+PT	h482	Requer Garra de Seda
+PT	n483	Garra de Seda
+PT	h483	Requer Garra de Seda
+PT	n484	Garra de Seda
+PT	h484	Requer Garra de Seda
+PT	n485	Garra de Seda
+PT	h485	Requer Garra de Seda
+PT	n486	Garra de Seda
+PT	h486	Requer Garra de Seda
+PT	n487	Garra de Seda
+PT	h487	Requer Garra de Seda
+PT	n488	Garra de Seda
+PT	h488	Requer Garra de Seda
+PT	n489	Agulino
+PT	h489	Requer Agulino
+PT	n490	Garra de Seda
+PT	h490	Requer Garra de Seda
+PT	n491	Garra de Seda
+PT	h491	Requer Garra de Seda
+PT	n492	Garra de Seda
+PT	h492	Requer Garra de Seda
+PT	n493	Garra de Seda
+PT	h493	Requer Garra de Seda
+PT	n494	Garra de Seda
+PT	h494	Requer Garra de Seda
+PT	n495	Garra de Seda
+PT	h495	Requer Garra de Seda
+PT	n496	Agulino
+PT	h496	Requer Agulino
+PT	n497	Garra de Seda
+PT	h497	Requer Garra de Seda
+PT	n498	Agulino
+PT	h498	Requer Agulino
+PT	n499	Garra de Seda
+PT	h499	Requer Garra de Seda
+PT	n500	Garra de Seda
+PT	h500	Requer Garra de Seda
+PT	n501	Garra de Seda
+PT	h501	Requer Garra de Seda
+PT	n502	Garra de Seda
+PT	h502	Requer Garra de Seda
 PT	q0	As Pulgas Perdidas
 PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
 PT	q1	Óleo do Mestre Alfineteiro
@@ -5687,6 +7289,7 @@ RU	cbench	Скамейки
 RU	ccraftmetal	Ремесленный металл
 RU	ccrest	Гербы
 RU	cflea	Потерянные блохи
+RU	cgate	Проходы под умения
 RU	ckey	Ключи
 RU	clocket	Медальоны
 RU	cmap	Карты
@@ -6474,6 +8077,272 @@ RU	n368	Обломок маски
 RU	h368	Восток локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
 RU	n369	Костяной свиток
 RU	h369	Трутовая чаща: в комнате к востоку от скамейки.
+RU	n370	Плащ бродяги
+RU	h370	Нужно: Плащ бродяги
+RU	n371	Цепкая нить
+RU	h371	Нужно: Цепкая нить
+RU	n372	Цепкая нить
+RU	h372	Нужно: Цепкая нить
+RU	n373	Цепкая нить
+RU	h373	Нужно: Цепкая нить
+RU	n374	Цепкая нить
+RU	h374	Нужно: Цепкая нить
+RU	n375	Иглончель
+RU	h375	Нужно: Иглончель
+RU	n376	Цепкая нить
+RU	h376	Нужно: Цепкая нить
+RU	n377	Иглончель
+RU	h377	Нужно: Иглончель
+RU	n378	Цепкая нить
+RU	h378	Нужно: Цепкая нить
+RU	n379	Иглончель
+RU	h379	Нужно: Иглончель
+RU	n380	Цепкая нить
+RU	h380	Нужно: Цепкая нить
+RU	n381	Цепкая нить
+RU	h381	Нужно: Цепкая нить
+RU	n382	Цепкая нить
+RU	h382	Нужно: Цепкая нить
+RU	n383	Цепкая нить
+RU	h383	Нужно: Цепкая нить
+RU	n384	Цепкая нить
+RU	h384	Нужно: Цепкая нить
+RU	n385	Цепкая нить
+RU	h385	Нужно: Цепкая нить
+RU	n386	Цепкая нить
+RU	h386	Нужно: Цепкая нить
+RU	n387	Цепкая нить
+RU	h387	Нужно: Цепкая нить
+RU	n388	Цепкая нить
+RU	h388	Нужно: Цепкая нить
+RU	n389	Цепкая нить
+RU	h389	Нужно: Цепкая нить
+RU	n390	Цепкая нить
+RU	h390	Нужно: Цепкая нить
+RU	n391	Цепкая нить
+RU	h391	Нужно: Цепкая нить
+RU	n392	Цепкая нить
+RU	h392	Нужно: Цепкая нить
+RU	n393	Цепкая нить
+RU	h393	Нужно: Цепкая нить
+RU	n394	Цепкая нить
+RU	h394	Нужно: Цепкая нить
+RU	n395	Цепкая нить
+RU	h395	Нужно: Цепкая нить
+RU	n396	Цепкая нить
+RU	h396	Нужно: Цепкая нить
+RU	n397	Иглончель
+RU	h397	Нужно: Иглончель
+RU	n398	Цепкая нить
+RU	h398	Нужно: Цепкая нить
+RU	n399	Цепкая нить
+RU	h399	Нужно: Цепкая нить
+RU	n400	Цепкая нить
+RU	h400	Нужно: Цепкая нить
+RU	n401	Иглончель
+RU	h401	Нужно: Иглончель
+RU	n402	Цепкая нить
+RU	h402	Нужно: Цепкая нить
+RU	n403	Цепкая нить
+RU	h403	Нужно: Цепкая нить
+RU	n404	Цепкая нить
+RU	h404	Нужно: Цепкая нить
+RU	n405	Цепкая нить
+RU	h405	Нужно: Цепкая нить
+RU	n406	Цепкая нить
+RU	h406	Нужно: Цепкая нить
+RU	n407	Цепкая нить
+RU	h407	Нужно: Цепкая нить
+RU	n408	Плащ бродяги
+RU	h408	Нужно: Плащ бродяги
+RU	n409	Цепкая нить
+RU	h409	Нужно: Цепкая нить
+RU	n410	Плащ бродяги
+RU	h410	Нужно: Плащ бродяги
+RU	n411	Плащ бродяги
+RU	h411	Нужно: Плащ бродяги
+RU	n412	Плащ бродяги
+RU	h412	Нужно: Плащ бродяги
+RU	n413	Цепкая нить
+RU	h413	Нужно: Цепкая нить
+RU	n414	Плащ бродяги
+RU	h414	Нужно: Плащ бродяги
+RU	n415	Плащ бродяги
+RU	h415	Нужно: Плащ бродяги
+RU	n416	Цепкая нить
+RU	h416	Нужно: Цепкая нить
+RU	n417	Плащ бродяги
+RU	h417	Нужно: Плащ бродяги
+RU	n418	Цепкая нить
+RU	h418	Нужно: Цепкая нить
+RU	n419	Плащ бродяги
+RU	h419	Нужно: Плащ бродяги
+RU	n420	Плащ бродяги
+RU	h420	Нужно: Плащ бродяги
+RU	n421	Цепкая нить
+RU	h421	Нужно: Цепкая нить
+RU	n422	Плащ бродяги
+RU	h422	Нужно: Плащ бродяги
+RU	n423	Цепкая нить
+RU	h423	Нужно: Цепкая нить
+RU	n424	Плащ бродяги
+RU	h424	Нужно: Плащ бродяги
+RU	n425	Плащ бродяги
+RU	h425	Нужно: Плащ бродяги
+RU	n426	Цепкая нить
+RU	h426	Нужно: Цепкая нить
+RU	n427	Плащ бродяги
+RU	h427	Нужно: Плащ бродяги
+RU	n428	Плащ бродяги
+RU	h428	Нужно: Плащ бродяги
+RU	n429	Плащ бродяги
+RU	h429	Нужно: Плащ бродяги
+RU	n430	Цепкая нить
+RU	h430	Нужно: Цепкая нить
+RU	n431	Плащ бродяги
+RU	h431	Нужно: Плащ бродяги
+RU	n432	Цепкая нить
+RU	h432	Нужно: Цепкая нить
+RU	n433	Плащ бродяги
+RU	h433	Нужно: Плащ бродяги
+RU	n434	Цепкая нить
+RU	h434	Нужно: Цепкая нить
+RU	n435	Иглончель
+RU	h435	Нужно: Иглончель
+RU	n436	Иглончель
+RU	h436	Нужно: Иглончель
+RU	n437	Цепкая нить
+RU	h437	Нужно: Цепкая нить
+RU	n438	Цепкая нить
+RU	h438	Нужно: Цепкая нить
+RU	n439	Цепкая нить
+RU	h439	Нужно: Цепкая нить
+RU	n440	Цепкая нить
+RU	h440	Нужно: Цепкая нить
+RU	n441	Иглончель
+RU	h441	Нужно: Иглончель
+RU	n442	Цепкая нить
+RU	h442	Нужно: Цепкая нить
+RU	n443	Цепкая нить
+RU	h443	Нужно: Цепкая нить
+RU	n444	Цепкая нить
+RU	h444	Нужно: Цепкая нить
+RU	n445	Иглончель
+RU	h445	Нужно: Иглончель
+RU	n446	Цепкая нить
+RU	h446	Нужно: Цепкая нить
+RU	n447	Цепкая нить
+RU	h447	Нужно: Цепкая нить
+RU	n448	Плащ бродяги
+RU	h448	Нужно: Плащ бродяги
+RU	n449	Цепкая нить
+RU	h449	Нужно: Цепкая нить
+RU	n450	Цепкая нить
+RU	h450	Нужно: Цепкая нить
+RU	n451	Цепкая нить
+RU	h451	Нужно: Цепкая нить
+RU	n452	Цепкая нить
+RU	h452	Нужно: Цепкая нить
+RU	n453	Плащ бродяги
+RU	h453	Нужно: Плащ бродяги
+RU	n454	Цепкая нить
+RU	h454	Нужно: Цепкая нить
+RU	n455	Цепкая нить
+RU	h455	Нужно: Цепкая нить
+RU	n456	Плащ бродяги
+RU	h456	Нужно: Плащ бродяги
+RU	n457	Цепкая нить
+RU	h457	Нужно: Цепкая нить
+RU	n458	Цепкая нить
+RU	h458	Нужно: Цепкая нить
+RU	n459	Цепкая нить
+RU	h459	Нужно: Цепкая нить
+RU	n460	Плащ бродяги
+RU	h460	Нужно: Плащ бродяги
+RU	n461	Цепкая нить
+RU	h461	Нужно: Цепкая нить
+RU	n462	Плащ бродяги
+RU	h462	Нужно: Плащ бродяги
+RU	n463	Иглончель
+RU	h463	Нужно: Иглончель
+RU	n464	Плащ бродяги
+RU	h464	Нужно: Плащ бродяги
+RU	n465	Иглончель
+RU	h465	Нужно: Иглончель
+RU	n466	Цепкая нить
+RU	h466	Нужно: Цепкая нить
+RU	n467	Цепкая нить
+RU	h467	Нужно: Цепкая нить
+RU	n468	Цепкая нить
+RU	h468	Нужно: Цепкая нить
+RU	n469	Цепкая нить
+RU	h469	Нужно: Цепкая нить
+RU	n470	Иглончель
+RU	h470	Нужно: Иглончель
+RU	n471	Цепкая нить
+RU	h471	Нужно: Цепкая нить
+RU	n472	Цепкая нить
+RU	h472	Нужно: Цепкая нить
+RU	n473	Цепкая нить
+RU	h473	Нужно: Цепкая нить
+RU	n474	Цепкая нить
+RU	h474	Нужно: Цепкая нить
+RU	n475	Иглончель
+RU	h475	Нужно: Иглончель
+RU	n476	Цепкая нить
+RU	h476	Нужно: Цепкая нить
+RU	n477	Цепкая нить
+RU	h477	Нужно: Цепкая нить
+RU	n478	Цепкая нить
+RU	h478	Нужно: Цепкая нить
+RU	n479	Иглончель
+RU	h479	Нужно: Иглончель
+RU	n480	Цепкая нить
+RU	h480	Нужно: Цепкая нить
+RU	n481	Цепкая нить
+RU	h481	Нужно: Цепкая нить
+RU	n482	Цепкая нить
+RU	h482	Нужно: Цепкая нить
+RU	n483	Цепкая нить
+RU	h483	Нужно: Цепкая нить
+RU	n484	Цепкая нить
+RU	h484	Нужно: Цепкая нить
+RU	n485	Цепкая нить
+RU	h485	Нужно: Цепкая нить
+RU	n486	Цепкая нить
+RU	h486	Нужно: Цепкая нить
+RU	n487	Цепкая нить
+RU	h487	Нужно: Цепкая нить
+RU	n488	Цепкая нить
+RU	h488	Нужно: Цепкая нить
+RU	n489	Иглончель
+RU	h489	Нужно: Иглончель
+RU	n490	Цепкая нить
+RU	h490	Нужно: Цепкая нить
+RU	n491	Цепкая нить
+RU	h491	Нужно: Цепкая нить
+RU	n492	Цепкая нить
+RU	h492	Нужно: Цепкая нить
+RU	n493	Цепкая нить
+RU	h493	Нужно: Цепкая нить
+RU	n494	Цепкая нить
+RU	h494	Нужно: Цепкая нить
+RU	n495	Цепкая нить
+RU	h495	Нужно: Цепкая нить
+RU	n496	Иглончель
+RU	h496	Нужно: Иглончель
+RU	n497	Цепкая нить
+RU	h497	Нужно: Цепкая нить
+RU	n498	Иглончель
+RU	h498	Нужно: Иглончель
+RU	n499	Цепкая нить
+RU	h499	Нужно: Цепкая нить
+RU	n500	Цепкая нить
+RU	h500	Нужно: Цепкая нить
+RU	n501	Цепкая нить
+RU	h501	Нужно: Цепкая нить
+RU	n502	Цепкая нить
+RU	h502	Нужно: Цепкая нить
 RU	q0	Потерявшиеся блохи
 RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
 RU	q1	Масло булавника
@@ -6634,6 +8503,7 @@ JA	cbench	ベンチ
 JA	ccraftmetal	クラフト用金属
 JA	ccrest	紋章
 JA	cflea	迷子のノミ
+JA	cgate	能力が必要な場所
 JA	ckey	鍵
 JA	clocket	ロケット
 JA	cmap	地図
@@ -7421,6 +9291,272 @@ JA	n368	仮面の破片
 JA	h368	ウィスプの 茂みの東。フェイのクロークが必要。
 JA	n369	骨の巻物
 JA	h369	ウィスプの 茂み：ベンチの東の部屋。
+JA	n370	漂流者のクローク
+JA	h370	漂流者のクローク が必要
+JA	n371	シルクの銛
+JA	h371	シルクの銛 が必要
+JA	n372	シルクの銛
+JA	h372	シルクの銛 が必要
+JA	n373	シルクの銛
+JA	h373	シルクの銛 が必要
+JA	n374	シルクの銛
+JA	h374	シルクの銛 が必要
+JA	n375	ニードリン
+JA	h375	ニードリン が必要
+JA	n376	シルクの銛
+JA	h376	シルクの銛 が必要
+JA	n377	ニードリン
+JA	h377	ニードリン が必要
+JA	n378	シルクの銛
+JA	h378	シルクの銛 が必要
+JA	n379	ニードリン
+JA	h379	ニードリン が必要
+JA	n380	シルクの銛
+JA	h380	シルクの銛 が必要
+JA	n381	シルクの銛
+JA	h381	シルクの銛 が必要
+JA	n382	シルクの銛
+JA	h382	シルクの銛 が必要
+JA	n383	シルクの銛
+JA	h383	シルクの銛 が必要
+JA	n384	シルクの銛
+JA	h384	シルクの銛 が必要
+JA	n385	シルクの銛
+JA	h385	シルクの銛 が必要
+JA	n386	シルクの銛
+JA	h386	シルクの銛 が必要
+JA	n387	シルクの銛
+JA	h387	シルクの銛 が必要
+JA	n388	シルクの銛
+JA	h388	シルクの銛 が必要
+JA	n389	シルクの銛
+JA	h389	シルクの銛 が必要
+JA	n390	シルクの銛
+JA	h390	シルクの銛 が必要
+JA	n391	シルクの銛
+JA	h391	シルクの銛 が必要
+JA	n392	シルクの銛
+JA	h392	シルクの銛 が必要
+JA	n393	シルクの銛
+JA	h393	シルクの銛 が必要
+JA	n394	シルクの銛
+JA	h394	シルクの銛 が必要
+JA	n395	シルクの銛
+JA	h395	シルクの銛 が必要
+JA	n396	シルクの銛
+JA	h396	シルクの銛 が必要
+JA	n397	ニードリン
+JA	h397	ニードリン が必要
+JA	n398	シルクの銛
+JA	h398	シルクの銛 が必要
+JA	n399	シルクの銛
+JA	h399	シルクの銛 が必要
+JA	n400	シルクの銛
+JA	h400	シルクの銛 が必要
+JA	n401	ニードリン
+JA	h401	ニードリン が必要
+JA	n402	シルクの銛
+JA	h402	シルクの銛 が必要
+JA	n403	シルクの銛
+JA	h403	シルクの銛 が必要
+JA	n404	シルクの銛
+JA	h404	シルクの銛 が必要
+JA	n405	シルクの銛
+JA	h405	シルクの銛 が必要
+JA	n406	シルクの銛
+JA	h406	シルクの銛 が必要
+JA	n407	シルクの銛
+JA	h407	シルクの銛 が必要
+JA	n408	漂流者のクローク
+JA	h408	漂流者のクローク が必要
+JA	n409	シルクの銛
+JA	h409	シルクの銛 が必要
+JA	n410	漂流者のクローク
+JA	h410	漂流者のクローク が必要
+JA	n411	漂流者のクローク
+JA	h411	漂流者のクローク が必要
+JA	n412	漂流者のクローク
+JA	h412	漂流者のクローク が必要
+JA	n413	シルクの銛
+JA	h413	シルクの銛 が必要
+JA	n414	漂流者のクローク
+JA	h414	漂流者のクローク が必要
+JA	n415	漂流者のクローク
+JA	h415	漂流者のクローク が必要
+JA	n416	シルクの銛
+JA	h416	シルクの銛 が必要
+JA	n417	漂流者のクローク
+JA	h417	漂流者のクローク が必要
+JA	n418	シルクの銛
+JA	h418	シルクの銛 が必要
+JA	n419	漂流者のクローク
+JA	h419	漂流者のクローク が必要
+JA	n420	漂流者のクローク
+JA	h420	漂流者のクローク が必要
+JA	n421	シルクの銛
+JA	h421	シルクの銛 が必要
+JA	n422	漂流者のクローク
+JA	h422	漂流者のクローク が必要
+JA	n423	シルクの銛
+JA	h423	シルクの銛 が必要
+JA	n424	漂流者のクローク
+JA	h424	漂流者のクローク が必要
+JA	n425	漂流者のクローク
+JA	h425	漂流者のクローク が必要
+JA	n426	シルクの銛
+JA	h426	シルクの銛 が必要
+JA	n427	漂流者のクローク
+JA	h427	漂流者のクローク が必要
+JA	n428	漂流者のクローク
+JA	h428	漂流者のクローク が必要
+JA	n429	漂流者のクローク
+JA	h429	漂流者のクローク が必要
+JA	n430	シルクの銛
+JA	h430	シルクの銛 が必要
+JA	n431	漂流者のクローク
+JA	h431	漂流者のクローク が必要
+JA	n432	シルクの銛
+JA	h432	シルクの銛 が必要
+JA	n433	漂流者のクローク
+JA	h433	漂流者のクローク が必要
+JA	n434	シルクの銛
+JA	h434	シルクの銛 が必要
+JA	n435	ニードリン
+JA	h435	ニードリン が必要
+JA	n436	ニードリン
+JA	h436	ニードリン が必要
+JA	n437	シルクの銛
+JA	h437	シルクの銛 が必要
+JA	n438	シルクの銛
+JA	h438	シルクの銛 が必要
+JA	n439	シルクの銛
+JA	h439	シルクの銛 が必要
+JA	n440	シルクの銛
+JA	h440	シルクの銛 が必要
+JA	n441	ニードリン
+JA	h441	ニードリン が必要
+JA	n442	シルクの銛
+JA	h442	シルクの銛 が必要
+JA	n443	シルクの銛
+JA	h443	シルクの銛 が必要
+JA	n444	シルクの銛
+JA	h444	シルクの銛 が必要
+JA	n445	ニードリン
+JA	h445	ニードリン が必要
+JA	n446	シルクの銛
+JA	h446	シルクの銛 が必要
+JA	n447	シルクの銛
+JA	h447	シルクの銛 が必要
+JA	n448	漂流者のクローク
+JA	h448	漂流者のクローク が必要
+JA	n449	シルクの銛
+JA	h449	シルクの銛 が必要
+JA	n450	シルクの銛
+JA	h450	シルクの銛 が必要
+JA	n451	シルクの銛
+JA	h451	シルクの銛 が必要
+JA	n452	シルクの銛
+JA	h452	シルクの銛 が必要
+JA	n453	漂流者のクローク
+JA	h453	漂流者のクローク が必要
+JA	n454	シルクの銛
+JA	h454	シルクの銛 が必要
+JA	n455	シルクの銛
+JA	h455	シルクの銛 が必要
+JA	n456	漂流者のクローク
+JA	h456	漂流者のクローク が必要
+JA	n457	シルクの銛
+JA	h457	シルクの銛 が必要
+JA	n458	シルクの銛
+JA	h458	シルクの銛 が必要
+JA	n459	シルクの銛
+JA	h459	シルクの銛 が必要
+JA	n460	漂流者のクローク
+JA	h460	漂流者のクローク が必要
+JA	n461	シルクの銛
+JA	h461	シルクの銛 が必要
+JA	n462	漂流者のクローク
+JA	h462	漂流者のクローク が必要
+JA	n463	ニードリン
+JA	h463	ニードリン が必要
+JA	n464	漂流者のクローク
+JA	h464	漂流者のクローク が必要
+JA	n465	ニードリン
+JA	h465	ニードリン が必要
+JA	n466	シルクの銛
+JA	h466	シルクの銛 が必要
+JA	n467	シルクの銛
+JA	h467	シルクの銛 が必要
+JA	n468	シルクの銛
+JA	h468	シルクの銛 が必要
+JA	n469	シルクの銛
+JA	h469	シルクの銛 が必要
+JA	n470	ニードリン
+JA	h470	ニードリン が必要
+JA	n471	シルクの銛
+JA	h471	シルクの銛 が必要
+JA	n472	シルクの銛
+JA	h472	シルクの銛 が必要
+JA	n473	シルクの銛
+JA	h473	シルクの銛 が必要
+JA	n474	シルクの銛
+JA	h474	シルクの銛 が必要
+JA	n475	ニードリン
+JA	h475	ニードリン が必要
+JA	n476	シルクの銛
+JA	h476	シルクの銛 が必要
+JA	n477	シルクの銛
+JA	h477	シルクの銛 が必要
+JA	n478	シルクの銛
+JA	h478	シルクの銛 が必要
+JA	n479	ニードリン
+JA	h479	ニードリン が必要
+JA	n480	シルクの銛
+JA	h480	シルクの銛 が必要
+JA	n481	シルクの銛
+JA	h481	シルクの銛 が必要
+JA	n482	シルクの銛
+JA	h482	シルクの銛 が必要
+JA	n483	シルクの銛
+JA	h483	シルクの銛 が必要
+JA	n484	シルクの銛
+JA	h484	シルクの銛 が必要
+JA	n485	シルクの銛
+JA	h485	シルクの銛 が必要
+JA	n486	シルクの銛
+JA	h486	シルクの銛 が必要
+JA	n487	シルクの銛
+JA	h487	シルクの銛 が必要
+JA	n488	シルクの銛
+JA	h488	シルクの銛 が必要
+JA	n489	ニードリン
+JA	h489	ニードリン が必要
+JA	n490	シルクの銛
+JA	h490	シルクの銛 が必要
+JA	n491	シルクの銛
+JA	h491	シルクの銛 が必要
+JA	n492	シルクの銛
+JA	h492	シルクの銛 が必要
+JA	n493	シルクの銛
+JA	h493	シルクの銛 が必要
+JA	n494	シルクの銛
+JA	h494	シルクの銛 が必要
+JA	n495	シルクの銛
+JA	h495	シルクの銛 が必要
+JA	n496	ニードリン
+JA	h496	ニードリン が必要
+JA	n497	シルクの銛
+JA	h497	シルクの銛 が必要
+JA	n498	ニードリン
+JA	h498	ニードリン が必要
+JA	n499	シルクの銛
+JA	h499	シルクの銛 が必要
+JA	n500	シルクの銛
+JA	h500	シルクの銛 が必要
+JA	n501	シルクの銛
+JA	h501	シルクの銛 が必要
+JA	n502	シルクの銛
+JA	h502	シルクの銛 が必要
 JA	q0	迷子のノミたち
 JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
 JA	q1	ピン鍛冶の油
@@ -7581,6 +9717,7 @@ KO	cbench	벤치
 KO	ccraftmetal	제작용 금속
 KO	ccrest	문장
 KO	cflea	잃어버린 벼룩
+KO	cgate	능력이 필요한 곳
 KO	ckey	열쇠
 KO	clocket	로켓
 KO	cmap	지도
@@ -8368,6 +10505,272 @@ KO	n368	가면 조각
 KO	h368	정령의 덤불 동쪽. 페이 털 망토 필요.
 KO	n369	뼈 두루마리
 KO	h369	정령의 덤불: 벤치 동쪽 방.
+KO	n370	방랑자의 망토
+KO	h370	방랑자의 망토 필요
+KO	n371	발톱 실
+KO	h371	발톱 실 필요
+KO	n372	발톱 실
+KO	h372	발톱 실 필요
+KO	n373	발톱 실
+KO	h373	발톱 실 필요
+KO	n374	발톱 실
+KO	h374	발톱 실 필요
+KO	n375	바늘의 선율
+KO	h375	바늘의 선율 필요
+KO	n376	발톱 실
+KO	h376	발톱 실 필요
+KO	n377	바늘의 선율
+KO	h377	바늘의 선율 필요
+KO	n378	발톱 실
+KO	h378	발톱 실 필요
+KO	n379	바늘의 선율
+KO	h379	바늘의 선율 필요
+KO	n380	발톱 실
+KO	h380	발톱 실 필요
+KO	n381	발톱 실
+KO	h381	발톱 실 필요
+KO	n382	발톱 실
+KO	h382	발톱 실 필요
+KO	n383	발톱 실
+KO	h383	발톱 실 필요
+KO	n384	발톱 실
+KO	h384	발톱 실 필요
+KO	n385	발톱 실
+KO	h385	발톱 실 필요
+KO	n386	발톱 실
+KO	h386	발톱 실 필요
+KO	n387	발톱 실
+KO	h387	발톱 실 필요
+KO	n388	발톱 실
+KO	h388	발톱 실 필요
+KO	n389	발톱 실
+KO	h389	발톱 실 필요
+KO	n390	발톱 실
+KO	h390	발톱 실 필요
+KO	n391	발톱 실
+KO	h391	발톱 실 필요
+KO	n392	발톱 실
+KO	h392	발톱 실 필요
+KO	n393	발톱 실
+KO	h393	발톱 실 필요
+KO	n394	발톱 실
+KO	h394	발톱 실 필요
+KO	n395	발톱 실
+KO	h395	발톱 실 필요
+KO	n396	발톱 실
+KO	h396	발톱 실 필요
+KO	n397	바늘의 선율
+KO	h397	바늘의 선율 필요
+KO	n398	발톱 실
+KO	h398	발톱 실 필요
+KO	n399	발톱 실
+KO	h399	발톱 실 필요
+KO	n400	발톱 실
+KO	h400	발톱 실 필요
+KO	n401	바늘의 선율
+KO	h401	바늘의 선율 필요
+KO	n402	발톱 실
+KO	h402	발톱 실 필요
+KO	n403	발톱 실
+KO	h403	발톱 실 필요
+KO	n404	발톱 실
+KO	h404	발톱 실 필요
+KO	n405	발톱 실
+KO	h405	발톱 실 필요
+KO	n406	발톱 실
+KO	h406	발톱 실 필요
+KO	n407	발톱 실
+KO	h407	발톱 실 필요
+KO	n408	방랑자의 망토
+KO	h408	방랑자의 망토 필요
+KO	n409	발톱 실
+KO	h409	발톱 실 필요
+KO	n410	방랑자의 망토
+KO	h410	방랑자의 망토 필요
+KO	n411	방랑자의 망토
+KO	h411	방랑자의 망토 필요
+KO	n412	방랑자의 망토
+KO	h412	방랑자의 망토 필요
+KO	n413	발톱 실
+KO	h413	발톱 실 필요
+KO	n414	방랑자의 망토
+KO	h414	방랑자의 망토 필요
+KO	n415	방랑자의 망토
+KO	h415	방랑자의 망토 필요
+KO	n416	발톱 실
+KO	h416	발톱 실 필요
+KO	n417	방랑자의 망토
+KO	h417	방랑자의 망토 필요
+KO	n418	발톱 실
+KO	h418	발톱 실 필요
+KO	n419	방랑자의 망토
+KO	h419	방랑자의 망토 필요
+KO	n420	방랑자의 망토
+KO	h420	방랑자의 망토 필요
+KO	n421	발톱 실
+KO	h421	발톱 실 필요
+KO	n422	방랑자의 망토
+KO	h422	방랑자의 망토 필요
+KO	n423	발톱 실
+KO	h423	발톱 실 필요
+KO	n424	방랑자의 망토
+KO	h424	방랑자의 망토 필요
+KO	n425	방랑자의 망토
+KO	h425	방랑자의 망토 필요
+KO	n426	발톱 실
+KO	h426	발톱 실 필요
+KO	n427	방랑자의 망토
+KO	h427	방랑자의 망토 필요
+KO	n428	방랑자의 망토
+KO	h428	방랑자의 망토 필요
+KO	n429	방랑자의 망토
+KO	h429	방랑자의 망토 필요
+KO	n430	발톱 실
+KO	h430	발톱 실 필요
+KO	n431	방랑자의 망토
+KO	h431	방랑자의 망토 필요
+KO	n432	발톱 실
+KO	h432	발톱 실 필요
+KO	n433	방랑자의 망토
+KO	h433	방랑자의 망토 필요
+KO	n434	발톱 실
+KO	h434	발톱 실 필요
+KO	n435	바늘의 선율
+KO	h435	바늘의 선율 필요
+KO	n436	바늘의 선율
+KO	h436	바늘의 선율 필요
+KO	n437	발톱 실
+KO	h437	발톱 실 필요
+KO	n438	발톱 실
+KO	h438	발톱 실 필요
+KO	n439	발톱 실
+KO	h439	발톱 실 필요
+KO	n440	발톱 실
+KO	h440	발톱 실 필요
+KO	n441	바늘의 선율
+KO	h441	바늘의 선율 필요
+KO	n442	발톱 실
+KO	h442	발톱 실 필요
+KO	n443	발톱 실
+KO	h443	발톱 실 필요
+KO	n444	발톱 실
+KO	h444	발톱 실 필요
+KO	n445	바늘의 선율
+KO	h445	바늘의 선율 필요
+KO	n446	발톱 실
+KO	h446	발톱 실 필요
+KO	n447	발톱 실
+KO	h447	발톱 실 필요
+KO	n448	방랑자의 망토
+KO	h448	방랑자의 망토 필요
+KO	n449	발톱 실
+KO	h449	발톱 실 필요
+KO	n450	발톱 실
+KO	h450	발톱 실 필요
+KO	n451	발톱 실
+KO	h451	발톱 실 필요
+KO	n452	발톱 실
+KO	h452	발톱 실 필요
+KO	n453	방랑자의 망토
+KO	h453	방랑자의 망토 필요
+KO	n454	발톱 실
+KO	h454	발톱 실 필요
+KO	n455	발톱 실
+KO	h455	발톱 실 필요
+KO	n456	방랑자의 망토
+KO	h456	방랑자의 망토 필요
+KO	n457	발톱 실
+KO	h457	발톱 실 필요
+KO	n458	발톱 실
+KO	h458	발톱 실 필요
+KO	n459	발톱 실
+KO	h459	발톱 실 필요
+KO	n460	방랑자의 망토
+KO	h460	방랑자의 망토 필요
+KO	n461	발톱 실
+KO	h461	발톱 실 필요
+KO	n462	방랑자의 망토
+KO	h462	방랑자의 망토 필요
+KO	n463	바늘의 선율
+KO	h463	바늘의 선율 필요
+KO	n464	방랑자의 망토
+KO	h464	방랑자의 망토 필요
+KO	n465	바늘의 선율
+KO	h465	바늘의 선율 필요
+KO	n466	발톱 실
+KO	h466	발톱 실 필요
+KO	n467	발톱 실
+KO	h467	발톱 실 필요
+KO	n468	발톱 실
+KO	h468	발톱 실 필요
+KO	n469	발톱 실
+KO	h469	발톱 실 필요
+KO	n470	바늘의 선율
+KO	h470	바늘의 선율 필요
+KO	n471	발톱 실
+KO	h471	발톱 실 필요
+KO	n472	발톱 실
+KO	h472	발톱 실 필요
+KO	n473	발톱 실
+KO	h473	발톱 실 필요
+KO	n474	발톱 실
+KO	h474	발톱 실 필요
+KO	n475	바늘의 선율
+KO	h475	바늘의 선율 필요
+KO	n476	발톱 실
+KO	h476	발톱 실 필요
+KO	n477	발톱 실
+KO	h477	발톱 실 필요
+KO	n478	발톱 실
+KO	h478	발톱 실 필요
+KO	n479	바늘의 선율
+KO	h479	바늘의 선율 필요
+KO	n480	발톱 실
+KO	h480	발톱 실 필요
+KO	n481	발톱 실
+KO	h481	발톱 실 필요
+KO	n482	발톱 실
+KO	h482	발톱 실 필요
+KO	n483	발톱 실
+KO	h483	발톱 실 필요
+KO	n484	발톱 실
+KO	h484	발톱 실 필요
+KO	n485	발톱 실
+KO	h485	발톱 실 필요
+KO	n486	발톱 실
+KO	h486	발톱 실 필요
+KO	n487	발톱 실
+KO	h487	발톱 실 필요
+KO	n488	발톱 실
+KO	h488	발톱 실 필요
+KO	n489	바늘의 선율
+KO	h489	바늘의 선율 필요
+KO	n490	발톱 실
+KO	h490	발톱 실 필요
+KO	n491	발톱 실
+KO	h491	발톱 실 필요
+KO	n492	발톱 실
+KO	h492	발톱 실 필요
+KO	n493	발톱 실
+KO	h493	발톱 실 필요
+KO	n494	발톱 실
+KO	h494	발톱 실 필요
+KO	n495	발톱 실
+KO	h495	발톱 실 필요
+KO	n496	바늘의 선율
+KO	h496	바늘의 선율 필요
+KO	n497	발톱 실
+KO	h497	발톱 실 필요
+KO	n498	바늘의 선율
+KO	h498	바늘의 선율 필요
+KO	n499	발톱 실
+KO	h499	발톱 실 필요
+KO	n500	발톱 실
+KO	h500	발톱 실 필요
+KO	n501	발톱 실
+KO	h501	발톱 실 필요
+KO	n502	발톱 실
+KO	h502	발톱 실 필요
 KO	q0	길 잃은 벼룩들
 KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
 KO	q1	핀 장인의 기름
@@ -8528,6 +10931,7 @@ ZH	cbench	长椅
 ZH	ccraftmetal	工艺金属
 ZH	ccrest	纹章
 ZH	cflea	走失的跳蚤
+ZH	cgate	需要能力的通路
 ZH	ckey	钥匙
 ZH	clocket	挂坠
 ZH	cmap	地图
@@ -9315,6 +11719,272 @@ ZH	n368	面具碎片
 ZH	h368	火灵竹丛东侧。需要雪灵披风。
 ZH	n369	骨卷轴
 ZH	h369	火灵竹丛：长椅以东的房间。
+ZH	n370	飘泊者披风
+ZH	h370	需要飘泊者披风
+ZH	n371	飞针冲刺
+ZH	h371	需要飞针冲刺
+ZH	n372	飞针冲刺
+ZH	h372	需要飞针冲刺
+ZH	n373	飞针冲刺
+ZH	h373	需要飞针冲刺
+ZH	n374	飞针冲刺
+ZH	h374	需要飞针冲刺
+ZH	n375	织忆弦针
+ZH	h375	需要织忆弦针
+ZH	n376	飞针冲刺
+ZH	h376	需要飞针冲刺
+ZH	n377	织忆弦针
+ZH	h377	需要织忆弦针
+ZH	n378	飞针冲刺
+ZH	h378	需要飞针冲刺
+ZH	n379	织忆弦针
+ZH	h379	需要织忆弦针
+ZH	n380	飞针冲刺
+ZH	h380	需要飞针冲刺
+ZH	n381	飞针冲刺
+ZH	h381	需要飞针冲刺
+ZH	n382	飞针冲刺
+ZH	h382	需要飞针冲刺
+ZH	n383	飞针冲刺
+ZH	h383	需要飞针冲刺
+ZH	n384	飞针冲刺
+ZH	h384	需要飞针冲刺
+ZH	n385	飞针冲刺
+ZH	h385	需要飞针冲刺
+ZH	n386	飞针冲刺
+ZH	h386	需要飞针冲刺
+ZH	n387	飞针冲刺
+ZH	h387	需要飞针冲刺
+ZH	n388	飞针冲刺
+ZH	h388	需要飞针冲刺
+ZH	n389	飞针冲刺
+ZH	h389	需要飞针冲刺
+ZH	n390	飞针冲刺
+ZH	h390	需要飞针冲刺
+ZH	n391	飞针冲刺
+ZH	h391	需要飞针冲刺
+ZH	n392	飞针冲刺
+ZH	h392	需要飞针冲刺
+ZH	n393	飞针冲刺
+ZH	h393	需要飞针冲刺
+ZH	n394	飞针冲刺
+ZH	h394	需要飞针冲刺
+ZH	n395	飞针冲刺
+ZH	h395	需要飞针冲刺
+ZH	n396	飞针冲刺
+ZH	h396	需要飞针冲刺
+ZH	n397	织忆弦针
+ZH	h397	需要织忆弦针
+ZH	n398	飞针冲刺
+ZH	h398	需要飞针冲刺
+ZH	n399	飞针冲刺
+ZH	h399	需要飞针冲刺
+ZH	n400	飞针冲刺
+ZH	h400	需要飞针冲刺
+ZH	n401	织忆弦针
+ZH	h401	需要织忆弦针
+ZH	n402	飞针冲刺
+ZH	h402	需要飞针冲刺
+ZH	n403	飞针冲刺
+ZH	h403	需要飞针冲刺
+ZH	n404	飞针冲刺
+ZH	h404	需要飞针冲刺
+ZH	n405	飞针冲刺
+ZH	h405	需要飞针冲刺
+ZH	n406	飞针冲刺
+ZH	h406	需要飞针冲刺
+ZH	n407	飞针冲刺
+ZH	h407	需要飞针冲刺
+ZH	n408	飘泊者披风
+ZH	h408	需要飘泊者披风
+ZH	n409	飞针冲刺
+ZH	h409	需要飞针冲刺
+ZH	n410	飘泊者披风
+ZH	h410	需要飘泊者披风
+ZH	n411	飘泊者披风
+ZH	h411	需要飘泊者披风
+ZH	n412	飘泊者披风
+ZH	h412	需要飘泊者披风
+ZH	n413	飞针冲刺
+ZH	h413	需要飞针冲刺
+ZH	n414	飘泊者披风
+ZH	h414	需要飘泊者披风
+ZH	n415	飘泊者披风
+ZH	h415	需要飘泊者披风
+ZH	n416	飞针冲刺
+ZH	h416	需要飞针冲刺
+ZH	n417	飘泊者披风
+ZH	h417	需要飘泊者披风
+ZH	n418	飞针冲刺
+ZH	h418	需要飞针冲刺
+ZH	n419	飘泊者披风
+ZH	h419	需要飘泊者披风
+ZH	n420	飘泊者披风
+ZH	h420	需要飘泊者披风
+ZH	n421	飞针冲刺
+ZH	h421	需要飞针冲刺
+ZH	n422	飘泊者披风
+ZH	h422	需要飘泊者披风
+ZH	n423	飞针冲刺
+ZH	h423	需要飞针冲刺
+ZH	n424	飘泊者披风
+ZH	h424	需要飘泊者披风
+ZH	n425	飘泊者披风
+ZH	h425	需要飘泊者披风
+ZH	n426	飞针冲刺
+ZH	h426	需要飞针冲刺
+ZH	n427	飘泊者披风
+ZH	h427	需要飘泊者披风
+ZH	n428	飘泊者披风
+ZH	h428	需要飘泊者披风
+ZH	n429	飘泊者披风
+ZH	h429	需要飘泊者披风
+ZH	n430	飞针冲刺
+ZH	h430	需要飞针冲刺
+ZH	n431	飘泊者披风
+ZH	h431	需要飘泊者披风
+ZH	n432	飞针冲刺
+ZH	h432	需要飞针冲刺
+ZH	n433	飘泊者披风
+ZH	h433	需要飘泊者披风
+ZH	n434	飞针冲刺
+ZH	h434	需要飞针冲刺
+ZH	n435	织忆弦针
+ZH	h435	需要织忆弦针
+ZH	n436	织忆弦针
+ZH	h436	需要织忆弦针
+ZH	n437	飞针冲刺
+ZH	h437	需要飞针冲刺
+ZH	n438	飞针冲刺
+ZH	h438	需要飞针冲刺
+ZH	n439	飞针冲刺
+ZH	h439	需要飞针冲刺
+ZH	n440	飞针冲刺
+ZH	h440	需要飞针冲刺
+ZH	n441	织忆弦针
+ZH	h441	需要织忆弦针
+ZH	n442	飞针冲刺
+ZH	h442	需要飞针冲刺
+ZH	n443	飞针冲刺
+ZH	h443	需要飞针冲刺
+ZH	n444	飞针冲刺
+ZH	h444	需要飞针冲刺
+ZH	n445	织忆弦针
+ZH	h445	需要织忆弦针
+ZH	n446	飞针冲刺
+ZH	h446	需要飞针冲刺
+ZH	n447	飞针冲刺
+ZH	h447	需要飞针冲刺
+ZH	n448	飘泊者披风
+ZH	h448	需要飘泊者披风
+ZH	n449	飞针冲刺
+ZH	h449	需要飞针冲刺
+ZH	n450	飞针冲刺
+ZH	h450	需要飞针冲刺
+ZH	n451	飞针冲刺
+ZH	h451	需要飞针冲刺
+ZH	n452	飞针冲刺
+ZH	h452	需要飞针冲刺
+ZH	n453	飘泊者披风
+ZH	h453	需要飘泊者披风
+ZH	n454	飞针冲刺
+ZH	h454	需要飞针冲刺
+ZH	n455	飞针冲刺
+ZH	h455	需要飞针冲刺
+ZH	n456	飘泊者披风
+ZH	h456	需要飘泊者披风
+ZH	n457	飞针冲刺
+ZH	h457	需要飞针冲刺
+ZH	n458	飞针冲刺
+ZH	h458	需要飞针冲刺
+ZH	n459	飞针冲刺
+ZH	h459	需要飞针冲刺
+ZH	n460	飘泊者披风
+ZH	h460	需要飘泊者披风
+ZH	n461	飞针冲刺
+ZH	h461	需要飞针冲刺
+ZH	n462	飘泊者披风
+ZH	h462	需要飘泊者披风
+ZH	n463	织忆弦针
+ZH	h463	需要织忆弦针
+ZH	n464	飘泊者披风
+ZH	h464	需要飘泊者披风
+ZH	n465	织忆弦针
+ZH	h465	需要织忆弦针
+ZH	n466	飞针冲刺
+ZH	h466	需要飞针冲刺
+ZH	n467	飞针冲刺
+ZH	h467	需要飞针冲刺
+ZH	n468	飞针冲刺
+ZH	h468	需要飞针冲刺
+ZH	n469	飞针冲刺
+ZH	h469	需要飞针冲刺
+ZH	n470	织忆弦针
+ZH	h470	需要织忆弦针
+ZH	n471	飞针冲刺
+ZH	h471	需要飞针冲刺
+ZH	n472	飞针冲刺
+ZH	h472	需要飞针冲刺
+ZH	n473	飞针冲刺
+ZH	h473	需要飞针冲刺
+ZH	n474	飞针冲刺
+ZH	h474	需要飞针冲刺
+ZH	n475	织忆弦针
+ZH	h475	需要织忆弦针
+ZH	n476	飞针冲刺
+ZH	h476	需要飞针冲刺
+ZH	n477	飞针冲刺
+ZH	h477	需要飞针冲刺
+ZH	n478	飞针冲刺
+ZH	h478	需要飞针冲刺
+ZH	n479	织忆弦针
+ZH	h479	需要织忆弦针
+ZH	n480	飞针冲刺
+ZH	h480	需要飞针冲刺
+ZH	n481	飞针冲刺
+ZH	h481	需要飞针冲刺
+ZH	n482	飞针冲刺
+ZH	h482	需要飞针冲刺
+ZH	n483	飞针冲刺
+ZH	h483	需要飞针冲刺
+ZH	n484	飞针冲刺
+ZH	h484	需要飞针冲刺
+ZH	n485	飞针冲刺
+ZH	h485	需要飞针冲刺
+ZH	n486	飞针冲刺
+ZH	h486	需要飞针冲刺
+ZH	n487	飞针冲刺
+ZH	h487	需要飞针冲刺
+ZH	n488	飞针冲刺
+ZH	h488	需要飞针冲刺
+ZH	n489	织忆弦针
+ZH	h489	需要织忆弦针
+ZH	n490	飞针冲刺
+ZH	h490	需要飞针冲刺
+ZH	n491	飞针冲刺
+ZH	h491	需要飞针冲刺
+ZH	n492	飞针冲刺
+ZH	h492	需要飞针冲刺
+ZH	n493	飞针冲刺
+ZH	h493	需要飞针冲刺
+ZH	n494	飞针冲刺
+ZH	h494	需要飞针冲刺
+ZH	n495	飞针冲刺
+ZH	h495	需要飞针冲刺
+ZH	n496	织忆弦针
+ZH	h496	需要织忆弦针
+ZH	n497	飞针冲刺
+ZH	h497	需要飞针冲刺
+ZH	n498	织忆弦针
+ZH	h498	需要织忆弦针
+ZH	n499	飞针冲刺
+ZH	h499	需要飞针冲刺
+ZH	n500	飞针冲刺
+ZH	h500	需要飞针冲刺
+ZH	n501	飞针冲刺
+ZH	h501	需要飞针冲刺
+ZH	n502	飞针冲刺
+ZH	h502	需要飞针冲刺
 ZH	q0	迷途跳蚤
 ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
 ZH	q1	针匠秘油
@@ -9475,6 +12145,7 @@ ZH_TW	cbench	長椅
 ZH_TW	ccraftmetal	工藝金屬
 ZH_TW	ccrest	紋章
 ZH_TW	cflea	走失的跳蚤
+ZH_TW	cgate	需要能力的通路
 ZH_TW	ckey	鑰匙
 ZH_TW	clocket	墜飾
 ZH_TW	cmap	地圖
@@ -10262,6 +12933,272 @@ ZH_TW	n368	面具碎片
 ZH_TW	h368	火靈竹叢東側。需要雪靈斗篷。
 ZH_TW	n369	骸骨卷軸
 ZH_TW	h369	火靈竹叢：長椅以東的房間。
+ZH_TW	n370	飄泊者斗篷
+ZH_TW	h370	需要飄泊者斗篷
+ZH_TW	n371	飛針衝刺
+ZH_TW	h371	需要飛針衝刺
+ZH_TW	n372	飛針衝刺
+ZH_TW	h372	需要飛針衝刺
+ZH_TW	n373	飛針衝刺
+ZH_TW	h373	需要飛針衝刺
+ZH_TW	n374	飛針衝刺
+ZH_TW	h374	需要飛針衝刺
+ZH_TW	n375	織憶弦針
+ZH_TW	h375	需要織憶弦針
+ZH_TW	n376	飛針衝刺
+ZH_TW	h376	需要飛針衝刺
+ZH_TW	n377	織憶弦針
+ZH_TW	h377	需要織憶弦針
+ZH_TW	n378	飛針衝刺
+ZH_TW	h378	需要飛針衝刺
+ZH_TW	n379	織憶弦針
+ZH_TW	h379	需要織憶弦針
+ZH_TW	n380	飛針衝刺
+ZH_TW	h380	需要飛針衝刺
+ZH_TW	n381	飛針衝刺
+ZH_TW	h381	需要飛針衝刺
+ZH_TW	n382	飛針衝刺
+ZH_TW	h382	需要飛針衝刺
+ZH_TW	n383	飛針衝刺
+ZH_TW	h383	需要飛針衝刺
+ZH_TW	n384	飛針衝刺
+ZH_TW	h384	需要飛針衝刺
+ZH_TW	n385	飛針衝刺
+ZH_TW	h385	需要飛針衝刺
+ZH_TW	n386	飛針衝刺
+ZH_TW	h386	需要飛針衝刺
+ZH_TW	n387	飛針衝刺
+ZH_TW	h387	需要飛針衝刺
+ZH_TW	n388	飛針衝刺
+ZH_TW	h388	需要飛針衝刺
+ZH_TW	n389	飛針衝刺
+ZH_TW	h389	需要飛針衝刺
+ZH_TW	n390	飛針衝刺
+ZH_TW	h390	需要飛針衝刺
+ZH_TW	n391	飛針衝刺
+ZH_TW	h391	需要飛針衝刺
+ZH_TW	n392	飛針衝刺
+ZH_TW	h392	需要飛針衝刺
+ZH_TW	n393	飛針衝刺
+ZH_TW	h393	需要飛針衝刺
+ZH_TW	n394	飛針衝刺
+ZH_TW	h394	需要飛針衝刺
+ZH_TW	n395	飛針衝刺
+ZH_TW	h395	需要飛針衝刺
+ZH_TW	n396	飛針衝刺
+ZH_TW	h396	需要飛針衝刺
+ZH_TW	n397	織憶弦針
+ZH_TW	h397	需要織憶弦針
+ZH_TW	n398	飛針衝刺
+ZH_TW	h398	需要飛針衝刺
+ZH_TW	n399	飛針衝刺
+ZH_TW	h399	需要飛針衝刺
+ZH_TW	n400	飛針衝刺
+ZH_TW	h400	需要飛針衝刺
+ZH_TW	n401	織憶弦針
+ZH_TW	h401	需要織憶弦針
+ZH_TW	n402	飛針衝刺
+ZH_TW	h402	需要飛針衝刺
+ZH_TW	n403	飛針衝刺
+ZH_TW	h403	需要飛針衝刺
+ZH_TW	n404	飛針衝刺
+ZH_TW	h404	需要飛針衝刺
+ZH_TW	n405	飛針衝刺
+ZH_TW	h405	需要飛針衝刺
+ZH_TW	n406	飛針衝刺
+ZH_TW	h406	需要飛針衝刺
+ZH_TW	n407	飛針衝刺
+ZH_TW	h407	需要飛針衝刺
+ZH_TW	n408	飄泊者斗篷
+ZH_TW	h408	需要飄泊者斗篷
+ZH_TW	n409	飛針衝刺
+ZH_TW	h409	需要飛針衝刺
+ZH_TW	n410	飄泊者斗篷
+ZH_TW	h410	需要飄泊者斗篷
+ZH_TW	n411	飄泊者斗篷
+ZH_TW	h411	需要飄泊者斗篷
+ZH_TW	n412	飄泊者斗篷
+ZH_TW	h412	需要飄泊者斗篷
+ZH_TW	n413	飛針衝刺
+ZH_TW	h413	需要飛針衝刺
+ZH_TW	n414	飄泊者斗篷
+ZH_TW	h414	需要飄泊者斗篷
+ZH_TW	n415	飄泊者斗篷
+ZH_TW	h415	需要飄泊者斗篷
+ZH_TW	n416	飛針衝刺
+ZH_TW	h416	需要飛針衝刺
+ZH_TW	n417	飄泊者斗篷
+ZH_TW	h417	需要飄泊者斗篷
+ZH_TW	n418	飛針衝刺
+ZH_TW	h418	需要飛針衝刺
+ZH_TW	n419	飄泊者斗篷
+ZH_TW	h419	需要飄泊者斗篷
+ZH_TW	n420	飄泊者斗篷
+ZH_TW	h420	需要飄泊者斗篷
+ZH_TW	n421	飛針衝刺
+ZH_TW	h421	需要飛針衝刺
+ZH_TW	n422	飄泊者斗篷
+ZH_TW	h422	需要飄泊者斗篷
+ZH_TW	n423	飛針衝刺
+ZH_TW	h423	需要飛針衝刺
+ZH_TW	n424	飄泊者斗篷
+ZH_TW	h424	需要飄泊者斗篷
+ZH_TW	n425	飄泊者斗篷
+ZH_TW	h425	需要飄泊者斗篷
+ZH_TW	n426	飛針衝刺
+ZH_TW	h426	需要飛針衝刺
+ZH_TW	n427	飄泊者斗篷
+ZH_TW	h427	需要飄泊者斗篷
+ZH_TW	n428	飄泊者斗篷
+ZH_TW	h428	需要飄泊者斗篷
+ZH_TW	n429	飄泊者斗篷
+ZH_TW	h429	需要飄泊者斗篷
+ZH_TW	n430	飛針衝刺
+ZH_TW	h430	需要飛針衝刺
+ZH_TW	n431	飄泊者斗篷
+ZH_TW	h431	需要飄泊者斗篷
+ZH_TW	n432	飛針衝刺
+ZH_TW	h432	需要飛針衝刺
+ZH_TW	n433	飄泊者斗篷
+ZH_TW	h433	需要飄泊者斗篷
+ZH_TW	n434	飛針衝刺
+ZH_TW	h434	需要飛針衝刺
+ZH_TW	n435	織憶弦針
+ZH_TW	h435	需要織憶弦針
+ZH_TW	n436	織憶弦針
+ZH_TW	h436	需要織憶弦針
+ZH_TW	n437	飛針衝刺
+ZH_TW	h437	需要飛針衝刺
+ZH_TW	n438	飛針衝刺
+ZH_TW	h438	需要飛針衝刺
+ZH_TW	n439	飛針衝刺
+ZH_TW	h439	需要飛針衝刺
+ZH_TW	n440	飛針衝刺
+ZH_TW	h440	需要飛針衝刺
+ZH_TW	n441	織憶弦針
+ZH_TW	h441	需要織憶弦針
+ZH_TW	n442	飛針衝刺
+ZH_TW	h442	需要飛針衝刺
+ZH_TW	n443	飛針衝刺
+ZH_TW	h443	需要飛針衝刺
+ZH_TW	n444	飛針衝刺
+ZH_TW	h444	需要飛針衝刺
+ZH_TW	n445	織憶弦針
+ZH_TW	h445	需要織憶弦針
+ZH_TW	n446	飛針衝刺
+ZH_TW	h446	需要飛針衝刺
+ZH_TW	n447	飛針衝刺
+ZH_TW	h447	需要飛針衝刺
+ZH_TW	n448	飄泊者斗篷
+ZH_TW	h448	需要飄泊者斗篷
+ZH_TW	n449	飛針衝刺
+ZH_TW	h449	需要飛針衝刺
+ZH_TW	n450	飛針衝刺
+ZH_TW	h450	需要飛針衝刺
+ZH_TW	n451	飛針衝刺
+ZH_TW	h451	需要飛針衝刺
+ZH_TW	n452	飛針衝刺
+ZH_TW	h452	需要飛針衝刺
+ZH_TW	n453	飄泊者斗篷
+ZH_TW	h453	需要飄泊者斗篷
+ZH_TW	n454	飛針衝刺
+ZH_TW	h454	需要飛針衝刺
+ZH_TW	n455	飛針衝刺
+ZH_TW	h455	需要飛針衝刺
+ZH_TW	n456	飄泊者斗篷
+ZH_TW	h456	需要飄泊者斗篷
+ZH_TW	n457	飛針衝刺
+ZH_TW	h457	需要飛針衝刺
+ZH_TW	n458	飛針衝刺
+ZH_TW	h458	需要飛針衝刺
+ZH_TW	n459	飛針衝刺
+ZH_TW	h459	需要飛針衝刺
+ZH_TW	n460	飄泊者斗篷
+ZH_TW	h460	需要飄泊者斗篷
+ZH_TW	n461	飛針衝刺
+ZH_TW	h461	需要飛針衝刺
+ZH_TW	n462	飄泊者斗篷
+ZH_TW	h462	需要飄泊者斗篷
+ZH_TW	n463	織憶弦針
+ZH_TW	h463	需要織憶弦針
+ZH_TW	n464	飄泊者斗篷
+ZH_TW	h464	需要飄泊者斗篷
+ZH_TW	n465	織憶弦針
+ZH_TW	h465	需要織憶弦針
+ZH_TW	n466	飛針衝刺
+ZH_TW	h466	需要飛針衝刺
+ZH_TW	n467	飛針衝刺
+ZH_TW	h467	需要飛針衝刺
+ZH_TW	n468	飛針衝刺
+ZH_TW	h468	需要飛針衝刺
+ZH_TW	n469	飛針衝刺
+ZH_TW	h469	需要飛針衝刺
+ZH_TW	n470	織憶弦針
+ZH_TW	h470	需要織憶弦針
+ZH_TW	n471	飛針衝刺
+ZH_TW	h471	需要飛針衝刺
+ZH_TW	n472	飛針衝刺
+ZH_TW	h472	需要飛針衝刺
+ZH_TW	n473	飛針衝刺
+ZH_TW	h473	需要飛針衝刺
+ZH_TW	n474	飛針衝刺
+ZH_TW	h474	需要飛針衝刺
+ZH_TW	n475	織憶弦針
+ZH_TW	h475	需要織憶弦針
+ZH_TW	n476	飛針衝刺
+ZH_TW	h476	需要飛針衝刺
+ZH_TW	n477	飛針衝刺
+ZH_TW	h477	需要飛針衝刺
+ZH_TW	n478	飛針衝刺
+ZH_TW	h478	需要飛針衝刺
+ZH_TW	n479	織憶弦針
+ZH_TW	h479	需要織憶弦針
+ZH_TW	n480	飛針衝刺
+ZH_TW	h480	需要飛針衝刺
+ZH_TW	n481	飛針衝刺
+ZH_TW	h481	需要飛針衝刺
+ZH_TW	n482	飛針衝刺
+ZH_TW	h482	需要飛針衝刺
+ZH_TW	n483	飛針衝刺
+ZH_TW	h483	需要飛針衝刺
+ZH_TW	n484	飛針衝刺
+ZH_TW	h484	需要飛針衝刺
+ZH_TW	n485	飛針衝刺
+ZH_TW	h485	需要飛針衝刺
+ZH_TW	n486	飛針衝刺
+ZH_TW	h486	需要飛針衝刺
+ZH_TW	n487	飛針衝刺
+ZH_TW	h487	需要飛針衝刺
+ZH_TW	n488	飛針衝刺
+ZH_TW	h488	需要飛針衝刺
+ZH_TW	n489	織憶弦針
+ZH_TW	h489	需要織憶弦針
+ZH_TW	n490	飛針衝刺
+ZH_TW	h490	需要飛針衝刺
+ZH_TW	n491	飛針衝刺
+ZH_TW	h491	需要飛針衝刺
+ZH_TW	n492	飛針衝刺
+ZH_TW	h492	需要飛針衝刺
+ZH_TW	n493	飛針衝刺
+ZH_TW	h493	需要飛針衝刺
+ZH_TW	n494	飛針衝刺
+ZH_TW	h494	需要飛針衝刺
+ZH_TW	n495	飛針衝刺
+ZH_TW	h495	需要飛針衝刺
+ZH_TW	n496	織憶弦針
+ZH_TW	h496	需要織憶弦針
+ZH_TW	n497	飛針衝刺
+ZH_TW	h497	需要飛針衝刺
+ZH_TW	n498	織憶弦針
+ZH_TW	h498	需要織憶弦針
+ZH_TW	n499	飛針衝刺
+ZH_TW	h499	需要飛針衝刺
+ZH_TW	n500	飛針衝刺
+ZH_TW	h500	需要飛針衝刺
+ZH_TW	n501	飛針衝刺
+ZH_TW	h501	需要飛針衝刺
+ZH_TW	n502	飛針衝刺
+ZH_TW	h502	需要飛針衝刺
 ZH_TW	q0	迷途跳蚤
 ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
 ZH_TW	q1	針匠祕油
@@ -10784,6 +13721,139 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i367	Pimpilo
 *	i368	Heart Piece
 *	i369	Bone Record Wisp Top
+*	i370	Ability Drifters Cloak
+*	i371	Ability Harpoon Dash
+*	i372	Ability Harpoon Dash
+*	i373	Ability Harpoon Dash
+*	i374	Ability Harpoon Dash
+*	i375	Ability Needolin
+*	i376	Ability Harpoon Dash
+*	i377	Ability Needolin
+*	i378	Ability Harpoon Dash
+*	i379	Ability Needolin
+*	i380	Ability Harpoon Dash
+*	i381	Ability Harpoon Dash
+*	i382	Ability Harpoon Dash
+*	i383	Ability Harpoon Dash
+*	i384	Ability Harpoon Dash
+*	i385	Ability Harpoon Dash
+*	i386	Ability Harpoon Dash
+*	i387	Ability Harpoon Dash
+*	i388	Ability Harpoon Dash
+*	i389	Ability Harpoon Dash
+*	i390	Ability Harpoon Dash
+*	i391	Ability Harpoon Dash
+*	i392	Ability Harpoon Dash
+*	i393	Ability Harpoon Dash
+*	i394	Ability Harpoon Dash
+*	i395	Ability Harpoon Dash
+*	i396	Ability Harpoon Dash
+*	i397	Ability Needolin
+*	i398	Ability Harpoon Dash
+*	i399	Ability Harpoon Dash
+*	i400	Ability Harpoon Dash
+*	i401	Ability Needolin
+*	i402	Ability Harpoon Dash
+*	i403	Ability Harpoon Dash
+*	i404	Ability Harpoon Dash
+*	i405	Ability Harpoon Dash
+*	i406	Ability Harpoon Dash
+*	i407	Ability Harpoon Dash
+*	i408	Ability Drifters Cloak
+*	i409	Ability Harpoon Dash
+*	i410	Ability Drifters Cloak
+*	i411	Ability Drifters Cloak
+*	i412	Ability Drifters Cloak
+*	i413	Ability Harpoon Dash
+*	i414	Ability Drifters Cloak
+*	i415	Ability Drifters Cloak
+*	i416	Ability Harpoon Dash
+*	i417	Ability Drifters Cloak
+*	i418	Ability Harpoon Dash
+*	i419	Ability Drifters Cloak
+*	i420	Ability Drifters Cloak
+*	i421	Ability Harpoon Dash
+*	i422	Ability Drifters Cloak
+*	i423	Ability Harpoon Dash
+*	i424	Ability Drifters Cloak
+*	i425	Ability Drifters Cloak
+*	i426	Ability Harpoon Dash
+*	i427	Ability Drifters Cloak
+*	i428	Ability Drifters Cloak
+*	i429	Ability Drifters Cloak
+*	i430	Ability Harpoon Dash
+*	i431	Ability Drifters Cloak
+*	i432	Ability Harpoon Dash
+*	i433	Ability Drifters Cloak
+*	i434	Ability Harpoon Dash
+*	i435	Ability Needolin
+*	i436	Ability Needolin
+*	i437	Ability Harpoon Dash
+*	i438	Ability Harpoon Dash
+*	i439	Ability Harpoon Dash
+*	i440	Ability Harpoon Dash
+*	i441	Ability Needolin
+*	i442	Ability Harpoon Dash
+*	i443	Ability Harpoon Dash
+*	i444	Ability Harpoon Dash
+*	i445	Ability Needolin
+*	i446	Ability Harpoon Dash
+*	i447	Ability Harpoon Dash
+*	i448	Ability Drifters Cloak
+*	i449	Ability Harpoon Dash
+*	i450	Ability Harpoon Dash
+*	i451	Ability Harpoon Dash
+*	i452	Ability Harpoon Dash
+*	i453	Ability Drifters Cloak
+*	i454	Ability Harpoon Dash
+*	i455	Ability Harpoon Dash
+*	i456	Ability Drifters Cloak
+*	i457	Ability Harpoon Dash
+*	i458	Ability Harpoon Dash
+*	i459	Ability Harpoon Dash
+*	i460	Ability Drifters Cloak
+*	i461	Ability Harpoon Dash
+*	i462	Ability Drifters Cloak
+*	i463	Ability Needolin
+*	i464	Ability Drifters Cloak
+*	i465	Ability Needolin
+*	i466	Ability Harpoon Dash
+*	i467	Ability Harpoon Dash
+*	i468	Ability Harpoon Dash
+*	i469	Ability Harpoon Dash
+*	i470	Ability Needolin
+*	i471	Ability Harpoon Dash
+*	i472	Ability Harpoon Dash
+*	i473	Ability Harpoon Dash
+*	i474	Ability Harpoon Dash
+*	i475	Ability Needolin
+*	i476	Ability Harpoon Dash
+*	i477	Ability Harpoon Dash
+*	i478	Ability Harpoon Dash
+*	i479	Ability Needolin
+*	i480	Ability Harpoon Dash
+*	i481	Ability Harpoon Dash
+*	i482	Ability Harpoon Dash
+*	i483	Ability Harpoon Dash
+*	i484	Ability Harpoon Dash
+*	i485	Ability Harpoon Dash
+*	i486	Ability Harpoon Dash
+*	i487	Ability Harpoon Dash
+*	i488	Ability Harpoon Dash
+*	i489	Ability Needolin
+*	i490	Ability Harpoon Dash
+*	i491	Ability Harpoon Dash
+*	i492	Ability Harpoon Dash
+*	i493	Ability Harpoon Dash
+*	i494	Ability Harpoon Dash
+*	i495	Ability Harpoon Dash
+*	i496	Ability Needolin
+*	i497	Ability Harpoon Dash
+*	i498	Ability Needolin
+*	i499	Ability Harpoon Dash
+*	i500	Ability Harpoon Dash
+*	i501	Ability Harpoon Dash
+*	i502	Ability Harpoon Dash
 *	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver
 *	sh1	Under|tool||Scuttlebrace
 *	sh2	Under|tool||Brolly Spike
