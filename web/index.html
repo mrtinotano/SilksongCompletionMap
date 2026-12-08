@@ -63,6 +63,7 @@ svg{width:100%;height:100%;display:block;user-select:none;-webkit-user-select:no
 #tabs{display:flex;gap:4px;margin-top:10px}#tabs button.on{border-color:var(--acc)}
 table{width:100%;border-collapse:collapse;font-size:12px}td{padding:3px 2px;border-bottom:1px solid var(--line)}
 td:last-child{text-align:right;color:var(--dim)}
+.wish{border-bottom:1px solid var(--line);padding:6px 0;font-size:12px}.wish.done{opacity:.55}.wish div{margin-top:3px}.wish a{color:var(--acc);margin-right:6px}
 .hint{position:absolute;left:12px;bottom:10px;color:var(--dim);font-size:12px;background:#0008;padding:4px 8px;border-radius:6px}
 @media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:45vh 1fr}aside{order:2}#info{width:auto;left:12px}}
 </style>
@@ -73,7 +74,7 @@ td:last-child{text-align:right;color:var(--dim)}
   <p class="sub" data-i="desc">Interactive Hollow Knight: Silksong map for 100% completion: every mask shard, spool fragment, lost flea, tool, crest, relic and more, with in-game icons, how to get each one and saved progress. Free, no ads, in 11 languages.</p>
   <div class="sub" data-i="sub"></div>
   <select id="lang" aria-label="Language"></select>
-  <div id="tabs"><button data-t="map" class="on" data-i="tabMap"></button><button data-t="shops" data-i="tabShops"></button></div>
+  <div id="tabs"><button data-t="map" class="on" data-i="tabMap"></button><button data-t="shops" data-i="tabShops"></button><button data-t="wishes" data-i="tabWishes"></button></div>
   <div id="t-map">
     <h2 data-i="search"></h2>
     <input type="search" id="q">
@@ -92,6 +93,11 @@ td:last-child{text-align:right;color:var(--dim)}
     <div class="sub" data-i="shopsSub"></div>
     <div id="shops"></div>
   </div>
+  <div id="t-wishes" hidden>
+    <h2><span data-i="tabWishes"></span> <span id="wtotal" class="cnt"></span></h2>
+    <div class="sub" data-i="wishesSub"></div>
+    <div id="wishes"></div>
+  </div>
 </aside>
 <main id="map">
   <svg id="svg"><g id="rooms"></g><g id="labels"></g><g id="marks"></g></svg>
@@ -109,7 +115,7 @@ const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAt
 const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 // Storage is shared by every page on mrtinotano.github.io: use our own keys and never trust what is there.
 const store=(k,d)=>{try{const v=JSON.parse(localStorage["ss100."+k]??localStorage[k]??"null");return Array.isArray(v)?v:d}catch{return d}};
-let items=[],rooms={},gmap,shops=[],T,done=new Set(store("done",[]));
+let items=[],rooms={},gmap,shops=[],quests=[],T,done=new Set(store("done",[]));
 let on=new Set(store("on",Object.keys(COL).filter(c=>!OFF_BY_DEFAULT.has(c))));
 const save=()=>{localStorage["ss100.done"]=JSON.stringify([...done]);localStorage["ss100.on"]=JSON.stringify([...on])};
 let vb;
@@ -131,8 +137,8 @@ function cond(c){
   return x(neg?"req.not":"req.cond");
 }
 
-Promise.all(["items","rooms","shops","map"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([it,rm,sh,mp])=>{
-  items=it;rooms=rm.rooms;shops=sh;gmap=mp;
+Promise.all(["items","rooms","shops","map","quests"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([it,rm,sh,mp,qs])=>{
+  items=it;rooms=rm.rooms;shops=sh;gmap=mp;quests=qs;
   $("#lang").innerHTML=Object.entries(LANGS).map(([l,n])=>`<option value="${l}">${n}</option>`).join("");
   $("#lang").onchange=e=>setLang(e.target.value);
   drawRooms();setLang(lang);
@@ -142,7 +148,7 @@ async function setLang(l){
   document.title=t("title");document.querySelector('meta[name=description]').content=t("desc");
   const u=new URL(location);u.searchParams.set("lang",l.toLowerCase());history.replaceState(null,"",u);
   document.querySelector('link[rel=canonical]').href=`https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=${l.toLowerCase()}`;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
-  $("#q").placeholder=t("searchPh");drawLabels();drawShops();render();$("#info").style.display="none";
+  $("#q").placeholder=t("searchPh");drawLabels();drawShops();drawWishes();render();$("#info").style.display="none";
 }
 
 function drawRooms(){
@@ -200,6 +206,21 @@ function drawShops(){
   const by={};for(const s of shops)(by[s.vendor]||(by[s.vendor]=[])).push(s);
   $("#shops").innerHTML=Object.entries(by).map(([v,l])=>`<h2>${esc(T.vendors[v]||v)}</h2><table>${l.map(s=>`<tr><td>${s.img?`<img class="ico" src="img/icons/${s.img}.png" alt="">`:`<span class="dot" style="display:inline-block;background:${COL[s.cat]||COL.misc}"></span>`} ${esc(T.names[s.nk]||s.item)}</td><td>${s.cost??""} ◈</td></tr>`).join("")}</table>`).join("");
 }
+// Wishes: done ones are kept in the same progress list as "q:<save name>"
+function drawWishes(){
+  const ic=o=>`${o.img?`<img class="ico" src="img/icons/${o.img}.png" alt="">`:""}${esc(T.names[o.nk]||o.item||"")}`;
+  $("#wtotal").textContent=`${quests.filter(q=>done.has("q:"+q.id)).length}/${quests.length}`;
+  $("#wishes").innerHTML=["1","2","3","steel"].map(a=>`<h2>${esc(t("act."+a))}</h2>`+quests.filter(q=>q.act==a).map(q=>`<div class="wish${done.has("q:"+q.id)?" done":""}">
+    <label><input type="checkbox" data-w="${esc(q.id)}"${done.has("q:"+q.id)?" checked":""}> <b>${esc(T.names[q.name]||q.id)}</b></label>
+    <div class="sub">${[q.type,q.giver].filter(k=>T.names[k]).map(k=>esc(T.names[k])).join(" · ")}</div>
+    ${T.names[q.desc]?`<div>${esc(T.names[q.desc])}</div>`:""}${T.wish[q.id]?`<div class="sub">${esc(T.wish[q.id])}</div>`:""}
+    ${q.targets.length?`<div>${q.targets.map(o=>`${ic(o)} ×${o.n}`).join(", ")}</div>`:""}
+    ${q.items.length?`<div>${q.items.map(id=>`<a href="#" data-m="${esc(id)}">${ic(items.find(i=>i.id==id))} · ${esc(t("onMap"))}</a>`).join("")}</div>`:""}
+    ${q.reward?`<div><b>${esc(t("reward"))}:</b> ${ic(q.reward)}</div>`:""}</div>`).join("")).join("");
+  $("#wishes").querySelectorAll("input").forEach(e=>e.onchange=()=>{const k="q:"+e.dataset.w;e.checked?done.add(k):done.delete(k);save();drawWishes()});
+  $("#wishes").querySelectorAll("a").forEach(e=>e.onclick=ev=>{ev.preventDefault();const i=items.find(x=>x.id==e.dataset.m);
+    on.add(i.cat);save();$('#tabs button[data-t="map"]').click();const w=10,h=w*vb[3]/vb[2];vb=[i.x-w/2,-i.y-h/2,w,h];setVB();render();show(i)});
+}
 
 // pan / zoom
 const svg=$("#svg");let drag=null;
@@ -222,7 +243,7 @@ $("#imp").onclick=()=>{const f=document.createElement("input");f.type="file";f.a
   f.onchange=async()=>{done=new Set(JSON.parse(await f.files[0].text()));save();render()};f.click()};
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x==b));
-  $("#t-map").hidden=b.dataset.t!="map";$("#t-shops").hidden=b.dataset.t!="shops"});
+  for(const n of ["map","shops","wishes"])$("#t-"+n).hidden=b.dataset.t!=n});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
 </script>
 </body>

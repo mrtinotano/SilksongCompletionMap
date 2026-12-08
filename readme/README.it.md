@@ -48,6 +48,7 @@
 - **Tutti i collezionabili del 100%:** Frammenti di maschera, Frammenti di rocchetto, Pulci smarrite, Strumenti, Stemmi, Abilità, Cuori di seta, Medaglioni, Reliquie, Ricordi, Mappe, Metallo da forgia, Olio pallido, Chiavi.
 - **La mappa e le icone del gioco:** ogni stanza disegnata come nel gioco, ogni oggetto con la sua icona. Le posizioni sono lette dai file del gioco, non copiate dalle wiki.
 - **Come ottenerli:** boss, arena o gabbia, abilità necessarie, oggetti solo dell'Atto 3 e altre condizioni; e una scheda Negozi con ciò che vende ogni mercante e il prezzo.
+- **Tutti i desideri (missioni secondarie)** in una scheda Desideri: chi li assegna, atto e requisiti, dove trovare ciò che chiedono e la ricompensa.
 - **Nelle 11 lingue del gioco**, con i nomi ufficiali di oggetti, zone e personaggi.
 - **Progressi salvati** nel browser, con esportazione e importazione. Installabile come app; funziona offline.
 - **Mod per il gioco (BepInEx 5):** le stesse icone sulla mappa di Silksong, gli oggetti raccolti nascosti da soli leggendo il salvataggio, e **F9** elenca cosa manca nella tua zona.
@@ -69,7 +70,7 @@ Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle s
 - **F6**: mostra o nasconde tutti i segnalini della mod.
 - **F7**: mostra anche gli extra che non servono per il 100%: panchine, scorte di grani, schegge di carapace, stazioni della Viacampana, Shakra (la venditrice di mappe) e oggetti delle missioni. Premi di nuovo per nasconderli.
 - **F8**: scrive in `Player.log` una diagnostica con i segnalini visibili. Serve solo per segnalare un bug.
-- **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo.
+- **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo. Sotto, i desideri in corso, con un consiglio e la ricompensa; gli oggetti richiesti appaiono anche sulla mappa finché sono in corso.
 - **F10**: mostra anche ciò che manca nelle stanze non ancora scoperte (di solito un oggetto appare quando la sua stanza è sulla tua mappa). Ciò che hai già non appare mai. Si disattiva a ogni avvio del gioco.
 
 ## Limiti noti
@@ -100,7 +101,7 @@ Rigenerare i dati:
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 

@@ -48,6 +48,7 @@
 - **Tous les objets du 100 % :** Fragments de masque, Fragments de bobine, Puces perdues, Outils, Emblèmes, Capacités, Cœurs de soie, Médaillons, Reliques, Souvenirs, Cartes, Métal d'artisanat, Huile pâle, Clés.
 - **La carte et les icônes du jeu :** chaque salle dessinée comme dans le jeu, chaque objet avec son icône. Les positions sont lues dans les fichiers du jeu, pas copiées des wikis.
 - **Comment obtenir chacun :** boss, arène ou cage, capacités nécessaires, objets de l'acte 3 uniquement et autres conditions ; et un onglet Boutiques avec ce que vend chaque marchand et son prix.
+- **Tous les vœux (quêtes secondaires)** dans un onglet Vœux : qui les donne, acte et prérequis, où trouver ce qu'ils demandent et la récompense.
 - **Dans les 11 langues du jeu**, avec les noms officiels des objets, zones et personnages.
 - **Progression sauvegardée** dans le navigateur, avec export et import. Installable comme application ; fonctionne hors ligne.
 - **Mod en jeu (BepInEx 5) :** les mêmes icônes sur la carte de Silksong, les objets récupérés masqués automatiquement d'après votre sauvegarde, et **F9** liste ce qui manque dans votre zone.
@@ -69,7 +70,7 @@ Ce que vous avez déjà se masque tout seul : le mod lit votre sauvegarde (drape
 - **F6**: affiche ou masque tous les marqueurs du mod.
 - **F7**: affiche aussi les extras inutiles pour le 100 % : bancs, caches de perles, fragments de carapace, stations des Clochevoies, Shakra (la vendeuse de cartes) et objets de quête. Appuyez à nouveau pour les masquer.
 - **F8**: écrit un diagnostic dans `Player.log` avec les marqueurs visibles. Utile seulement pour signaler un bug.
-- **F9**: ouvre un panneau avec ce qui vous manque dans la zone où vous êtes et comment obtenir chaque objet. Appuyez à nouveau pour le fermer.
+- **F9**: ouvre un panneau avec ce qui vous manque dans la zone où vous êtes et comment obtenir chaque objet. Appuyez à nouveau pour le fermer. En dessous, les vœux en cours, avec un conseil et leur récompense ; les objets qu'ils demandent apparaissent aussi sur la carte tant qu'ils sont en cours.
 - **F10**: affiche aussi ce qui vous manque dans les salles pas encore découvertes (normalement un objet apparaît quand sa salle est sur votre carte). Ce que vous avez déjà n'apparaît jamais. Se désactive à chaque lancement du jeu.
 
 ## Limites connues
@@ -100,7 +101,7 @@ Régénérer les données :
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 

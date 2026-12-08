@@ -1,0 +1,1183 @@
+[
+{
+"id": "Save the Fleas",
+"name": "Quests/QUEST_FLEAS_TITLE",
+"giver": "Quests/QUEST_FLEAS_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_FLEAS_DESC",
+"targets": [],
+"reward": {
+"item": "Flea Brew",
+"n": 1,
+"nk": "Tools/FLEA_BREW_NAME",
+"img": "Flea Brew"
+},
+"steps": [
+"Save the Fleas Pre",
+"Save the Fleas"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "A Pinsmiths Tools",
+"name": "Quests/QUEST_PINSMITHTOOLS_NAME",
+"giver": "Quests/QUEST_PINSMITHTOOLS_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_PINSMITHTOOLS_DESC_INV",
+"targets": [
+{
+"item": "Pale_Oil",
+"n": 1,
+"nk": "UI/INV_NAME_PLINNEY_TOOLS",
+"img": "Pale_Oil"
+}
+],
+"reward": {
+"nk": "UI/INV_MSG_NEEDLE_UPGRADE"
+},
+"steps": [
+"A Pinsmiths Tools"
+],
+"act": "1",
+"items": [
+"library_03:Collectable Item Pickup"
+]
+},
+{
+"id": "Mossberry Collection 1",
+"name": "Quests/QUEST_MOSSBERRY1_TITLE",
+"giver": "Quests/QUEST_MOSSBERRY1_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_MOSSBERRY1_DESC",
+"targets": [
+{
+"item": "Mossberry",
+"n": 3,
+"nk": "UI/INV_NAME_MOSSBERRY",
+"img": "Mossberry"
+}
+],
+"reward": {
+"nk": "Tools/MOSSCREEP_TOOL_1_NAME"
+},
+"steps": [
+"Mossberry Collection Pre",
+"Mossberry Collection 1"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Pilgrim Rags",
+"name": "Quests/QUEST_PILGRIM_RAGS_TITLE",
+"giver": "Quests/QUEST_PILGRIM_RAGS_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_PILGRIM_RAGS_DESC_INV",
+"targets": [
+{
+"item": "Pilgrim Rag",
+"n": 12,
+"nk": "UI/INV_NAME_PILGRIM_RAGS_ITEM",
+"img": "Pilgrim Rag"
+}
+],
+"reward": {
+"item": "Rosary_Set_Medium",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M",
+"img": "Rosary_Set_Medium"
+},
+"steps": [
+"Pilgrim Rags"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Rock Rollers",
+"name": "Quests/QUEST_ROCK_ROLLERS_TITLE",
+"giver": "Quests/QUEST_ROCK_ROLLERS_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_ROCK_ROLLERS_DESC_INV",
+"targets": [
+{
+"item": "Rock Roller Item",
+"n": 3,
+"nk": "UI/INV_NAME_ROCK_ROLLER_ITEM",
+"img": "Rock Roller Item"
+}
+],
+"reward": {
+"item": "Crest Socket Unlocker",
+"n": 1,
+"nk": "UI/INV_NAME_CREST_SOCKET",
+"img": "Crest Socket Unlocker"
+},
+"steps": [
+"Rock Rollers"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Skull King",
+"name": "Quests/QUEST_SKULL_KING_TITLE",
+"giver": "Quests/QUEST_SKULL_KING_LOC",
+"type": "Quests/TYPE_HUNT_2_TITLE",
+"desc": "Quests/QUEST_SKULL_KING_DESC",
+"targets": [
+{
+"item": "Skull King Fragment",
+"n": 1,
+"nk": "UI/INV_NAME_SK_FRAGMENT",
+"img": "Skull King Fragment"
+}
+],
+"reward": {
+"item": "Rosary_Set_Large",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M2",
+"img": "Rosary_Set_Large"
+},
+"steps": [
+"Skull King"
+],
+"act": "1",
+"items": [
+"bone_15:Collectable Item Pickup"
+]
+},
+{
+"id": "Building Materials",
+"name": "Quests/QUEST_FIXER1_TITLE",
+"giver": "Quests/QUEST_FIXER1_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_FIXER1_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_SHARD",
+"n": 200
+}
+],
+"reward": null,
+"steps": [
+"Building Materials"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Building Materials (Bridge)",
+"name": "Quests/QUEST_FIXER3_TITLE",
+"giver": "Quests/QUEST_FIXER3_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_FIXER3_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_SHARD",
+"n": 300
+}
+],
+"reward": null,
+"steps": [
+"Building Materials (Bridge)"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Journal",
+"name": "Quests/QUEST_JOURNAL_TITLE",
+"giver": null,
+"type": "Quests/TYPE_JOURNAL_TITLE",
+"desc": "Quests/QUEST_JOURNAL_DESC",
+"targets": [],
+"reward": {
+"item": "Tool Pouch Pickup",
+"n": 1,
+"nk": "UI/INV_NAME_TOOLPOUCH",
+"img": "Tool Pouch Pickup"
+},
+"steps": [
+"Journal"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Brolly Get",
+"name": "Quests/QUEST_BROLLY_GET_TITLE",
+"giver": "Quests/QUEST_BROLLY_GET_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_BROLLY_GET_DESC",
+"targets": [
+{
+"item": "Common Spine",
+"n": 25,
+"nk": "UI/INV_NAME_SPINE",
+"img": "Common Spine"
+}
+],
+"reward": {
+"nk": "UI/INV_NAME_DRESS_BROLLY"
+},
+"steps": [
+"Brolly Get"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Shell Flowers",
+"name": "Quests/QUEST_SHELL_FLOWER_TITLE",
+"giver": "Quests/QUEST_SHELL_FLOWER_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_SHELL_FLOWER_DESC_INV",
+"targets": [
+{
+"item": "Shell Flower",
+"n": 6,
+"nk": "UI/INV_NAME_SHELL_FLOWER",
+"img": "Shell Flower"
+}
+],
+"reward": {
+"item": "Poison Pouch",
+"n": 1,
+"nk": "Tools/POISON_POUCH_NAME",
+"img": "Poison Pouch"
+},
+"steps": [
+"Shell Flowers"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Extractor Blue",
+"name": "Quests/QUEST_EXTRACTOR_B_NAME",
+"giver": "Quests/QUEST_EXTRACTOR_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_EXTRACTOR_B_DESC_INV",
+"targets": [
+{
+"item": "Plasmium",
+"n": 3,
+"nk": "UI/INV_NAME_BLUE_GOOP",
+"img": "Plasmium"
+}
+],
+"reward": {
+"item": "Lifeblood Syringe",
+"n": 1,
+"nk": "Tools/SYRINGE_LIFEBLOOD_NAME",
+"img": "Lifeblood Syringe"
+},
+"steps": [
+"Extractor Blue"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Save Courier Short",
+"name": "Quests/QUEST_SAVE_COURIER_SHORT_NAME",
+"giver": "Quests/QUEST_SAVE COURIER_SHORT_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SAVE_COURIER_SHORT_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Save Courier Short"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Shiny Bell Goomba",
+"name": "Quests/QUEST_SHINY_BELL_GOOMBAS_TITLE",
+"giver": "Quests/QUEST_SHINY_BELL_GOOMBAS_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_SHINY_BELL_GOOMBAS_DESC_INV",
+"targets": [
+{
+"item": "Silver Bellclapper",
+"n": 8,
+"nk": "UI/INV_NAME_BELLCLAPPER_ITEM",
+"img": "Silver Bellclapper"
+}
+],
+"reward": {
+"item": "Rosary_Set_Medium",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M",
+"img": "Rosary_Set_Medium"
+},
+"steps": [
+"Shiny Bell Goomba"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Crow Feathers",
+"name": "Quests/QUEST_CROW_TITLE",
+"giver": "Quests/QUEST_CROW_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_CROW_INV_DESC",
+"targets": [
+{
+"item": "Crow Feather",
+"n": 25,
+"nk": "UI/INV_NAME_CROW_FEATHER",
+"img": "Crow Feather"
+}
+],
+"reward": {
+"item": "Tool Kit Pickup",
+"n": 1,
+"nk": "UI/INV_MSG_TOOLKIT",
+"img": "Tool Kit Pickup"
+},
+"steps": [
+"Crow Feathers Pre",
+"Crow Feathers"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Belltown House Start",
+"name": "Quests/QUEST_BELL_HOUSE_START_TITLE",
+"giver": "Quests/QUEST_BELLHART_DONATION_START_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_BELL_HOUSE_START_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 250
+}
+],
+"reward": null,
+"steps": [
+"Belltown House Start"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Huntress Quest",
+"name": "Quests/QUEST_HUNTRESS_NAME",
+"giver": "Quests/QUEST_HUNTRESS_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_HUNTRESS_DESC",
+"targets": [
+{
+"item": "Enemy Morsel Seared",
+"n": 15,
+"nk": "UI/INV_NAME_MORSEL_SEARED",
+"img": "Enemy Morsel Seared"
+},
+{
+"item": "Enemy Morsel Shredded",
+"n": 35,
+"nk": "UI/INV_NAME_MORSEL_SHREDDED",
+"img": "Enemy Morsel Shredded"
+},
+{
+"item": "Enemy Morsel Speared",
+"n": 10,
+"nk": "UI/INV_NAME_MORSEL_SPEARED",
+"img": "Enemy Morsel Speared"
+}
+],
+"reward": {
+"item": "Longneedle",
+"n": 1,
+"nk": "Tools/LONGNEEDLE_NAME",
+"img": "Longneedle"
+},
+"steps": [
+"Huntress Quest"
+],
+"act": "1",
+"items": []
+},
+{
+"id": "Belltown House Mid",
+"name": "Quests/QUEST_BELL_HOUSE_CONT_TITLE",
+"giver": "Quests/QUEST_BELLHART_DONATION_CONT_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_BELL_HOUSE_CONT_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 400
+}
+],
+"reward": {
+"nk": "UI/INV_NAME_BELL_HOUSE_KEY"
+},
+"steps": [
+"Belltown House Mid"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Save Courier Tall",
+"name": "Quests/QUEST_SAVE_COURIER_TALL_NAME",
+"giver": "Quests/QUEST_SAVE COURIER_TALL_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SAVE_COURIER_TALL_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Save Courier Tall"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Save Sherma",
+"name": "Quests/QUEST_SAVE_SHERMA_NAME",
+"giver": "Quests/QUEST_SAVE_SHERMA_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SAVE_SHERMA_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_SPOOL_PIECE_HALF"
+},
+"steps": [
+"Save Sherma"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Save City Merchant",
+"name": "Quests/QUEST_SAVE_CITYMERCHANT_NAME",
+"giver": "Quests/QUEST_SONGCLAVE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SAVE_CITYMERCHANT_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Save City Merchant"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Save City Merchant Bridge",
+"name": "Quests/QUEST_SAVE_CITYMERCHANT_BRIDGE_NAME",
+"giver": "Quests/QUEST_SONGCLAVE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SAVE_CITYMERCHANT_BRIDGE_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Save City Merchant Bridge"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Wood Witch Curse",
+"name": "Quests/QUEST_WITCH_CURSE_TITLE",
+"giver": "Quests/QUEST_WITCH_CURSE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_WITCH_CURSE_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Wood Witch Curse"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Doctor Curse Cure",
+"name": "Quests/QUEST_DOCTOR_CURSE_CURE_NAME",
+"giver": "Quests/QUEST_DOCTOR_CURSE_CURE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_DOCTOR_CURSE_CURE_DESC",
+"targets": [
+{
+"item": "Extractor Machine Pins",
+"n": 1,
+"nk": "Quests/ITEM_EXTRACTOR_PINS_NAME",
+"img": "Extractor Machine Pins"
+}
+],
+"reward": null,
+"steps": [
+"Doctor Curse Cure"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Great Gourmand",
+"name": "Quests/QUEST_GOURMAND_TITLE",
+"giver": "Quests/QUEST_GOURMAND_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_GOURMAND_DESC",
+"targets": [
+{
+"item": "Mossberry Stew",
+"n": 1,
+"nk": "UI/INV_NAME_GOURMAND_MOSSBERRY_STEW",
+"img": "Mossberry Stew"
+},
+{
+"item": "Vintage Nectar",
+"n": 1,
+"nk": "UI/INV_NAME_GOURMAND_VINTAGE_NECTAR",
+"img": "Vintage Nectar"
+},
+{
+"item": "Courier Supplies Gourmand",
+"n": 1,
+"nk": "Quests/COURIER_SUPPLIES_MEAT_NAME",
+"img": "Courier Supplies Gourmand"
+},
+{
+"item": "Coral Ingredient",
+"n": 1,
+"nk": "UI/INV_NAME_GOURMAND_CORAL_INGREDIENT",
+"img": "Coral Ingredient"
+},
+{
+"item": "Pickled Roach Egg",
+"n": 1,
+"nk": "UI/INV_NAME_PICKLEDEGG",
+"img": "Pickled Roach Egg"
+}
+],
+"reward": {
+"item": "Pale_Oil",
+"n": 1,
+"nk": "UI/INV_NAME_PLINNEY_TOOLS",
+"img": "Pale_Oil"
+},
+"steps": [
+"Great Gourmand"
+],
+"act": "2",
+"items": [
+"ant_08:Collectable Item Pickup",
+"coral_41:Collectable Item Pickup",
+"dust_chef:Return Pickup"
+]
+},
+{
+"id": "Roach Killing",
+"name": "Quests/QUEST_ROACH_KILL_TITLE",
+"giver": "Quests/QUEST_ROACH_KILL_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_ROACH_KILL_DESC",
+"targets": [
+{
+"item": "Roach Corpse Item",
+"n": 10,
+"nk": "UI/INV_NAME_ROACH_CORPSE_ITEM",
+"img": "Roach Corpse Item"
+}
+],
+"reward": {
+"item": "Tack",
+"n": 1,
+"nk": "Tools/TACK_NAME",
+"img": "Tack"
+},
+"steps": [
+"Roach Killing"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Fine Pins",
+"name": "Quests/QUEST_FINEPINS_TITLE",
+"giver": "Quests/QUEST_SONGCLAVE_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_FINEPINS_DESC_INV",
+"targets": [
+{
+"item": "Fine Pin",
+"n": 12,
+"nk": "UI/INV_NAME_FINEPIN",
+"img": "Fine Pin"
+}
+],
+"reward": {
+"item": "Rosary_Set_Large",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M2",
+"img": "Rosary_Set_Large"
+},
+"steps": [
+"Fine Pins"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Song Pilgrim Cloaks",
+"name": "Quests/QUEST_SONGPILGRIM_CLOAKS_TITLE",
+"giver": "Quests/QUEST_SONGPILGRIM_CLOAKS_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_SONGPILGRIM_CLOAKS_DESC_INV",
+"targets": [
+{
+"item": "Song Pilgrim Cloak",
+"n": 16,
+"nk": "UI/INV_NAME_SONGPILGRIM_CLOAK_ITEM",
+"img": "Song Pilgrim Cloak"
+}
+],
+"reward": {
+"item": "Rosary_Set_Large",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M2",
+"img": "Rosary_Set_Large"
+},
+"steps": [
+"Song Pilgrim Cloaks"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Beastfly Hunt",
+"name": "Quests/QUEST_BEASTFLY_TITLE",
+"giver": "Quests/QUEST_BEASTFLY_LOC",
+"type": "Quests/TYPE_HUNT_2_TITLE",
+"desc": "Quests/QUEST_BEASTFLY_DESC",
+"targets": [
+{
+"item": "Beastfly Remains",
+"n": 1,
+"nk": "UI/INV_NAME_BEASTFLY_REMAINS",
+"img": "Beastfly Remains"
+}
+],
+"reward": {
+"item": "Heart Piece",
+"n": 1,
+"nk": "UI/SHOP_SHELLFRAG_NAME",
+"img": "Heart Piece"
+},
+"steps": [
+"Beastfly Hunt"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Broodmother Hunt",
+"name": "Quests/QUEST_BROODMOTHER_TITLE",
+"giver": "Quests/QUEST_SONGCLAVE_LOC",
+"type": "Quests/TYPE_HUNT_2_TITLE",
+"desc": "Quests/QUEST_BROODMOTHER_DESC",
+"targets": [
+{
+"item": "Broodmother Remains",
+"n": 1,
+"nk": "UI/INV_NAME_BROODMOTHER_REMAINS",
+"img": "Broodmother Remains"
+}
+],
+"reward": {
+"item": "Rosary_Set_Large",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M2",
+"img": "Rosary_Set_Large"
+},
+"steps": [
+"Broodmother Hunt"
+],
+"act": "2",
+"items": [
+"slab_16b:Collectable Item Pickup - Broodmother Eye"
+]
+},
+{
+"id": "Songclave Donation 1",
+"name": "Quests/QUEST_SONGCLAVE_DONATE_1_TITLE",
+"giver": "Quests/QUEST_SONGCLAVE_DONATE_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_SONGCLAVE_DONATE_1_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 300
+}
+],
+"reward": null,
+"steps": [
+"Songclave Donation 1"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Songclave Donation 2",
+"name": "Quests/QUEST_SONGCLAVE_DONATE_2_TITLE",
+"giver": "Quests/QUEST_SONGCLAVE_DONATE_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_SONGCLAVE_DONATE_2_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 500
+}
+],
+"reward": null,
+"steps": [
+"Songclave Donation 2"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Bonebottom",
+"name": "Quests/QUEST_COURIER_BONEBOTTOM_NAME",
+"giver": "Quests/QUEST_COURIER_BONEBOTTOM_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_BONEBOTTOM_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Bonebottom"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Pilgrims Rest",
+"name": "Quests/QUEST_COURIER_PILGRIMSREST_NAME",
+"giver": "Quests/QUEST_COURIER_PILGRIMSREST_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_PILGRIMSREST_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Pilgrims Rest"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Songclave",
+"name": "Quests/QUEST_COURIER_SONGCLAVE_NAME",
+"giver": "Quests/QUEST_COURIER_SONGCLAVE_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_SONGCLAVE_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Songclave"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Fleatopia",
+"name": "Quests/QUEST_COURIER_FLEATOPIA_NAME",
+"giver": "Quests/QUEST_COURIER_FLEATOPIA_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_FLEATOPIA_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Fleatopia"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Dustpens Slave",
+"name": "Quests/QUEST_COURIER_SLAVE_NAME",
+"giver": "Quests/QUEST_COURIER_SLAVE_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_SLAVE_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Dustpens Slave"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Courier Delivery Mask Maker",
+"name": "Quests/QUEST_COURIER_MASKMAKER_NAME",
+"giver": "Quests/QUEST_COURIER_MASKMAKER_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_MASKMAKER_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Mask Maker"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Shakra Final Quest",
+"name": "Quests/QUEST_SHAKRA_FINAL_TITLE",
+"giver": "Quests/QUEST_SHAKRA_FINAL_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SHAKRA_FINAL_DESC_INV",
+"targets": [],
+"reward": {
+"item": "Shakra Ring",
+"n": 1,
+"nk": "Tools/SHAKRA_RING_NAME",
+"img": "Shakra Ring"
+},
+"steps": [
+"Shakra Final Quest"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Song Knight",
+"name": "Quests/QUEST_SONG_KNIGHT_TITLE",
+"giver": "Quests/QUEST_SONG_KNIGHT_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_SONG_KNIGHT_DESC",
+"targets": [],
+"reward": {
+"nk": "Tools/RESERVE_BIND_NAME"
+},
+"steps": [
+"Song Knight"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Soul Snare",
+"name": "Quests/Q_SOUL_SNARE_NAME",
+"giver": "Quests/Q_SOUL_SNARE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/Q_SOUL_SNARE_DESC",
+"targets": [
+{
+"item": "Snare Soul Churchkeeper",
+"n": 1,
+"nk": "UI/INV_NAME_SNARE_SOUL_CHURCHKEEPER",
+"img": "Snare Soul Churchkeeper"
+},
+{
+"item": "Snare Soul Bell Hermit",
+"n": 1,
+"nk": "UI/INV_NAME_SNARE_SOUL_BELLHERMIT",
+"img": "Snare Soul Bell Hermit"
+},
+{
+"item": "Snare Soul Swamp Bug",
+"n": 1,
+"nk": "UI/INV_NAME_SNARE_SOUL_SWAMP",
+"img": "Snare Soul Swamp Bug"
+}
+],
+"reward": null,
+"steps": [
+"Soul Snare Pre",
+"Soul Snare"
+],
+"act": "2",
+"items": [
+"shadow_bilehaven_room:Collectable Item Pickup (1)"
+]
+},
+{
+"id": "Building Materials (Statue)",
+"name": "Quests/QUEST_FIXER2_TITLE",
+"giver": "Quests/QUEST_FIXER2_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Quests/QUEST_FIXER2_DESC_INV",
+"targets": [
+{
+"nk": "UI/INV_NAME_SHARD",
+"n": 440
+}
+],
+"reward": {
+"nk": "UI/INV_NAME_FIXER_IDOL"
+},
+"steps": [
+"Building Materials (Statue)"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Pinstress Battle",
+"name": "Quests/QUEST_PINSTRESS_BATTLE_TITLE",
+"giver": "Quests/QUEST_PINSTRESS_BATTLE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_PINSTRESS_BATTLE_DESC",
+"targets": [],
+"reward": {
+"item": "Pinstress Tool",
+"n": 1,
+"nk": "Tools/PINSTRESS_NAME",
+"img": "Pinstress Tool"
+},
+"steps": [
+"Pinstress Battle Pre",
+"Pinstress Battle"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Tormented Trobbio",
+"name": "Quests/QUEST_TROBBIO_2_TITLE",
+"giver": "Quests/QUEST_TROBBIO_2_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_TROBBIO_2_DESC_INV",
+"targets": [],
+"reward": {
+"nk": "Tools/DAZZLE_BIND_DESC_DARK"
+},
+"steps": [
+"Tormented Trobbio"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Garmond Black Threaded",
+"name": "Quests/GARMOND_BLACK_THREADED_NAME",
+"giver": "Quests/GARMOND_BLACK_THREADED_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/GARMOND_BLACK_THREADED_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_MEMENTO_GARMOND"
+},
+"steps": [
+"Garmond Black Threaded"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Flea Games",
+"name": "Quests/QUEST_FLEAGAMES_TITLE",
+"giver": "Quests/QUEST_FLEAGAMES_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Quests/QUEST_FLEAGAMES_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_PLINNEY_TOOLS"
+},
+"steps": [
+"Flea Games Pre",
+"Flea Games"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Extractor Blue Worms",
+"name": "Quests/QUEST_EXTRACTOR_B2_NAME",
+"giver": "Quests/QUEST_EXTRACTOR_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Quests/QUEST_EXTRACTOR_B2_DESC_INV",
+"targets": [
+{
+"item": "Plasmium Blood",
+"n": 10,
+"nk": "UI/INV_NAME_PLASMIUM_BLOOD",
+"img": "Plasmium Blood"
+}
+],
+"reward": {
+"item": "Plasmium Gland",
+"n": 1,
+"nk": "UI/INV_NAME_PLASMIUM_GLAND",
+"img": "Plasmium Gland"
+},
+"steps": [
+"Extractor Blue Worms"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Destroy Thread Cores",
+"name": "Quests/QUEST_THREADCORES_TITLE",
+"giver": "Quests/QUEST_BELLHART_LOC",
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_THREADCORES_DESC",
+"targets": [],
+"reward": {
+"item": "Heart Piece",
+"n": 1,
+"nk": "UI/SHOP_SHELLFRAG_NAME",
+"img": "Heart Piece"
+},
+"steps": [
+"Destroy Thread Cores"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Ant Trapper",
+"name": "Quests/QUEST_ANT_TRAPPER_TITLE",
+"giver": "Quests/QUEST_ANT_TRAPPER_LOC",
+"type": "Quests/TYPE_HUNT_2_TITLE",
+"desc": "Quests/QUEST_ANT_TRAPPER_DESC",
+"targets": [
+{
+"item": "Ant Trapper Item",
+"n": 1,
+"nk": "UI/INV_NAME_ANT_TRAPPER_ITEM",
+"img": "Ant Trapper Item"
+}
+],
+"reward": {
+"item": "Heart Piece",
+"n": 1,
+"nk": "UI/SHOP_SHELLFRAG_NAME",
+"img": "Heart Piece"
+},
+"steps": [
+"Ant Trapper"
+],
+"act": "3",
+"items": [
+"bone_east_18b:Collectable Item Pickup"
+]
+},
+{
+"id": "Huntress Quest Runt",
+"name": "Quests/QUEST_RUNTRESS_NAME",
+"giver": null,
+"type": "Quests/TYPE_HUNT_1_TITLE",
+"desc": "Quests/QUEST_RUNTRESS_DESC",
+"targets": [
+{
+"item": "Enemy Morsel Seared",
+"n": 15,
+"nk": "UI/INV_NAME_MORSEL_SEARED",
+"img": "Enemy Morsel Seared"
+},
+{
+"item": "Enemy Morsel Shredded",
+"n": 35,
+"nk": "UI/INV_NAME_MORSEL_SHREDDED",
+"img": "Enemy Morsel Shredded"
+},
+{
+"item": "Enemy Morsel Speared",
+"n": 10,
+"nk": "UI/INV_NAME_MORSEL_SPEARED",
+"img": "Enemy Morsel Speared"
+}
+],
+"reward": {
+"item": "Longneedle",
+"n": 1,
+"nk": "Tools/LONGNEEDLE_NAME",
+"img": "Longneedle"
+},
+"steps": [
+"Huntress Quest Runt"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Courier Delivery Fixer",
+"name": "Quests/QUEST_COURIER_FIXER_NAME",
+"giver": "Quests/QUEST_COURIER_FIXER_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Quests/QUEST_COURIER_FIXER_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Fixer"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Sprintmaster Race",
+"name": "Quests/QUEST_SPRINT_KILL_TITLE",
+"giver": "Quests/QUEST_SPRINT_KILL_LOC",
+"type": "Quests/TYPE_SPRINT_TITLE",
+"desc": "Quests/QUEST_SPRINT_KILL_DESC",
+"targets": [],
+"reward": {
+"item": "Heart Piece",
+"n": 1,
+"nk": "UI/SHOP_SHELLFRAG_NAME",
+"img": "Heart Piece"
+},
+"steps": [
+"Sprintmaster Pre",
+"Sprintmaster Race"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Mr Mushroom",
+"name": "Quests/QUEST_MRMUSHROOM_TITLE",
+"giver": "Quests/QUEST_MRMUSHROOM_LOC",
+"type": "Quests/TYPE_HERALD_TITLE",
+"desc": "Quests/QUEST_MRMUSHROOM_DESC_END",
+"targets": [],
+"reward": null,
+"steps": [
+"Mr Mushroom"
+],
+"act": "3",
+"items": []
+},
+{
+"id": "Steel Sentinel",
+"name": "Quests/QUEST_STEELSENTINEL_TITLE",
+"giver": null,
+"type": "Quests/TYPE_STEELSENTINEL_TITLE",
+"desc": "Quests/QUEST_STEELSENTINEL_DESC",
+"targets": [],
+"reward": {
+"item": "Growstone",
+"n": 1,
+"nk": "UI/INV_NAME_GROWSTONE",
+"img": "Growstone"
+},
+"steps": [
+"Steel Sentinel",
+"Steel Sentinel Pt2"
+],
+"act": "steel",
+"items": []
+}
+]

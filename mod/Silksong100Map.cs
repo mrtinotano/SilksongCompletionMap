@@ -1,6 +1,7 @@
 // Silksong 100% Map — BepInEx 5 plugin.
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
-// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area, with hints. F10: also show what you lack in rooms not on your map yet.
+// F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
+// F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -8,15 +9,18 @@ using System.Reflection;
 using BepInEx;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.2.18")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
     {
         public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id, room;
+        public int idx;
         public Vector2 pos;
         public GameObject marker;
     }
+
+    class Wish { public int n; public string[] steps; public int[] items; }
 
     static readonly Dictionary<string, Color> Colors = new Dictionary<string, Color> {
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
@@ -37,6 +41,8 @@ public class Silksong100Map : BaseUnityPlugin
     GameMap map;
     GameObject root;
     bool show = true, showExtra, showList, showUnmapped;
+    readonly List<Wish> wishes = new List<Wish>(), active = new List<Wish>();
+    readonly HashSet<int> wishItems = new HashSet<int>(), activeItems = new HashSet<int>();
     HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
     float nextSearch, nextRefresh;
     Vector2 scroll;
@@ -50,7 +56,7 @@ public class Silksong100Map : BaseUnityPlugin
             if (p.Length < 10) continue;
             items.Add(new Item {
                 cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
-                area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", id = items.Count.ToString(),
+                area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", id = items.Count.ToString(), idx = items.Count,
                 pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture))
             });
         }
@@ -66,7 +72,15 @@ public class Silksong100Map : BaseUnityPlugin
                 int a = line.IndexOf('\t'), b = a < 0 ? -1 : line.IndexOf('\t', a + 1);
                 if (b > 0) texts[line.Substring(0, b)] = line.Substring(b + 1);
             }
-        Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + texts.Count + " texts");
+        // wishes: "*\tqs<n>" = save names of their steps, "*\tqi<n>" = items.tsv lines of their objectives
+        string st, si;
+        for (int n = 0; texts.TryGetValue("*\tqs" + n, out st); n++)
+        {
+            var w = new Wish { n = n, steps = st.Split('|'), items = new int[0] };
+            if (texts.TryGetValue("*\tqi" + n, out si)) w.items = System.Array.ConvertAll(si.Split(','), int.Parse);
+            wishes.Add(w); wishItems.UnionWith(w.items);
+        }
+        Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + wishes.Count + " wishes, " + texts.Count + " texts");
     }
 
     void Update()
@@ -85,13 +99,17 @@ public class Silksong100Map : BaseUnityPlugin
             root = null;
         }
         if (map != null && root == null) Build();
-        // Save data changes while playing; refresh what is hidden once a second while the map is visible.
-        if (root != null && map.gameObject.activeInHierarchy && Time.unscaledTime > nextRefresh)
+        // Save data changes while playing; refresh wishes once a second, and what is hidden while the map is visible.
+        if (Time.unscaledTime > nextRefresh)
         {
             nextRefresh = Time.unscaledTime + 1f;
-            LoadMapped();
-            foreach (Item it in items)
-                if (it.marker) it.marker.SetActive(Pending(it));
+            LoadWishes();
+            if (root != null && map.gameObject.activeInHierarchy)
+            {
+                LoadMapped();
+                foreach (Item it in items)
+                    if (it.marker) it.marker.SetActive(Visible(it));
+            }
         }
     }
 
@@ -99,6 +117,29 @@ public class Silksong100Map : BaseUnityPlugin
     bool Pending(Item it)
     {
         return !Collected(it) && (showUnmapped || string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
+    }
+
+    // Extras (F7) show only with F7, except the objectives of a wish in progress.
+    bool Visible(Item it)
+    {
+        return Pending(it) && (showExtra || !Extra.Contains(it.cat) || activeItems.Contains(it.idx));
+    }
+
+    // Wishes in progress: a step accepted, the last step never completed.
+    void LoadWishes()
+    {
+        active.Clear(); activeItems.Clear();
+        PlayerData pd = PlayerData.instance;
+        if (pd == null || pd.QuestCompletionData == null) return;
+        foreach (Wish w in wishes)
+            try
+            {
+                var last = pd.QuestCompletionData.GetData(w.steps[w.steps.Length - 1]);
+                if (last.IsCompleted || last.WasEverCompleted) continue;
+                foreach (string s in w.steps)
+                    if (pd.QuestCompletionData.GetData(s).IsAccepted) { active.Add(w); activeItems.UnionWith(w.items); break; }
+            }
+            catch { }
     }
 
     void LoadMapped()
@@ -118,11 +159,12 @@ public class Silksong100Map : BaseUnityPlugin
         Sprite dot = MakeDot();
         LoadSavedItems();
         LoadMapped();
+        LoadWishes();
 
         foreach (Item it in items)
         {
             it.marker = null;
-            if (!showExtra && Extra.Contains(it.cat)) continue;
+            if (!showExtra && Extra.Contains(it.cat) && !wishItems.Contains(it.idx)) continue;
             Color c;
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             it.marker = Sprite(root.transform, it.cat + ": " + it.name, dot, col, roomSr, 100);
@@ -139,7 +181,7 @@ public class Silksong100Map : BaseUnityPlugin
                 ic.transform.localScale = Vector3.one * (IconSize / DotSize / side);
                 ic.transform.localPosition = new Vector3(0, 0, -0.01f);
             }
-            it.marker.SetActive(Pending(it));
+            it.marker.SetActive(Visible(it));
         }
     }
 
@@ -255,7 +297,7 @@ public class Silksong100Map : BaseUnityPlugin
         style.fontSize = Mathf.Max(14, Screen.height / 50);
         var pending = new List<Item>();
         foreach (Item it in items)
-            if (!Extra.Contains(it.cat) && it.area == area && Pending(it)) pending.Add(it);
+            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.area == area && Pending(it)) pending.Add(it);
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), GUI.skin.box);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>", style);
@@ -266,6 +308,9 @@ public class Silksong100Map : BaseUnityPlugin
             GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) + "  <i>(" + it.keyScene + ")</i>" +
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
+        if (active.Count > 0) GUILayout.Label("\n<b>" + T("wishes", "Wishes ({n})").Replace("{n}", active.Count.ToString()) + "</b>", style);
+        foreach (Wish w in active)
+            GUILayout.Label("<b>" + T("q" + w.n, w.steps[w.steps.Length - 1]) + "</b>\n    " + T("qh" + w.n, ""), style);
         GUILayout.EndScrollView();
         GUILayout.EndArea();
     }

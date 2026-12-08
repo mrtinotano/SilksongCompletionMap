@@ -4570,7 +4570,7 @@
 "req": [],
 "hint": [],
 "nk": "Tools/COGWORK_FLIER_NAME",
-"img": null
+"img": "Cogwork Flier"
 },
 {
 "id": "hang_10:Collectable Item Pickup",
@@ -8120,7 +8120,7 @@
 "req": [],
 "hint": [],
 "nk": "Tools/PIMPILO_NAME",
-"img": null
+"img": "Pimpilo"
 },
 {
 "id": "wisp_07:Heart Piece",

@@ -28,6 +28,7 @@ assert set(ui) <= set(loc), set(ui) - set(loc)
 icons = json.load(open(os.path.join(RAW, "icons.json")))
 items = json.load(open(os.path.join(D, "items.json"), encoding="utf-8"))
 shops = json.load(open(os.path.join(D, "shops.json"), encoding="utf-8"))
+quests = json.load(open(os.path.join(D, "quests.json"), encoding="utf-8"))
 gmap = json.load(open(os.path.join(D, "map.json")))
 ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKILL_SPRINT", "hasThreadSphere": "UI/INV_NAME_SKILL_SPHERE",
         "hasWalljump": "UI/INV_NAME_WALLJUMP", "hasSilkCharge": "UI/INV_NAME_SKILL_SILKDASH", "hasHarpoonDash": "UI/INV_NAME_SKILL_HARPOON",
@@ -56,6 +57,9 @@ for i in items:
 for s in shops:
     s["nk"] = (icons.get(s["shopItem"]) or {}).get("name") or (icons.get(s["item"]) or {}).get("name")
     s["img"] = next((n for n in (s["item"], s["shopItem"]) if n in ICONS), None)
+for q in quests:  # objectives and reward: name key and icon of each item
+    for t in q["targets"] + [q["reward"] or {}]:
+        if "item" in t: t["nk"], t["img"] = NAMEKEY.get(t["item"]) or (icons.get(t["item"]) or {}).get("name"), t["item"] if t["item"] in ICONS else None
 # Internal save flags used as conditions -> (template if set, template if not set, names filled into {x}/{y}); "vendor:" = Titles name
 COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_CORAL_WARRIOR_GREY"]),
         "defeatedLastJudge": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_LAST_JUDGE"]),
@@ -85,13 +89,17 @@ gmap["areaKey"] = area_key
 # How to get each item, from the wiki (tools/howto.json): {NAME} / {MAP_ZONE} become the game's own names in each language ("title:X" = an NPC title)
 HOW = json.load(open(os.path.join(HERE, "howto.json"), encoding="utf-8"))
 HOWN = HOW.pop("_names")
+WISH = json.load(open(os.path.join(HERE, "wishes.json"), encoding="utf-8"))  # wish tips, same format
+HOWN.update(WISH.pop("_names"))
 assert set(HOW) <= {i["id"] for i in items}, set(HOW) - {i["id"] for i in items}
-keys = {i["nk"] for i in items} | {s["nk"] for s in shops if s["nk"]}
+keys = ({i["nk"] for i in items} | {s["nk"] for s in shops if s["nk"]} | {q[k] for q in quests for k in ("name", "giver", "type", "desc") if q[k]}
+        | {t["nk"] for q in quests for t in q["targets"] + [q["reward"] or {}] if t.get("nk")})
 os.makedirs(os.path.join(D, "i18n"), exist_ok=True)
 out = {}
 for lang, u in ui.items():
     L = loc[lang]; get = lambda k: L.get(k.split("/")[0], {}).get(k.split("/")[1])
-    u = dict(u, **{"cat.mapper": get("Titles/MAPPER_MAIN"), "cat.bellway": get("UI/KEY_BELLWAY")})
+    u = dict(u, **{"cat.mapper": get("Titles/MAPPER_MAIN"), "cat.bellway": get("UI/KEY_BELLWAY"), "reward": get("Quests/UI_BOARD_REWARD_TITLE"),
+                   "act.steel": get("MainMenu/MODE_STEEL")}, **{f"act.{n}": get(f"General/ACT_{n}_SUPER") for n in "123"})
     title = lambda k: " ".join(filter(None, (get(f"Titles/{k}_{p}") for p in ("SUPER", "MAIN", "SUB"))))
     vendors = {v: title(k) for v, k in VENDOR.items()}
     nm = lambda k: title(k[7:]) if k.startswith("vendor:") else get(k)
@@ -104,7 +112,8 @@ for lang, u in ui.items():
     name = lambda k: title(k[6:]) if k.startswith("title:") else get(k)
     fill = lambda m: name(HOWN[m[1]]) if m[1] in HOWN else zones[m[1]]
     how = {k: re.sub(r"\{(\w+)\}", fill, v[lang]) for k, v in HOW.items()}
-    out[lang] = {"ui": u, "names": names, "how": how, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
+    wish = {k: re.sub(r"\{(\w+)\}", fill, v["how"][lang]) for k, v in WISH.items()}
+    out[lang] = {"ui": u, "names": names, "how": how, "wish": wish, "abil": {b: get(k) for b, k in ABIL.items()}, "vendors": vendors, "conds": conds, "zones": zones}
     json.dump(out[lang], open(os.path.join(D, "i18n", lang + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # Mod texts: lang, key, text. n<i> / h<i> = name / hints of line i of items.tsv (same order as items.json).
 with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
@@ -122,11 +131,21 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         for n, i in enumerate(items):
             rows += [(f"n{n}", T[i["nk"][3:]] if i["nk"].startswith("ui:") else d["names"][i["nk"]]),
                      (f"h{n}", " · ".join(dict.fromkeys([d["how"].get(i["id"])] * (i["id"] in d["how"]) + [T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
+        # q<i> / qh<i> = name / tip and reward of wish i of quests.json
+        for n, q in enumerate(quests):
+            r = q["reward"] and d["names"].get(q["reward"]["nk"])
+            rows += [(f"q{n}", d["names"][q["name"]]), (f"qh{n}", " · ".join(filter(None, [d["wish"].get(q["id"]), r and f"{T['reward']}: {r}"])))]
+        rows += [("wishes", T["mod.wishes"])]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])
+    # qs<i> = save names of wish i's steps; qi<i> = lines of items.tsv that are its objectives (shown while it is in progress)
+    row = {i["id"]: n for n, i in enumerate(items)}
+    for n, q in enumerate(quests):
+        mod.write(f"*\tqs{n}\t{'|'.join(q['steps'])}\n" + (f"*\tqi{n}\t{','.join(str(row[i]) for i in q['items'])}\n" if q["items"] else ""))
 json.dump(items, open(os.path.join(D, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(shops, open(os.path.join(D, "shops.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+json.dump(quests, open(os.path.join(D, "quests.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump(gmap, open(os.path.join(D, "map.json"), "w"), separators=(",", ":"))
 miss = sorted({k for k in keys if not k.startswith("ui:") and not loc["EN"].get(k.split("/")[0], {}).get(k.split("/")[1])})
 print(len(ui), "languages;", sum(1 for i in items if i["img"]), "/", len(items), "items with icon; keys missing in EN:", miss)

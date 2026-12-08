@@ -9,7 +9,9 @@ D = os.path.join(HERE, "..", "web", "data")
 IMG = os.path.join(HERE, "..", "web", "img", "icons")
 items = json.load(open(os.path.join(D, "items.json"), encoding="utf-8"))
 shops = json.load(open(os.path.join(D, "shops.json"), encoding="utf-8"))
-want = {i["icon"] for i in items if i["icon"]} | {s["item"] for s in shops} | {s["shopItem"] for s in shops}
+quests = json.load(open(os.path.join(D, "quests.json"), encoding="utf-8"))
+want = ({i["icon"] for i in items if i["icon"]} | {s["item"] for s in shops} | {s["shopItem"] for s in shops}
+        | {t["item"] for q in quests for t in q["targets"] if "item" in t} | {q["reward"]["item"] for q in quests if "item" in (q["reward"] or {})})
 SP = AA + "atlases_assets_assets/sprites/"
 env = load(AA + "dataassets_assets_assets/dataassets", *[SP + x for x in os.listdir(SP)], SP + "_atlases/inventory.spriteatlas.bundle",
            SP + "_atlases/prompts.spriteatlas.bundle")

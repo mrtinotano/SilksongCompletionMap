@@ -48,6 +48,7 @@
 - **Every collectible for 100%:** Mask Shards, Spool Fragments, Lost fleas, Tools, Crests, Abilities, Silk Hearts, Lockets, Relics, Mementos, Maps, Craftmetal, Pale Oil, Keys.
 - **The game's own map and icons:** each room drawn as in the game, each item with its in-game icon. Positions are read from the game files, not copied from wikis.
 - **How to get each one:** boss, arena or cage, required abilities, Act 3 only items and other conditions; and a Shops tab with what each vendor sells and the price.
+- **Every wish (side quest)** in a Wishes tab: who gives it, act and requirements, where to find what it asks for, and the reward.
 - **In the game's 11 languages**, with the official names of items, areas and characters.
 - **Progress saved** in your browser, with export and import. Installable as an app; works offline.
 - **In-game mod (BepInEx 5):** the same icons on Silksong's own map, collected items hidden on their own from your save, and **F9** lists what is still missing in your area.
@@ -69,7 +70,7 @@ What you already have hides on its own: the mod reads your save (room flags, fle
 - **F6**: show or hide all of the mod's markers.
 - **F7**: also show the extras you don't need for 100%: benches, rosary caches, shell shards, Bellway stations, Shakra (the map seller) and quest items. Press again to hide them.
 - **F8**: write a diagnostic to `Player.log` with the markers currently visible. Only useful when reporting a bug.
-- **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it.
+- **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it. Below it, the wishes you have in progress, with a tip and their reward; the items they ask for also show on the map while they are in progress.
 - **F10**: also show what you lack in rooms you have not discovered yet (normally an item appears once its room is on your map). What you already have never shows. It turns off every time you start the game.
 
 ## Known limitations
@@ -100,7 +101,7 @@ Regenerate the data:
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 

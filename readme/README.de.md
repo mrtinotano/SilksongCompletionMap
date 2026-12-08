@@ -48,6 +48,7 @@
 - **Alle Sammelobjekte für 100 %:** Maskenscherben, Spulenfragmente, Verlorene Flöhe, Werkzeuge, Wappen, Fähigkeiten, Seidenherzen, Medaillons, Relikte, Andenken, Karten, Handwerksmetall, Bleiches Öl, Schlüssel.
 - **Die Karte und Icons des Spiels:** jeder Raum wie im Spiel gezeichnet, jedes Objekt mit seinem Icon. Die Positionen stammen aus den Spieldateien, nicht aus Wikis.
 - **Wie man es bekommt:** Boss, Arena oder Käfig, benötigte Fähigkeiten, Objekte nur in Akt 3 und andere Bedingungen; dazu ein Tab Läden mit dem Angebot jedes Händlers und den Preisen.
+- **Alle Wünsche (Nebenquests)** in einem Tab Wünsche: wer sie vergibt, Akt und Voraussetzungen, wo das Verlangte zu finden ist und die Belohnung.
 - **In den 11 Sprachen des Spiels**, mit den offiziellen Namen von Objekten, Gebieten und Figuren.
 - **Fortschritt gespeichert** im Browser, mit Export und Import. Als App installierbar; funktioniert offline.
 - **Mod im Spiel (BepInEx 5):** dieselben Icons auf Silksongs eigener Karte, Gesammeltes wird anhand deines Spielstands von selbst ausgeblendet, und **F9** zeigt, was in deinem Gebiet noch fehlt.
@@ -69,7 +70,7 @@ Was du schon hast, wird von selbst ausgeblendet: Der Mod liest deinen Spielstand
 - **F6**: blendet alle Markierungen des Mods ein oder aus.
 - **F7**: zeigt auch die Extras, die für 100 % nicht nötig sind: Bänke, Rosenkranzperlen-Verstecke, Panzersplitter, Glockenweg-Stationen, Shakra (die Kartenverkäuferin) und Questgegenstände. Erneut drücken blendet sie aus.
 - **F8**: schreibt eine Diagnose mit den sichtbaren Markierungen in `Player.log`. Nur nützlich, um einen Fehler zu melden.
-- **F9**: öffnet ein Fenster mit dem, was dir im aktuellen Gebiet noch fehlt, und wie man es bekommt. Erneut drücken schließt es.
+- **F9**: öffnet ein Fenster mit dem, was dir im aktuellen Gebiet noch fehlt, und wie man es bekommt. Erneut drücken schließt es. Darunter die laufenden Wünsche mit Tipp und Belohnung; die verlangten Gegenstände erscheinen dann auch auf der Karte.
 - **F10**: zeigt auch, was in noch nicht entdeckten Räumen fehlt (normalerweise erscheint etwas, sobald sein Raum auf deiner Karte ist). Was du schon hast, wird nie angezeigt. Wird bei jedem Spielstart ausgeschaltet.
 
 ## Bekannte Einschränkungen
@@ -100,7 +101,7 @@ Daten neu erzeugen:
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 

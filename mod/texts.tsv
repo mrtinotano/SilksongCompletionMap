@@ -792,6 +792,115 @@ ES	n368	Fragmento de máscara
 ES	h368	Este de Espesura Fatua. Necesitas Capa de fayforno.
 ES	n369	Pergamino óseo
 ES	h369	Espesura Fatua: en la sala al este del banco.
+ES	q0	Las pulgas perdidas
+ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
+ES	q1	Aceite de maestro alfilero
+ES	qh1	Lo pide Plinney en Campanilla tras la primera mejora de aguja. Vale cualquier Aceite pálido: hay en el mapa y también lo dan Mergwin y el festival de Pulgatopía. · Recompensa: Aguja afilada
+ES	q2	Recolección de bayas
+ES	qh2	Habla con Druida en Hogar Musgoso. Hay musgobayas en Gruta Musgosa (2), Hogar Musgoso, Valle Óseo, Cementerio Óseo, Nido de Tejedora Atla y Memorium; bastan 3. · Recompensa: Ojo del druida
+ES	q3	Prendas peregrinas
+ES	qh3	Tras vencer a Bestia Campana. Las sueltan los enemigos peregrinos; el mejor sitio es Hogar Musgoso. Los de las emboscadas no las sueltan. · Recompensa: Collar de rosarios
+ES	q4	Pedernajos volátiles
+ES	qh4	Aparece tras visitar Páramo Gris o Bosque Coraza. Hay 3 Pedernajo escondidos en La Médula: sigue sus excrementos. · Recompensa: Relicario de memorias
+ES	q5	El terrible tirano
+ES	qh5	Aparece al conseguir Agarre de pinza. El Cráneo tirano vuelve a La Médula: véncelo y recoge su fragmento. · Recompensa: Collar de rosarios pesado
+ES	q6	Reparaciones del Valle Óseo
+ES	qh6	Dona fragmentos de concha a Flick El arreglador en Valle Óseo.
+ES	q7	Un puente para salvar vidas
+ES	qh7	Dona a Flick El arreglador en Valle Óseo. Recompensa: un puente sobre el hueco que baja a Gruta Musgosa.
+ES	q8	Bichos de Telalejana
+ES	qh8	Lo pide Nuu en Hogar a medio camino: completa 100 entradas del diario del cazador. · Recompensa: Bolsa de herramientas
+ES	q9	Púas maleables
+ES	qh9	Lo pide la Costurera en Campos Lejanos. Golpea las púas de los Pinchoso al este de su casa. · Recompensa: Capa de flotador
+ES	q10	Rito del pólipo
+ES	qh10	Lo pide Raíz Gris en Bosque Coraza. Golpea los capullos de flor morados de Bosque Coraza para sacar los corazones. · Recompensa: Bolsa pólipo
+ES	q11	Asistente de alquimista
+ES	qh11	Lo pide Zylotol en Gusaneras. Los 3 capullos están en la parte baja de Gusaneras: usa una estocada cargada de la Ampolla con aguja. · Recompensa: Ampolla de plasmio
+ES	q12	Mi mensajero desaparecido
+ES	qh12	En el Muro de deseos de Campanilla tras vencer a Viuda. Sigue el rastro de Tipp por Bosque Coraza y vence a los dos Caránido. Recompensa: Frey vende más cosas.
+ES	q13	Campanas de plata
+ES	qh13	Tras vencer a Viuda. Los bichos de los túneles de Vena campana (sobre y bajo Campanilla) a veces sueltan campanas; el mejor sitio es bajo la Vía Campana de Campanilla. Los Dados de magnetita ayudan. · Recompensa: Collar de rosarios
+ES	q14	Limpieza de cuervones
+ES	qh14	Tras vencer a Viuda, habla con Creige. Cada Cuervón suelta 1 pellejo y los cuervos grandes de 2 a 5, en el este de Páramo Gris. Truco: los del tejado junto al banco reaparecen. · Recompensa: Kit de fabricación
+ES	q15	Restauración de Campanilla
+ES	qh15	Tras mejorar la aguja, vender una reliquia y hablar con Pabo en Campanilla.
+ES	q16	Festín para la prole
+ES	qh16	Cazadora en Conductos Putrefactos. Órgano chamuscado: fuego o electricidad (Piedra de pedernal, Alfimohada, Farol de fuego fatuo, Recipientes voltaicos). Órgano triturado: Anillo de dientes de sierra, Rueda mecánica, Taladro de excavador, Cortaconcha. Órgano en brocheta: Aguijón cortante, Alfiler largo, Ampolla con aguja. Si no lo acabas antes del acto 3, pasa a Festín para Pequeñuela. · Recompensa: Garralarga
+ES	q17	La gloria de Campanilla
+ES	qh17	Tras Restauración de Campanilla, al vencer a los Bailarines Mecánicos, conseguir Garra elongada o llegar a Enclave Cancioneril. Dona a Pabo. · Recompensa: Llave de hogar campana
+ES	q18	Mi hermano desparecido
+ES	qh18	Lo pide Tipp tras Mi mensajero desaparecido. Sigue el rastro de Pill por Páramo Gris hasta Camino del Pecador y vence al Alimentador de cucarachas y al Atrapacucarachas. Recompensa: desbloquea las entregas.
+ES	q19	Bálsamo para los heridos
+ES	qh19	En Enclave Cancioneril. Sherma está atrapado en una sala del este de Ala Blanca: supera la emboscada. · Recompensa: Fragmento de carrete
+ES	q20	La comerciante ambulante
+ES	qh20	Jubilana está en el oeste de Cámaras Corales: vence a los enemigos que la rodean. Recompensa: abre su tienda en Enclave Cancioneril.
+ES	q21	La comerciante perdida
+ES	qh21	Tras 5 deseos de Enclave Cancioneril (entre ellos Fortalecimiento de Enclave Cancioneril) y con Capa de fayforno. Está en el sureste de Memorium: aguanta las oleadas. Recompensa: Jubilana vende más cosas.
+ES	q22	Rito de renacimiento
+ES	qh22	Tras Rito del pólipo y con el Cogollo retorcido, habla con Raíz Gris en Bosque Coraza. Recompensa: el emblema maldito y un paso entre Bosque Coraza y La Médula.
+ES	q23	Extirpación de infestación
+ES	qh23	Tras Rito de renacimiento, habla con Yarnaby en Páramo Gris. Compra las Púas de acero a Crull y Benjin en Camino del Pecador (160 rosarios; gratis en el acto 3). Recompensa: emblema Bruja.
+ES	q24	Gran sabor de Telalejana
+ES	qh24	Mergwin en Cámaras Corales. Guiso de bayas musgosas: Druida. Néctar añejo: Creige, 480 rosarios (emboscada de Skarr Moteado en el sótano). Loncha de mensajero: Tipp y Pill (se estropea con los golpes). Nuez de corteza: tras muros rompibles de Arenas de Karak. Gusasucio en escabeche: vence a Lugoli, chef caída en desgracia en Camino del Pecador (requiere Capa de fayforno). · Recompensa: Aceite pálido
+ES	q25	Vísceras de cucaracha
+ES	qh25	Lo piden Crull y Benjin: 10 de los Suciaracha de Camino del Pecador. Desaparece en el acto 3. · Recompensa: Tachuelas
+ES	q26	Alfileres finos
+ES	qh26	Tras tocar la campana de Primer santuario. Las sueltan los Corista y Lengüete del oeste y del pozo este de Cámaras Corales. Las agujas lanzadas no cuentan. · Recompensa: Collar de rosarios pesado
+ES	q27	Capas del Coro
+ES	qh27	Tras Construcción de Enclave Cancioneril y Alfileres finos. Las sueltan Saltador del Coro, Cabezacuerno del Coro, Volador del Coro y Anciano del Coro. Con Anillo de dientes de sierra y Festín para la prole activo sueltan órganos en su lugar. · Recompensa: Collar de rosarios pesado
+ES	q28	Moscabestia salvaje
+ES	qh28	La Moscabestia salvaje está en Campos Lejanos: sigue sus mudas y marcas de garras. · Recompensa: Fragmento de máscara
+ES	q29	La madre que se lamenta
+ES	qh29	Tras 5 deseos de Enclave Cancioneril y entrar en La Losa. Sigue el rastro de baba hasta el nicho de la Madre Ponedora. · Recompensa: Collar de rosarios pesado
+ES	q30	Construcción de Enclave Cancioneril
+ES	qh30	Dona rosarios a Cuidador en Enclave Cancioneril.
+ES	q31	Fortalecimiento de Enclave Cancioneril
+ES	qh31	Tras Construcción de Enclave Cancioneril. Dona rosarios a Cuidador en Enclave Cancioneril.
+ES	q32	Suministros del Valle Óseo
+ES	qh32	Tras Mi hermano desparecido, recoge el paquete de Tipp y Pill en Campanilla y llévalo a Flick El arreglador. Los golpes lo dañan. Se puede repetir. · Recompensa: Rosarios
+ES	q33	Suministros de Descanso del Peregrino
+ES	qh33	Paquete de Tipp y Pill para Mort en Descanso del Peregrino. Los golpes lo dañan. Se puede repetir. · Recompensa: Rosarios
+ES	q34	Suministros de Enclave Cancioneril
+ES	qh34	Paquete de Tipp y Pill para Cuidador en Enclave Cancioneril. Los golpes lo dañan. Se puede repetir. · Recompensa: Rosarios
+ES	q35	Suministros de Pulgatopía
+ES	qh35	Paquete de Tipp y Pill para Mooshka en Pulgatopía. Los golpes lo dañan. Se puede repetir. · Recompensa: Rosarios
+ES	q36	Huevo de la reina
+ES	qh36	Lleva el huevo de Tipp y Pill a Styx en Camino del Pecador. Solo aguanta 4 golpes. Se puede repetir. · Recompensa: Rosarios
+ES	q37	Laca líquida
+ES	qh37	Tras Huevo de la reina y con Capa de fayforno. Llévalo a Fabricante de máscaras en Monte Fay; solo aguanta 3 golpes. Se puede repetir. · Recompensa: Rosarios
+ES	q38	Final del camino
+ES	qh38	En el Muro de deseos de Campanilla tras comprar todos los mapas a Shakra, con Capa de fayforno y 2 partes de la melodía (o tras vencer a Groal el Grande). Sigue los aros hasta una cueva del noreste de Aguas Biliares y toca el Agujolín. · Recompensa: Anillo arrojadizo
+ES	q39	Audiencia final
+ES	qh39	Requiere Corazón de engranajes, la Melodía de los Directores y 2 deseos de Enclave Cancioneril. Empieza en una sala pequeña de Altos Salones; sigue las marcas por Cámaras Corales y vence a Segundo Centinela. · Recompensa: Reserva sedeña
+ES	q40	Seda y alma
+ES	qh40	Lo pide Cuidador tras muchos deseos, Capa de fayforno, la Llave de hogar campana y vencer a Lace. Consigue Alma de la Doncella, Alma del Ermitaño y Alma del buscador y la herramienta Fijatrampas. Recompensa: un final y el acceso al acto 3.
+ES	q41	Un icono de esperanza
+ES	qh41	Tras llegar a la Ciudadela. Dona a Flick El arreglador en Valle Óseo; también levanta una estatua. · Recompensa: Estatuilla de Hornet
+ES	q42	Determinación fatal
+ES	qh42	Con Golpe concentrado. Alfilera está en la cara tormentosa de Monte Fay: golpéala para despertarla y véncela. · Recompensa: Placa de alfiler
+ES	q43	Dolor, angustia y miseria
+ES	qh43	Con Garra espejo y Vuelo sedeño. Vuelve a El Escenario, junto a Bóvedas Susurrantes, y vence a Trobbio atormentado. · Recompensa: Espejo oscuro
+ES	q44	Se buscan héroes
+ES	qh44	Junto a la Vía Campana de Escalones Ajados, sigue a Zaza hacia el oeste y vence a Garmond perdido. · Recompensa: Recuerdo de héroe
+ES	q45	Éxtasis del fin
+ES	qh45	Tras salvar todas las pulgas y con el Huevo de Pulgalia. Supera los récords del festival de Pulgatopía: malabares 30, esquivar 65, rebotar 42. · Recompensa: Aceite pálido
+ES	q46	Alquimia avanzada
+ES	qh46	Con la Ampolla con aguja cargada, golpea a los enemigos plasmificados de Gusaneras. · Recompensa: Glándula de plasmio
+ES	q47	Corazones oscuros
+ES	qh47	Hay 47 Masa de vacío y bastan 12. Más en Cámaras Corales (6), Páramo Gris y Bosque Coraza (5) y La Médula (4). · Recompensa: Fragmento de máscara
+ES	q48	El cazador oculto
+ES	qh48	Con Vuelo sedeño y tras conocer a Karmelita, la Cantante Skarr. Gurr el Proscrito está cerca del Santuario de Campana entre Muelles Profundos y Campos Lejanos; cuidado con sus trampas. · Recompensa: Fragmento de máscara
+ES	q49	Festín para Pequeñuela
+ES	qh49	Versión del acto 3 de Festín para la prole, con los mismos órganos. · Recompensa: Garralarga
+ES	q50	Suministros del Campamento de Supervivientes
+ES	qh50	Paquete de Tipp y Pill para Flick El arreglador en el campamento de supervivientes de La Médula. Los golpes lo dañan. Se puede repetir. · Recompensa: Rosarios
+ES	q51	La más veloz de Telalejana
+ES	qh51	Con Vuelo sedeño y la palanca del puente de Marcha del Cazador. Veloz está en Campos Lejanos: 3 carreras de 3 vueltas. Premios: collar de rosarios, fragmento de bestia y fragmento de máscara. · Recompensa: Fragmento de máscara
+ES	q52	Cambio de era
+ES	qh52	Con Vuelo sedeño, lee la tablilla de Conductos Putrefactos (sobre Pulgatopía). Toca el Agujolín junto a las setas en orden: bajo Capilla en Ruinas, sobre Valle Óseo, borde este de Campos Lejanos, Páramo Gris bajo Espesura Fatua, junto a la arena de Pecadora Original en La Losa, Monte Fay y Cuevas Fronterizas.
+ES	q53	Vasallo perdido
+ES	qh53	Solo en Alma de acero. Zi está en Escalones Ajados. Visita 3 de los 6 lugares de descanso: Valle Óseo, Campos Lejanos, Bosque Coraza, Altos Salones, Arenas de Karak y Conductos Putrefactos; luego vuelve con Zi. · Recompensa: Piedra de brote
+ES	wishes	Deseos en curso ({n})
 EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
@@ -1586,6 +1695,115 @@ EN	n368	Mask Shard
 EN	h368	East Wisp Thicket. Needs Faydown Cloak.
 EN	n369	Bone Scroll
 EN	h369	Wisp Thicket: in the room east of the bench.
+EN	q0	The Lost Fleas
+EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
+EN	q1	Pinmaster’s Oil
+EN	qh1	Asked by Plinney in Bellhart after the first needle upgrade. Any Pale Oil works: some are on the map, and Mergwin and the Fleatopia festival also give one. · Reward: Needle Sharpened
+EN	q2	Berry Picking
+EN	qh2	Talk to the Druid in Mosshome. Mossberries grow in Moss Grotto (2), Mosshome, Bone Bottom, Bonegrave, Weavenest Atla and Memorium; 3 are enough. · Reward: Druid’s Eye
+EN	q3	Garb of the Pilgrims
+EN	qh3	After defeating the Bell Beast. Dropped by pilgrim enemies; Mosshome is the best place. Enemies in gauntlets don't drop them. · Reward: Rosary Necklace
+EN	q4	Volatile Flintbeetles
+EN	qh4	Appears after visiting Greymoor or Shellwood. 3 Flintbeetles hide in The Marrow: follow their dung. · Reward: Memory Locket
+EN	q5	The Terrible Tyrant
+EN	qh5	Appears once you have Cling Grip. The Skull Tyrant returns to The Marrow: defeat it and pick up its fragment. · Reward: Heavy Rosary Necklace
+EN	q6	Bone Bottom Repairs
+EN	qh6	Donate shell shards to Flick The Fixer in Bone Bottom.
+EN	q7	A Lifesaving Bridge
+EN	qh7	Donate to Flick The Fixer in Bone Bottom. Reward: a bridge over the hole down to Moss Grotto.
+EN	q8	Bugs of Pharloom
+EN	qh8	Asked by Nuu at the Halfway Home: complete 100 Hunter's Journal entries. · Reward: Tool Pouch
+EN	q9	Flexile Spines
+EN	qh9	Asked by the Seamstress in Far Fields. Hit the spines of the Hokers east of her home. · Reward: Drifter’s Cloak
+EN	q10	Rite of the Pollip
+EN	qh10	Asked by Greyroot in Shellwood. Hit the purple flower buds of Shellwood to get the hearts. · Reward: Pollip Pouch
+EN	q11	Alchemist’s Assistant
+EN	qh11	Asked by Zylotol in Wormways. The 3 buds are in lower Wormways: use a fully charged Needle Phial stab. · Reward: Plasmium Phial
+EN	q12	My Missing Courier
+EN	qh12	At the Bellhart Wishwall after defeating Widow. Follow Tipp's trail through Shellwood and defeat the two Caranids. Reward: Frey sells more.
+EN	q13	Silver Bells
+EN	qh13	After defeating Widow. Bugs in the Bellvein tunnels (above and below Bellhart) sometimes drop bells; best spot: under the Bellhart Bellway. Magnetite Dice help. · Reward: Rosary Necklace
+EN	q14	Crawbug Clearing
+EN	qh14	After defeating Widow, talk to Creige. Each Craw drops 1 Ragpelt and the big craws 2–5, in east Greymoor. Tip: the ones on the roof by the bench respawn. · Reward: Crafting Kit
+EN	q15	Restoration of Bellhart
+EN	qh15	After a needle upgrade, selling a relic and talking to Pavo in Bellhart.
+EN	q16	Broodfeast
+EN	qh16	Huntress in Putrified Ducts. Seared Organ: fire or electricity (Flintslate, Pimpillo, Wispfire Lantern, Voltvessels). Shredded Organ: Sawtooth Circlet, Cogwork Wheel, Delver’s Drill, Conchcutter. Skewered Organ: Sting Shard, Longpin, Needle Phial. Unfinished by Act 3, it becomes Runtfeast. · Reward: Longclaw
+EN	q17	Bellhart’s Glory
+EN	qh17	After Restoration of Bellhart, once you beat the Cogwork Dancers, get Clawline or reach Songclave. Donate to Pavo. · Reward: Bellhome Key
+EN	q18	My Missing Brother
+EN	qh18	Asked by Tipp after My Missing Courier. Follow Pill's trail through Greymoor to Sinner’s Road and defeat the Roachfeeder and Roachcatcher. Reward: unlocks deliveries.
+EN	q19	Balm for the Wounded
+EN	qh19	In Songclave. Sherma is trapped in a room in east Whiteward: survive the ambush. · Reward: Spool Fragment
+EN	q20	The Wandering Merchant
+EN	qh20	Jubilana is in west Choral Chambers: defeat the enemies around her. Reward: she opens her shop in Songclave.
+EN	q21	The Lost Merchant
+EN	qh21	After 5 Songclave wishes (including Strengthening Songclave) and with Faydown Cloak. She is in southeast Memorium: survive the waves. Reward: Jubilana sells more.
+EN	q22	Rite of Rebirth
+EN	qh22	After Rite of the Pollip and with the Twisted Bud, talk to Greyroot in Shellwood. Reward: the Cursed crest and a path between Shellwood and The Marrow.
+EN	q23	Infestation Operation
+EN	qh23	After Rite of Rebirth, talk to Yarnaby in Greymoor. Buy the Steel Spines from Crull and Benjin in Sinner’s Road (160 rosaries; free in Act 3). Reward: Witch crest.
+EN	q24	Great Taste of Pharloom
+EN	qh24	Mergwin in Choral Chambers. Mossberry Stew: the Druid. Vintage Nectar: Creige, 480 rosaries (Mottled Skarr ambush in the basement). Courier’s Rasher: Tipp and Pill (hits spoil it). Crustnut: behind breakable walls in Sands of Karak. Pickled Muckmaggot: defeat Disgraced Chef Lugoli in Sinner’s Road (needs Faydown Cloak). · Reward: Pale Oil
+EN	q25	Roach Guts
+EN	qh25	Asked by Crull and Benjin: 10 from the Muckroaches of Sinner’s Road. Removed in Act 3. · Reward: Tacks
+EN	q26	Fine Pins
+EN	qh26	After ringing the First Shrine bell. Dropped by Choristors and Reeds in west Choral Chambers and its east shaft. Thrown pins don't count. · Reward: Heavy Rosary Necklace
+EN	q27	Cloaks of the Choir
+EN	qh27	After Building Up Songclave and Fine Pins. Dropped by Choir Pouncers, Choir Hornheads, Choir Flyers and Choir Elders. With Sawtooth Circlet and Broodfeast active they drop organs instead. · Reward: Heavy Rosary Necklace
+EN	q28	Savage Beastfly
+EN	qh28	The Savage Beastfly is in Far Fields: follow its shell sheddings and claw marks. · Reward: Mask Shard
+EN	q29	The Wailing Mother
+EN	qh29	After 5 Songclave wishes and entering The Slab. Follow the slime trail to the Broodmother's alcove. · Reward: Heavy Rosary Necklace
+EN	q30	Building Up Songclave
+EN	qh30	Donate rosaries to the Caretaker in Songclave.
+EN	q31	Strengthening Songclave
+EN	qh31	After Building Up Songclave. Donate rosaries to the Caretaker in Songclave.
+EN	q32	Bone Bottom Supplies
+EN	qh32	After My Missing Brother, pick up the parcel from Tipp and Pill in Bellhart and take it to Flick The Fixer. Hits damage it. Repeatable. · Reward: Rosaries
+EN	q33	Pilgrim’s Rest Supplies
+EN	qh33	Parcel from Tipp and Pill for Mort in Pilgrim’s Rest. Hits damage it. Repeatable. · Reward: Rosaries
+EN	q34	Songclave Supplies
+EN	qh34	Parcel from Tipp and Pill for the Caretaker in Songclave. Hits damage it. Repeatable. · Reward: Rosaries
+EN	q35	Fleatopia Supplies
+EN	qh35	Parcel from Tipp and Pill for Mooshka in Fleatopia. Hits damage it. Repeatable. · Reward: Rosaries
+EN	q36	Queen’s Egg
+EN	qh36	Take the egg from Tipp and Pill to Styx in Sinner’s Road. It only survives 4 hits. Repeatable. · Reward: Rosaries
+EN	q37	Liquid Lacquer
+EN	qh37	After Queen’s Egg and with Faydown Cloak. Take it to the Mask Maker on Mount Fay; it only survives 3 hits. Repeatable. · Reward: Rosaries
+EN	q38	Trail’s End
+EN	qh38	At the Bellhart Wishwall after buying every map from Shakra, with Faydown Cloak and 2 melody parts (or after defeating Groal the Great). Follow the rings to a cave in northeast Bilewater and play the Needolin. · Reward: Throwing Ring
+EN	q39	Final Audience
+EN	qh39	Needs the Cogheart, the Conductor’s Melody and 2 Songclave wishes. Starts in a small room in High Halls; follow the markers through Choral Chambers and defeat the Second Sentinel. · Reward: Reserve Bind
+EN	q40	Silk and Soul
+EN	qh40	Given by the Caretaker after many wishes, Faydown Cloak, the Bellhome Key and defeating Lace. Get the Maiden’s Soul, Hermit’s Soul and Seeker’s Soul and the Snare Setter tool. Reward: an ending and access to Act 3.
+EN	q41	An Icon of Hope
+EN	qh41	After reaching the Citadel. Donate to Flick The Fixer in Bone Bottom; it also raises a statue. · Reward: Hornet Statuette
+EN	q42	Fatal Resolve
+EN	qh42	With Needle Strike. Pinstress is on the stormward side of Mount Fay: hit her to wake her and defeat her. · Reward: Pin Badge
+EN	q43	Pain, Anguish and Misery
+EN	qh43	With the Claw Mirror and Silk Soar. Return to The Stage beside Whispering Vaults and defeat Tormented Trobbio. · Reward: Dark Mirror
+EN	q44	Hero’s Call
+EN	qh44	By the Blasted Steps Bellway, follow Zaza west and defeat Lost Garmond. · Reward: Hero’s Memento
+EN	q45	Ecstasy of the End
+EN	qh45	After saving every flea and with the Egg of Flealia. Beat the Fleatopia festival high scores: juggling 30, dodging 65, bouncing 42. · Reward: Pale Oil
+EN	q46	Advanced Alchemy
+EN	qh46	Stab plasmified enemies in Wormways with a fully charged Needle Phial. · Reward: Plasmium Gland
+EN	q47	Dark Hearts
+EN	qh47	There are 47 Void Masses and 12 are enough. Most in Choral Chambers (6), Greymoor and Shellwood (5) and The Marrow (4). · Reward: Mask Shard
+EN	q48	The Hidden Hunter
+EN	qh48	With Silk Soar and after meeting Skarrsinger Karmelita. Gurr the Outcast is near the Bellshrine between Deep Docks and Far Fields; watch out for traps. · Reward: Mask Shard
+EN	q49	Runtfeast
+EN	qh49	The Act 3 version of Broodfeast, with the same organs. · Reward: Longclaw
+EN	q50	Survivor’s Camp Supplies
+EN	qh50	Parcel from Tipp and Pill for Flick The Fixer at the Survivors' Camp in The Marrow. Hits damage it. Repeatable. · Reward: Rosaries
+EN	q51	Fastest in Pharloom
+EN	qh51	With Silk Soar and the Hunter’s March bridge lever. Swift is in Far Fields: 3 races of 3 laps. Prizes: rosary necklace, beast shard and mask shard. · Reward: Mask Shard
+EN	q52	Passing of the Age
+EN	qh52	With Silk Soar, read the tablet in Putrified Ducts (above Fleatopia). Play the Needolin by the mushrooms in order: below Ruined Chapel, above Bone Bottom, east edge of Far Fields, Greymoor below Wisp Thicket, outside the First Sinner arena in The Slab, Mount Fay and Border Caves.
+EN	q53	A Vassal Lost
+EN	qh53	Steel Soul only. Zi is in Blasted Steps. Visit 3 of the 6 resting sites: Bone Bottom, Far Fields, Shellwood, High Halls, Sands of Karak and Putrified Ducts; then return to Zi. · Reward: Growstone
+EN	wishes	Wishes in progress ({n})
 FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
@@ -2380,6 +2598,115 @@ FR	n368	Fragment de masque
 FR	h368	Est de Bosquet de Feu Follet. Nécessite Cape de plumes.
 FR	n369	Manuscrit d’os
 FR	h369	Bosquet de Feu Follet : dans la salle à l'est du banc.
+FR	q0	Les puces perdues
+FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
+FR	q1	Huile du maître aiguiseur
+FR	qh1	Demandé par Plinney à Clochelle après la première amélioration de l'aiguille. N'importe quelle Huile Pâle convient : il y en a sur la carte, et Mergwin et le festival de Pucetopie en donnent aussi. · Récompense: Aiguille aiguisée
+FR	q2	Cueillette de baies verdissantes
+FR	qh2	Parle au Druide à Verdoison. Les baies de mousse poussent à Grotte Verdoyante (2), Verdoison, Gouffre d’os, L’Ossuaire, Tisse-nid d’Alta et Mémorium ; 3 suffisent. · Récompense: Œil druidique
+FR	q3	Vêtements de pèlerin
+FR	qh3	Après avoir vaincu la Bête des Cloches. Lâchés par les ennemis pèlerins ; le meilleur endroit est Verdoison. Les ennemis des embuscades n'en lâchent pas. · Récompense: Collier de perles
+FR	q4	Scaralex explosif
+FR	qh4	Apparaît après avoir visité Sombrevale ou Coquibois. 3 Scaralex se cachent à L’Antre : suis leurs excréments. · Récompense: Médaillon de souvenir
+FR	q5	Châtiment du Tyran
+FR	qh5	Apparaît une fois Prise ferme obtenu. Le Crâne-tyran revient à L’Antre : bats-le et ramasse son fragment. · Récompense: Lourd collier de perles
+FR	q6	Réparations de Gouffre d’os
+FR	qh6	Donne des éclats de coquille à Flick Le Réparateur à Gouffre d’os.
+FR	q7	Un pont salvateur
+FR	qh7	Fais un don à Flick Le Réparateur à Gouffre d’os. Récompense : un pont au-dessus du trou qui descend vers Grotte Verdoyante.
+FR	q8	Insectes de Pharloom
+FR	qh8	Demandé par Nuu à Mi-Chemin : complète 100 entrées du Journal du chasseur. · Récompense: Sac à outils
+FR	q9	Épines flexibles
+FR	qh9	Demandé par la Couturière à Terres Lointaines. Frappe les épines des Hokeur à l'est de sa maison. · Récompense: Cape flottante
+FR	q10	Rituel de pollip
+FR	qh10	Demandé par Griseracine à Coquibois. Frappe les boutons de fleurs violets de Coquibois pour obtenir les cœurs. · Récompense: Bourse de pollip
+FR	q11	L’assistant de l’alchimiste
+FR	qh11	Demandé par Zylotol à Vermiterres. Les 3 bourgeons sont dans le bas de Vermiterres : utilise un coup d'estoc de la Fiollette entièrement chargé. · Récompense: Fiole de plasmonium
+FR	q12	Mon coursier disparu
+FR	qh12	Au Mur à souhaits de Clochelle après avoir vaincu Veuve. Suis la piste de Tipp à travers Coquibois et bats les deux Caranide. Récompense : Frey vend plus d'objets.
+FR	q13	Cloches argentées
+FR	qh13	Après avoir vaincu Veuve. Les insectes des tunnels de Clocheveines (au-dessus et en dessous de Clochelle) lâchent parfois des cloches ; meilleur endroit : sous le Clochevoies de Clochelle. Les Dés de magnétite aident. · Récompense: Collier de perles
+FR	q14	Nettoyage de corbotères
+FR	qh14	Après avoir vaincu Veuve, parle à Creige. Chaque Corbotère lâche 1 peau de chiffon et les grands corbeaux 2–5, à l'est de Sombrevale. Astuce : ceux du toit près du banc réapparaissent. · Récompense: Kit de fabrication
+FR	q15	Rénovation de Clochelle
+FR	qh15	Après une amélioration de l'aiguille, la vente d'une relique et une discussion avec Pavo à Clochelle.
+FR	q16	Festin de la couvée
+FR	qh16	Chasseresse à Conduits Putrides. Organe rôti : feu ou électricité (Silexium, Pompillo, Lanterne de flambrume, Orbéclair). Organe découpé : Ceinture à dents-de-scie, Roue mécanique, Foreuse du mineur, Coquilleur. Brochette d’organe : Mortaille, Longue pique, Fiollette. Non terminée avant l'acte 3, elle devient Festin de la chasserette. · Récompense: Longue-griffe
+FR	q17	La gloire de Clochelle
+FR	qh17	Après Rénovation de Clochelle, une fois les Duo-mécanique vaincus, Serrefil obtenu ou Chantsoir atteint. Fais un don à Pavo. · Récompense: Clé d’un Clochetoit
+FR	q18	Mon frère disparu
+FR	qh18	Demandé par Tipp après Mon coursier disparu. Suis la piste de Pill à travers Sombrevale jusqu'à Chemin du Pécheur et bats le Férosseur et le Férochardier. Récompense : débloque les livraisons.
+FR	q19	Remède pour les blessés
+FR	qh19	À Chantsoir. Sherma est piégé dans une salle à l'est de Aile Blanche : survis à l'embuscade. · Récompense: Fragment de bobine
+FR	q20	La marchande vagabonde
+FR	qh20	Jubilana est à l'ouest de Alcôves de la Chorale : bats les ennemis autour d'elle. Récompense : elle ouvre sa boutique à Chantsoir.
+FR	q21	La marchande perdue
+FR	qh21	Après 5 vœux de Chantsoir (dont Fortifier Chantsoir) et avec Cape de plumes. Elle est au sud-est de Mémorium : survis aux vagues. Récompense : Jubilana vend plus d'objets.
+FR	q22	Rite de réincarnation
+FR	qh22	Après Rituel de pollip et avec le Mandrago, parle à Griseracine à Coquibois. Récompense : le blason Maudit et un passage entre Coquibois et L’Antre.
+FR	q23	Chirurgie parasitaire
+FR	qh23	Après Rite de réincarnation, parle à Yarnaby à Sombrevale. Achète les Épines d’acier à Crull et Benjin à Chemin du Pécheur (160 rosaires ; gratuites à l'acte 3). Récompense : blason Sorcière.
+FR	q24	Papilles délicates de Pharloom
+FR	qh24	Mergwin à Alcôves de la Chorale. Soupe de baies verdissantes : le Druide. Nectar millésimé : Creige, 480 rosaires (embuscade de Skarr Tacheté au sous-sol). Lard de coursier : Tipp et Pill (les coups l'abîment). Écornoix : derrière des murs cassables de Sables Karak. Bouefrasse marinée : bats Chef Déshonoré Lugoli à Chemin du Pécheur (nécessite Cape de plumes). · Récompense: Huile Pâle
+FR	q25	Entrailles de férochard
+FR	qh25	Demandé par Crull et Benjin : 10 sur les Férochard de Chemin du Pécheur. Retiré à l'acte 3. · Récompense: Pointes d’acier
+FR	q26	Piques de qualité
+FR	qh26	Après avoir sonné la cloche de Premier Sanctuaire. Lâchées par les Choristair et Reed de l'ouest de Alcôves de la Chorale et de son puits est. Les épingles lancées ne comptent pas. · Récompense: Lourd collier de perles
+FR	q27	Robes de la chorale
+FR	qh27	Après Édification du sanctuaire de Chantsoir et Piques de qualité. Lâchées par les Bondisseur de la Chorale, Rinocorne de la Chorale, Volant de la Chorale et Ancien de la Chorale. Avec Ceinture à dents-de-scie et Festin de la couvée actif, ils lâchent des organes à la place. · Récompense: Lourd collier de perles
+FR	q28	Volpeste enragée
+FR	qh28	La Volpeste Enragée est à Terres Lointaines : suis ses mues et ses marques de griffes. · Récompense: Fragment de masque
+FR	q29	La mère des lamentations
+FR	qh29	Après 5 vœux de Chantsoir et être entré dans Le Bloc. Suis la traînée de bave jusqu'à l'alcôve de la Mère Nourricière. · Récompense: Lourd collier de perles
+FR	q30	Édification du sanctuaire de Chantsoir
+FR	qh30	Donne des rosaires au Surintendant à Chantsoir.
+FR	q31	Fortifier Chantsoir
+FR	qh31	Après Édification du sanctuaire de Chantsoir. Donne des rosaires au Surintendant à Chantsoir.
+FR	q32	Matériaux pour Gouffre d’os
+FR	qh32	Après Mon frère disparu, récupère le colis auprès de Tipp et Pill à Clochelle et apporte-le à Flick Le Réparateur. Les coups l'abîment. Répétable. · Récompense: Perles
+FR	q33	Matériaux pour le Repos du Pèlerin
+FR	qh33	Colis de Tipp et Pill pour Mott à Repos du Pèlerin. Les coups l'abîment. Répétable. · Récompense: Perles
+FR	q34	Matériaux pour Chantsoir
+FR	qh34	Colis de Tipp et Pill pour le Surintendant à Chantsoir. Les coups l'abîment. Répétable. · Récompense: Perles
+FR	q35	Matériaux pour Pucetopie
+FR	qh35	Colis de Tipp et Pill pour Mooshka à Pucetopie. Les coups l'abîment. Répétable. · Récompense: Perles
+FR	q36	Œuf de la reine
+FR	qh36	Apporte l'œuf de Tipp et Pill à Styx à Chemin du Pécheur. Il ne résiste qu'à 4 coups. Répétable. · Récompense: Perles
+FR	q37	Laque de protection liquide
+FR	qh37	Après Œuf de la reine et avec Cape de plumes. Apporte-le au Faiseur sur Mont Fay ; il ne résiste qu'à 3 coups. Répétable. · Récompense: Perles
+FR	q38	Fin de la piste
+FR	qh38	Au Mur à souhaits de Clochelle après avoir acheté toutes les cartes à Shakra, avec Cape de plumes et 2 parties de la mélodie (ou après avoir vaincu Groal le Grand). Suis les anneaux jusqu'à une grotte au nord-est de Bilesac et joue de l'Aiguilline. · Récompense: Lance-anneaux
+FR	q39	L’ultime audience
+FR	qh39	Nécessite le Cœur mécanique, la Mélodie Maestrels et 2 vœux de Chantsoir. Commence dans une petite salle de Grandes Galeries ; suis les marqueurs à travers Alcôves de la Chorale et bats le Seconde Sentinelle. · Récompense: Réserve de soie
+FR	q40	Soie et âme
+FR	qh40	Donné par le Surintendant après de nombreux vœux, Cape de plumes, la Clé d’un Clochetoit et la victoire sur Lace. Obtiens L’âme de la jeune fille, L’âme de l’ermite, L’âme du chercheur et l'outil Piège runique. Récompense : une fin et l'accès à l'acte 3.
+FR	q41	Symbole d’espoir
+FR	qh41	Après avoir atteint la Citadelle. Fais un don à Flick Le Réparateur à Gouffre d’os ; cela érige aussi une statue. · Récompense: Statuette d’Hornet
+FR	q42	Résolution fatale
+FR	qh42	Avec Attaque de précision. Maîtresse de la Pique est sur le versant tempétueux de Mont Fay : frappe-la pour la réveiller et bats-la. · Récompense: Insigne de la Pique
+FR	q43	Douleur, angoisse et misère
+FR	qh43	Avec le Mirosserre et Élan de soie. Retourne à La Scène près de Voûtes des Murmures et bats Trobbio Tourmenté. · Récompense: Miroir Noir
+FR	q44	L’appel du héros
+FR	qh44	Près du Clochevoies de Marches Érodées, suis Zaza vers l'ouest et bats Garmond Perdu. · Récompense: Souvenir du héros
+FR	q45	Réjouissements de la fin
+FR	qh45	Après avoir sauvé toutes les puces et avec l'Œuf de Pucelia. Bats les records du festival de Pucetopie : jonglage 30, esquive 65, rebonds 42. · Récompense: Huile Pâle
+FR	q46	Alchimie avancée
+FR	qh46	Frappe d'estoc les ennemis plasmifiés de Vermiterres avec une Fiollette entièrement chargée. · Récompense: Glande de plasmonium
+FR	q47	Cœurs noirs
+FR	qh47	Il y a 47 Masse du Néant et 12 suffisent. La plupart à Alcôves de la Chorale (6), Sombrevale et Coquibois (5) et L’Antre (4). · Récompense: Fragment de masque
+FR	q48	Chasseur de l’ombre
+FR	qh48	Avec Élan de soie et après avoir rencontré Chanteuse Skarr Karmelita. Gurr le Banni est près du Sanctuaire de Clochelle entre Quais Profonds et Terres Lointaines ; attention aux pièges. · Récompense: Fragment de masque
+FR	q49	Festin de la chasserette
+FR	qh49	La version de l'acte 3 de Festin de la couvée, avec les mêmes organes. · Récompense: Longue-griffe
+FR	q50	Matériaux pour le campement des survivants
+FR	qh50	Colis de Tipp et Pill pour Flick Le Réparateur au camp des survivants à L’Antre. Les coups l'abîment. Répétable. · Récompense: Perles
+FR	q51	Le plus rapide de Pharloom
+FR	qh51	Avec Élan de soie et le levier du pont de Sentier du Chasseur. Vif est à Terres Lointaines : 3 courses de 3 tours. Prix : collier de rosaires, éclat de bête et fragment de masque. · Récompense: Fragment de masque
+FR	q52	Passage des âges
+FR	qh52	Avec Élan de soie, lis la tablette de Conduits Putrides (au-dessus de Pucetopie). Joue de l'Aiguilline près des champignons dans l'ordre : sous Ancienne Chapelle, au-dessus de Gouffre d’os, bord est de Terres Lointaines, Sombrevale sous Bosquet de Feu Follet, devant l'arène de Péché Originel à Le Bloc, Mont Fay et Lisière des Cavernes.
+FR	q53	Le serviteur disparu
+FR	qh53	Uniquement en Âme d’acier. Zi est à Marches Érodées. Visite 3 des 6 lieux de repos : Gouffre d’os, Terres Lointaines, Coquibois, Grandes Galeries, Sables Karak et Conduits Putrides ; puis retourne voir Zi. · Récompense: Pierre régénérante
+FR	wishes	Vœux en cours ({n})
 DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
@@ -3174,6 +3501,115 @@ DE	n368	Maskenscherbe
 DE	h368	Östlich in Irrwisch- Dickicht. Benötigt Feidaunen-Umhang.
 DE	n369	Knochenschriftrolle
 DE	h369	Irrwisch- Dickicht: im Raum östlich der Bank.
+DE	q0	Die verirrten Flöhe
+DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
+DE	q1	Öl des Nadelmeisters
+DE	qh1	Auftrag von Plinney in Glockenherz nach der ersten Nadelverbesserung. Jedes Bleiches Öl reicht: einige liegen auf der Karte, und Mergwin sowie das Fest von Flohtopia geben auch eins. · Belohnung: Nähnadel geschärft
+DE	q2	Beerenernte
+DE	qh2	Sprich mit dem Moosdruide in Moosheim. Moosbeeren wachsen in Moosgrotte (2), Moosheim, Knochengrund, Knochengrab, Webnest Atla und Memorium; 3 reichen. · Belohnung: Druidenauge
+DE	q3	Gewand der Pilger
+DE	qh3	Nach dem Sieg über das Glockenbestie. Pilgergegner lassen sie fallen; am besten in Moosheim. Gegner aus Hinterhalten lassen keine fallen. · Belohnung: Rosenkranz
+DE	q4	Volatile Feuersteinkäfer
+DE	qh4	Erscheint nach einem Besuch in Graumoor oder Schalenwald. 3 Feuersteinkäfer verstecken sich in Tal der Knochen: folge ihrem Dung. · Belohnung: Erinnerungsmedaillon
+DE	q5	Der furchtbare Tyrann
+DE	qh5	Erscheint, sobald du Klammergriff hast. Der Schädeltyrann kehrt nach Tal der Knochen zurück: besiege ihn und heb sein Fragment auf. · Belohnung: Schwerer Rosenkranz
+DE	q6	Knochengrund-Reparaturen
+DE	qh6	Spende Schalensplitter an Flick Der Reparateur in Knochengrund.
+DE	q7	Eine lebensrettende Brücke
+DE	qh7	Spende an Flick Der Reparateur in Knochengrund. Belohnung: eine Brücke über das Loch hinab nach Moosgrotte.
+DE	q8	Käfer von Pharloom
+DE	qh8	Auftrag von Nuu in Übergangshaus: vervollständige 100 Einträge im Jägertagebuch. · Belohnung: Werkzeugtasche
+DE	q9	Biegsame Stacheln
+DE	qh9	Auftrag der Näherin in Weite Felder. Schlag die Stacheln der Hieker östlich ihres Hauses. · Belohnung: Schwebeumhang
+DE	q10	Ritual der Pollipen
+DE	qh10	Auftrag von Grauwurz in Schalenwald. Schlag die violetten Blütenknospen in Schalenwald, um die Herzen zu bekommen. · Belohnung: Pollip-Tasche
+DE	q11	Assistent des Alchemisten
+DE	qh11	Auftrag von Zylotol in Wurmwege. Die 3 Knospen sind im unteren Wurmwege: nutze einen voll aufgeladenen Stich mit der Nadelampulle. · Belohnung: Plasmium-Ampulle
+DE	q12	Mein vermisster Kurier
+DE	qh12	Am Wunschwand in Glockenherz nach dem Sieg über Witwe. Folge Tipps Spur durch Schalenwald und besiege die zwei Caranide. Belohnung: Frey verkauft mehr.
+DE	q13	Silberglocken
+DE	qh13	Nach dem Sieg über Witwe. Käfer in den Tunneln von Glockenader (über und unter Glockenherz) lassen manchmal Glocken fallen; bester Ort: unter dem Glockenweg von Glockenherz. Die Magnetit-Würfel helfen. · Belohnung: Rosenkranz
+DE	q14	Krähfer-Keulung
+DE	qh14	Nach dem Sieg über Witwe sprich mit Creige. Jede Krähfer lässt 1 Lumpenfell fallen und die großen Krähen 2–5, im Osten von Graumoor. Tipp: die auf dem Dach bei der Bank erscheinen neu. · Belohnung: Fertigungssatz
+DE	q15	Wiederherstellung von Glockenherz
+DE	qh15	Nach einer Nadelverbesserung, dem Verkauf eines Relikts und einem Gespräch mit Pavo in Glockenherz.
+DE	q16	Brutmahl
+DE	qh16	Jägerin in Verseuchtes Aquädukt. Geröstetes Organ: Feuer oder Elektrizität (Feuerwetzstein, Pimpillo, Irrwisch-Laterne, Voltbehälter). Zerhacktes Organ: Sägezahn-Reif, Räderwerk-Säge, Forschungsbohrer, Muschelschneider. Aufgespießtes Organ: Stachelsplitter, Langnadel, Nadelampulle. Bis Akt 3 nicht erledigt, wird daraus Winzlingsmahl. · Belohnung: Langkralle
+DE	q17	Glänzendes Glockenherz
+DE	qh17	Nach Wiederherstellung von Glockenherz, sobald du die Räderwerk-Tänzer besiegt, Greifschnur erhalten oder Sangesloge erreicht hast. Spende an Pavo. · Belohnung: Glockenheimschlüssel
+DE	q18	Mein vermisster Bruder
+DE	qh18	Auftrag von Tipp nach Mein vermisster Kurier. Folge Pills Spur durch Graumoor bis Sündenstraße und besiege den Schabenfütterer und den Schabenfänger. Belohnung: schaltet Lieferungen frei.
+DE	q19	Balsam für die Verwundeten
+DE	qh19	In Sangesloge. Sherma sitzt in einem Raum im Osten von Weißstation fest: überlebe den Hinterhalt. · Belohnung: Spulenfragment
+DE	q20	Die umherziehende Händlerin
+DE	qh20	Jubilana ist im Westen von Chorkammern: besiege die Gegner um sie herum. Belohnung: Sie eröffnet ihren Laden in Sangesloge.
+DE	q21	Die verlorene Händlerin
+DE	qh21	Nach 5 Wünschen aus Sangesloge (darunter Stärkung der Sangesloge) und mit Feidaunen-Umhang. Sie ist im Südosten von Memorium: überstehe die Wellen. Belohnung: Jubilana verkauft mehr.
+DE	q22	Ritual der Wiedergeburt
+DE	qh22	Nach Ritual der Pollipen und mit der Verdrehte Knospe sprich mit Grauwurz in Schalenwald. Belohnung: das Verfluchte Wappen und ein Weg zwischen Schalenwald und Tal der Knochen.
+DE	q23	Odiöse Operation
+DE	qh23	Nach Ritual der Wiedergeburt sprich mit Yarnaby in Graumoor. Kauf die Stahlstacheln von Crull und Benjin in Sündenstraße (160 Rosenkränze; in Akt 3 gratis). Belohnung: Wappen Hexe.
+DE	q24	Pharlooms feinster Geschmack
+DE	qh24	Mergwin in Chorkammern. Moosbeeren-Eintopf: der Moosdruide. Alter Nektar: Creige, 480 Rosenkränze (Gefleckter Skarr-Hinterhalt im Keller). Kurierspeck: Tipp und Pill (Treffer verderben es). Krustennuss: hinter zerstörbaren Wänden in Sande von Karak. Eingelegte Mistmade: besiege Geächteter Koch Lugoli in Sündenstraße (braucht Feidaunen-Umhang). · Belohnung: Bleiches Öl
+DE	q25	Schabenkaldaunen
+DE	qh25	Auftrag von Crull und Benjin: 10 von den Mistschabe in Sündenstraße. Entfällt in Akt 3. · Belohnung: Reißzwecken
+DE	q26	Edle Nadeln
+DE	qh26	Nach dem Läuten der Glocke von Erster Schrein. Von Chorist und Blatt im Westen von Chorkammern und seinem Ostschacht fallen gelassen. Geworfene Nadeln zählen nicht. · Belohnung: Schwerer Rosenkranz
+DE	q27	Chorgewänder
+DE	qh27	Nach Aufbau der Sangesloge und Edle Nadeln. Von Chorstürzer, Chor-Hornkopf, Chorflieger und Chorältester fallen gelassen. Mit Sägezahn-Reif und aktivem Brutmahl lassen sie stattdessen Organe fallen. · Belohnung: Schwerer Rosenkranz
+DE	q28	Wilde Biestfliege
+DE	qh28	Die Wilde Biestfliege ist in Weite Felder: folge ihren abgeworfenen Panzerteilen und Kratzspuren. · Belohnung: Maskenscherbe
+DE	q29	Die klagende Mutter
+DE	qh29	Nach 5 Wünschen aus Sangesloge und dem Betreten von Der Brocken. Folge der Schleimspur zur Nische der Brutmutter. · Belohnung: Schwerer Rosenkranz
+DE	q30	Aufbau der Sangesloge
+DE	qh30	Spende Rosenkränze an den Aufpasser in Sangesloge.
+DE	q31	Stärkung der Sangesloge
+DE	qh31	Nach Aufbau der Sangesloge. Spende Rosenkränze an den Aufpasser in Sangesloge.
+DE	q32	Knochengrund-Vorräte
+DE	qh32	Nach Mein vermisster Bruder hol das Paket bei Tipp und Pill in Glockenherz ab und bring es zu Flick Der Reparateur. Treffer beschädigen es. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q33	Pilgerruh-Vorräte
+DE	qh33	Paket von Tipp und Pill für Mort in Pilgerruh. Treffer beschädigen es. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q34	Sangesloge-Vorräte
+DE	qh34	Paket von Tipp und Pill für den Aufpasser in Sangesloge. Treffer beschädigen es. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q35	Flohtopia-Vorräte
+DE	qh35	Paket von Tipp und Pill für Mooshka in Flohtopia. Treffer beschädigen es. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q36	Ei der Königin
+DE	qh36	Bring das Ei von Tipp und Pill zu Styx in Sündenstraße. Es übersteht nur 4 Treffer. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q37	Flüssiglack
+DE	qh37	Nach Ei der Königin und mit Feidaunen-Umhang. Bring es zum Maskenmacher auf Feiberg; es übersteht nur 3 Treffer. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q38	Ende des Weges
+DE	qh38	Am Wunschwand in Glockenherz, nachdem du alle Karten von Shakra gekauft hast, mit Feidaunen-Umhang und 2 Melodieteilen (oder nach dem Sieg über Groal der Große). Folge den Ringen zu einer Höhle im Nordosten von Gallwasser und spiel die Nadoline. · Belohnung: Wurfring
+DE	q39	Letzte Audienz
+DE	qh39	Braucht das Räderherz, die Melodie der Dirigenten und 2 Wünsche aus Sangesloge. Beginnt in einem kleinen Raum in Hohe Hallen; folge den Markierungen durch Chorkammern und besiege den Zweiter Wächter. · Belohnung: Reservebinde
+DE	q40	Seide und Seele
+DE	qh40	Vom Aufpasser nach vielen Wünschen, Feidaunen-Umhang, dem Glockenheimschlüssel und dem Sieg über Lace. Hol Jungfernseele, Einsiedlerseele und Sucherseele sowie das Werkzeug Schlingensetzer. Belohnung: ein Ende und Zugang zu Akt 3.
+DE	q41	Ein Symbol der Hoffnung
+DE	qh41	Nachdem du die Zitadelle erreicht hast. Spende an Flick Der Reparateur in Knochengrund; das errichtet auch eine Statue. · Belohnung: Hornet-Statuette
+DE	q42	Tödliche Entschlossenheit
+DE	qh42	Mit Nadelstreich. Nadlerin ist auf der Sturmseite von Feiberg: schlag sie, um sie zu wecken, und besiege sie. · Belohnung: Nadelabzeichen
+DE	q43	Schmerz, Pein und Elend
+DE	qh43	Mit dem Krallenspiegel und Seidenaufschwung. Kehr zu Die Bühne neben Raunendes Archiv zurück und besiege Gequälter Trobbio. · Belohnung: Dunkler Spiegel
+DE	q44	Heldenruf
+DE	qh44	Beim Glockenweg von Windgepeitschte Stufen folge Zaza nach Westen und besiege Verlorener Garmond. · Belohnung: Helden-Memento
+DE	q45	Verzückung des Endes
+DE	qh45	Nachdem du alle Flöhe gerettet hast und mit dem Flohlia-Ei. Schlag die Rekorde beim Fest von Flohtopia: Jonglieren 30, Ausweichen 65, Hüpfen 42. · Belohnung: Bleiches Öl
+DE	q46	Fortgeschrittene Alchemie
+DE	qh46	Stich plasmifizierte Gegner in Wurmwege mit einer voll aufgeladenen Nadelampulle. · Belohnung: Plasmiumdrüse
+DE	q47	Dunkle Herzen
+DE	qh47	Es gibt 47 Leerenmasse, 12 reichen. Die meisten in Chorkammern (6), Graumoor und Schalenwald (5) und Tal der Knochen (4). · Belohnung: Maskenscherbe
+DE	q48	Der verborgene Jäger
+DE	qh48	Mit Seidenaufschwung und nachdem du Skarrsängerin Karmelita getroffen hast. Gurr der Verstoßene ist nahe dem Glockenschrein zwischen Tiefenkai und Weite Felder; Vorsicht vor Fallen. · Belohnung: Maskenscherbe
+DE	q49	Winzlingsmahl
+DE	qh49	Die Akt-3-Version von Brutmahl, mit denselben Organen. · Belohnung: Langkralle
+DE	q50	Überlebendenlager-Vorräte
+DE	qh50	Paket von Tipp und Pill für Flick Der Reparateur im Überlebendenlager in Tal der Knochen. Treffer beschädigen es. Wiederholbar. · Belohnung: Rosenkranzperlen
+DE	q51	Schnellster in Pharloom
+DE	qh51	Mit Seidenaufschwung und dem Brückenhebel von Jägermark. Flott ist in Weite Felder: 3 Rennen mit 3 Runden. Preise: Rosenkranzkette, Bestienscherbe und Maskenfragment. · Belohnung: Maskenscherbe
+DE	q52	Das Ende einer Ära
+DE	qh52	Mit Seidenaufschwung lies die Tafel in Verseuchtes Aquädukt (über Flohtopia). Spiel die Nadoline der Reihe nach bei den Pilzen: unter Ruinierte Kapelle, über Knochengrund, Ostrand von Weite Felder, Graumoor unter Irrwisch- Dickicht, vor der Arena von Ursünderin in Der Brocken, Feiberg und Grenzhöhlen.
+DE	q53	Ein verlorener Vasall
+DE	qh53	Nur in Seele aus Stahl. Zi ist in Windgepeitschte Stufen. Besuche 3 der 6 Ruhestätten: Knochengrund, Weite Felder, Schalenwald, Hohe Hallen, Sande von Karak und Verseuchtes Aquädukt; dann kehr zu Zi zurück. · Belohnung: Wuchsstein
+DE	wishes	Laufende Wünsche ({n})
 IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
@@ -3968,6 +4404,115 @@ IT	n368	Frammento di maschera
 IT	h368	Est di Fratta Fatua. Richiede Mantello fatato.
 IT	n369	Rotolo d’ossa
 IT	h369	Fratta Fatua: nella stanza a est della panchina.
+IT	q0	Le pulci perdute
+IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
+IT	q1	L’olio del Mastro Spillaio
+IT	qh1	Lo chiede Plinney a Cuorcampana dopo il primo potenziamento dell'ago. Va bene qualsiasi Olio pallido: alcuni sono sulla mappa, e ne danno uno anche Mergwin e il festival di Salteria. · Ricompensa: Ago affilato
+IT	q2	Raccolta di bacche
+IT	qh2	Parla con Druido a Borgomuschio. Le muschiobacche crescono a Grottamuschio (2), Borgomuschio, Bossopiano, Ossario, Tessinido Atla e Memorium; ne bastano 3. · Ricompensa: Occhio di druido
+IT	q3	Indumenti dei pellegrini
+IT	qh3	Dopo aver sconfitto Bestia Campana. Li lasciano i nemici pellegrini; il posto migliore è Borgomuschio. I nemici delle imboscate non li lasciano. · Ricompensa: Collana di grani
+IT	q4	Coleoselci volatili
+IT	qh4	Appare dopo aver visitato Terruggiosa o Carapiano. 3 Coleoselce si nascondono a L’Antro: segui i loro escrementi. · Ricompensa: Medaglione del ricordo
+IT	q5	Il terribile tiranno
+IT	qh5	Appare quando hai Presa Avvinghiante. Teschio Tiranno torna a L’Antro: sconfiggilo e raccogli il suo frammento. · Ricompensa: Collana di grani pesante
+IT	q6	Riparazioni a Bossopiano
+IT	qh6	Dona frammenti di conchiglia a Flick il Riparatore a Bossopiano.
+IT	q7	Un ponte salvifico
+IT	qh7	Dona a Flick il Riparatore a Bossopiano. Ricompensa: un ponte sopra il buco che scende a Grottamuschio.
+IT	q8	Insetti di Lungitela
+IT	qh8	Lo chiede Nuu a Mezzastrada: completa 100 voci del Diario del cacciatore. · Ricompensa: Sacca per strumenti
+IT	q9	Spine versatili
+IT	qh9	Lo chiede Sarta a Campi Ermi. Colpisci le spine dei Rigonfio a est della sua casa. · Ricompensa: Mantello del nomade
+IT	q10	Rito del nettare
+IT	qh10	Lo chiede Ceneradice a Carapiano. Colpisci i boccioli viola di Carapiano per ottenere i cuori. · Ricompensa: Sacca nettarina
+IT	q11	Assistente dell’Alchimista
+IT	qh11	Lo chiede Zylotol a Vie dei Vermi. I 3 boccioli sono nella parte bassa di Vie dei Vermi: usa un affondo della Agofiala completamente carico. · Ricompensa: Fiala di plasmio
+IT	q12	Il mio corriere scomparso
+IT	qh12	Presso Albo dei desideri di Cuorcampana dopo aver sconfitto Vedova. Segui le tracce di Tipp attraverso Carapiano e sconfiggi i due Carranide. Ricompensa: Frey vende più oggetti.
+IT	q13	Campane d’argento
+IT	qh13	Dopo aver sconfitto Vedova. Gli insetti nei tunnel di Venacampana (sopra e sotto Cuorcampana) a volte lasciano campane; posto migliore: sotto Viacampana di Cuorcampana. I Dadi di magnetite aiutano. · Ricompensa: Collana di grani
+IT	q14	Sgombero di Corvidi
+IT	qh14	Dopo aver sconfitto Vedova, parla con Creige. Ogni Corvide lascia 1 pelle di stracci e i corvi grandi 2–5, a est di Terruggiosa. Consiglio: quelli sul tetto vicino alla panchina ricompaiono. · Ricompensa: Corredo per creazione
+IT	q15	Ricostruzione di Cuorcampana
+IT	qh15	Dopo un potenziamento dell'ago, la vendita di una reliquia e aver parlato con Pavo a Cuorcampana.
+IT	q16	Banchetto per i Larvidi
+IT	qh16	Cacciatrice a Dotti Putridi. Organo scottato: fuoco o elettricità (Lastra focaia, Foschinnolo, Lanterna fatua, Voltrecipienti). Organo sminuzzato: Cinta seghettata, Ruota meccanica, Trapano da scavo, Tagliaconchiglia. Organo trafitto: Scheggia pungente, Spillone, Agofiala. Se non finita entro l'Atto 3, diventa Banchetto per Cucciola. · Ricompensa: Grangrinfia
+IT	q17	Gloria di Cuorcampana
+IT	qh17	Dopo Ricostruzione di Cuorcampana, una volta sconfitti i Duo Meccanico, ottenuto Pescartiglio o raggiunto Suonclave. Dona a Pavo. · Ricompensa: Chiave della casacampana
+IT	q18	Il mio fratello scomparso
+IT	qh18	Lo chiede Tipp dopo Il mio corriere scomparso. Segui le tracce di Pill attraverso Terruggiosa fino a Via del Peccato e sconfiggi Nutriblatte e Domablatte. Ricompensa: sblocca le consegne.
+IT	q19	Balsamo per i feriti
+IT	qh19	A Suonclave. Sherma è intrappolato in una stanza a est di Corsia Bianca: sopravvivi all'imboscata. · Ricompensa: Frammento di spola
+IT	q20	La mercantessa errante
+IT	qh20	Jubilana è a ovest di Stanze Corali: sconfiggi i nemici intorno a lei. Ricompensa: apre il suo negozio a Suonclave.
+IT	q21	La mercantessa perduta
+IT	qh21	Dopo 5 desideri di Suonclave (incluso Potenziamento di Suonclave) e con Mantello fatato. È a sud-est di Memorium: sopravvivi alle ondate. Ricompensa: Jubilana vende più oggetti.
+IT	q22	Rito di rinascita
+IT	qh22	Dopo Rito del nettare e con Bocciotorto, parla con Ceneradice a Carapiano. Ricompensa: lo stemma Maledetto e un passaggio tra Carapiano e L’Antro.
+IT	q23	Operazione di rimozione
+IT	qh23	Dopo Rito di rinascita, parla con Sutunia a Terruggiosa. Compra Spine d’acciaio da Crull e Benjin a Via del Peccato (160 rosari; gratis nell'Atto 3). Ricompensa: stemma Strega.
+IT	q24	Sapori di Lungitela
+IT	qh24	Mergwin a Stanze Corali. Zuppa di baccamuschio: Druido. Nettare d’annata: Creige, 480 rosari (imboscata di Mirmede Chiazzato nel seminterrato). Fettina del corriere: Tipp e Pill (i colpi lo rovinano). Noce corallina: dietro muri distruttibili a Sabbie di Karak. Bacofango sottaceto: sconfiggi Esule Chef Lugoli a Via del Peccato (richiede Mantello fatato). · Ricompensa: Olio pallido
+IT	q25	Viscere di blatta
+IT	qh25	Lo chiedono Crull e Benjin: 10 dai Scarafango di Via del Peccato. Rimosso nell'Atto 3. · Ricompensa: Puntine
+IT	q26	Spilli di qualità
+IT	qh26	Dopo aver suonato la campana di Primo Tempio. Le lasciano Corista e Ancia nell'ovest di Stanze Corali e nel suo pozzo est. Gli spilli lanciati non contano. · Ricompensa: Collana di grani pesante
+IT	q27	Mantelli del coro
+IT	qh27	Dopo Espansione di Suonclave e Spilli di qualità. Li lasciano Balzatore Corale, Rinoceronte Corale, Volatore Corale e Anziano Corale. Con Cinta seghettata e Banchetto per i Larvidi attivo lasciano invece organi. · Ricompensa: Collana di grani pesante
+IT	q28	Moscabestia Brutale
+IT	qh28	Moscabestia Brutale è a Campi Ermi: segui le sue mute e i segni di artigli. · Ricompensa: Frammento di maschera
+IT	q29	La madre piangente
+IT	qh29	Dopo 5 desideri di Suonclave ed essere entrato in La Lastra. Segui la scia di bava fino all'alcova di Madre Nutrice. · Ricompensa: Collana di grani pesante
+IT	q30	Espansione di Suonclave
+IT	qh30	Dona rosari a Guardiano a Suonclave.
+IT	q31	Potenziamento di Suonclave
+IT	qh31	Dopo Espansione di Suonclave. Dona rosari a Guardiano a Suonclave.
+IT	q32	Risorse di Bossopiano
+IT	qh32	Dopo Il mio fratello scomparso, ritira il pacco da Tipp e Pill a Cuorcampana e portalo a Flick il Riparatore. I colpi lo danneggiano. Ripetibile. · Ricompensa: Grani
+IT	q33	Risorse della Stazione di Posta
+IT	qh33	Pacco da Tipp e Pill per Mort a Stazione di Posta. I colpi lo danneggiano. Ripetibile. · Ricompensa: Grani
+IT	q34	Risorse di Suonclave
+IT	qh34	Pacco da Tipp e Pill per Guardiano a Suonclave. I colpi lo danneggiano. Ripetibile. · Ricompensa: Grani
+IT	q35	Risorse di Salteria
+IT	qh35	Pacco da Tipp e Pill per Mooshka a Salteria. I colpi lo danneggiano. Ripetibile. · Ricompensa: Grani
+IT	q36	Uovo della regina
+IT	qh36	Porta l'uovo di Tipp e Pill a Stige a Via del Peccato. Regge solo 4 colpi. Ripetibile. · Ricompensa: Grani
+IT	q37	Lacca liquida
+IT	qh37	Dopo Uovo della regina e con Mantello fatato. Portalo a Mascheraio su Monte Fatato; regge solo 3 colpi. Ripetibile. · Ricompensa: Grani
+IT	q38	Fine del cammino
+IT	qh38	Presso Albo dei desideri di Cuorcampana dopo aver comprato tutte le mappe da Shakra, con Mantello fatato e 2 parti della melodia (o dopo aver sconfitto Craal il Grande). Segui gli anelli fino a una grotta a nord-est di Acquafiele e suona l'Aghironda. · Ricompensa: Anello da lancio
+IT	q39	Incontro finale
+IT	qh39	Richiede Cuore meccanico, Melodia dei Direttori e 2 desideri di Suonclave. Inizia in una piccola stanza di Sale Eccelse; segui i segni attraverso Stanze Corali e sconfiggi Seconda Sentinella. · Ricompensa: Legatura di riserva
+IT	q40	Seta ed anima
+IT	qh40	Lo dà Guardiano dopo molti desideri, Mantello fatato, Chiave della casacampana e la vittoria su Merletta. Ottieni Anima della fanciulla, Anima dell’eremita e Anima del cercatore e lo strumento Piantatrappole. Ricompensa: un finale e l'accesso all'Atto 3.
+IT	q41	Un’icona di speranza
+IT	qh41	Dopo aver raggiunto la Cittadella. Dona a Flick il Riparatore a Bossopiano; erige anche una statua. · Ricompensa: Statuina di Hornet
+IT	q42	Determinazione fatale
+IT	qh42	Con Attacco Concentrato. Puntaspilli è sul versante tempestoso di Monte Fatato: colpiscila per svegliarla e sconfiggila. · Ricompensa: Distintivo a spillo
+IT	q43	Dolore, angoscia e miseria
+IT	qh43	Con Specchio artiglio e Seta Planante. Torna a Il Palco accanto a Volte dei Sussurri e sconfiggi Farfleto Tormentato. · Ricompensa: Specchio oscuro
+IT	q44	Richiamo dell’eroe
+IT	qh44	Presso Viacampana di Gradini Distrutti, segui Zaza verso ovest e sconfiggi Crimondo Perduto. · Ricompensa: Cimelio dell’eroe
+IT	q45	Estasi finale
+IT	qh45	Dopo aver salvato tutte le pulci e con Uovo di Pulcinea. Batti i record del festival di Salteria: giocoleria 30, schivata 65, rimbalzi 42. · Ricompensa: Olio pallido
+IT	q46	Alchimia avanzata
+IT	qh46	Colpisci di affondo i nemici plasmificati di Vie dei Vermi con Agofiala completamente carica. · Ricompensa: Ghiandola di plasmio
+IT	q47	Cuori oscuri
+IT	qh47	Ci sono 47 Massa del Vuoto e ne bastano 12. La maggior parte a Stanze Corali (6), Terruggiosa e Carapiano (5) e L’Antro (4). · Ricompensa: Frammento di maschera
+IT	q48	Il cacciatore nascosto
+IT	qh48	Con Seta Planante e dopo aver incontrato Mirmede Cantante Karmelita. Gurr il Reietto è vicino a Campanario tra Piattafonde e Campi Ermi; attenzione alle trappole. · Ricompensa: Frammento di maschera
+IT	q49	Banchetto per Cucciola
+IT	qh49	La versione dell'Atto 3 di Banchetto per i Larvidi, con gli stessi organi. · Ricompensa: Grangrinfia
+IT	q50	Risorse dell’Accampamento dei Superstiti
+IT	qh50	Pacco da Tipp e Pill per Flick il Riparatore al campo dei sopravvissuti a L’Antro. I colpi lo danneggiano. Ripetibile. · Ricompensa: Grani
+IT	q51	Primato a Lungitela
+IT	qh51	Con Seta Planante e la leva del ponte di Marcia del Cacciatore. Aspo è a Campi Ermi: 3 gare da 3 giri. Premi: collana di rosari, frammento di bestia e frammento di maschera. · Ricompensa: Frammento di maschera
+IT	q52	Fine di un’era
+IT	qh52	Con Seta Planante, leggi la tavoletta di Dotti Putridi (sopra Salteria). Suona l'Aghironda vicino ai funghi in ordine: sotto Cappella in Rovina, sopra Bossopiano, bordo est di Campi Ermi, Terruggiosa sotto Fratta Fatua, fuori dall'arena di Prima Peccatrice a La Lastra, Monte Fatato e Caverne di Confine.
+IT	q53	Vassallo perduto
+IT	qh53	Solo in Anima d’acciaio. Zi è a Gradini Distrutti. Visita 3 dei 6 luoghi di riposo: Bossopiano, Campi Ermi, Carapiano, Sale Eccelse, Sabbie di Karak e Dotti Putridi; poi torna da Zi. · Ricompensa: Pietra della crescita
+IT	wishes	Desideri in corso ({n})
 PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
@@ -4762,6 +5307,115 @@ PT	n368	Fragmento de Máscara
 PT	h368	Leste de Bosque dos Lumes. Requer Manto de Plumídio.
 PT	n369	Pergaminho de Osso
 PT	h369	Bosque dos Lumes: na sala a leste do banco.
+PT	q0	As Pulgas Perdidas
+PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
+PT	q1	Óleo do Mestre Alfineteiro
+PT	qh1	Pedido por Plinney em Campânula após a primeira melhoria da agulha. Qualquer Óleo Pálido serve: há alguns no mapa, e Mergwin e o festival de Pulgatopia também dão um. · Recompensa: Agulha Afiada
+PT	q2	Coleta de Frutinhas
+PT	qh2	Fale com Druida em Musgália. As musgobagas crescem em Gruta Musgosa (2), Musgália, Vale dos Ossos, Necrósseo, Ninho de Tecelã Atla e Memorium; bastam 3. · Recompensa: Olho do Druida
+PT	q3	Traje dos Peregrinos
+PT	qh3	Após derrotar Besta dos Sinos. Inimigos peregrinos os derrubam; o melhor lugar é Musgália. Inimigos de emboscadas não os derrubam. · Recompensa: Colar de Rosários
+PT	q4	Escaralígneos Voláteis
+PT	qh4	Aparece após visitar Pântano Cinzento ou Cascomadeira. 3 Escaralígneo se escondem em A Medula: siga o esterco deles. · Recompensa: Medalhão Memorial
+PT	q5	O Tirano Terrível
+PT	qh5	Aparece quando você tem Garra Aderente. O Tiranocrânio volta a A Medula: derrote-o e pegue o fragmento dele. · Recompensa: Colar de Rosários Pesado
+PT	q6	Reparos no Vale dos Ossos
+PT	qh6	Doe fragmentos de concha para Flick O Reparador em Vale dos Ossos.
+PT	q7	Uma Ponte Salvadora
+PT	qh7	Doe para Flick O Reparador em Vale dos Ossos. Recompensa: uma ponte sobre o buraco que desce para Gruta Musgosa.
+PT	q8	Insetos de Fiarlongo
+PT	qh8	Pedido por Nuu em Quase Lar: complete 100 entradas do Diário do Caçador. · Recompensa: Bolsa de Ferramentas
+PT	q9	Espinhas Versáteis
+PT	qh9	Pedido pela Costureira em Campos Longínquos. Golpeie os espinhos dos Espinostro a leste da casa dela. · Recompensa: Manto do Errante
+PT	q10	Rito do Pólipo
+PT	qh10	Pedido por Grisradix em Cascomadeira. Golpeie os botões de flor roxos de Cascomadeira para obter os corações. · Recompensa: Bolsa de Pólipo
+PT	q11	Assistente do Alquimista
+PT	qh11	Pedido por Zylotol em Covil dos Vermes. Os 3 brotos estão na parte baixa de Covil dos Vermes: use uma estocada totalmente carregada do Frasco de Agulha. · Recompensa: Frasco de Plásmio
+PT	q12	Meu Entregador Desaparecido
+PT	qh12	No Painel de Desejos de Campânula após derrotar Viúva. Siga o rastro de Tipp por Cascomadeira e derrote os dois Caranídeo. Recompensa: Frey vende mais itens.
+PT	q13	Sinos de Prata
+PT	qh13	Após derrotar Viúva. Os insetos dos túneis de Vale das Campânulas (acima e abaixo de Campânula) às vezes derrubam sinos; melhor lugar: sob o Via Campanária de Campânula. Os Dados de Magnetita ajudam. · Recompensa: Colar de Rosários
+PT	q14	Remoção de Corbiscos
+PT	qh14	Após derrotar Viúva, fale com Creige. Cada Corbo derruba 1 pele de trapo e os corvos grandes 2–5, no leste de Pântano Cinzento. Dica: os do telhado perto do banco reaparecem. · Recompensa: Conjunto de Fabricação
+PT	q15	Restauração da Campânula
+PT	qh15	Após uma melhoria da agulha, vender uma relíquia e falar com Pavo em Campânula.
+PT	q16	Banquete da Prole
+PT	qh16	Caçadora em Canais Pestilentos. Órgão Salteado: fogo ou eletricidade (Placa Ígnea, Almofapino, Lanterna de Lumefogo, Orbevolts). Órgão Retalhado: Bainha Serrilhada, Roda Mecânica, Broca do Cavador, Corta-concha. Órgão Espetado: Fragmento de Ferrão, Pinolongo, Frasco de Agulha. Se não terminar até o Ato 3, vira Banquete da Nanica. · Recompensa: Garralonga
+PT	q17	Glória da Campânula
+PT	qh17	Após Restauração da Campânula, ao derrotar os Dançarinos Mecânicos, obter Garra de Seda ou chegar a Cantoclave. Doe para Pavo. · Recompensa: Chave do Campalar
+PT	q18	Meu Irmão Desaparecido
+PT	qh18	Pedido por Tipp após Meu Entregador Desaparecido. Siga o rastro de Pill por Pântano Cinzento até Caminho dos Pecadores e derrote o Trata-baratas e o Doma-baratas. Recompensa: desbloqueia as entregas.
+PT	q19	Alívio para os Feridos
+PT	qh19	Em Cantoclave. Sherma está preso numa sala no leste de Ala Branca: sobreviva à emboscada. · Recompensa: Fragmento de Carretel
+PT	q20	A Mercadora Errante
+PT	qh20	Jubilana está no oeste de Salões Harmônicos: derrote os inimigos ao redor dela. Recompensa: ela abre a loja em Cantoclave.
+PT	q21	A Mercadora Perdida
+PT	qh21	Após 5 desejos de Cantoclave (incluindo Fortalecendo Cantoclave) e com Manto de Plumídio. Ela está no sudeste de Memorium: sobreviva às ondas. Recompensa: Jubilana vende mais itens.
+PT	q22	Rito de Renascimento
+PT	qh22	Após Rito do Pólipo e com o Broto Retorcido, fale com Grisradix em Cascomadeira. Recompensa: o brasão Amaldiçoado e uma passagem entre Cascomadeira e A Medula.
+PT	q23	Operação Infestação
+PT	qh23	Após Rito de Renascimento, fale com Yarnaby em Pântano Cinzento. Compre os Espinhas de Aço de Crull e Benjin em Caminho dos Pecadores (160 rosários; grátis no Ato 3). Recompensa: brasão Bruxa.
+PT	q24	Grande Sabor de Fiarlongo
+PT	qh24	Mergwin em Salões Harmônicos. Ensopado de Musgogaba: Druida. Néctar Ancestral: Creige, 480 rosários (emboscada de Skarr Manchado no porão). Naco de Entregador: Tipp e Pill (golpes o estragam). Crostanha: atrás de paredes quebráveis em Areias de Karak. Larva-do-Lodo em Conserva: derrote Chef Desacreditada Lugoli em Caminho dos Pecadores (requer Manto de Plumídio). · Recompensa: Óleo Pálido
+PT	q25	Vísceras de Barata
+PT	qh25	Pedido por Crull e Benjin: 10 das Barata-do-Lodo de Caminho dos Pecadores. Removido no Ato 3. · Recompensa: Tachinhas
+PT	q26	Pinos Finos
+PT	qh26	Após tocar o sino de Primeiro Santuário. Derrubados por Corista e Palheta no oeste de Salões Harmônicos e no seu poço leste. Alfinetes lançados não contam. · Recompensa: Colar de Rosários Pesado
+PT	q27	Mantos do Coro
+PT	qh27	Após Melhorando Cantoclave e Pinos Finos. Derrubadas por Saltador-coralista, Cornígero-coralista, Voador-coralista e Ancião-coralista. Com Bainha Serrilhada e Banquete da Prole ativo, eles derrubam órgãos no lugar. · Recompensa: Colar de Rosários Pesado
+PT	q28	Besta-alada Selvagem
+PT	qh28	A Besta-alada Selvagem está em Campos Longínquos: siga as mudas de casca e as marcas de garras. · Recompensa: Fragmento de Máscara
+PT	q29	A Mãe Desolada
+PT	qh29	Após 5 desejos de Cantoclave e entrar em O Rochedo. Siga o rastro de gosma até o nicho da Progenitora. · Recompensa: Colar de Rosários Pesado
+PT	q30	Melhorando Cantoclave
+PT	qh30	Doe rosários para Guardião em Cantoclave.
+PT	q31	Fortalecendo Cantoclave
+PT	qh31	Após Melhorando Cantoclave. Doe rosários para Guardião em Cantoclave.
+PT	q32	Suprimentos do Vale dos Ossos
+PT	qh32	Após Meu Irmão Desaparecido, pegue o pacote com Tipp e Pill em Campânula e leve-o a Flick O Reparador. Golpes o danificam. Repetível. · Recompensa: Rosários
+PT	q33	Suprimentos da Estação de Descanso
+PT	qh33	Pacote de Tipp e Pill para Mort em Estação de Descanso. Golpes o danificam. Repetível. · Recompensa: Rosários
+PT	q34	Suprimentos de Cantoclave
+PT	qh34	Pacote de Tipp e Pill para Guardião em Cantoclave. Golpes o danificam. Repetível. · Recompensa: Rosários
+PT	q35	Suprimentos de Pulgatopia
+PT	qh35	Pacote de Tipp e Pill para Mooshka em Pulgatopia. Golpes o danificam. Repetível. · Recompensa: Rosários
+PT	q36	Ovo da Rainha
+PT	qh36	Leve o ovo de Tipp e Pill para Styx em Caminho dos Pecadores. Ele só aguenta 4 golpes. Repetível. · Recompensa: Rosários
+PT	q37	Laca Líquida
+PT	qh37	Após Ovo da Rainha e com Manto de Plumídio. Leve-o para Fabricante de Máscaras em Monte Plumídio; ele só aguenta 3 golpes. Repetível. · Recompensa: Rosários
+PT	q38	Fim da Trilha
+PT	qh38	No Painel de Desejos de Campânula após comprar todos os mapas de Shakra, com Manto de Plumídio e 2 partes da melodia (ou após derrotar Groal, o Magnífico). Siga os anéis até uma caverna no nordeste de Bilebrejo e toque o Agulino. · Recompensa: Anel de Arremesso
+PT	q39	Audiência Final
+PT	qh39	Requer o Coração Mecânico, a Melodia do Condutor e 2 desejos de Cantoclave. Começa numa salinha em Salões Supremos; siga as marcas por Salões Harmônicos e derrote o Segundo Sentinela. · Recompensa: Vínculo Reserva
+PT	q40	Seda e Alma
+PT	qh40	Dado por Guardião após muitos desejos, Manto de Plumídio, a Chave do Campalar e derrotar Tessela. Obtenha Alma da Dama, Alma do Eremita e Alma de Colecionador e a ferramenta Aranhol. Recompensa: um final e acesso ao Ato 3.
+PT	q41	Um Ícone de Esperança
+PT	qh41	Após chegar à Cidadela. Doe para Flick O Reparador em Vale dos Ossos; isso também ergue uma estátua. · Recompensa: Estatueta de Hornet
+PT	q42	Resolução Fatal
+PT	qh42	Com Ataque de Foco. Alfinistra está no lado tempestuoso de Monte Plumídio: golpeie-a para acordá-la e derrote-a. · Recompensa: Emblema de Pino
+PT	q43	Dor, Angústia e Miséria
+PT	qh43	Com o Espelho de Garra e Impulso de Seda. Volte a O Palco ao lado de Câmaras Sussurrantes e derrote Trobbio Atormentado. · Recompensa: Espelho Escuro
+PT	q44	O Chamado do Herói
+PT	qh44	Junto ao Via Campanária de Degraus Devastados, siga Zaza para o oeste e derrote Garmond Perdido. · Recompensa: Memento Heroico
+PT	q45	Êxtase do Fim
+PT	qh45	Após salvar todas as pulgas e com o Ovo de Pulgalia. Supere os recordes do festival de Pulgatopia: malabarismo 30, esquiva 65, quicar 42. · Recompensa: Óleo Pálido
+PT	q46	Alquimia Avançada
+PT	qh46	Golpeie com estocada os inimigos plasmificados de Covil dos Vermes com o Frasco de Agulha totalmente carregado. · Recompensa: Glândula de Plásmio
+PT	q47	Corações Sombrios
+PT	qh47	Há 47 Massa do Vazio e bastam 12. A maioria em Salões Harmônicos (6), Pântano Cinzento e Cascomadeira (5) e A Medula (4). · Recompensa: Fragmento de Máscara
+PT	q48	O Caçador Oculto
+PT	qh48	Com Impulso de Seda e após conhecer Skarrcantora Carmelita. Gurr, o Proscrito está perto do Templo do Campanário entre Docas Profundas e Campos Longínquos; cuidado com as armadilhas. · Recompensa: Fragmento de Máscara
+PT	q49	Banquete da Nanica
+PT	qh49	A versão do Ato 3 de Banquete da Prole, com os mesmos órgãos. · Recompensa: Garralonga
+PT	q50	Suprimentos do Acampamento dos Sobreviventes
+PT	qh50	Pacote de Tipp e Pill para Flick O Reparador no acampamento dos sobreviventes em A Medula. Golpes o danificam. Repetível. · Recompensa: Rosários
+PT	q51	Mais Rápido de Fiarlongo
+PT	qh51	Com Impulso de Seda e a alavanca da ponte de Trilha de Skarr. Veloz está em Campos Longínquos: 3 corridas de 3 voltas. Prêmios: colar de rosários, fragmento de fera e fragmento de máscara. · Recompensa: Fragmento de Máscara
+PT	q52	Passagem da Era
+PT	qh52	Com Impulso de Seda, leia a tabuleta de Canais Pestilentos (acima de Pulgatopia). Toque o Agulino junto aos cogumelos em ordem: abaixo de Capela Arruinada, acima de Vale dos Ossos, borda leste de Campos Longínquos, Pântano Cinzento abaixo de Bosque dos Lumes, fora da arena de Primeira Pecadora em O Rochedo, Monte Plumídio e Cavernas da Borda.
+PT	q53	Um Vassalo Perdido
+PT	qh53	Só em Alma de Aço. Zi está em Degraus Devastados. Visite 3 dos 6 locais de descanso: Vale dos Ossos, Campos Longínquos, Cascomadeira, Salões Supremos, Areias de Karak e Canais Pestilentos; depois volte a Zi. · Recompensa: Regenelita
+PT	wishes	Desejos em andamento ({n})
 RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
@@ -5556,6 +6210,115 @@ RU	n368	Обломок маски
 RU	h368	Восток локации Трутовая чаща. Нужно: Плащ из пуха фейфорнов.
 RU	n369	Костяной свиток
 RU	h369	Трутовая чаща: в комнате к востоку от скамейки.
+RU	q0	Потерявшиеся блохи
+RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
+RU	q1	Масло булавника
+RU	qh1	Просит персонаж «Плинни» в локации Звонвилль после первого улучшения иглы. Подойдёт любой предмет «Бледное масло»: они есть на карте, а ещё их дают «Мергвин» и фестиваль в локации Блошетопия. · Награда: Игла заточена
+RU	q2	Сбор ягод
+RU	qh2	Поговори с персонажем «друид» в локации Мохоум. Мохоягоды растут в локациях Мшистый грот (2), Мохоум, Костяная Низина, Костяной погост, Ткачедом Атла и Мемориум; хватит 3. · Награда: Око друида
+RU	q3	Одеяние пилигримов
+RU	qh3	После победы над боссом «Колокольный зверь». Выпадают из врагов-паломников; лучшее место — Мохоум. Враги из засад их не роняют. · Награда: Чётки-ожерелье
+RU	q4	Взрывоопасные кремнежуки
+RU	qh4	Появляется после посещения локации Мрачная топь или Панцирный лес. 3 врага «Кремнежук» прячутся в локации Костяк: иди по их помёту. · Награда: Медальон на память
+RU	q5	Жуткий Тиран
+RU	qh5	Появляется, когда есть «Цепкий захват». Босс «Тиран Череп» возвращается в локацию Костяк: победи его и подбери его фрагмент. · Награда: Тяжёлые чётки-ожерелье
+RU	q6	Ремонт в Костяной Низине
+RU	qh6	Пожертвуй осколки панциря персонажу «Флик мастер по ремонту» в локации Костяная Низина.
+RU	q7	Спасительный мост
+RU	qh7	Сделай пожертвование персонажу «Флик мастер по ремонту» в локации Костяная Низина. Награда: мост над провалом, ведущим вниз в локацию Мшистый грот.
+RU	q8	Жуки Фарлума
+RU	qh8	Просит персонаж «Нуу» в локации На полпути к дому: заполни 100 записей в Дневнике охотника. · Награда: Сумка с инструментами
+RU	q9	Податливые шипы
+RU	qh9	Просит персонаж «Швея» в локации Дальние поля. Бей шипы врагов «Хокер» к востоку от её дома. · Награда: Плащ бродяги
+RU	q10	Ритуал с полипами
+RU	qh10	Просит персонаж «Сизокорень» в локации Панцирный лес. Бей фиолетовые бутоны в локации Панцирный лес, чтобы получить сердца. · Награда: Полиповый мешочек
+RU	q11	Помощница алхимика
+RU	qh11	Просит персонаж «Зилотол» в локации Червоточины. 3 почки — в нижней части локации Червоточины: используй полностью заряженный укол «Сосуд с иглой». · Награда: Сосуд с плазмиумом
+RU	q12	Мой пропавший курьер
+RU	qh12	У «Стена желаний» (Звонвилль) после победы над боссом «Вдова». Иди по следу персонажа «Типп» через локацию Панцирный лес и победи двух врагов «Каранид». Награда: «Фрея» продаёт больше товаров.
+RU	q13	Серебряные колокольчики
+RU	qh13	После победы над боссом «Вдова». Жуки в туннелях локации Звонкие дебри (над и под локацией Звонвилль) иногда роняют колокольчики; лучшее место — под «Звонкий путь» (Звонвилль). Помогают «Магнетитовые кубики». · Награда: Чётки-ожерелье
+RU	q14	Облава на кар-жуков
+RU	qh14	После победы над боссом «Вдова» поговори с персонажем «Крейг». Каждый «Кар» роняет 1 тряпичную шкуру, а большие вороны — 2–5, на востоке локации Мрачная топь. Совет: те, что на крыше у скамейки, возрождаются. · Награда: Набор умельца
+RU	q15	Восстановление Звонвилля
+RU	qh15	После улучшения иглы, продажи реликвии и разговора с персонажем «Паво» в локации Звонвилль.
+RU	q16	Пир для выводка
+RU	qh16	«Охотница» в локации Гнилые стоки. «Обожжённый орган»: огонь или электричество (Кремнёвая пластина, Бумдушка, Трутовый фонарь, Вольт-шары). «Искромсанный орган»: Зубчатый обод, Заводное колесо, Бур копателя, Ракушечный резак. «Пронзённый орган»: Осколок жала, Длинная булавка, Сосуд с иглой. Если не завершить до акта 3, становится «Пир для Коротышки». · Награда: Длинный коготь
+RU	q17	Слава Звонвилля
+RU	qh17	После «Восстановление Звонвилля», когда победишь боссов «Заводные танцоры», получишь «Цепкая нить» или доберёшься до локации Уголок Песни. Сделай пожертвование персонажу «Паво». · Награда: Ключ от Звонкого дома
+RU	q18	Мой пропавший брат
+RU	qh18	Просит персонаж «Типп» после «Мой пропавший курьер». Иди по следу персонажа «Пилл» через локацию Мрачная топь до локации Дорога грешников и победи врагов «Тараканий кормилец» и «Тараканолов». Награда: открывает доставки.
+RU	q19	Бальзам для раненых
+RU	qh19	В локации Уголок Песни. «Шерма» заперт в комнате на востоке локации Белые покои: переживи засаду. · Награда: Обломок катушки
+RU	q20	Странствующая торговка
+RU	qh20	«Юбилана» на западе локации Хоровые палаты: победи врагов вокруг неё. Награда: она открывает лавку в локации Уголок Песни.
+RU	q21	Потерявшаяся торговка
+RU	qh21	После 5 желаний из локации Уголок Песни (включая «Поддержка Уголка Песни») и с «Плащ из пуха фейфорнов». Она на юго-востоке локации Мемориум: переживи волны врагов. Награда: «Юбилана» продаёт больше товаров.
+RU	q22	Ритуал возрождения
+RU	qh22	После «Ритуал с полипами» и с предметом «Искривлённый бутон» поговори с персонажем «Сизокорень» в локации Панцирный лес. Награда: Проклятый герб и проход между локациями Панцирный лес и Костяк.
+RU	q23	Инвазивная операция
+RU	qh23	После «Ритуал возрождения» поговори с персонажем «Ярнаби» в локации Мрачная топь. Купи «Стальные шипы» у персонажей «Крулл» и «Бенджин» в локации Дорога грешников (160 чёток; в акте 3 бесплатно). Награда: герб «Ведьма».
+RU	q24	Прекрасные вкусы Фарлума
+RU	qh24	«Мергвин» в локации Хоровые палаты. «Суп из болотной ягоды»: «друид». «Древний нектар»: «Крейг», 480 чёток (засада «Пятнистый скарр» в подвале). «Курьерский ломтик мяса»: «Типп» и «Пилл» (удары его портят). «Твердорех»: за разрушаемыми стенами в локации Пески Карака. «Маринованная навозная личинка»: победи босса «Опальная повариха Луголи» в локации Дорога грешников (нужно: Плащ из пуха фейфорнов). · Награда: Бледное масло
+RU	q25	Тараканьи потроха
+RU	qh25	Просят «Крулл» и «Бенджин»: 10 штук с врагов «Навозный таракан» в локации Дорога грешников. Убирается в акте 3. · Награда: Колючки
+RU	q26	Изящные булавки
+RU	qh26	После звона колокола в локации Первый алтарь. Выпадают из врагов «Подпевала» и «Тростина» на западе локации Хоровые палаты и в её восточной шахте. Брошенные булавки не считаются. · Награда: Тяжёлые чётки-ожерелье
+RU	q27	Плащи Хора
+RU	qh27	После «Развитие Уголка Песни» и «Изящные булавки». Выпадают из врагов «Хоровик-прыгун», «Хоророг», «Летающий хоровик» и «Пожилой хоровик». С «Зубчатый обод» и активным «Пир для выводка» вместо них выпадают органы. · Награда: Тяжёлые чётки-ожерелье
+RU	q28	Дикая зверомуха
+RU	qh28	«Дикая зверомуха» в локации Дальние поля: иди по сброшенным панцирям и следам когтей. · Награда: Обломок маски
+RU	q29	Рыдающая мать
+RU	qh29	После 5 желаний из локации Уголок Песни и входа в локацию Плита. Иди по слизистому следу до ниши босса «Матерь рода». · Награда: Тяжёлые чётки-ожерелье
+RU	q30	Развитие Уголка Песни
+RU	qh30	Пожертвуй чётки персонажу «Хранитель» в локации Уголок Песни.
+RU	q31	Поддержка Уголка Песни
+RU	qh31	После «Развитие Уголка Песни». Пожертвуй чётки персонажу «Хранитель» в локации Уголок Песни.
+RU	q32	Припасы для Костяной Низины
+RU	qh32	После «Мой пропавший брат» забери посылку у «Типп» и «Пилл» в локации Звонвилль и отнеси персонажу «Флик мастер по ремонту». Удары её повреждают. Можно повторять. · Награда: Бусины
+RU	q33	Припасы для Приюта у дороги
+RU	qh33	Посылка от «Типп» и «Пилл» для персонажа «Морт» в локации Приют пилигрима. Удары её повреждают. Можно повторять. · Награда: Бусины
+RU	q34	Припасы для Уголка Песни
+RU	qh34	Посылка от «Типп» и «Пилл» для персонажа «Хранитель» в локации Уголок Песни. Удары её повреждают. Можно повторять. · Награда: Бусины
+RU	q35	Припасы для Блошетопии
+RU	qh35	Посылка от «Типп» и «Пилл» для персонажа «Мушка» в локации Блошетопия. Удары её повреждают. Можно повторять. · Награда: Бусины
+RU	q36	Яйцо Королевы
+RU	qh36	Отнеси яйцо от «Типп» и «Пилл» персонажу «Стикс» в локации Дорога грешников. Оно выдерживает только 4 удара. Можно повторять. · Награда: Бусины
+RU	q37	Жидкий лак
+RU	qh37	После «Яйцо Королевы» и с «Плащ из пуха фейфорнов». Отнеси персонажу «Мастер масок» в локации Гора Фей; выдерживает только 3 удара. Можно повторять. · Награда: Бусины
+RU	q38	Конец пути
+RU	qh38	У «Стена желаний» (Звонвилль) после покупки всех карт у персонажа «Шакра», с «Плащ из пуха фейфорнов» и 2 частями мелодии (или после победы над боссом «Великий Гроал»). Иди по кольцам до пещеры на северо-востоке локации Желчноводье и сыграй на инструменте «Иглончель». · Награда: Метательное кольцо
+RU	q39	Последняя аудиенция
+RU	qh39	Нужны «Заводное сердце», «Мелодия Дирижёра» и 2 желания из локации Уголок Песни. Начинается в маленькой комнате в локации Верхние палаты; иди по меткам через локацию Хоровые палаты и победи босса «Второй Страж». · Награда: Резерв для связывания
+RU	q40	Шёлк и душа
+RU	qh40	Даёт персонаж «Хранитель» после многих желаний, «Плащ из пуха фейфорнов», «Ключ от Звонкого дома» и победы над боссом «Лейс». Добудь «Душа прислужницы», «Душа отшельника», «Душа искателя» и инструмент «Установщик ловушек». Награда: концовка и доступ к акту 3.
+RU	q41	Светоч надежды
+RU	qh41	После прибытия в Цитадель. Сделай пожертвование персонажу «Флик мастер по ремонту» в локации Костяная Низина; это также воздвигнет статую. · Награда: Статуэтка Хорнет
+RU	q42	Фатальное упорство
+RU	qh42	С «Сфокусированный удар». «Булавочница» на штормовой стороне локации Гора Фей: ударь её, чтобы разбудить, и победи. · Награда: Значок с булавкой
+RU	q43	Боль, муки и невзгоды
+RU	qh43	С «Когтистое зеркало» и «Окрыляющий Шёлк». Вернись в локацию Сцена рядом с локацией Шепчущие катакомбы и победи босса «Истерзанный Троббио». · Награда: Тёмное зеркало
+RU	q44	Зов героя
+RU	qh44	У «Звонкий путь» (Подточенные ступени) иди за Зазой на запад и победи босса «Пропащий Гармонд». · Награда: Сувенир от Героя
+RU	q45	Ликование перед концом
+RU	qh45	После спасения всех блох и с «Яйцо Блохалии». Побей рекорды фестиваля в локации Блошетопия: жонглирование 30, уклонение 65, прыжки 42. · Награда: Бледное масло
+RU	q46	Искусная алхимия
+RU	qh46	Уколи плазмифицированных врагов в локации Червоточины полностью заряженным «Сосуд с иглой». · Награда: Плазмиумная железа
+RU	q47	Тёмные сердца
+RU	qh47	Всего 47 объектов «Тело пустоты», хватит 12. Больше всего — в локациях Хоровые палаты (6), Мрачная топь и Панцирный лес (5) и Костяк (4). · Награда: Обломок маски
+RU	q48	Невидимый охотник
+RU	qh48	С «Окрыляющий Шёлк» и после встречи с персонажем «Кармелита, Поющая Скарру». «Гурр-изгой» рядом с «Звонкий алтарь» между локациями Глубокие доки и Дальние поля; осторожно с ловушками. · Награда: Обломок маски
+RU	q49	Пир для Коротышки
+RU	qh49	Версия «Пир для выводка» для акта 3, с теми же органами. · Награда: Длинный коготь
+RU	q50	Припасы для лагеря выживших
+RU	qh50	Посылка от «Типп» и «Пилл» для персонажа «Флик мастер по ремонту» в лагере выживших в локации Костяк. Удары её повреждают. Можно повторять. · Награда: Бусины
+RU	q51	Быстрее всех в Фарлуме
+RU	qh51	С «Окрыляющий Шёлк» и рычагом моста в локации Путь охотника. «Быстроног» в локации Дальние поля: 3 забега по 3 круга. Призы: ожерелье из чёток, осколок зверя и осколок маски. · Награда: Обломок маски
+RU	q52	Закат эпохи
+RU	qh52	С «Окрыляющий Шёлк» прочитай табличку в локации Гнилые стоки (над локацией Блошетопия). Сыграй на инструменте «Иглончель» у грибов по порядку: под Старая капелла, над Костяная Низина, восточный край Дальние поля, Мрачная топь под Трутовая чаща, у арены босса «Первая грешница» в Плита, Гора Фей и Пограничные пещеры.
+RU	q53	Пропавший вассал
+RU	qh53	Только в режиме «Стальная душа». «Цзы» в локации Подточенные ступени. Посети 3 из 6 мест отдыха: Костяная Низина, Дальние поля, Панцирный лес, Верхние палаты, Пески Карака и Гнилые стоки; затем вернись к «Цзы». · Награда: Камень роста
+RU	wishes	Желания в процессе ({n})
 JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
@@ -6350,6 +7113,115 @@ JA	n368	仮面の破片
 JA	h368	ウィスプの 茂みの東。フェイのクロークが必要。
 JA	n369	骨の巻物
 JA	h369	ウィスプの 茂み：ベンチの東の部屋。
+JA	q0	迷子のノミたち
+JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
+JA	q1	ピン鍛冶の油
+JA	qh1	最初の針強化の後、ベルハートのプリンネイが依頼する。蒼白の油はどれでもよい。マップ上にあるほか、マーグウィンとノミの楽園の祭りでももらえる。 · 報酬: 針が研ぎ澄まされた
+JA	q2	果実の採集
+JA	qh2	苔の里の苔のドルイドに話しかける。コケベリーは苔の洞穴（2個）、苔の里、骨溜まりの麓、骨の墓所、紡ぎの巣アトラ、記憶庫にある。3個あれば足りる。 · 報酬: ドルイドの眼
+JA	q3	巡礼者の衣
+JA	qh3	鐘脈の獣を倒した後。巡礼者の敵が落とす。苔の里が最適。待ち伏せ戦の敵は落とさない。 · 報酬: ロザリーの首飾り
+JA	q4	ヒウチムシ
+JA	qh4	灰色の丘陵か殻木の森を訪れると出現。脊髄の道にハッカムシが3匹隠れている。フンをたどる。 · 報酬: 記憶のロケット
+JA	q5	恐ろしき猛獣
+JA	qh5	接着の爪を手に入れると出現。オオズガイが脊髄の道に戻ってくる。倒して欠片を拾う。 · 報酬: 重いロザリーの 首飾り
+JA	q6	野営地の修繕
+JA	qh6	骨溜まりの麓の修理屋フリックに殻の欠片を寄付する。
+JA	q7	命を救う橋
+JA	qh7	骨溜まりの麓の修理屋フリックに寄付する。報酬：苔の洞穴へ下りる穴に架かる橋。
+JA	q8	生態調査
+JA	qh8	途上の家のニューが依頼する。狩人の日誌を100項目埋める。 · 報酬: ポーチ
+JA	q9	柔軟なトゲ
+JA	qh9	遠景の地の裁縫師が依頼する。家の東にいるホーカーのトゲを叩く。 · 報酬: 漂流者のクローク
+JA	q10	ポリップの儀式
+JA	qh10	殻木の森のハイネが依頼する。殻木の森の紫の花のつぼみを叩いて心臓を得る。 · 報酬: ポリップのポーチ
+JA	q11	錬金術師の助手
+JA	qh11	地虫の穴のジロトルが依頼する。3つのつぼみは地虫の穴の下層にある。フルチャージしたフラスコ針の突きを使う。 · 報酬: プラスミフラスコ
+JA	q12	運び屋の捜索
+JA	qh12	ウィドウを倒した後、ベルハートの願いの壁で受ける。殻木の森で運び屋ティップの足跡をたどり、2体のカラニドを倒す。報酬：フレイの品揃えが増える。
+JA	q13	銀の鐘
+JA	qh13	ウィドウを倒した後。鐘脈のトンネル（ベルハートの上下）の虫がたまに鈴を落とす。最適な場所はベルハートの鐘の道の下。サイコロが役立つ。 · 報酬: ロザリーの首飾り
+JA	q14	ボロガワの一掃
+JA	qh14	ウィドウを倒した後、クレイジに話しかける。灰色の丘陵東部でボロガワは1枚、大きなカラスは2～5枚のボロ皮を落とす。コツ：ベンチ近くの屋根の上のものは復活する。 · 報酬: 作成キット
+JA	q15	町の復興
+JA	qh15	針を強化し、遺物を売り、ベルハートのパヴォに話しかけた後。
+JA	q16	おぞましきエサ
+JA	qh16	悪臭の水路のハントレス。焼かれた肉：火か電気（発火棘、ピンピロー、ウィスプの火の ランタン、電撃の器）。細切れの肉：鋸歯の サークレット、カラクリの円盤、採掘者のドリル、ホラガイの刃。串刺しの肉：刺殺のトゲ、ロングピン、フラスコ針。第3幕までに終えないとラントのごちそうになる。 · 報酬: 長い爪
+JA	q17	町の栄光
+JA	qh17	町の復興の後、カラクリの舞踏者を倒すか、シルクの銛を得るか、歌の集落に着く。パヴォに寄付する。 · 報酬: 鐘の家の鍵
+JA	q18	行方不明の兄
+JA	qh18	運び屋の捜索の後、運び屋ティップが依頼する。灰色の丘陵から罪深き者の道まで運び屋ピルの足跡をたどり、ツチゴキブリの飼育者とツチゴキブリの捕獲者を倒す。報酬：配達が解放される。
+JA	q19	負傷者の治療
+JA	qh19	歌の集落で受ける。シェルマは白色の棟東部の部屋に閉じ込められている。待ち伏せを生き延びる。 · 報酬: 糸巻の破片
+JA	q20	放浪のよろず屋
+JA	qh20	ジュビラナは合唱の間の西部にいる。周りの敵を倒す。報酬：歌の集落で店を開く。
+JA	q21	よろず屋捜索
+JA	qh21	歌の集落の願いを5つ（さらなる改善を含む）こなし、フェイのクロークを持っていること。記憶庫の南東にいる。敵の波を耐え抜く。報酬：ジュビラナの品揃えが増える。
+JA	q22	再誕の儀式
+JA	qh22	ポリップの儀式の後、ねじれた芽を持って殻木の森のハイネに話しかける。報酬：呪いの紋章と、殻木の森と脊髄の道を結ぶ道。
+JA	q23	手術の準備
+JA	qh23	再誕の儀式の後、灰色の丘陵のヤーナビィに話しかける。罪深き者の道のクルル&ベンジンとベンジン&クルルから鋼鉄のトゲを買う（160ロザリー、第3幕では無料）。報酬：魔導者の紋章。
+JA	q24	至高の味
+JA	qh24	合唱の間のマーグウィン。苔の実のシチュー：苔のドルイド。熟成された乳蜜：クレイジ、480ロザリー（地下でまだらのスカールの待ち伏せ）。運び屋の薄切り肉：運び屋ティップと運び屋ピル（攻撃を受けると傷む）。珊瑚殻の実：カラクの砂の壊せる壁の奥。ドロウジの漬け物：罪深き者の道で穢れた調理師ルゴリを倒す（フェイのクロークが必要）。 · 報酬: 蒼白の油
+JA	q25	はらわた収集
+JA	qh25	クルル&ベンジンとベンジン&クルルが依頼する。罪深き者の道のツチゴキブリから10個。第3幕で消える。 · 報酬: 足止めの鋲
+JA	q26	上質なピン
+JA	qh26	最初の聖堂の鐘を鳴らした後。合唱の間西部と東の縦穴にいる聖歌の歌い手とリードが落とす。投げたピンは数えない。 · 報酬: 重いロザリーの 首飾り
+JA	q27	合唱者の衣
+JA	qh27	歌の集落の改善と上質なピンの後。俊敏な合唱者、角頭の合唱者、中空の合唱者、老いた合唱者が落とす。鋸歯の サークレットを使いおぞましきエサが進行中だと、代わりに臓器を落とす。 · 報酬: 重いロザリーの 首飾り
+JA	q28	オオケモノバエ
+JA	qh28	オオケモノバエは遠景の地にいる。脱皮殻と爪痕をたどる。 · 報酬: 仮面の破片
+JA	q29	哀しみの母
+JA	qh29	歌の集落の願いを5つこなし、巨石の牢に入った後。粘液の跡をたどって排卵の母のくぼみへ。 · 報酬: 重いロザリーの 首飾り
+JA	q30	歌の集落の改善
+JA	qh30	歌の集落の世話役にロザリーを寄付する。
+JA	q31	さらなる改善
+JA	qh31	歌の集落の改善の後。歌の集落の世話役にロザリーを寄付する。
+JA	q32	骨溜まりの物資
+JA	qh32	行方不明の兄の後、ベルハートの運び屋ティップと運び屋ピルから荷物を受け取り、修理屋フリックに届ける。攻撃を受けると傷む。繰り返し可能。 · 報酬: ロザリー
+JA	q33	休息地の物資
+JA	qh33	運び屋ティップと運び屋ピルから巡礼者の休息地のモートへの荷物。攻撃を受けると傷む。繰り返し可能。 · 報酬: ロザリー
+JA	q34	歌の集落の物資
+JA	qh34	運び屋ティップと運び屋ピルから歌の集落の世話役への荷物。攻撃を受けると傷む。繰り返し可能。 · 報酬: ロザリー
+JA	q35	ノミの楽園の物資
+JA	qh35	運び屋ティップと運び屋ピルからノミの楽園のムーシュカへの荷物。攻撃を受けると傷む。繰り返し可能。 · 報酬: ロザリー
+JA	q36	女王の卵
+JA	qh36	運び屋ティップと運び屋ピルの卵を罪深き者の道のスティクスに届ける。4回までしか攻撃に耐えない。繰り返し可能。 · 報酬: ロザリー
+JA	q37	液状塗料
+JA	qh37	女王の卵の後、フェイのクロークを持っていること。フェイの山の仮面を作る者に届ける。3回までしか攻撃に耐えない。繰り返し可能。 · 報酬: ロザリー
+JA	q38	足跡の果て
+JA	qh38	シャクラから地図をすべて買い、フェイのクロークと旋律2つを持った後（または偉大なるグロウルを倒した後）、ベルハートの願いの壁で受ける。輪をたどって胆液の沼北東の洞窟へ行き、ニードリンを奏でる。 · 報酬: 投げ輪
+JA	q39	最後の対面
+JA	qh39	カラクリの心臓、指揮者の メロディ、歌の集落の願い2つが必要。高貴の広間の小部屋から始まる。合唱の間の目印をたどり、第二の歩哨を倒す。 · 報酬: 予備のシルク
+JA	q40	シルクとソウル
+JA	qh40	多くの願い、フェイのクローク、鐘の家の鍵、レース撃破の後、世話役から受ける。乙女の魂、隠者の魂、求者の魂とツール罠の土台を手に入れる。報酬：エンディングと第3幕への道。
+JA	q41	希望の象徴
+JA	qh41	城塞に着いた後。骨溜まりの麓の修理屋フリックに寄付する。像も建つ。 · 報酬: ホーネットの像
+JA	q42	命を賭した決着
+JA	qh42	強針撃を持っていること。ピンの女傑はフェイの山の嵐側にいる。叩いて起こし、倒す。 · 報酬: ピンバッジ
+JA	q43	苦痛と悲嘆
+JA	qh43	爪鏡とシルクの跳躍を持っていること。囁きの貯蔵庫の隣の劇場に戻り、苦痛にさいなまれし トロッビオを倒す。 · 報酬: 黒い鏡
+JA	q44	英雄の呼び声
+JA	qh44	暴風の石段の鐘の道のそばで、ザザを追って西へ行き、漆黒のガーモンドを倒す。 · 報酬: 英雄のメメント
+JA	q45	終末の恍惚
+JA	qh45	ノミをすべて救い、フレアリアの卵を持っていること。ノミの楽園の祭りの最高記録を破る：ジャグリング30、回避65、バウンド42。 · 報酬: 蒼白の油
+JA	q46	上級錬金術
+JA	qh46	地虫の穴のプラズマ化した敵を、フルチャージしたフラスコ針で突く。 · 報酬: プラスミウムの 分泌腺
+JA	q47	黒塊
+JA	qh47	虚無の塊は47個あり、12個で足りる。多いのは合唱の間（6）、灰色の丘陵と殻木の森（5）、脊髄の道（4）。 · 報酬: 仮面の破片
+JA	q48	隠れた狩猟者
+JA	qh48	シルクの跳躍を持ち、スカールの歌い手 カーメリタに会った後。追放されしグルルは深層の港と遠景の地の間の鐘の聖堂の近くにいる。罠に注意。 · 報酬: 仮面の破片
+JA	q49	ラントのごちそう
+JA	qh49	おぞましきエサの第3幕版。必要な臓器は同じ。 · 報酬: 長い爪
+JA	q50	生存者の物資
+JA	qh50	運び屋ティップと運び屋ピルから脊髄の道の生存者の野営地にいる修理屋フリックへの荷物。攻撃を受けると傷む。繰り返し可能。 · 報酬: ロザリー
+JA	q51	最速のムシ
+JA	qh51	シルクの跳躍と捕食者の狩場の橋のレバーが必要。スウィフトは遠景の地にいる。3周のレースが3回。賞品：ロザリーの首飾り、獣の欠片、仮面の欠片。 · 報酬: 仮面の破片
+JA	q52	時代の流れ
+JA	qh52	シルクの跳躍を持ち、悪臭の水路（ノミの楽園の上）の石板を読む。順番にキノコのそばでニードリンを奏でる：朽ちたチャペルの下、骨溜まりの麓の上、遠景の地の東端、ウィスプの 茂みの下の灰色の丘陵、巨石の牢の最初の罪に問われし者の闘技場の外、フェイの山、境界の洞穴。
+JA	q53	行方不明の配下
+JA	qh53	スティールソウルのみ。ズィーは暴風の石段にいる。6か所の休息地のうち3か所を訪れる：骨溜まりの麓、遠景の地、殻木の森、高貴の広間、カラクの砂、悪臭の水路。その後ズィーのもとへ戻る。 · 報酬: 成長する石
+JA	wishes	進行中の願い（{n}）
 KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
@@ -7144,6 +8016,115 @@ KO	n368	가면 조각
 KO	h368	정령의 덤불 동쪽. 페이 털 망토 필요.
 KO	n369	뼈 두루마리
 KO	h369	정령의 덤불: 벤치 동쪽 방.
+KO	q0	길 잃은 벼룩들
+KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
+KO	q1	핀 장인의 기름
+KO	qh1	첫 바늘 강화 후 종의 심장부의 플리니이(가) 부탁한다. 창백 기름은(는) 아무거나 된다: 지도에 있고, 머그윈와(과) 벼룩의 낙원 축제에서도 하나씩 준다. · 보상: 바늘 연마함
+KO	q2	베리 따기
+KO	qh2	이끼 집의 드루이드에게 말을 건다. 이끼열매는 이끼 동굴(2개), 이끼 집, 뼈의 바닥, 뼈의 무덤, 방직둥지 아틀라, 보존실에 있다. 3개면 충분하다. · 보상: 드루이드의 눈
+KO	q3	순례자의 의복
+KO	qh3	종 야수을(를) 처치한 후. 순례자 적이 떨어뜨린다. 이끼 집이(가) 가장 좋다. 매복전의 적은 떨어뜨리지 않는다. · 보상: 묵주 목걸이
+KO	q4	폭발하는 부싯딱정벌레
+KO	qh4	회색 황야 또는 갑목의 숲을(를) 방문하면 나타난다. 골수에 부싯딱정벌레 3마리가 숨어 있다: 똥을 따라간다. · 보상: 기억 로켓
+KO	q5	끔찍한 폭군
+KO	qh5	매달리기을(를) 얻으면 나타난다. 해골 폭군이(가) 골수에 돌아온다: 처치하고 조각을 줍는다. · 보상: 무거운 묵주 목걸이
+KO	q6	뼈의 바닥 보수 작업
+KO	qh6	뼈의 바닥의 해결사 플릭에게 껍데기 파편을 기부한다.
+KO	q7	목숨을 구하는 다리
+KO	qh7	뼈의 바닥의 해결사 플릭에게 기부한다. 보상: 이끼 동굴(으)로 내려가는 구멍 위의 다리.
+KO	q8	팔룸의 벌레들
+KO	qh8	집까지 반걸음의 누이(가) 부탁한다: 사냥꾼 일지 항목 100개를 완성한다. · 보상: 도구 주머니
+KO	q9	유연한 가시
+KO	qh9	머나먼 들판의 재봉사이(가) 부탁한다. 집 동쪽에 있는 호커의 가시를 친다. · 보상: 방랑자의 망토
+KO	q10	폴립의 의식
+KO	qh10	갑목의 숲의 회색 뿌리이(가) 부탁한다. 갑목의 숲의 보라색 꽃봉오리를 쳐서 심장을 얻는다. · 보상: 폴립 주머니
+KO	q11	연금술사의 조수
+KO	qh11	벌레의 길의 지로톨이(가) 부탁한다. 봉오리 3개는 벌레의 길 아래쪽에 있다: 완전히 충전한 바늘병 찌르기를 쓴다. · 보상: 플라스미움 유리병
+KO	q12	나의 실종된 배달부
+KO	qh12	과부을(를) 처치한 후 종의 심장부의 소원의 벽에서. 갑목의 숲에서 티프의 흔적을 따라가 카라니드 둘을 처치한다. 보상: 프레이이(가) 더 많이 판다.
+KO	q13	은색 종
+KO	qh13	과부을(를) 처치한 후. 종의 광맥 터널(종의 심장부 위아래)의 벌레가 가끔 종을 떨어뜨린다. 가장 좋은 곳: 종의 심장부 종의 길 아래. 자철석 주사위이(가) 도움이 된다. · 보상: 묵주 목걸이
+KO	q14	까마귀벌레 청소
+KO	qh14	과부을(를) 처치한 후 크레지에게 말을 건다. 회색 황야 동쪽에서 까마귀은(는) 넝마 가죽 1개, 큰 까마귀는 2~5개를 떨어뜨린다. 팁: 벤치 옆 지붕 위의 것들은 다시 나타난다. · 보상: 제작 키트
+KO	q15	종의 심장부 복원
+KO	qh15	바늘 강화, 유물 판매 후 종의 심장부의 파보에게 말을 건다.
+KO	q16	무리의 잔치
+KO	qh16	부패한 송수로의 여사냥꾼. 그슬린 장기: 불 또는 전기(부싯석판, 발화 자루, 정령불 등, 벼락 그릇). 조각 난 장기: 톱니 관, 톱니바퀴 톱날, 파헤치는 자의 드릴, 고둥칼날. 꿰어진 장기: 침 파편, 긴 핀, 바늘병. 3막까지 끝내지 않으면 런트의 잔치(으)로 바뀐다. · 보상: 긴 발톱
+KO	q17	종의 심장부의 명예
+KO	qh17	종의 심장부 복원 후, 톱니바퀴 춤꾼들을(를) 처치하거나 발톱 실을(를) 얻거나 노래 부르는 자들에 도착하면. 파보에게 기부한다. · 보상: 종의 집 열쇠
+KO	q18	나의 실종된 형제
+KO	qh18	나의 실종된 배달부 후 티프이(가) 부탁한다. 회색 황야에서 죄인의 길까지 필의 흔적을 따라가 바퀴먹이꾼와(과) 바퀴포획자을(를) 처치한다. 보상: 배달이 열린다.
+KO	q19	부상자들을 위한 연고
+KO	qh19	노래 부르는 자들에서. 셰르마이(가) 백색 병동 동쪽의 방에 갇혀 있다: 매복에서 살아남는다. · 보상: 실타래 조각
+KO	q20	방랑하는 장사꾼
+KO	qh20	주빌라나은(는) 합창의 방 서쪽에 있다: 주변의 적을 처치한다. 보상: 노래 부르는 자들에서 상점을 연다.
+KO	q21	길 잃은 장사꾼
+KO	qh21	노래 부르는 자들 소원 5개(노래 부르는 자들 보강하기 포함) 후, 페이 털 망토이(가) 있을 때. 보존실 남동쪽에 있다: 적의 물결을 버틴다. 보상: 주빌라나이(가) 더 많이 판다.
+KO	q22	부활의 의식
+KO	qh22	폴립의 의식 후 뒤틀린 싹을(를) 가지고 갑목의 숲의 회색 뿌리에게 말을 건다. 보상: 저주받은 문장과 갑목의 숲와(과) 골수 사이의 통로.
+KO	q23	기생충 제거 수술
+KO	qh23	부활의 의식 후 회색 황야의 야르나비에게 말을 건다. 죄인의 길의 크룰와(과) 벤진에게서 강철 가시을(를) 산다(160 로자리, 3막에서는 무료). 보상: 마녀 문장.
+KO	q24	팔룸의 일미
+KO	qh24	합창의 방의 머그윈. 이끼베리 스튜: 드루이드. 오래된 꿀: 크레지, 480 로자리(지하실에서 얼룩덜룩한 스카르 매복). 배달부의 베이컨: 티프와(과) 필(맞으면 상한다). 단단열매: 카라크의 모래밭의 부술 수 있는 벽 뒤. 절인 진흙구더기: 죄인의 길에서 불명예 요리사 루고리을(를) 처치한다(페이 털 망토 필요). · 보상: 창백 기름
+KO	q25	바퀴 내장
+KO	qh25	크룰와(과) 벤진이(가) 부탁한다: 죄인의 길의 진흙바퀴에게서 10개. 3막에서 사라진다. · 보상: 압정
+KO	q26	가는 핀
+KO	qh26	첫 번째 성소의 종을 울린 후. 합창의 방 서쪽과 동쪽 수직 통로의 성가대원와(과) 리드이(가) 떨어뜨린다. 던진 핀은 세지 않는다. · 보상: 무거운 묵주 목걸이
+KO	q27	성가대의 망토
+KO	qh27	노래 부르는 자들 구축하기와(과) 가는 핀 후. 성가대 도약자, 성가대 뿔머리, 성가대 비행자, 성가대 장로이(가) 떨어뜨린다. 톱니 관을(를) 쓰고 무리의 잔치이(가) 진행 중이면 대신 장기를 떨어뜨린다. · 보상: 무거운 묵주 목걸이
+KO	q28	흉포한 야수파리
+KO	qh28	흉포한 야수파리은(는) 머나먼 들판에 있다: 허물과 발톱 자국을 따라간다. · 보상: 가면 조각
+KO	q29	울부짖는 어미
+KO	qh29	노래 부르는 자들 소원 5개 후, 석판에 들어간 뒤. 점액 자국을 따라 무리어미의 구석으로 간다. · 보상: 무거운 묵주 목걸이
+KO	q30	노래 부르는 자들 구축하기
+KO	qh30	노래 부르는 자들의 관리자에게 로자리를 기부한다.
+KO	q31	노래 부르는 자들 보강하기
+KO	qh31	노래 부르는 자들 구축하기 후. 노래 부르는 자들의 관리자에게 로자리를 기부한다.
+KO	q32	뼈의 바닥 보급품
+KO	qh32	나의 실종된 형제 후 종의 심장부의 티프와(과) 필에게서 소포를 받아 해결사 플릭에게 가져간다. 맞으면 손상된다. 반복 가능. · 보상: 묵주
+KO	q33	순례자의 휴식처 보급품
+KO	qh33	티프와(과) 필이(가) 순례자의 휴식처의 모트에게 보내는 소포. 맞으면 손상된다. 반복 가능. · 보상: 묵주
+KO	q34	노래 부르는 자들 보급품
+KO	qh34	티프와(과) 필이(가) 노래 부르는 자들의 관리자에게 보내는 소포. 맞으면 손상된다. 반복 가능. · 보상: 묵주
+KO	q35	벼룩의 낙원 보급품
+KO	qh35	티프와(과) 필이(가) 벼룩의 낙원의 무슈카에게 보내는 소포. 맞으면 손상된다. 반복 가능. · 보상: 묵주
+KO	q36	여왕의 알
+KO	qh36	티프와(과) 필의 알을 죄인의 길의 스틱스에게 가져간다. 4번만 맞아도 버티지 못한다. 반복 가능. · 보상: 묵주
+KO	q37	칠용 액체
+KO	qh37	여왕의 알 후, 페이 털 망토이(가) 있을 때. 페이 산지의 가면 제작자에게 가져간다. 3번만 맞아도 버티지 못한다. 반복 가능. · 보상: 묵주
+KO	q38	흔적의 끝
+KO	qh38	샤크라에게서 지도를 모두 사고 페이 털 망토와(과) 선율 2개를 가진 후(또는 위대한 그롤을(를) 처치한 후) 종의 심장부의 소원의 벽에서. 고리를 따라 담즙의 늪 북동쪽 동굴로 가서 바늘의 선율을(를) 연주한다. · 보상: 투척 고리
+KO	q39	최후의 관객
+KO	qh39	톱니심장, 지휘자의 선율, 노래 부르는 자들 소원 2개가 필요하다. 왕의 궁정의 작은 방에서 시작한다: 합창의 방의 표식을 따라가 두 번째 파수병을(를) 처치한다. · 보상: 결속의 비축구
+KO	q40	실크와 영혼
+KO	qh40	많은 소원, 페이 털 망토, 종의 집 열쇠, 레이스 처치 후 관리자이(가) 준다. 여인의 영혼, 은둔자의 영혼, 추적자의 영혼와(과) 도구 덫 설치기을(를) 얻는다. 보상: 엔딩과 3막 진입.
+KO	q41	희망의 상징
+KO	qh41	성채에 도착한 후. 뼈의 바닥의 해결사 플릭에게 기부한다. 동상도 세워진다. · 보상: 호넷 조각상
+KO	q42	마지막 결의
+KO	qh42	집중 타격이(가) 있을 때. 핀의 여인은(는) 페이 산지의 폭풍 쪽에 있다: 쳐서 깨운 뒤 처치한다. · 보상: 핀 배지
+KO	q43	고통, 비통 그리고 애통
+KO	qh43	발톱 거울와(과) 솟구치는 실크이(가) 있을 때. 속삭이는 금고 옆의 무대(으)로 돌아가 고통받는 트로비오을(를) 처치한다. · 보상: 어둠 거울
+KO	q44	영웅의 부름
+KO	qh44	풍화된 계단의 종의 길 옆에서 자자를 따라 서쪽으로 가 광기에 빠진 가몬드을(를) 처치한다. · 보상: 영웅의 증표
+KO	q45	종말의 황홀경
+KO	qh45	벼룩을 모두 구하고 벼룩 정령의 알이(가) 있을 때. 벼룩의 낙원 축제의 최고 기록을 깬다: 저글링 30, 피하기 65, 튕기기 42. · 보상: 창백 기름
+KO	q46	고급 연금술
+KO	qh46	완전히 충전한 바늘병(으)로 벌레의 길의 플라즈마화된 적을 찌른다. · 보상: 플라스미움 샘
+KO	q47	어둠의 심장
+KO	qh47	공허의 덩어리은(는) 47개 있고 12개면 충분하다. 가장 많은 곳: 합창의 방(6), 회색 황야와(과) 갑목의 숲(5), 골수(4). · 보상: 가면 조각
+KO	q48	비밀의 사냥꾼
+KO	qh48	솟구치는 실크이(가) 있고 스카르싱어 카르멜리타을(를) 만난 후. 추방자 구르은(는) 깊은 부두와(과) 머나먼 들판 사이의 종의 성소 근처에 있다: 함정에 주의. · 보상: 가면 조각
+KO	q49	런트의 잔치
+KO	qh49	무리의 잔치의 3막 버전. 장기는 같다. · 보상: 긴 발톱
+KO	q50	생존자의 야영지 보급품
+KO	qh50	티프와(과) 필이(가) 골수 생존자 야영지의 해결사 플릭에게 보내는 소포. 맞으면 손상된다. 반복 가능. · 보상: 묵주
+KO	q51	팔룸에서 제일 빠른 자
+KO	qh51	솟구치는 실크과(와) 사냥꾼의 행진로 다리 레버가 있을 때. 스위프트은(는) 머나먼 들판에 있다: 3바퀴 경주 3번. 상품: 로자리 목걸이, 야수 파편, 가면 조각. · 보상: 가면 조각
+KO	q52	시대의 소멸
+KO	qh52	솟구치는 실크이(가) 있을 때 부패한 송수로(벼룩의 낙원 위)의 석판을 읽는다. 순서대로 버섯 옆에서 바늘의 선율을(를) 연주한다: 황폐한 예배당 아래, 뼈의 바닥 위, 머나먼 들판 동쪽 끝, 정령의 덤불 아래의 회색 황야, 석판의 첫 번째 죄인 경기장 밖, 페이 산지, 경계의 동굴.
+KO	q53	사라진 신하
+KO	qh53	강철 영혼 전용. 지은(는) 풍화된 계단에 있다. 휴식처 6곳 중 3곳을 방문한다: 뼈의 바닥, 머나먼 들판, 갑목의 숲, 왕의 궁정, 카라크의 모래밭, 부패한 송수로. 그다음 지에게 돌아간다. · 보상: 성장의 돌
+KO	wishes	진행 중인 소원 ({n})
 ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
@@ -7938,6 +8919,115 @@ ZH	n368	面具碎片
 ZH	h368	火灵竹丛东侧。需要雪灵披风。
 ZH	n369	骨卷轴
 ZH	h369	火灵竹丛：长椅以东的房间。
+ZH	q0	迷途跳蚤
+ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
+ZH	q1	针匠秘油
+ZH	qh1	第一次强化织针后，由钟心镇的普林尼委托。任何苍白油都可以：地图上有，梅尔格温和蚤托邦的节庆也会给一个。 · 奖励: 已打磨织针
+ZH	q2	莓果采集
+ZH	qh2	与苔栖乡的苔藓德鲁伊交谈。苔莓长在苔藓洞穴（2个）、苔栖乡、骸底镇、骸冢、阿特拉织巢和忆廊；3个就够。 · 奖励: 德鲁伊之眼
+ZH	q3	朝圣者的衣装
+ZH	qh3	击败钟道兽后。由朝圣者敌人掉落；苔栖乡最适合。伏击战中的敌人不会掉落。 · 奖励: 念珠项链
+ZH	q4	爆燃燧甲虫
+ZH	qh4	造访灰沼或壳木林后出现。3只燧甲虫藏在髓骨洞窟：跟着它们的粪便走。 · 奖励: 忆境纪念盒
+ZH	q5	暴君讨伐
+ZH	qh5	获得蛛攀术后出现。颅骨暴君回到髓骨洞窟：击败它并拾取它的碎片。 · 奖励: 沉甸甸的念珠项链
+ZH	q6	骸底修缮
+ZH	qh6	向骸底镇的维修师 弗利克捐赠壳片。
+ZH	q7	救命桥
+ZH	qh7	向骸底镇的维修师 弗利克捐赠。奖励：一座横跨通往苔藓洞穴的洞口的桥。
+ZH	q8	纺络虫族图鉴
+ZH	qh8	由中途酒馆的努努委托：完成100条猎人日志条目。 · 奖励: 工具袋
+ZH	q9	柔韧棘芯
+ZH	qh9	由远野的织姬委托。攻击她家东边绒棘虫的尖刺。 · 奖励: 飘泊者披风
+ZH	q10	花芯仪式
+ZH	qh10	由壳木林的灰根委托。攻击壳木林的紫色花苞来获得心脏。 · 奖励: 花芯囊
+ZH	q11	炼金助手
+ZH	qh11	由沙噬虫道的奇洛托委托。3个花苞在沙噬虫道下层：使用完全蓄力的储液针管刺击。 · 奖励: 生质液瓶
+ZH	q12	失踪送货员
+ZH	qh12	击败黑寡妇后在钟心镇的祈愿墙接取。沿着蒂普的踪迹穿过壳木林，击败两只刃尾蜂。奖励：芙蕾出售更多商品。
+ZH	q13	银光铃铛
+ZH	qh13	击败黑寡妇后。钟脉隧道（钟心镇上方和下方）的虫子有时会掉落铃铛；最佳地点：钟心镇的钟道下方。磁石骰有帮助。 · 奖励: 念珠项链
+ZH	q14	清剿鸦虫
+ZH	qh14	击败黑寡妇后，与克雷吉交谈。在灰沼东部，每只鸦虫掉落1张破布皮，大乌鸦掉落2–5张。提示：长椅旁屋顶上的会重生。 · 奖励: 制作匣
+ZH	q15	重振钟心镇
+ZH	qh15	强化织针、出售一件遗物并与钟心镇的帕沃交谈后。
+ZH	q16	育巢盛宴
+ZH	qh16	腐殖渠的女猎手。烤焦的内脏：火或电（燧石板、爆燃囊、灵火提灯、电枢球）。切碎的内脏：锯齿环、机轮刃、掘洞钻、螺切刃。穿透的内脏：蜇刺碎片、长针、储液针管。第3幕前未完成则变为遗孤盛宴。 · 奖励: 长爪
+ZH	q17	钟心荣光
+ZH	qh17	重振钟心镇之后，击败机枢舞者、获得飞针冲刺或抵达圣歌盟地时。向帕沃捐赠。 · 奖励: 钟居钥匙
+ZH	q18	寻虫启事
+ZH	qh18	失踪送货员后由蒂普委托。沿着皮尔的踪迹穿过灰沼到罪途，击败蟑螂饲养员和蟑群牧者。奖励：解锁送货。
+ZH	q19	愈伤良方
+ZH	qh19	在圣歌盟地。谢尔玛被困在白愈厅东部的一个房间里：撑过伏击。 · 奖励: 灵丝轴碎片
+ZH	q20	失踪商人
+ZH	qh20	朱比拉娜在圣咏殿西部：击败她周围的敌人。奖励：她在圣歌盟地开店。
+ZH	q21	再寻商人
+ZH	qh21	完成圣歌盟地的5个心愿（包括巩固圣歌盟地）并拥有雪灵披风后。她在忆廊东南部：撑过一波波敌人。奖励：朱比拉娜出售更多商品。
+ZH	q22	重生仪式
+ZH	qh22	花芯仪式之后，带着畸芽与壳木林的灰根交谈。奖励：诅咒纹章，以及壳木林与髓骨洞窟之间的通道。
+ZH	q23	寄生手术
+ZH	qh23	重生仪式之后，与灰沼的雅纳碧交谈。向罪途的克鲁尔和班金购买钢棘（160念珠；第3幕免费）。奖励：女巫纹章。
+ZH	q24	纺络珍馐
+ZH	qh24	圣咏殿的梅尔格温。苔莓浓汤：苔藓德鲁伊。陈年蜜露：克雷吉，480念珠（地下室有白斑 斯卡尔伏击）。送货员的熏肉：蒂普和皮尔（受击会变质）。硬壳果：卡拉卡沙川的可破坏墙壁后。腌淤秽蛆：在罪途击败失格大厨 卢戈利（需要雪灵披风）。 · 奖励: 苍白油
+ZH	q25	蟑螂内脏
+ZH	qh25	由克鲁尔和班金委托：从罪途的淤秽蟑螂身上取得10个。第3幕移除。 · 奖励: 钉刺
+ZH	q26	精制刺针
+ZH	qh26	敲响始源钟殿的钟后。由圣咏殿西部及其东侧竖井的圣咏使徒和簧片战士掉落。投掷出的针不算。 · 奖励: 沉甸甸的念珠项链
+ZH	q27	圣咏披风
+ZH	qh27	建设圣歌盟地和精制刺针之后。由圣咏扑袭者、圣咏尖角虫、圣咏飞虫和圣咏长老掉落。使用锯齿环且育巢盛宴进行中时，改为掉落器官。 · 奖励: 沉甸甸的念珠项链
+ZH	q28	残暴的兽蝇
+ZH	qh28	残暴的兽蝇在远野：跟着它蜕下的壳和爪痕走。 · 奖励: 面具碎片
+ZH	q29	哀嚎母体
+ZH	qh29	完成圣歌盟地的5个心愿并进入罪石牢狱后。沿着黏液痕迹前往育母的壁龛。 · 奖励: 沉甸甸的念珠项链
+ZH	q30	建设圣歌盟地
+ZH	qh30	向圣歌盟地的看守者捐赠念珠。
+ZH	q31	巩固圣歌盟地
+ZH	qh31	建设圣歌盟地之后。向圣歌盟地的看守者捐赠念珠。
+ZH	q32	骸底镇补给
+ZH	qh32	寻虫启事之后，在钟心镇从蒂普和皮尔处领取包裹并送给维修师 弗利克。受击会损坏。可重复。 · 奖励: 念珠
+ZH	q33	朝圣者憩所补给
+ZH	qh33	蒂普和皮尔送给朝圣者憩所的莫特的包裹。受击会损坏。可重复。 · 奖励: 念珠
+ZH	q34	圣歌盟地补给
+ZH	qh34	蒂普和皮尔送给圣歌盟地的看守者的包裹。受击会损坏。可重复。 · 奖励: 念珠
+ZH	q35	蚤托邦补给
+ZH	qh35	蒂普和皮尔送给蚤托邦的穆什卡的包裹。受击会损坏。可重复。 · 奖励: 念珠
+ZH	q36	女王之卵
+ZH	qh36	把蒂普和皮尔的蛋送给罪途的斯堤克斯。它只能承受4次攻击。可重复。 · 奖励: 念珠
+ZH	q37	液状漆
+ZH	qh37	女王之卵之后且拥有雪灵披风。送到雪灵山的面具制作师处；只能承受3次攻击。可重复。 · 奖励: 念珠
+ZH	q38	终迹
+ZH	qh38	从沙克拉处买下所有地图、拥有雪灵披风和2段旋律后（或击败伟大的格洛后），在钟心镇的祈愿墙接取。沿着圆环前往腐汁泽东北部的洞穴，演奏织忆弦针。 · 奖励: 投掷环
+ZH	q39	最终会面
+ZH	qh39	需要机心、指挥家的旋律和圣歌盟地的2个心愿。从高庭的一个小房间开始；沿着标记穿过圣咏殿，击败次席戍卫。 · 奖励: 储备缚丝
+ZH	q40	灵丝与灵魂
+ZH	qh40	完成许多心愿、拥有雪灵披风和钟居钥匙并击败蕾丝后，由看守者给予。取得侍女之魂、隐者之魂、追寻者之魂和工具陷阱设置器。奖励：一个结局和进入第3幕。
+ZH	q41	希望丰碑
+ZH	qh41	抵达城塞后。向骸底镇的维修师 弗利克捐赠；还会立起一座雕像。 · 奖励: 大黄蜂雕像
+ZH	q42	针锋对决
+ZH	qh42	拥有蓄力斩时。针姬在雪灵山的风暴侧：攻击她将其唤醒，然后击败她。 · 奖励: 针徽
+ZH	q43	苦痛巡礼
+ZH	qh43	拥有爪镜和灵丝升腾时。回到低语书库旁的剧台，击败痛苦的特罗比奥。 · 奖励: 黑色爪镜
+ZH	q44	英雄的呼唤
+ZH	qh44	在风蚀长阶的钟道旁，跟着扎扎向西走，击败失心加蒙德。 · 奖励: 英雄忆痕
+ZH	q45	终幕狂欢
+ZH	qh45	救出所有跳蚤并拥有蚤母卵后。打破蚤托邦节庆的最高纪录：杂耍30、闪避65、弹跳42。 · 奖励: 苍白油
+ZH	q46	高阶炼金
+ZH	qh46	用完全蓄力的储液针管刺击沙噬虫道中等离子化的敌人。 · 奖励: 生质液腺
+ZH	q47	暗蚀之心
+ZH	qh47	共有47个虚空聚合体，12个就够。最多的是圣咏殿（6）、灰沼和壳木林（5）以及髓骨洞窟（4）。 · 奖励: 面具碎片
+ZH	q48	隐秘猎手
+ZH	qh48	拥有灵丝升腾且见过斯卡尔歌后 卡梅莉塔后。被放逐的格尔在深坞与远野之间的钟殿附近；小心陷阱。 · 奖励: 面具碎片
+ZH	q49	遗孤盛宴
+ZH	qh49	育巢盛宴的第3幕版本，器官相同。 · 奖励: 长爪
+ZH	q50	幸存者营地补给
+ZH	qh50	蒂普和皮尔送给髓骨洞窟幸存者营地的维修师 弗利克的包裹。受击会损坏。可重复。 · 奖励: 念珠
+ZH	q51	纺络竞速冠军
+ZH	qh51	拥有灵丝升腾并拉下猎者小径的桥梁拉杆后。斯威夫特在远野：3场比赛，每场3圈。奖品：念珠项链、野兽碎片和面具碎片。 · 奖励: 面具碎片
+ZH	q52	时代的终结
+ZH	qh52	拥有灵丝升腾后，阅读腐殖渠（蚤托邦上方）的石板。按顺序在蘑菇旁演奏织忆弦针：颓败教堂下方、骸底镇上方、远野东端、火灵竹丛下方的灰沼、罪石牢狱中原初罪者竞技场外、雪灵山和边陲岩洞。
+ZH	q53	失踪侍从
+ZH	qh53	仅限钢铁之魂。梓在风蚀长阶。造访6处休憩地中的3处：骸底镇、远野、壳木林、高庭、卡拉卡沙川和腐殖渠；然后回到梓处。 · 奖励: 生衍石
+ZH	wishes	进行中的愿望（{n}）
 ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
@@ -8732,6 +9822,115 @@ ZH_TW	n368	面具碎片
 ZH_TW	h368	火靈竹叢東側。需要雪靈斗篷。
 ZH_TW	n369	骸骨卷軸
 ZH_TW	h369	火靈竹叢：長椅以東的房間。
+ZH_TW	q0	迷途跳蚤
+ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
+ZH_TW	q1	針匠祕油
+ZH_TW	qh1	第一次強化織針後，由鐘心鎮的普林尼委託。任何蒼白油都可以：地圖上有，梅爾格溫和蚤托邦的節慶也會給一個。 · 獎勵: 已打磨織針
+ZH_TW	q2	苔蘚漿果採集
+ZH_TW	qh2	與苔棲鄉的苔蘚德魯伊交談。苔莓長在苔蘚洞窟（2個）、苔棲鄉、骸底鎮、骸骨墓地、阿特拉織巢和銘錄館；3個就夠。 · 獎勵: 德魯伊之眼
+ZH_TW	q3	朝聖者的衣裝
+ZH_TW	qh3	擊敗鐘道獸後。由朝聖者敵人掉落；苔棲鄉最適合。伏擊戰中的敵人不會掉落。 · 獎勵: 念珠項鍊
+ZH_TW	q4	爆燃燧甲蟲
+ZH_TW	qh4	造訪灰沼或殼木林後出現。3隻燧甲蟲藏在骨髓地基：跟著牠們的糞便走。 · 獎勵: 回憶掛墜盒
+ZH_TW	q5	暴君討伐
+ZH_TW	qh5	獲得蛛攀術後出現。顱骨暴君回到骨髓地基：擊敗牠並拾取牠的碎片。 · 獎勵: 沉甸甸的念珠項鍊
+ZH_TW	q6	骸底鎮修繕
+ZH_TW	qh6	向骸底鎮的維修師 弗利克捐贈殼片。
+ZH_TW	q7	救命大橋
+ZH_TW	qh7	向骸底鎮的維修師 弗利克捐贈。獎勵：一座橫跨通往苔蘚洞窟的洞口的橋。
+ZH_TW	q8	紡絡蟲族圖鑑
+ZH_TW	qh8	由中途酒館的努努委託：完成100條獵人日誌條目。 · 獎勵: 工具袋
+ZH_TW	q9	柔韌棘刺芯
+ZH_TW	qh9	由遠野的縫紉娘委託。攻擊她家東邊絨棘蟲的尖刺。 · 獎勵: 飄泊者斗篷
+ZH_TW	q10	花芯儀式
+ZH_TW	qh10	由殼木林的灰根委託。攻擊殼木林的紫色花苞來獲得心臟。 · 獎勵: 花芯囊
+ZH_TW	q11	煉金助手
+ZH_TW	qh11	由蠕蟲甬道的奇洛托委託。3個花苞在蠕蟲甬道下層：使用完全蓄力的儲液針管刺擊。 · 獎勵: 原質液瓶
+ZH_TW	q12	失蹤送貨員
+ZH_TW	qh12	擊敗殉道寡婦後在鐘心鎮的祈願牆接取。沿著蒂普的蹤跡穿過殼木林，擊敗兩隻刃尾蜂。獎勵：芙蕾出售更多商品。
+ZH_TW	q13	銀色鈴鐺
+ZH_TW	qh13	擊敗殉道寡婦後。鐘脈隧道（鐘心鎮上方和下方）的蟲子有時會掉落鈴鐺；最佳地點：鐘心鎮的鐘道下方。磁石骰子有幫助。 · 獎勵: 念珠項鍊
+ZH_TW	q14	清剿鴉蟲
+ZH_TW	qh14	擊敗殉道寡婦後，與克雷吉交談。在灰沼東部，每隻鴉蟲掉落1張破布皮，大烏鴉掉落2–5張。提示：長椅旁屋頂上的會重生。 · 獎勵: 製作匣
+ZH_TW	q15	重振鐘心鎮
+ZH_TW	qh15	強化織針、出售一件遺物並與鐘心鎮的帕沃交談後。
+ZH_TW	q16	育巢盛宴
+ZH_TW	qh16	腐敗溝渠的女獵手。炙烤內臟：火或電（燧石板、爆彈囊、靈火提燈、電樞球）。切碎內臟：鋸齒環、機輪刃、掘洞鑽、螺切刃。穿透內臟：蜇刺碎片、長針、儲液針管。第3幕前未完成則變為遺孤盛宴。 · 獎勵: 長爪
+ZH_TW	q17	鐘心榮光
+ZH_TW	qh17	重振鐘心鎮之後，擊敗機樞舞者、獲得飛針衝刺或抵達聖歌飛地時。向帕沃捐贈。 · 獎勵: 鐘屋鑰匙
+ZH_TW	q18	失蹤兄弟
+ZH_TW	qh18	失蹤送貨員後由蒂普委託。沿著皮爾的蹤跡穿過灰沼到罪途，擊敗蟑螂飼養員和蟑螂牧者。獎勵：解鎖送貨。
+ZH_TW	q19	癒傷良方
+ZH_TW	qh19	在聖歌飛地。謝爾瑪被困在白色療養所東部的一個房間裡：撐過伏擊。 · 獎勵: 靈絲軸碎片
+ZH_TW	q20	迷途商販
+ZH_TW	qh20	朱比拉娜在聖詠殿西部：擊敗她周圍的敵人。獎勵：她在聖歌飛地開店。
+ZH_TW	q21	再尋商販
+ZH_TW	qh21	完成聖歌飛地的5個心願（包括鞏固聖歌飛地）並擁有雪靈斗篷後。她在銘錄館東南部：撐過一波波敵人。獎勵：朱比拉娜出售更多商品。
+ZH_TW	q22	重生儀式
+ZH_TW	qh22	花芯儀式之後，帶著畸芽與殼木林的灰根交談。獎勵：詛咒紋章，以及殼木林與骨髓地基之間的通道。
+ZH_TW	q23	寄生手術
+ZH_TW	qh23	重生儀式之後，與灰沼的雅納碧交談。向罪途的克魯爾和班金購買鋼棘（160念珠；第3幕免費）。獎勵：女巫紋章。
+ZH_TW	q24	紡絡珍饈
+ZH_TW	qh24	聖詠殿的梅爾格溫。苔蘚漿果濃湯：苔蘚德魯伊。陳年蜜露：克雷吉，480念珠（地下室有白斑 斯卡爾伏擊）。送貨員的燻肉：蒂普和皮爾（受擊會變質）。硬殼果：卡拉克沙地的可破壞牆壁後。醃製泥蛆：在罪途擊敗失格大廚盧戈利（需要雪靈斗篷）。 · 獎勵: 蒼白油
+ZH_TW	q25	蟑螂內臟
+ZH_TW	qh25	由克魯爾和班金委託：從罪途的淤泥蟑螂身上取得10個。第3幕移除。 · 獎勵: 釘刺
+ZH_TW	q26	精製刺針
+ZH_TW	qh26	敲響原初鐘殿的鐘後。由聖詠殿西部及其東側豎井的聖詠使徒和簧舌戰士掉落。投擲出的針不算。 · 獎勵: 沉甸甸的念珠項鍊
+ZH_TW	q27	聖詠斗篷
+ZH_TW	qh27	建設聖歌飛地和精製刺針之後。由聖詠撲襲者、聖詠尖角蟲、聖詠飛蟲和聖詠長老掉落。使用鋸齒環且育巢盛宴進行中時，改為掉落器官。 · 獎勵: 沉甸甸的念珠項鍊
+ZH_TW	q28	殘暴的獸虻
+ZH_TW	qh28	殘暴的獸虻在遠野：跟著牠蛻下的殼和爪痕走。 · 獎勵: 面具碎片
+ZH_TW	q29	哀嚎母體
+ZH_TW	qh29	完成聖歌飛地的5個心願並進入罪石牢獄後。沿著黏液痕跡前往育母的壁龕。 · 獎勵: 沉甸甸的念珠項鍊
+ZH_TW	q30	建設聖歌飛地
+ZH_TW	qh30	向聖歌飛地的看守者捐贈念珠。
+ZH_TW	q31	鞏固聖歌飛地
+ZH_TW	qh31	建設聖歌飛地之後。向聖歌飛地的看守者捐贈念珠。
+ZH_TW	q32	骸底鎮補給
+ZH_TW	qh32	失蹤兄弟之後，在鐘心鎮從蒂普和皮爾處領取包裹並送給維修師 弗利克。受擊會損壞。可重複。 · 獎勵: 念珠
+ZH_TW	q33	朝聖者憩所補給
+ZH_TW	qh33	蒂普和皮爾送給朝聖者憩所的莫特的包裹。受擊會損壞。可重複。 · 獎勵: 念珠
+ZH_TW	q34	聖歌飛地補給
+ZH_TW	qh34	蒂普和皮爾送給聖歌飛地的看守者的包裹。受擊會損壞。可重複。 · 獎勵: 念珠
+ZH_TW	q35	蚤托邦補給
+ZH_TW	qh35	蒂普和皮爾送給蚤托邦的穆什卡的包裹。受擊會損壞。可重複。 · 獎勵: 念珠
+ZH_TW	q36	女王之卵
+ZH_TW	qh36	把蒂普和皮爾的蛋送給罪途的斯堤克斯。牠只能承受4次攻擊。可重複。 · 獎勵: 念珠
+ZH_TW	q37	漆罐
+ZH_TW	qh37	女王之卵之後且擁有雪靈斗篷。送到雪靈山的面具師處；只能承受3次攻擊。可重複。 · 獎勵: 念珠
+ZH_TW	q38	蹤跡的盡頭
+ZH_TW	qh38	從沙克拉處買下所有地圖、擁有雪靈斗篷和2段旋律後（或擊敗格洛大酋長後），在鐘心鎮的祈願牆接取。沿著圓環前往腐汁澤東北部的洞穴，演奏織憶弦針。 · 獎勵: 投擲環
+ZH_TW	q39	最終會面
+ZH_TW	qh39	需要機心、指揮家的旋律和聖歌飛地的2個心願。從高庭的一個小房間開始；沿著標記穿過聖詠殿，擊敗第二戍衛。 · 獎勵: 儲備縛絲
+ZH_TW	q40	靈絲與靈魂
+ZH_TW	qh40	完成許多心願、擁有雪靈斗篷和鐘屋鑰匙並擊敗蕾絲後，由看守者給予。取得嬤嬤之魂、隱士之魂、追尋者之魂和工具陷阱機關。獎勵：一個結局和進入第3幕。
+ZH_TW	q41	希望之碑
+ZH_TW	qh41	抵達城塞後。向骸底鎮的維修師 弗利克捐贈；還會立起一座雕像。 · 獎勵: 大黃蜂雕像
+ZH_TW	q42	針鋒對決
+ZH_TW	qh42	擁有蓄力斬時。御針女侍在雪靈山的風暴側：攻擊她將其喚醒，然後擊敗她。 · 獎勵: 刺針徽記
+ZH_TW	q43	苦痛巡禮
+ZH_TW	qh43	擁有爪鏡和靈絲升騰時。回到低語書庫旁的劇台，擊敗苦痛的特羅比奧。 · 獎勵: 黑色爪鏡
+ZH_TW	q44	英雄的呼喚
+ZH_TW	qh44	在風蝕長階的鐘道旁，跟著扎扎向西走，擊敗失心加蒙德。 · 獎勵: 英雄紀念章
+ZH_TW	q45	末日狂歡
+ZH_TW	qh45	救出所有跳蚤並擁有蚤母之卵後。打破蚤托邦節慶的最高紀錄：雜耍30、閃避65、彈跳42。 · 獎勵: 蒼白油
+ZH_TW	q46	高階煉金
+ZH_TW	qh46	用完全蓄力的儲液針管刺擊蠕蟲甬道中電漿化的敵人。 · 獎勵: 原質液腺
+ZH_TW	q47	暗蝕之心
+ZH_TW	qh47	共有47個虛空聚合體，12個就夠。最多的是聖詠殿（6）、灰沼和殼木林（5）以及骨髓地基（4）。 · 獎勵: 面具碎片
+ZH_TW	q48	隱祕獵手
+ZH_TW	qh48	擁有靈絲升騰且見過斯卡爾歌后 卡梅莉塔後。被放逐的格爾在深塢與遠野之間的鐘殿附近；小心陷阱。 · 獎勵: 面具碎片
+ZH_TW	q49	遺孤盛宴
+ZH_TW	qh49	育巢盛宴的第3幕版本，器官相同。 · 獎勵: 長爪
+ZH_TW	q50	倖存者營地補給
+ZH_TW	qh50	蒂普和皮爾送給骨髓地基倖存者營地的維修師 弗利克的包裹。受擊會損壞。可重複。 · 獎勵: 念珠
+ZH_TW	q51	紡絡競速冠軍
+ZH_TW	qh51	擁有靈絲升騰並拉下獵手的行軍道的橋梁拉桿後。史威夫特在遠野：3場比賽，每場3圈。獎品：念珠項鍊、野獸碎片和面具碎片。 · 獎勵: 面具碎片
+ZH_TW	q52	時代的終結
+ZH_TW	qh52	擁有靈絲升騰後，閱讀腐敗溝渠（蚤托邦上方）的石板。按順序在蘑菇旁演奏織憶弦針：頹敗教堂下方、骸底鎮上方、遠野東端、火靈竹叢下方的灰沼、罪石牢獄中最初罪徒競技場外、雪靈山和邊陲洞窟。
+ZH_TW	q53	失蹤僕從
+ZH_TW	qh53	僅限鋼鐵之魂。梓在風蝕長階。造訪6處休憩地中的3處：骸底鎮、遠野、殼木林、高庭、卡拉克沙地和腐敗溝渠；然後回到梓處。 · 獎勵: 生衍石
+ZH_TW	wishes	進行中的願望（{n}）
 *	i0	Memento Surface
 *	i1	Ancient Egg Abyss Middle
 *	i2	Ability Super Jump
@@ -8937,6 +10136,7 @@ ZH_TW	h369	火靈竹叢：長椅以東的房間。
 *	i203	Rosary_Set_Huge_White
 *	i204	Rosary Cannon
 *	i205	pin_bench
+*	i206	Cogwork Flier
 *	i207	Psalm Cylinder Hang
 *	i208	Weaver Record Conductor
 *	i209	Melody Conductor
@@ -9097,5 +10297,66 @@ ZH_TW	h369	火靈竹叢：長椅以東的房間。
 *	i364	Witch
 *	i365	pin_bench
 *	i366	Tool Metal
+*	i367	Pimpilo
 *	i368	Heart Piece
 *	i369	Bone Record Wisp Top
+*	qs0	Save the Fleas Pre|Save the Fleas
+*	qs1	A Pinsmiths Tools
+*	qi1	214
+*	qs2	Mossberry Collection Pre|Mossberry Collection 1
+*	qs3	Pilgrim Rags
+*	qs4	Rock Rollers
+*	qs5	Skull King
+*	qi5	82
+*	qs6	Building Materials
+*	qs7	Building Materials (Bridge)
+*	qs8	Journal
+*	qs9	Brolly Get
+*	qs10	Shell Flowers
+*	qs11	Extractor Blue
+*	qs12	Save Courier Short
+*	qs13	Shiny Bell Goomba
+*	qs14	Crow Feathers Pre|Crow Feathers
+*	qs15	Belltown House Start
+*	qs16	Huntress Quest
+*	qs17	Belltown House Mid
+*	qs18	Save Courier Tall
+*	qs19	Save Sherma
+*	qs20	Save City Merchant
+*	qs21	Save City Merchant Bridge
+*	qs22	Wood Witch Curse
+*	qs23	Doctor Curse Cure
+*	qs24	Great Gourmand
+*	qi24	11,142,180
+*	qs25	Roach Killing
+*	qs26	Fine Pins
+*	qs27	Song Pilgrim Cloaks
+*	qs28	Beastfly Hunt
+*	qs29	Broodmother Hunt
+*	qi29	297
+*	qs30	Songclave Donation 1
+*	qs31	Songclave Donation 2
+*	qs32	Courier Delivery Bonebottom
+*	qs33	Courier Delivery Pilgrims Rest
+*	qs34	Courier Delivery Songclave
+*	qs35	Courier Delivery Fleatopia
+*	qs36	Courier Delivery Dustpens Slave
+*	qs37	Courier Delivery Mask Maker
+*	qs38	Shakra Final Quest
+*	qs39	Song Knight
+*	qs40	Soul Snare Pre|Soul Snare
+*	qi40	270
+*	qs41	Building Materials (Statue)
+*	qs42	Pinstress Battle Pre|Pinstress Battle
+*	qs43	Tormented Trobbio
+*	qs44	Garmond Black Threaded
+*	qs45	Flea Games Pre|Flea Games
+*	qs46	Extractor Blue Worms
+*	qs47	Destroy Thread Cores
+*	qs48	Ant Trapper
+*	qi48	99
+*	qs49	Huntress Quest Runt
+*	qs50	Courier Delivery Fixer
+*	qs51	Sprintmaster Pre|Sprintmaster Race
+*	qs52	Mr Mushroom
+*	qs53	Steel Sentinel|Steel Sentinel Pt2

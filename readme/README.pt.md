@@ -48,6 +48,7 @@
 - **Todos os colecionáveis do 100%:** Fragmentos de máscara, Fragmentos de carretel, Pulgas perdidas, Ferramentas, Brasões, Habilidades, Corações de seda, Medalhões, Relíquias, Lembranças, Mapas, Metal de criação, Óleo pálido, Chaves.
 - **O mapa e os ícones do próprio jogo:** cada sala desenhada como no jogo, cada item com seu ícone. As posições vêm dos arquivos do jogo, não de wikis.
 - **Como conseguir cada um:** chefe, arena ou jaula, habilidades necessárias, itens só do Ato 3 e outras condições; e uma aba Lojas com o que cada vendedor vende e o preço.
+- **Todos os desejos (missões secundárias)** em uma aba Desejos: quem os dá, ato e requisitos, onde achar o que pedem e a recompensa.
 - **Nos 11 idiomas do jogo**, com os nomes oficiais de itens, áreas e personagens.
 - **Progresso salvo** no navegador, com exportar e importar. Instalável como app; funciona offline.
 - **Mod para o jogo (BepInEx 5):** os mesmos ícones no mapa do Silksong, itens coletados ocultos sozinhos lendo o seu save, e **F9** lista o que ainda falta na sua área.
@@ -69,7 +70,7 @@ O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pu
 - **F6**: mostra ou oculta todos os marcadores do mod.
 - **F7**: mostra também os extras que não são necessários para os 100%: bancos, esconderijos de rosários, fragmentos de carapaça, estações da Via Campanária, Shakra (a vendedora de mapas) e itens de missões. Pressione de novo para ocultá-los.
 - **F8**: grava em `Player.log` um diagnóstico com os marcadores visíveis. Só serve para relatar um bug.
-- **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar.
+- **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar. Abaixo, os desejos em andamento, com uma dica e a recompensa; os itens que eles pedem também aparecem no mapa enquanto estão em andamento.
 - **F10**: mostra também o que falta em salas ainda não descobertas (normalmente um item aparece quando a sala dele já está no seu mapa). O que você já tem nunca aparece. Desliga toda vez que você abre o jogo.
 
 ## Limitações conhecidas
@@ -100,7 +101,7 @@ Regenerar os dados:
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 

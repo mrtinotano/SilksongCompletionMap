@@ -48,6 +48,7 @@
 - **Todos los coleccionables del 100%:** Fragmentos de máscara, Fragmentos de carrete, Pulgas perdidas, Herramientas, Emblemas, Habilidades, Corazones de seda, Medallones, Reliquias, Recuerdos, Mapas, Metal de fabricación, Aceite pálido, Llaves.
 - **El mapa y los iconos del propio juego:** cada sala dibujada como en el juego y cada objeto con su icono. Las posiciones salen de los archivos del juego, no de wikis.
 - **Cómo conseguir cada uno:** jefe, arena o jaula, habilidades necesarias, objetos solo del Acto 3 y otras condiciones; y una pestaña de Tiendas con lo que vende cada vendedor y su precio.
+- **Todos los deseos (misiones secundarias)** en una pestaña de Deseos: quién los da, acto y requisitos, dónde está lo que piden y la recompensa.
 - **En los 11 idiomas del juego**, con los nombres oficiales de objetos, zonas y personajes.
 - **Progreso guardado** en el navegador, con exportar e importar. Instalable como app; funciona sin conexión.
 - **Mod para el juego (BepInEx 5):** los mismos iconos en el mapa de Silksong, lo recogido se oculta solo leyendo tu partida, y **F9** lista lo que te falta en tu zona.
@@ -69,7 +70,7 @@ Lo que ya tienes se oculta solo: el mod lee tu partida (banderas de sala, pulgas
 - **F6**: muestra u oculta todos los marcadores del mod.
 - **F7**: muestra también los extras que no hacen falta para el 100%: bancos, alijos de rosarios, fragmentos de coraza, estaciones de la Vía Campana, Shakra (la vendedora de mapas) y objetos de misiones. Púlsala otra vez para ocultarlos.
 - **F8**: escribe un diagnóstico en `Player.log` con los marcadores visibles. Solo sirve para informar de un fallo.
-- **F9**: abre un panel con lo que te falta en la zona en la que estás y cómo conseguir cada cosa. Púlsala otra vez para cerrarlo.
+- **F9**: abre un panel con lo que te falta en la zona en la que estás y cómo conseguir cada cosa. Púlsala otra vez para cerrarlo. Debajo, los deseos que tienes en curso, con un consejo y su recompensa; los objetos que piden también salen en el mapa mientras están en curso.
 - **F10**: muestra también lo que te falta en salas que aún no has descubierto (normalmente algo aparece cuando su sala ya está en tu mapa). Lo que ya tienes no sale nunca. Se desactiva cada vez que abres el juego.
 
 ## Limitaciones conocidas
@@ -100,7 +101,7 @@ Regenerar los datos:
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
 python index_assets.py; python extract.py; python mapx.py
-python build_data.py .; python shops.py .
+python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```
 
