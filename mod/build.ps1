@@ -11,7 +11,7 @@ if (-not (Test-Path $bep)) {
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
 }
 $refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","UnityEngine.ImageConversionModule","TeamCherry.SharedUtils","TeamCherry.Localization","Assembly-CSharp" | % { "/r:$m\$_.dll" }
-& $csc /nologo /noconfig /nostdlib /optimize /target:library /out:"$out\Silksong100Map.dll" @refs "/r:$bep" "$PSScriptRoot\Silksong100Map.cs"
+& $csc /nologo /noconfig /nostdlib /optimize /target:library /out:"$out\Silksong100Map.dll" @refs "/r:$bep" "/r:$Game\BepInEx\core\0Harmony.dll" "$PSScriptRoot\Silksong100Map.cs"
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
 Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv","$PSScriptRoot\texts.tsv" $out
 # the web's icons, for markers whose item has no sprite in the game

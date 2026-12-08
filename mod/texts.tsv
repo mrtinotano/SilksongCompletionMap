@@ -940,6 +940,7 @@ ES	s36	Metal artesano · Pebb · 60 rosarios
 ES	s37	Broche de magnetita · Pebb · 120 rosarios
 ES	s38	Fragmento de máscara · Pebb · 300 rosarios
 ES	s39	Brújula · Shakra · 70 rosarios
+ES	progress	Progreso: {p}
 ES	shop	En tienda ({n})
 ES	wishes	Deseos en curso ({n})
 ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
@@ -1886,6 +1887,7 @@ EN	s36	Craftmetal · Pebb · 60 rosaries
 EN	s37	Magnetite Brooch · Pebb · 120 rosaries
 EN	s38	Mask Shard · Pebb · 300 rosaries
 EN	s39	Compass · Shakra · 70 rosaries
+EN	progress	Completion: {p}
 EN	shop	In shops ({n})
 EN	wishes	Wishes in progress ({n})
 EN	f10on	F10: also showing rooms you have not discovered yet (on)
@@ -2832,6 +2834,7 @@ FR	s36	Métal artisanal · Pebb · 60 chapelets
 FR	s37	Broche magnétite · Pebb · 120 chapelets
 FR	s38	Fragment de masque · Pebb · 300 chapelets
 FR	s39	Boussole · Shakra · 70 chapelets
+FR	progress	Progression : {p}
 FR	shop	En boutique ({n})
 FR	wishes	Vœux en cours ({n})
 FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
@@ -3778,6 +3781,7 @@ DE	s36	Fertigungsmetall · Pebb · 60 Rosenkränze
 DE	s37	Magnetit-Brosche · Pebb · 120 Rosenkränze
 DE	s38	Maskenscherbe · Pebb · 300 Rosenkränze
 DE	s39	Kompass · Shakra · 70 Rosenkränze
+DE	progress	Fortschritt: {p}
 DE	shop	Im Laden ({n})
 DE	wishes	Laufende Wünsche ({n})
 DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
@@ -4724,6 +4728,7 @@ IT	s36	Metallo artigiano · Pebb · 60 rosari
 IT	s37	Spilla di magnetite · Pebb · 120 rosari
 IT	s38	Frammento di maschera · Pebb · 300 rosari
 IT	s39	Bussola · Shakra · 70 rosari
+IT	progress	Completamento: {p}
 IT	shop	Nei negozi ({n})
 IT	wishes	Desideri in corso ({n})
 IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
@@ -5670,6 +5675,7 @@ PT	s36	Metal Artesanal · Pebb · 60 rosários
 PT	s37	Broche de Magnetita · Pebb · 120 rosários
 PT	s38	Fragmento de Máscara · Pebb · 300 rosários
 PT	s39	Bússola · Shakra · 70 rosários
+PT	progress	Progresso: {p}
 PT	shop	Nas lojas ({n})
 PT	wishes	Desejos em andamento ({n})
 PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
@@ -6616,6 +6622,7 @@ RU	s36	Ремесленный металл · Пебб · 60 чётки
 RU	s37	Магнетитовая брошь · Пебб · 120 чётки
 RU	s38	Обломок маски · Пебб · 300 чётки
 RU	s39	Компас · Шакра · 70 чётки
+RU	progress	Прогресс: {p}
 RU	shop	В лавках ({n})
 RU	wishes	Желания в процессе ({n})
 RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
@@ -7562,6 +7569,7 @@ JA	s36	素材金属 · ペブ · 60 ロザリオ
 JA	s37	マグネタイトの ブローチ · ペブ · 120 ロザリオ
 JA	s38	仮面の破片 · ペブ · 300 ロザリオ
 JA	s39	コンパス · シャクラ · 70 ロザリオ
+JA	progress	達成率: {p}
 JA	shop	ショップ ({n})
 JA	wishes	進行中の願い（{n}）
 JA	f10on	F10：未発見の部屋も表示中（オン）
@@ -8508,6 +8516,7 @@ KO	s36	제작금속 · 펩 · 60 묵주
 KO	s37	자철석 브로치 · 펩 · 120 묵주
 KO	s38	가면 조각 · 펩 · 300 묵주
 KO	s39	나침반 · 샤크라 · 70 묵주
+KO	progress	달성률: {p}
 KO	shop	상점 ({n})
 KO	wishes	진행 중인 소원 ({n})
 KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
@@ -9454,6 +9463,7 @@ ZH	s36	制造金属 · 佩珀 · 60 念珠
 ZH	s37	磁石胸针 · 佩珀 · 120 念珠
 ZH	s38	面具碎片 · 佩珀 · 300 念珠
 ZH	s39	罗盘 · 沙克拉 · 70 念珠
+ZH	progress	完成度：{p}
 ZH	shop	商店 ({n})
 ZH	wishes	进行中的愿望（{n}）
 ZH	f10on	F10：同时显示尚未发现的房间（开）
@@ -10400,6 +10410,7 @@ ZH_TW	s36	工匠金屬 · 佩珀 · 60 念珠
 ZH_TW	s37	磁石胸針 · 佩珀 · 120 念珠
 ZH_TW	s38	面具碎片 · 佩珀 · 300 念珠
 ZH_TW	s39	羅盤 · 沙克拉 · 70 念珠
+ZH_TW	progress	完成度：{p}
 ZH_TW	shop	商店 ({n})
 ZH_TW	wishes	進行中的願望（{n}）
 ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）

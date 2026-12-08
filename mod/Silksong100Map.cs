@@ -7,9 +7,10 @@ using System.Globalization;
 using System.IO;
 using System.Reflection;
 using BepInEx;
+using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.3")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.4")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -48,10 +49,20 @@ public class Silksong100Map : BaseUnityPlugin
     readonly HashSet<int> wishItems = new HashSet<int>(), activeItems = new HashSet<int>();
     HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
     float nextSearch, nextRefresh;
+    Vector3 lastScale; bool zoomed;
+    float percent = -1;  // the game's own completion %, as on the save file screen
     Vector2 scroll;
 
     void Awake()
     {
+        // The save slots show the completion % only once Farsight is built in Bellhart (SaveStats.UnlockedCompletionRate):
+        // show it always (the mod recounts it while you play, so the saved value is current).
+        try
+        {
+            new Harmony("mrtinotano.silksong100map").Patch(typeof(SaveStats).GetConstructor(new[] { typeof(PlayerData), typeof(SaveGameData) }),
+                postfix: new HarmonyMethod(typeof(Silksong100Map).GetMethod("ShowPercent", BindingFlags.Static | BindingFlags.NonPublic)));
+        }
+        catch (System.Exception e) { Debug.Log("[Silksong100Map] save slot % patch failed: " + e.Message); }
         string path = Path.Combine(Path.GetDirectoryName(typeof(Silksong100Map).Assembly.Location), "items.tsv");
         foreach (string line in File.ReadAllLines(path))
         {
@@ -97,6 +108,13 @@ public class Silksong100Map : BaseUnityPlugin
         if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
         if (Input.GetKeyDown(KeyCode.F8)) Diag();
         if (Input.GetKeyDown(KeyCode.F9)) showList = !showList;
+        // the game hides the cursor, so the panel scrolls with the wheel anywhere or PgUp / PgDn (GUI clamps the range)
+        if (showList)
+        {
+            float page = Screen.height * 0.35f;
+            scroll.y = Mathf.Max(0, scroll.y - Input.mouseScrollDelta.y * page / 4
+                + (Input.GetKeyDown(KeyCode.PageDown) ? page : 0) - (Input.GetKeyDown(KeyCode.PageUp) ? page : 0));
+        }
         if (Input.GetKeyDown(KeyCode.F10)) { showUnmapped = !showUnmapped; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
@@ -107,13 +125,22 @@ public class Silksong100Map : BaseUnityPlugin
             root = null;
         }
         if (map != null && root == null) Build();
-        // zooming the map out and in hides the map's children, ours too: keep the markers as F6 left them
-        if (root != null && root.activeSelf != show) root.SetActive(show);
+        // zooming the map out and in hides the map's children, ours too: keep the markers as F6 left them,
+        // and once a zoom ends switch them off and on (what pressing F6 twice did) so they draw again
+        if (root != null)
+        {
+            Vector3 scale = map.transform.lossyScale;
+            if (scale != lastScale) { lastScale = scale; zoomed = true; }
+            else if (zoomed && show) { zoomed = false; root.SetActive(false); }
+            if (root.activeSelf != show) root.SetActive(show);
+        }
         // Save data changes while playing; refresh wishes once a second, and what is hidden while the map is visible.
         if (Time.unscaledTime > nextRefresh)
         {
             nextRefresh = Time.unscaledTime + 1f;
             LoadWishes();
+            if (PlayerData.instance != null)  // also keeps the % the game saves up to date
+                try { PlayerData.instance.CountGameCompletion(); percent = PlayerData.instance.completionPercentage; } catch { }
             if (root != null && map.gameObject.activeInHierarchy)
             {
                 LoadMapped();
@@ -262,6 +289,13 @@ public class Silksong100Map : BaseUnityPlugin
         return false;
     }
 
+    // Only unhides the % the save holds: recounting a save that is not loaded gives wrong numbers (100% showed as 37%).
+    static void ShowPercent(SaveStats __instance)
+    {
+        try { typeof(SaveStats).GetProperty("UnlockedCompletionRate", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic).SetValue(__instance, true, null); }
+        catch { }
+    }
+
     bool Bought(Buy b)
     {
         if (b.pd.Length > 0) return PdBool(b.pd);
@@ -340,7 +374,8 @@ public class Silksong100Map : BaseUnityPlugin
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>\n<size=" + (style.fontSize * 4 / 5) + "><i>" +
-                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")) + "</i></size>", style);
+                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")) + " · PgUp / PgDn</i></size>" +
+                        (percent >= 0 ? "\n<b>" + T("progress", "{p}").Replace("{p}", Mathf.FloorToInt(percent) + "%") + "</b>" : ""), style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)
         {
