@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.3.4")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.4.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
