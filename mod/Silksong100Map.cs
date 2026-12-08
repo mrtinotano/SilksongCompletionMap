@@ -201,7 +201,7 @@ public class Silksong100Map : BaseUnityPlugin
         root.layer = map.gameObject.layer;
         root.transform.SetParent(map.transform, false);
         root.SetActive(show);
-        Sprite dot = MakeDot();
+        Sprite dot = MakeDot(), ring = MakeRing();
         LoadSavedItems();
         LoadMapped();
         LoadWishes();
@@ -212,12 +212,21 @@ public class Silksong100Map : BaseUnityPlugin
             if (!showExtra && Extra.Contains(it.cat) && !wishItems.Contains(it.idx)) continue;
             Color c;
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
-            it.marker = Sprite(root.transform, it.cat + ": " + it.name, dot, col, roomSr, 100);
+            // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
+            bool gate = it.cat == "gate";
+            float size = gate ? DotSize * 1.6f : DotSize, iconSize = IconSize * 0.55f;
+            it.marker = Sprite(root.transform, it.cat + ": " + it.name, gate ? ring : dot, col, roomSr, 100);
             it.marker.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
-            it.marker.transform.localScale = Vector3.one * DotSize;
+            it.marker.transform.localScale = Vector3.one * size;
 
             Sprite icon = Icon(it);
-            if (icon != null)
+            if (icon != null && gate)
+            {
+                GameObject ic = Sprite(it.marker.transform, "icon", icon, new Color(1, 1, 1, 0.85f), roomSr, 101);
+                ic.transform.localScale = Vector3.one * (iconSize / size / Mathf.Max(icon.bounds.size.x, icon.bounds.size.y));
+                ic.transform.localPosition = new Vector3(0, 0, -0.01f);
+            }
+            else if (icon != null)
             {
                 // Icon on top of a dimmed category disc; scaled so its longest side is IconSize map units.
                 it.marker.GetComponent<SpriteRenderer>().color = new Color(col.r * 0.5f, col.g * 0.5f, col.b * 0.5f, 0.9f);
@@ -410,6 +419,22 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (Camera c in Camera.allCameras)
             Debug.Log("[Silksong100Map] cam " + c.name + " pos=" + c.transform.position.ToString("F3") + " near=" + c.nearClipPlane + " far=" + c.farClipPlane +
                       " seesMapLayer=" + ((c.cullingMask & (1 << map.gameObject.layer)) != 0));
+    }
+
+    // Dashed ring in the category colour around a see-through dark disc (ability gates).
+    static Sprite MakeRing()
+    {
+        const int n = 64;
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false);
+        for (int y = 0; y < n; y++)
+            for (int x = 0; x < n; x++)
+            {
+                float dx = x + 0.5f - n / 2f, dy = y + 0.5f - n / 2f, d = Mathf.Sqrt(dx * dx + dy * dy) / (n / 2f);
+                bool dash = ((int)((Mathf.Atan2(dy, dx) / Mathf.PI + 1) * 8)) % 2 == 0;  // 16 segments, every other one drawn
+                tex.SetPixel(x, y, d > 1f ? Color.clear : d > 0.8f ? (dash ? Color.white : Color.clear) : new Color(0, 0, 0, 0.55f));
+            }
+        tex.Apply();
+        return UnityEngine.Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), n);
     }
 
     static Sprite MakeDot()
