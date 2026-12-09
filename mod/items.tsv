@@ -502,3 +502,23 @@ gate	1.282	-2.344	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio
 gate	3.848	-2.559	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_04
 gate	5.776	-1.904	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_07
 gate	4.668	-1.699	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_08
+lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown
+lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02
+lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12
+lock	10.847	-3.195	Simple Key			UnlockedDustCage	Simple Key			Dust	Dust_02
+lock	-0.188	8.719	Simple Key	Hang_06	bank_door		Simple Key			Hang	Hang_06
+lock	5.759	-12.581	Simple Key	Room_Forge	dock_sealed_gate	openedSongGateDocks	Simple Key			Dock	Room_Forge
+lock	3.265	1.594	Architect Key	Under_17	Architect Shrine Door		Architect Key			Under	Under_17
+lock	0.904	4.235	Ward Key	Ward_01	under_lift_large		Ward Key			Ward	Ward_01
+lock	-1.382	2.926	Ward Boss Key	Ward_02	lock_machine		Ward Boss Key			Ward	Ward_02
+lock	-9.428	4.926	Slab Key B	Slab_03	Slab Lock (4)		Slab Key B			Slab	Slab_03
+lock	-9.432	8.150	Slab Key C	Slab_03	Slab Lock (1)		Slab Key C			Slab	Slab_03
+lock	-9.273	5.629	Slab Key B	Slab_03	Slab Lock (3)		Slab Key B			Slab	Slab_03
+lock	-9.550	6.619	Slab Key B	Slab_03	Slab Lock		Slab Key B			Slab	Slab_03
+lock	-9.902	5.451	Slab Key C	Slab_03	Slab Lock (2)		Slab Key C			Slab	Slab_03
+lock	-9.967	5.411	Slab Key C	Slab_05	Slab Lock (2)		Slab Key C			Slab	Slab_05
+lock	-10.181	6.983	Slab Key A	Slab_14	Slab Lock R		Slab Key A			Slab	Slab_14
+lock	-10.211	7.459	Slab Key A	Slab_15	Slab Lock (1)		Slab Key A			Slab	Slab_15
+lock	-10.188	8.198	Slab Key B	Slab_16	Slab Lock (2)		Slab Key B			Slab	Slab_16
+lock	-8.143	8.191	Slab Key C	Slab_21	Slab Lock		Slab Key C			Slab	Slab_21
+lock	-8.675	6.596	Slab Key A	Slab_23	Slab Lock L		Slab Key A			Slab	Slab_23

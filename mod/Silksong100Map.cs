@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.4.1")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -27,7 +27,7 @@ public class Silksong100Map : BaseUnityPlugin
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
         {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"melody", Hex(0x7fdbff)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
-        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)},
+        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)}, {"lock", Hex(0xffd740)},
     };
     // gate ring colour by ability, so the Clawline, Needolin and Drifter's Cloak (similar icons) tell apart
     static readonly Dictionary<string, Color> GateColors = new Dictionary<string, Color> {
@@ -217,7 +217,7 @@ public class Silksong100Map : BaseUnityPlugin
             Color c;
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
-            bool gate = it.cat == "gate";
+            bool gate = it.cat == "gate" || it.cat == "lock";  // key-locked doors: same ring, gold
             if (gate && it.pd != null && GateColors.TryGetValue(it.pd, out c)) col = c;
             float size = gate ? DotSize * 1.6f : DotSize;
             it.marker = Sprite(root.transform, it.cat + ": " + it.name, gate ? ring : dot, col, roomSr, 100);
@@ -375,7 +375,7 @@ public class Silksong100Map : BaseUnityPlugin
         var pending = new List<Item>();
         foreach (Item it in items)
             // ability gates ("gate") are map hints, not something you lack for 100%
-            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.cat != "gate" && it.area == area && Pending(it)) pending.Add(it);
+            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.cat != "gate" && it.cat != "lock" && it.area == area && Pending(it)) pending.Add(it);
 
         if (savedItems == null) LoadSavedItems();  // the map may not have been opened yet
         var shop = new List<Buy>();

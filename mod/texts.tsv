@@ -7,6 +7,7 @@ ES	ccrest	Emblemas
 ES	cflea	Pulgas perdidas
 ES	cgate	Pasos que piden habilidad
 ES	ckey	Llaves
+ES	clock	Puertas con llave
 ES	clocket	Medallones
 ES	cmap	Mapas
 ES	cmapper	Shakra
@@ -1061,6 +1062,46 @@ ES	n502	Garra elongada
 ES	h502	Requiere Garra elongada
 ES	n503	Garra elongada
 ES	h503	Requiere Garra elongada
+ES	n504	Llave de hogar campana
+ES	h504	
+ES	n505	Llave sencilla
+ES	h505	
+ES	n506	Llave de campana de buceo
+ES	h506	
+ES	n507	Llave sencilla
+ES	h507	
+ES	n508	Llave sencilla
+ES	h508	
+ES	n509	Llave sencilla
+ES	h509	
+ES	n510	Llave de los Arquitectos
+ES	h510	
+ES	n511	Llave blanca
+ES	h511	
+ES	n512	Llave del cirujano
+ES	h512	
+ES	n513	Llave del Hereje
+ES	h513	
+ES	n514	Llave del Apóstata
+ES	h514	
+ES	n515	Llave del Hereje
+ES	h515	
+ES	n516	Llave del Hereje
+ES	h516	
+ES	n517	Llave del Apóstata
+ES	h517	
+ES	n518	Llave del Apóstata
+ES	h518	
+ES	n519	Llave del Indolente
+ES	h519	
+ES	n520	Llave del Indolente
+ES	h520	
+ES	n521	Llave del Hereje
+ES	h521	
+ES	n522	Llave del Apóstata
+ES	h522	
+ES	n523	Llave del Indolente
+ES	h523	
 ES	q0	Las pulgas perdidas
 ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
 ES	q1	Aceite de maestro alfilero
@@ -1186,29 +1227,31 @@ ES	s13	Fragmento de carrete · Frey · 270 rosarios
 ES	s14	Metal artesano · Grindle · 120 rosarios
 ES	s15	Broche de magnetita · Grindle · 220 rosarios
 ES	s16	Bolsa de herramientas · Grindle · 220 rosarios
-ES	s17	Relicario de memorias · Grindle · 250 rosarios
-ES	s18	Dados de magnetita · Grindle · 300 rosarios
-ES	s19	Fragmento de máscara · Grindle · 320 rosarios
-ES	s20	Marca de ladrón · Grindle · 350 rosarios
-ES	s21	Fragmento de carrete · Grindle · 680 rosarios
-ES	s22	Kit de fabricación · Grindle · 700 rosarios
-ES	s23	Pico hurgón · Grindle · 740 rosarios
-ES	s24	Reserva sedeña · Grindle · 800 rosarios
-ES	s25	Metal artesano · Jubilana · 180 rosarios
-ES	s26	Cuerdas arácnidas · Jubilana · 320 rosarios
-ES	s27	Agarre del ascendente · Jubilana · 350 rosarios
-ES	s28	Fragmento de carrete · Jubilana · 500 rosarios
-ES	s29	Extensor de carrete · Jubilana · 720 rosarios
-ES	s30	Fragmento de máscara · Jubilana · 750 rosarios
-ES	s31	Garracurva · Skarr Moteado · 140 rosarios
-ES	s32	Máscara fracturada · Skarr Moteado · 260 rosarios
-ES	s33	Relicario de memorias · Mort · 150 rosarios
-ES	s34	Cinturón lastrado · Mort · 160 rosarios
-ES	s35	Bolsa de herramientas · Mort · 220 rosarios
-ES	s36	Metal artesano · Pebb · 60 rosarios
-ES	s37	Broche de magnetita · Pebb · 120 rosarios
-ES	s38	Fragmento de máscara · Pebb · 300 rosarios
-ES	s39	Brújula · Shakra · 70 rosarios
+ES	s17	Cilindro de salmo · Grindle · 240 rosarios
+ES	s18	Relicario de memorias · Grindle · 250 rosarios
+ES	s19	Dados de magnetita · Grindle · 300 rosarios
+ES	s20	Fragmento de máscara · Grindle · 320 rosarios
+ES	s21	Marca de ladrón · Grindle · 350 rosarios
+ES	s22	Fragmento de carrete · Grindle · 680 rosarios
+ES	s23	Kit de fabricación · Grindle · 700 rosarios
+ES	s24	Pico hurgón · Grindle · 740 rosarios
+ES	s25	Reserva sedeña · Grindle · 800 rosarios
+ES	s26	Mandamiento coral · Jubilana · 180 rosarios
+ES	s27	Metal artesano · Jubilana · 180 rosarios
+ES	s28	Cuerdas arácnidas · Jubilana · 320 rosarios
+ES	s29	Agarre del ascendente · Jubilana · 350 rosarios
+ES	s30	Fragmento de carrete · Jubilana · 500 rosarios
+ES	s31	Extensor de carrete · Jubilana · 720 rosarios
+ES	s32	Fragmento de máscara · Jubilana · 750 rosarios
+ES	s33	Garracurva · Skarr Moteado · 140 rosarios
+ES	s34	Máscara fracturada · Skarr Moteado · 260 rosarios
+ES	s35	Relicario de memorias · Mort · 150 rosarios
+ES	s36	Cinturón lastrado · Mort · 160 rosarios
+ES	s37	Bolsa de herramientas · Mort · 220 rosarios
+ES	s38	Metal artesano · Pebb · 60 rosarios
+ES	s39	Broche de magnetita · Pebb · 120 rosarios
+ES	s40	Fragmento de máscara · Pebb · 300 rosarios
+ES	s41	Brújula · Shakra · 70 rosarios
 ES	progress	Progreso: {p}
 ES	shop	En tienda ({n})
 ES	wishes	Deseos en curso ({n})
@@ -1223,6 +1266,7 @@ EN	ccrest	Crests
 EN	cflea	Lost fleas
 EN	cgate	Ability gates
 EN	ckey	Keys
+EN	clock	Key-locked doors
 EN	clocket	Lockets
 EN	cmap	Maps
 EN	cmapper	Shakra
@@ -2277,6 +2321,46 @@ EN	n502	Clawline
 EN	h502	Requires Clawline
 EN	n503	Clawline
 EN	h503	Requires Clawline
+EN	n504	Bellhome Key
+EN	h504	
+EN	n505	Simple Key
+EN	h505	
+EN	n506	Diving Bell Key
+EN	h506	
+EN	n507	Simple Key
+EN	h507	
+EN	n508	Simple Key
+EN	h508	
+EN	n509	Simple Key
+EN	h509	
+EN	n510	Architect’s Key
+EN	h510	
+EN	n511	White Key
+EN	h511	
+EN	n512	Surgeon’s Key
+EN	h512	
+EN	n513	Key of Heretic
+EN	h513	
+EN	n514	Key of Apostate
+EN	h514	
+EN	n515	Key of Heretic
+EN	h515	
+EN	n516	Key of Heretic
+EN	h516	
+EN	n517	Key of Apostate
+EN	h517	
+EN	n518	Key of Apostate
+EN	h518	
+EN	n519	Key of Indolent
+EN	h519	
+EN	n520	Key of Indolent
+EN	h520	
+EN	n521	Key of Heretic
+EN	h521	
+EN	n522	Key of Apostate
+EN	h522	
+EN	n523	Key of Indolent
+EN	h523	
 EN	q0	The Lost Fleas
 EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
 EN	q1	Pinmaster’s Oil
@@ -2402,29 +2486,31 @@ EN	s13	Spool Fragment · Frey · 270 rosaries
 EN	s14	Craftmetal · Grindle · 120 rosaries
 EN	s15	Magnetite Brooch · Grindle · 220 rosaries
 EN	s16	Tool Pouch · Grindle · 220 rosaries
-EN	s17	Memory Locket · Grindle · 250 rosaries
-EN	s18	Magnetite Dice · Grindle · 300 rosaries
-EN	s19	Mask Shard · Grindle · 320 rosaries
-EN	s20	Thief’s Mark · Grindle · 350 rosaries
-EN	s21	Spool Fragment · Grindle · 680 rosaries
-EN	s22	Crafting Kit · Grindle · 700 rosaries
-EN	s23	Snitch Pick · Grindle · 740 rosaries
-EN	s24	Reserve Bind · Grindle · 800 rosaries
-EN	s25	Craftmetal · Jubilana · 180 rosaries
-EN	s26	Spider Strings · Jubilana · 320 rosaries
-EN	s27	Ascendant’s Grip · Jubilana · 350 rosaries
-EN	s28	Spool Fragment · Jubilana · 500 rosaries
-EN	s29	Spool Extender · Jubilana · 720 rosaries
-EN	s30	Mask Shard · Jubilana · 750 rosaries
-EN	s31	Curveclaw · Mottled Skarr · 140 rosaries
-EN	s32	Fractured Mask · Mottled Skarr · 260 rosaries
-EN	s33	Memory Locket · Mort · 150 rosaries
-EN	s34	Weighted Belt · Mort · 160 rosaries
-EN	s35	Tool Pouch · Mort · 220 rosaries
-EN	s36	Craftmetal · Pebb · 60 rosaries
-EN	s37	Magnetite Brooch · Pebb · 120 rosaries
-EN	s38	Mask Shard · Pebb · 300 rosaries
-EN	s39	Compass · Shakra · 70 rosaries
+EN	s17	Psalm Cylinder · Grindle · 240 rosaries
+EN	s18	Memory Locket · Grindle · 250 rosaries
+EN	s19	Magnetite Dice · Grindle · 300 rosaries
+EN	s20	Mask Shard · Grindle · 320 rosaries
+EN	s21	Thief’s Mark · Grindle · 350 rosaries
+EN	s22	Spool Fragment · Grindle · 680 rosaries
+EN	s23	Crafting Kit · Grindle · 700 rosaries
+EN	s24	Snitch Pick · Grindle · 740 rosaries
+EN	s25	Reserve Bind · Grindle · 800 rosaries
+EN	s26	Choral Commandment · Jubilana · 180 rosaries
+EN	s27	Craftmetal · Jubilana · 180 rosaries
+EN	s28	Spider Strings · Jubilana · 320 rosaries
+EN	s29	Ascendant’s Grip · Jubilana · 350 rosaries
+EN	s30	Spool Fragment · Jubilana · 500 rosaries
+EN	s31	Spool Extender · Jubilana · 720 rosaries
+EN	s32	Mask Shard · Jubilana · 750 rosaries
+EN	s33	Curveclaw · Mottled Skarr · 140 rosaries
+EN	s34	Fractured Mask · Mottled Skarr · 260 rosaries
+EN	s35	Memory Locket · Mort · 150 rosaries
+EN	s36	Weighted Belt · Mort · 160 rosaries
+EN	s37	Tool Pouch · Mort · 220 rosaries
+EN	s38	Craftmetal · Pebb · 60 rosaries
+EN	s39	Magnetite Brooch · Pebb · 120 rosaries
+EN	s40	Mask Shard · Pebb · 300 rosaries
+EN	s41	Compass · Shakra · 70 rosaries
 EN	progress	Completion: {p}
 EN	shop	In shops ({n})
 EN	wishes	Wishes in progress ({n})
@@ -2439,6 +2525,7 @@ FR	ccrest	Emblèmes
 FR	cflea	Puces perdues
 FR	cgate	Passages à capacité
 FR	ckey	Clés
+FR	clock	Portes verrouillées
 FR	clocket	Médaillons
 FR	cmap	Cartes
 FR	cmapper	Shakra
@@ -3493,6 +3580,46 @@ FR	n502	Serrefil
 FR	h502	Nécessite Serrefil
 FR	n503	Serrefil
 FR	h503	Nécessite Serrefil
+FR	n504	Clé d’un Clochetoit
+FR	h504	
+FR	n505	Clé simple
+FR	h505	
+FR	n506	Clé de la cloche de plongée
+FR	h506	
+FR	n507	Clé simple
+FR	h507	
+FR	n508	Clé simple
+FR	h508	
+FR	n509	Clé simple
+FR	h509	
+FR	n510	Clé de l’architecte
+FR	h510	
+FR	n511	Clé blanche
+FR	h511	
+FR	n512	Clé du chirurgien
+FR	h512	
+FR	n513	Clé de l’Hérétique
+FR	h513	
+FR	n514	Clé de l’Apostat
+FR	h514	
+FR	n515	Clé de l’Hérétique
+FR	h515	
+FR	n516	Clé de l’Hérétique
+FR	h516	
+FR	n517	Clé de l’Apostat
+FR	h517	
+FR	n518	Clé de l’Apostat
+FR	h518	
+FR	n519	Clé de l’Indolent
+FR	h519	
+FR	n520	Clé de l’Indolent
+FR	h520	
+FR	n521	Clé de l’Hérétique
+FR	h521	
+FR	n522	Clé de l’Apostat
+FR	h522	
+FR	n523	Clé de l’Indolent
+FR	h523	
 FR	q0	Les puces perdues
 FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
 FR	q1	Huile du maître aiguiseur
@@ -3618,29 +3745,31 @@ FR	s13	Fragment de bobine · Frey · 270 chapelets
 FR	s14	Métal artisanal · Grindle · 120 chapelets
 FR	s15	Broche magnétite · Grindle · 220 chapelets
 FR	s16	Sac à outils · Grindle · 220 chapelets
-FR	s17	Médaillon de souvenir · Grindle · 250 chapelets
-FR	s18	Dés de magnétite · Grindle · 300 chapelets
-FR	s19	Fragment de masque · Grindle · 320 chapelets
-FR	s20	Marque du voleur · Grindle · 350 chapelets
-FR	s21	Fragment de bobine · Grindle · 680 chapelets
-FR	s22	Kit de fabrication · Grindle · 700 chapelets
-FR	s23	Serrepince · Grindle · 740 chapelets
-FR	s24	Réserve de soie · Grindle · 800 chapelets
-FR	s25	Métal artisanal · Jubilana · 180 chapelets
-FR	s26	Fil d’araignée · Jubilana · 320 chapelets
-FR	s27	Griffe du grimpeur · Jubilana · 350 chapelets
-FR	s28	Fragment de bobine · Jubilana · 500 chapelets
-FR	s29	Extenseur de bobine · Jubilana · 720 chapelets
-FR	s30	Fragment de masque · Jubilana · 750 chapelets
-FR	s31	Courbe-serre · Skarr Tacheté · 140 chapelets
-FR	s32	Masque fissuré · Skarr Tacheté · 260 chapelets
-FR	s33	Médaillon de souvenir · Mott · 150 chapelets
-FR	s34	Anneau lourd · Mott · 160 chapelets
-FR	s35	Sac à outils · Mott · 220 chapelets
-FR	s36	Métal artisanal · Pebb · 60 chapelets
-FR	s37	Broche magnétite · Pebb · 120 chapelets
-FR	s38	Fragment de masque · Pebb · 300 chapelets
-FR	s39	Boussole · Shakra · 70 chapelets
+FR	s17	Cylindre de psaume · Grindle · 240 chapelets
+FR	s18	Médaillon de souvenir · Grindle · 250 chapelets
+FR	s19	Dés de magnétite · Grindle · 300 chapelets
+FR	s20	Fragment de masque · Grindle · 320 chapelets
+FR	s21	Marque du voleur · Grindle · 350 chapelets
+FR	s22	Fragment de bobine · Grindle · 680 chapelets
+FR	s23	Kit de fabrication · Grindle · 700 chapelets
+FR	s24	Serrepince · Grindle · 740 chapelets
+FR	s25	Réserve de soie · Grindle · 800 chapelets
+FR	s26	Commandement de la chorale · Jubilana · 180 chapelets
+FR	s27	Métal artisanal · Jubilana · 180 chapelets
+FR	s28	Fil d’araignée · Jubilana · 320 chapelets
+FR	s29	Griffe du grimpeur · Jubilana · 350 chapelets
+FR	s30	Fragment de bobine · Jubilana · 500 chapelets
+FR	s31	Extenseur de bobine · Jubilana · 720 chapelets
+FR	s32	Fragment de masque · Jubilana · 750 chapelets
+FR	s33	Courbe-serre · Skarr Tacheté · 140 chapelets
+FR	s34	Masque fissuré · Skarr Tacheté · 260 chapelets
+FR	s35	Médaillon de souvenir · Mott · 150 chapelets
+FR	s36	Anneau lourd · Mott · 160 chapelets
+FR	s37	Sac à outils · Mott · 220 chapelets
+FR	s38	Métal artisanal · Pebb · 60 chapelets
+FR	s39	Broche magnétite · Pebb · 120 chapelets
+FR	s40	Fragment de masque · Pebb · 300 chapelets
+FR	s41	Boussole · Shakra · 70 chapelets
 FR	progress	Progression : {p}
 FR	shop	En boutique ({n})
 FR	wishes	Vœux en cours ({n})
@@ -3655,6 +3784,7 @@ DE	ccrest	Wappen
 DE	cflea	Verlorene Flöhe
 DE	cgate	Fähigkeitssperren
 DE	ckey	Schlüssel
+DE	clock	Verschlossene Türen
 DE	clocket	Medaillons
 DE	cmap	Karten
 DE	cmapper	Shakra
@@ -4709,6 +4839,46 @@ DE	n502	Greifschnur
 DE	h502	Benötigt Greifschnur
 DE	n503	Greifschnur
 DE	h503	Benötigt Greifschnur
+DE	n504	Glockenheimschlüssel
+DE	h504	
+DE	n505	Einfacher Schlüssel
+DE	h505	
+DE	n506	Taucherglocken-Schlüssel
+DE	h506	
+DE	n507	Einfacher Schlüssel
+DE	h507	
+DE	n508	Einfacher Schlüssel
+DE	h508	
+DE	n509	Einfacher Schlüssel
+DE	h509	
+DE	n510	Architektenschlüssel
+DE	h510	
+DE	n511	Weißer Schlüssel
+DE	h511	
+DE	n512	Chirurgenschlüssel
+DE	h512	
+DE	n513	Schlüssel des Ketzers
+DE	h513	
+DE	n514	Schlüssel des Abtrünnigen
+DE	h514	
+DE	n515	Schlüssel des Ketzers
+DE	h515	
+DE	n516	Schlüssel des Ketzers
+DE	h516	
+DE	n517	Schlüssel des Abtrünnigen
+DE	h517	
+DE	n518	Schlüssel des Abtrünnigen
+DE	h518	
+DE	n519	Schlüssel des Trägen
+DE	h519	
+DE	n520	Schlüssel des Trägen
+DE	h520	
+DE	n521	Schlüssel des Ketzers
+DE	h521	
+DE	n522	Schlüssel des Abtrünnigen
+DE	h522	
+DE	n523	Schlüssel des Trägen
+DE	h523	
 DE	q0	Die verirrten Flöhe
 DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
 DE	q1	Öl des Nadelmeisters
@@ -4834,29 +5004,31 @@ DE	s13	Spulenfragment · Frey · 270 Rosenkränze
 DE	s14	Fertigungsmetall · Grindle · 120 Rosenkränze
 DE	s15	Magnetit-Brosche · Grindle · 220 Rosenkränze
 DE	s16	Werkzeugtasche · Grindle · 220 Rosenkränze
-DE	s17	Erinnerungsmedaillon · Grindle · 250 Rosenkränze
-DE	s18	Magnetit-Würfel · Grindle · 300 Rosenkränze
-DE	s19	Maskenscherbe · Grindle · 320 Rosenkränze
-DE	s20	Diebeszeichen · Grindle · 350 Rosenkränze
-DE	s21	Spulenfragment · Grindle · 680 Rosenkränze
-DE	s22	Fertigungssatz · Grindle · 700 Rosenkränze
-DE	s23	Stibitzhacke · Grindle · 740 Rosenkränze
-DE	s24	Reservebinde · Grindle · 800 Rosenkränze
-DE	s25	Fertigungsmetall · Jubilana · 180 Rosenkränze
-DE	s26	Spinnenfäden · Jubilana · 320 Rosenkränze
-DE	s27	Aufsteigergriff · Jubilana · 350 Rosenkränze
-DE	s28	Spulenfragment · Jubilana · 500 Rosenkränze
-DE	s29	Spulen-Verlängerung · Jubilana · 720 Rosenkränze
-DE	s30	Maskenscherbe · Jubilana · 750 Rosenkränze
-DE	s31	Kurvenkralle · Gefleckter Skarr · 140 Rosenkränze
-DE	s32	Gebrochene Maske · Gefleckter Skarr · 260 Rosenkränze
-DE	s33	Erinnerungsmedaillon · Mort · 150 Rosenkränze
-DE	s34	Beschwerter Gürtel · Mort · 160 Rosenkränze
-DE	s35	Werkzeugtasche · Mort · 220 Rosenkränze
-DE	s36	Fertigungsmetall · Pebb · 60 Rosenkränze
-DE	s37	Magnetit-Brosche · Pebb · 120 Rosenkränze
-DE	s38	Maskenscherbe · Pebb · 300 Rosenkränze
-DE	s39	Kompass · Shakra · 70 Rosenkränze
+DE	s17	Psalmenwalze · Grindle · 240 Rosenkränze
+DE	s18	Erinnerungsmedaillon · Grindle · 250 Rosenkränze
+DE	s19	Magnetit-Würfel · Grindle · 300 Rosenkränze
+DE	s20	Maskenscherbe · Grindle · 320 Rosenkränze
+DE	s21	Diebeszeichen · Grindle · 350 Rosenkränze
+DE	s22	Spulenfragment · Grindle · 680 Rosenkränze
+DE	s23	Fertigungssatz · Grindle · 700 Rosenkränze
+DE	s24	Stibitzhacke · Grindle · 740 Rosenkränze
+DE	s25	Reservebinde · Grindle · 800 Rosenkränze
+DE	s26	Chorgebot · Jubilana · 180 Rosenkränze
+DE	s27	Fertigungsmetall · Jubilana · 180 Rosenkränze
+DE	s28	Spinnenfäden · Jubilana · 320 Rosenkränze
+DE	s29	Aufsteigergriff · Jubilana · 350 Rosenkränze
+DE	s30	Spulenfragment · Jubilana · 500 Rosenkränze
+DE	s31	Spulen-Verlängerung · Jubilana · 720 Rosenkränze
+DE	s32	Maskenscherbe · Jubilana · 750 Rosenkränze
+DE	s33	Kurvenkralle · Gefleckter Skarr · 140 Rosenkränze
+DE	s34	Gebrochene Maske · Gefleckter Skarr · 260 Rosenkränze
+DE	s35	Erinnerungsmedaillon · Mort · 150 Rosenkränze
+DE	s36	Beschwerter Gürtel · Mort · 160 Rosenkränze
+DE	s37	Werkzeugtasche · Mort · 220 Rosenkränze
+DE	s38	Fertigungsmetall · Pebb · 60 Rosenkränze
+DE	s39	Magnetit-Brosche · Pebb · 120 Rosenkränze
+DE	s40	Maskenscherbe · Pebb · 300 Rosenkränze
+DE	s41	Kompass · Shakra · 70 Rosenkränze
 DE	progress	Fortschritt: {p}
 DE	shop	Im Laden ({n})
 DE	wishes	Laufende Wünsche ({n})
@@ -4871,6 +5043,7 @@ IT	ccrest	Stemmi
 IT	cflea	Pulci smarrite
 IT	cgate	Passaggi con abilità
 IT	ckey	Chiavi
+IT	clock	Porte chiuse a chiave
 IT	clocket	Medaglioni
 IT	cmap	Mappe
 IT	cmapper	Shakra
@@ -5925,6 +6098,46 @@ IT	n502	Pescartiglio
 IT	h502	Richiede Pescartiglio
 IT	n503	Pescartiglio
 IT	h503	Richiede Pescartiglio
+IT	n504	Chiave della casacampana
+IT	h504	
+IT	n505	Chiave semplice
+IT	h505	
+IT	n506	Chiave della campana mobile
+IT	h506	
+IT	n507	Chiave semplice
+IT	h507	
+IT	n508	Chiave semplice
+IT	h508	
+IT	n509	Chiave semplice
+IT	h509	
+IT	n510	Chiave dell’Artefice
+IT	h510	
+IT	n511	Chiave bianca
+IT	h511	
+IT	n512	Chiave del Chirurgo
+IT	h512	
+IT	n513	Chiave dell’Eretico
+IT	h513	
+IT	n514	Chiave dell’Apostata
+IT	h514	
+IT	n515	Chiave dell’Eretico
+IT	h515	
+IT	n516	Chiave dell’Eretico
+IT	h516	
+IT	n517	Chiave dell’Apostata
+IT	h517	
+IT	n518	Chiave dell’Apostata
+IT	h518	
+IT	n519	Chiave dell’Indolente
+IT	h519	
+IT	n520	Chiave dell’Indolente
+IT	h520	
+IT	n521	Chiave dell’Eretico
+IT	h521	
+IT	n522	Chiave dell’Apostata
+IT	h522	
+IT	n523	Chiave dell’Indolente
+IT	h523	
 IT	q0	Le pulci perdute
 IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
 IT	q1	L’olio del Mastro Spillaio
@@ -6050,29 +6263,31 @@ IT	s13	Frammento di spola · Frey · 270 rosari
 IT	s14	Metallo artigiano · Grindle · 120 rosari
 IT	s15	Spilla di magnetite · Grindle · 220 rosari
 IT	s16	Sacca per strumenti · Grindle · 220 rosari
-IT	s17	Medaglione del ricordo · Grindle · 250 rosari
-IT	s18	Dadi di magnetite · Grindle · 300 rosari
-IT	s19	Frammento di maschera · Grindle · 320 rosari
-IT	s20	Segno del ladro · Grindle · 350 rosari
-IT	s21	Frammento di spola · Grindle · 680 rosari
-IT	s22	Corredo per creazione · Grindle · 700 rosari
-IT	s23	Rubaldello · Grindle · 740 rosari
-IT	s24	Legatura di riserva · Grindle · 800 rosari
-IT	s25	Metallo artigiano · Jubilana · 180 rosari
-IT	s26	Aracnocorde · Jubilana · 320 rosari
-IT	s27	Stretta dell’ascendente · Jubilana · 350 rosari
-IT	s28	Frammento di spola · Jubilana · 500 rosari
-IT	s29	Estensore di spola · Jubilana · 720 rosari
-IT	s30	Frammento di maschera · Jubilana · 750 rosari
-IT	s31	Curvartiglio · Mirmede Chiazzato · 140 rosari
-IT	s32	Maschera fratturata · Mirmede Chiazzato · 260 rosari
-IT	s33	Medaglione del ricordo · Mort · 150 rosari
-IT	s34	Fascia zavorrata · Mort · 160 rosari
-IT	s35	Sacca per strumenti · Mort · 220 rosari
-IT	s36	Metallo artigiano · Pebb · 60 rosari
-IT	s37	Spilla di magnetite · Pebb · 120 rosari
-IT	s38	Frammento di maschera · Pebb · 300 rosari
-IT	s39	Bussola · Shakra · 70 rosari
+IT	s17	Cilindro dei salmi · Grindle · 240 rosari
+IT	s18	Medaglione del ricordo · Grindle · 250 rosari
+IT	s19	Dadi di magnetite · Grindle · 300 rosari
+IT	s20	Frammento di maschera · Grindle · 320 rosari
+IT	s21	Segno del ladro · Grindle · 350 rosari
+IT	s22	Frammento di spola · Grindle · 680 rosari
+IT	s23	Corredo per creazione · Grindle · 700 rosari
+IT	s24	Rubaldello · Grindle · 740 rosari
+IT	s25	Legatura di riserva · Grindle · 800 rosari
+IT	s26	Comandamento corale · Jubilana · 180 rosari
+IT	s27	Metallo artigiano · Jubilana · 180 rosari
+IT	s28	Aracnocorde · Jubilana · 320 rosari
+IT	s29	Stretta dell’ascendente · Jubilana · 350 rosari
+IT	s30	Frammento di spola · Jubilana · 500 rosari
+IT	s31	Estensore di spola · Jubilana · 720 rosari
+IT	s32	Frammento di maschera · Jubilana · 750 rosari
+IT	s33	Curvartiglio · Mirmede Chiazzato · 140 rosari
+IT	s34	Maschera fratturata · Mirmede Chiazzato · 260 rosari
+IT	s35	Medaglione del ricordo · Mort · 150 rosari
+IT	s36	Fascia zavorrata · Mort · 160 rosari
+IT	s37	Sacca per strumenti · Mort · 220 rosari
+IT	s38	Metallo artigiano · Pebb · 60 rosari
+IT	s39	Spilla di magnetite · Pebb · 120 rosari
+IT	s40	Frammento di maschera · Pebb · 300 rosari
+IT	s41	Bussola · Shakra · 70 rosari
 IT	progress	Completamento: {p}
 IT	shop	Nei negozi ({n})
 IT	wishes	Desideri in corso ({n})
@@ -6087,6 +6302,7 @@ PT	ccrest	Brasões
 PT	cflea	Pulgas perdidas
 PT	cgate	Passagens com habilidade
 PT	ckey	Chaves
+PT	clock	Portas trancadas
 PT	clocket	Medalhões
 PT	cmap	Mapas
 PT	cmapper	Shakra
@@ -7141,6 +7357,46 @@ PT	n502	Garra de Seda
 PT	h502	Requer Garra de Seda
 PT	n503	Garra de Seda
 PT	h503	Requer Garra de Seda
+PT	n504	Chave do Campalar
+PT	h504	
+PT	n505	Chave Simples
+PT	h505	
+PT	n506	Chave do Sino de Mergulho
+PT	h506	
+PT	n507	Chave Simples
+PT	h507	
+PT	n508	Chave Simples
+PT	h508	
+PT	n509	Chave Simples
+PT	h509	
+PT	n510	Chave de Arquiteto
+PT	h510	
+PT	n511	Chave Branca
+PT	h511	
+PT	n512	Chave do Cirurgião.
+PT	h512	
+PT	n513	Chave de Herege
+PT	h513	
+PT	n514	Chave de Apóstata
+PT	h514	
+PT	n515	Chave de Herege
+PT	h515	
+PT	n516	Chave de Herege
+PT	h516	
+PT	n517	Chave de Apóstata
+PT	h517	
+PT	n518	Chave de Apóstata
+PT	h518	
+PT	n519	Chave de Indolente
+PT	h519	
+PT	n520	Chave de Indolente
+PT	h520	
+PT	n521	Chave de Herege
+PT	h521	
+PT	n522	Chave de Apóstata
+PT	h522	
+PT	n523	Chave de Indolente
+PT	h523	
 PT	q0	As Pulgas Perdidas
 PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
 PT	q1	Óleo do Mestre Alfineteiro
@@ -7266,29 +7522,31 @@ PT	s13	Fragmento de Carretel · Frey · 270 rosários
 PT	s14	Metal Artesanal · Grindle · 120 rosários
 PT	s15	Broche de Magnetita · Grindle · 220 rosários
 PT	s16	Bolsa de Ferramentas · Grindle · 220 rosários
-PT	s17	Medalhão Memorial · Grindle · 250 rosários
-PT	s18	Dados de Magnetita · Grindle · 300 rosários
-PT	s19	Fragmento de Máscara · Grindle · 320 rosários
-PT	s20	Marca do Ladrão · Grindle · 350 rosários
-PT	s21	Fragmento de Carretel · Grindle · 680 rosários
-PT	s22	Conjunto de Fabricação · Grindle · 700 rosários
-PT	s23	Catassaque · Grindle · 740 rosários
-PT	s24	Vínculo Reserva · Grindle · 800 rosários
-PT	s25	Metal Artesanal · Jubilana · 180 rosários
-PT	s26	Cordões de Aranha · Jubilana · 320 rosários
-PT	s27	Empunhadura de Subida · Jubilana · 350 rosários
-PT	s28	Fragmento de Carretel · Jubilana · 500 rosários
-PT	s29	Extensor de Carretel · Jubilana · 720 rosários
-PT	s30	Fragmento de Máscara · Jubilana · 750 rosários
-PT	s31	Curvagarra · Skarr Manchado · 140 rosários
-PT	s32	Máscara Fraturada · Skarr Manchado · 260 rosários
-PT	s33	Medalhão Memorial · Mort · 150 rosários
-PT	s34	Cinto Pesado · Mort · 160 rosários
-PT	s35	Bolsa de Ferramentas · Mort · 220 rosários
-PT	s36	Metal Artesanal · Pebb · 60 rosários
-PT	s37	Broche de Magnetita · Pebb · 120 rosários
-PT	s38	Fragmento de Máscara · Pebb · 300 rosários
-PT	s39	Bússola · Shakra · 70 rosários
+PT	s17	Cilindro dos Salmos · Grindle · 240 rosários
+PT	s18	Medalhão Memorial · Grindle · 250 rosários
+PT	s19	Dados de Magnetita · Grindle · 300 rosários
+PT	s20	Fragmento de Máscara · Grindle · 320 rosários
+PT	s21	Marca do Ladrão · Grindle · 350 rosários
+PT	s22	Fragmento de Carretel · Grindle · 680 rosários
+PT	s23	Conjunto de Fabricação · Grindle · 700 rosários
+PT	s24	Catassaque · Grindle · 740 rosários
+PT	s25	Vínculo Reserva · Grindle · 800 rosários
+PT	s26	Decreto Harmônico · Jubilana · 180 rosários
+PT	s27	Metal Artesanal · Jubilana · 180 rosários
+PT	s28	Cordões de Aranha · Jubilana · 320 rosários
+PT	s29	Empunhadura de Subida · Jubilana · 350 rosários
+PT	s30	Fragmento de Carretel · Jubilana · 500 rosários
+PT	s31	Extensor de Carretel · Jubilana · 720 rosários
+PT	s32	Fragmento de Máscara · Jubilana · 750 rosários
+PT	s33	Curvagarra · Skarr Manchado · 140 rosários
+PT	s34	Máscara Fraturada · Skarr Manchado · 260 rosários
+PT	s35	Medalhão Memorial · Mort · 150 rosários
+PT	s36	Cinto Pesado · Mort · 160 rosários
+PT	s37	Bolsa de Ferramentas · Mort · 220 rosários
+PT	s38	Metal Artesanal · Pebb · 60 rosários
+PT	s39	Broche de Magnetita · Pebb · 120 rosários
+PT	s40	Fragmento de Máscara · Pebb · 300 rosários
+PT	s41	Bússola · Shakra · 70 rosários
 PT	progress	Progresso: {p}
 PT	shop	Nas lojas ({n})
 PT	wishes	Desejos em andamento ({n})
@@ -7303,6 +7561,7 @@ RU	ccrest	Гербы
 RU	cflea	Потерянные блохи
 RU	cgate	Проходы под умения
 RU	ckey	Ключи
+RU	clock	Запертые двери
 RU	clocket	Медальоны
 RU	cmap	Карты
 RU	cmapper	Шакра
@@ -8357,6 +8616,46 @@ RU	n502	Цепкая нить
 RU	h502	Нужно: Цепкая нить
 RU	n503	Цепкая нить
 RU	h503	Нужно: Цепкая нить
+RU	n504	Ключ от Звонкого дома
+RU	h504	
+RU	n505	Простой ключ
+RU	h505	
+RU	n506	Ключ от водолазного колокола
+RU	h506	
+RU	n507	Простой ключ
+RU	h507	
+RU	n508	Простой ключ
+RU	h508	
+RU	n509	Простой ключ
+RU	h509	
+RU	n510	Ключ Архитектора
+RU	h510	
+RU	n511	Белый ключ
+RU	h511	
+RU	n512	Ключ Хирурга
+RU	h512	
+RU	n513	Ключ «Еретик»
+RU	h513	
+RU	n514	Ключ «Отступник»
+RU	h514	
+RU	n515	Ключ «Еретик»
+RU	h515	
+RU	n516	Ключ «Еретик»
+RU	h516	
+RU	n517	Ключ «Отступник»
+RU	h517	
+RU	n518	Ключ «Отступник»
+RU	h518	
+RU	n519	Ключ «Лентяй»
+RU	h519	
+RU	n520	Ключ «Лентяй»
+RU	h520	
+RU	n521	Ключ «Еретик»
+RU	h521	
+RU	n522	Ключ «Отступник»
+RU	h522	
+RU	n523	Ключ «Лентяй»
+RU	h523	
 RU	q0	Потерявшиеся блохи
 RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
 RU	q1	Масло булавника
@@ -8482,29 +8781,31 @@ RU	s13	Обломок катушки · Фрея · 270 чётки
 RU	s14	Ремесленный металл · Гриндл · 120 чётки
 RU	s15	Магнетитовая брошь · Гриндл · 220 чётки
 RU	s16	Сумка с инструментами · Гриндл · 220 чётки
-RU	s17	Медальон на память · Гриндл · 250 чётки
-RU	s18	Магнетитовые кубики · Гриндл · 300 чётки
-RU	s19	Обломок маски · Гриндл · 320 чётки
-RU	s20	Метка вора · Гриндл · 350 чётки
-RU	s21	Обломок катушки · Гриндл · 680 чётки
-RU	s22	Набор умельца · Гриндл · 700 чётки
-RU	s23	Доставатель · Гриндл · 740 чётки
-RU	s24	Резерв для связывания · Гриндл · 800 чётки
-RU	s25	Ремесленный металл · Юбилана · 180 чётки
-RU	s26	Паучьи струны · Юбилана · 320 чётки
-RU	s27	Зацеп скалолаза · Юбилана · 350 чётки
-RU	s28	Обломок катушки · Юбилана · 500 чётки
-RU	s29	Удлинитель катушки · Юбилана · 720 чётки
-RU	s30	Обломок маски · Юбилана · 750 чётки
-RU	s31	Загнутый коготь · Пятнистый скарр · 140 чётки
-RU	s32	Потрескавшаяся маска · Пятнистый скарр · 260 чётки
-RU	s33	Медальон на память · Морт · 150 чётки
-RU	s34	Увесистая обвязка · Морт · 160 чётки
-RU	s35	Сумка с инструментами · Морт · 220 чётки
-RU	s36	Ремесленный металл · Пебб · 60 чётки
-RU	s37	Магнетитовая брошь · Пебб · 120 чётки
-RU	s38	Обломок маски · Пебб · 300 чётки
-RU	s39	Компас · Шакра · 70 чётки
+RU	s17	Псалмовый цилиндр · Гриндл · 240 чётки
+RU	s18	Медальон на память · Гриндл · 250 чётки
+RU	s19	Магнетитовые кубики · Гриндл · 300 чётки
+RU	s20	Обломок маски · Гриндл · 320 чётки
+RU	s21	Метка вора · Гриндл · 350 чётки
+RU	s22	Обломок катушки · Гриндл · 680 чётки
+RU	s23	Набор умельца · Гриндл · 700 чётки
+RU	s24	Доставатель · Гриндл · 740 чётки
+RU	s25	Резерв для связывания · Гриндл · 800 чётки
+RU	s26	Приказ для Хора · Юбилана · 180 чётки
+RU	s27	Ремесленный металл · Юбилана · 180 чётки
+RU	s28	Паучьи струны · Юбилана · 320 чётки
+RU	s29	Зацеп скалолаза · Юбилана · 350 чётки
+RU	s30	Обломок катушки · Юбилана · 500 чётки
+RU	s31	Удлинитель катушки · Юбилана · 720 чётки
+RU	s32	Обломок маски · Юбилана · 750 чётки
+RU	s33	Загнутый коготь · Пятнистый скарр · 140 чётки
+RU	s34	Потрескавшаяся маска · Пятнистый скарр · 260 чётки
+RU	s35	Медальон на память · Морт · 150 чётки
+RU	s36	Увесистая обвязка · Морт · 160 чётки
+RU	s37	Сумка с инструментами · Морт · 220 чётки
+RU	s38	Ремесленный металл · Пебб · 60 чётки
+RU	s39	Магнетитовая брошь · Пебб · 120 чётки
+RU	s40	Обломок маски · Пебб · 300 чётки
+RU	s41	Компас · Шакра · 70 чётки
 RU	progress	Прогресс: {p}
 RU	shop	В лавках ({n})
 RU	wishes	Желания в процессе ({n})
@@ -8519,6 +8820,7 @@ JA	ccrest	紋章
 JA	cflea	迷子のノミ
 JA	cgate	能力が必要な場所
 JA	ckey	鍵
+JA	clock	鍵のかかった扉
 JA	clocket	ロケット
 JA	cmap	地図
 JA	cmapper	シャクラ
@@ -9573,6 +9875,46 @@ JA	n502	シルクの銛
 JA	h502	シルクの銛 が必要
 JA	n503	シルクの銛
 JA	h503	シルクの銛 が必要
+JA	n504	鐘の家の鍵
+JA	h504	
+JA	n505	単純な鍵
+JA	h505	
+JA	n506	潜水鐘の鍵
+JA	h506	
+JA	n507	単純な鍵
+JA	h507	
+JA	n508	単純な鍵
+JA	h508	
+JA	n509	単純な鍵
+JA	h509	
+JA	n510	設計者の鍵
+JA	h510	
+JA	n511	白い鍵
+JA	h511	
+JA	n512	外科医の鍵
+JA	h512	
+JA	n513	異端者の鍵
+JA	h513	
+JA	n514	背教者の鍵
+JA	h514	
+JA	n515	異端者の鍵
+JA	h515	
+JA	n516	異端者の鍵
+JA	h516	
+JA	n517	背教者の鍵
+JA	h517	
+JA	n518	背教者の鍵
+JA	h518	
+JA	n519	怠惰者の鍵
+JA	h519	
+JA	n520	怠惰者の鍵
+JA	h520	
+JA	n521	異端者の鍵
+JA	h521	
+JA	n522	背教者の鍵
+JA	h522	
+JA	n523	怠惰者の鍵
+JA	h523	
 JA	q0	迷子のノミたち
 JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
 JA	q1	ピン鍛冶の油
@@ -9698,29 +10040,31 @@ JA	s13	糸巻の破片 · フレイ · 270 ロザリオ
 JA	s14	素材金属 · グリンドル · 120 ロザリオ
 JA	s15	マグネタイトの ブローチ · グリンドル · 220 ロザリオ
 JA	s16	ポーチ · グリンドル · 220 ロザリオ
-JA	s17	記憶のロケット · グリンドル · 250 ロザリオ
-JA	s18	サイコロ · グリンドル · 300 ロザリオ
-JA	s19	仮面の破片 · グリンドル · 320 ロザリオ
-JA	s20	盗賊の証 · グリンドル · 350 ロザリオ
-JA	s21	糸巻の破片 · グリンドル · 680 ロザリオ
-JA	s22	作成キット · グリンドル · 700 ロザリオ
-JA	s23	強奪のピック · グリンドル · 740 ロザリオ
-JA	s24	予備のシルク · グリンドル · 800 ロザリオ
-JA	s25	素材金属 · ジュビラナ · 180 ロザリオ
-JA	s26	クモの弦 · ジュビラナ · 320 ロザリオ
-JA	s27	登攀者の爪 · ジュビラナ · 350 ロザリオ
-JA	s28	糸巻の破片 · ジュビラナ · 500 ロザリオ
-JA	s29	糸巻拡張器 · ジュビラナ · 720 ロザリオ
-JA	s30	仮面の破片 · ジュビラナ · 750 ロザリオ
-JA	s31	湾曲した爪 · まだらのスカール · 140 ロザリオ
-JA	s32	割れた仮面 · まだらのスカール · 260 ロザリオ
-JA	s33	記憶のロケット · モート · 150 ロザリオ
-JA	s34	重いベルト · モート · 160 ロザリオ
-JA	s35	ポーチ · モート · 220 ロザリオ
-JA	s36	素材金属 · ペブ · 60 ロザリオ
-JA	s37	マグネタイトの ブローチ · ペブ · 120 ロザリオ
-JA	s38	仮面の破片 · ペブ · 300 ロザリオ
-JA	s39	コンパス · シャクラ · 70 ロザリオ
+JA	s17	聖歌のシリンダー · グリンドル · 240 ロザリオ
+JA	s18	記憶のロケット · グリンドル · 250 ロザリオ
+JA	s19	サイコロ · グリンドル · 300 ロザリオ
+JA	s20	仮面の破片 · グリンドル · 320 ロザリオ
+JA	s21	盗賊の証 · グリンドル · 350 ロザリオ
+JA	s22	糸巻の破片 · グリンドル · 680 ロザリオ
+JA	s23	作成キット · グリンドル · 700 ロザリオ
+JA	s24	強奪のピック · グリンドル · 740 ロザリオ
+JA	s25	予備のシルク · グリンドル · 800 ロザリオ
+JA	s26	合唱者への指令 · ジュビラナ · 180 ロザリオ
+JA	s27	素材金属 · ジュビラナ · 180 ロザリオ
+JA	s28	クモの弦 · ジュビラナ · 320 ロザリオ
+JA	s29	登攀者の爪 · ジュビラナ · 350 ロザリオ
+JA	s30	糸巻の破片 · ジュビラナ · 500 ロザリオ
+JA	s31	糸巻拡張器 · ジュビラナ · 720 ロザリオ
+JA	s32	仮面の破片 · ジュビラナ · 750 ロザリオ
+JA	s33	湾曲した爪 · まだらのスカール · 140 ロザリオ
+JA	s34	割れた仮面 · まだらのスカール · 260 ロザリオ
+JA	s35	記憶のロケット · モート · 150 ロザリオ
+JA	s36	重いベルト · モート · 160 ロザリオ
+JA	s37	ポーチ · モート · 220 ロザリオ
+JA	s38	素材金属 · ペブ · 60 ロザリオ
+JA	s39	マグネタイトの ブローチ · ペブ · 120 ロザリオ
+JA	s40	仮面の破片 · ペブ · 300 ロザリオ
+JA	s41	コンパス · シャクラ · 70 ロザリオ
 JA	progress	達成率: {p}
 JA	shop	ショップ ({n})
 JA	wishes	進行中の願い（{n}）
@@ -9735,6 +10079,7 @@ KO	ccrest	문장
 KO	cflea	잃어버린 벼룩
 KO	cgate	능력이 필요한 곳
 KO	ckey	열쇠
+KO	clock	잠긴 문
 KO	clocket	로켓
 KO	cmap	지도
 KO	cmapper	샤크라
@@ -10789,6 +11134,46 @@ KO	n502	발톱 실
 KO	h502	발톱 실 필요
 KO	n503	발톱 실
 KO	h503	발톱 실 필요
+KO	n504	종의 집 열쇠
+KO	h504	
+KO	n505	단순한 열쇠
+KO	h505	
+KO	n506	잠수종 열쇠
+KO	h506	
+KO	n507	단순한 열쇠
+KO	h507	
+KO	n508	단순한 열쇠
+KO	h508	
+KO	n509	단순한 열쇠
+KO	h509	
+KO	n510	설계자의 열쇠
+KO	h510	
+KO	n511	흰색 열쇠
+KO	h511	
+KO	n512	외과의사의 열쇠
+KO	h512	
+KO	n513	이단의 열쇠
+KO	h513	
+KO	n514	변절의 열쇠
+KO	h514	
+KO	n515	이단의 열쇠
+KO	h515	
+KO	n516	이단의 열쇠
+KO	h516	
+KO	n517	변절의 열쇠
+KO	h517	
+KO	n518	변절의 열쇠
+KO	h518	
+KO	n519	나태의 열쇠
+KO	h519	
+KO	n520	나태의 열쇠
+KO	h520	
+KO	n521	이단의 열쇠
+KO	h521	
+KO	n522	변절의 열쇠
+KO	h522	
+KO	n523	나태의 열쇠
+KO	h523	
 KO	q0	길 잃은 벼룩들
 KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
 KO	q1	핀 장인의 기름
@@ -10914,29 +11299,31 @@ KO	s13	실타래 조각 · 프레이 · 270 묵주
 KO	s14	제작금속 · 그린들 · 120 묵주
 KO	s15	자철석 브로치 · 그린들 · 220 묵주
 KO	s16	도구 주머니 · 그린들 · 220 묵주
-KO	s17	기억 로켓 · 그린들 · 250 묵주
-KO	s18	자철석 주사위 · 그린들 · 300 묵주
-KO	s19	가면 조각 · 그린들 · 320 묵주
-KO	s20	도둑의 표식 · 그린들 · 350 묵주
-KO	s21	실타래 조각 · 그린들 · 680 묵주
-KO	s22	제작 키트 · 그린들 · 700 묵주
-KO	s23	밀고의 갈고리 · 그린들 · 740 묵주
-KO	s24	결속의 비축구 · 그린들 · 800 묵주
-KO	s25	제작금속 · 주빌라나 · 180 묵주
-KO	s26	거미의 현 · 주빌라나 · 320 묵주
-KO	s27	등반의 쇠못 · 주빌라나 · 350 묵주
-KO	s28	실타래 조각 · 주빌라나 · 500 묵주
-KO	s29	실타래 확장기 · 주빌라나 · 720 묵주
-KO	s30	가면 조각 · 주빌라나 · 750 묵주
-KO	s31	곡선 발톱 · 얼룩덜룩한 스카르 · 140 묵주
-KO	s32	갈라진 가면 · 얼룩덜룩한 스카르 · 260 묵주
-KO	s33	기억 로켓 · 모트 · 150 묵주
-KO	s34	가중 허리끈 · 모트 · 160 묵주
-KO	s35	도구 주머니 · 모트 · 220 묵주
-KO	s36	제작금속 · 펩 · 60 묵주
-KO	s37	자철석 브로치 · 펩 · 120 묵주
-KO	s38	가면 조각 · 펩 · 300 묵주
-KO	s39	나침반 · 샤크라 · 70 묵주
+KO	s17	찬송가 실린더 · 그린들 · 240 묵주
+KO	s18	기억 로켓 · 그린들 · 250 묵주
+KO	s19	자철석 주사위 · 그린들 · 300 묵주
+KO	s20	가면 조각 · 그린들 · 320 묵주
+KO	s21	도둑의 표식 · 그린들 · 350 묵주
+KO	s22	실타래 조각 · 그린들 · 680 묵주
+KO	s23	제작 키트 · 그린들 · 700 묵주
+KO	s24	밀고의 갈고리 · 그린들 · 740 묵주
+KO	s25	결속의 비축구 · 그린들 · 800 묵주
+KO	s26	합창 계명 · 주빌라나 · 180 묵주
+KO	s27	제작금속 · 주빌라나 · 180 묵주
+KO	s28	거미의 현 · 주빌라나 · 320 묵주
+KO	s29	등반의 쇠못 · 주빌라나 · 350 묵주
+KO	s30	실타래 조각 · 주빌라나 · 500 묵주
+KO	s31	실타래 확장기 · 주빌라나 · 720 묵주
+KO	s32	가면 조각 · 주빌라나 · 750 묵주
+KO	s33	곡선 발톱 · 얼룩덜룩한 스카르 · 140 묵주
+KO	s34	갈라진 가면 · 얼룩덜룩한 스카르 · 260 묵주
+KO	s35	기억 로켓 · 모트 · 150 묵주
+KO	s36	가중 허리끈 · 모트 · 160 묵주
+KO	s37	도구 주머니 · 모트 · 220 묵주
+KO	s38	제작금속 · 펩 · 60 묵주
+KO	s39	자철석 브로치 · 펩 · 120 묵주
+KO	s40	가면 조각 · 펩 · 300 묵주
+KO	s41	나침반 · 샤크라 · 70 묵주
 KO	progress	달성률: {p}
 KO	shop	상점 ({n})
 KO	wishes	진행 중인 소원 ({n})
@@ -10951,6 +11338,7 @@ ZH	ccrest	纹章
 ZH	cflea	走失的跳蚤
 ZH	cgate	需要能力的通路
 ZH	ckey	钥匙
+ZH	clock	上锁的门
 ZH	clocket	挂坠
 ZH	cmap	地图
 ZH	cmapper	沙克拉
@@ -12005,6 +12393,46 @@ ZH	n502	飞针冲刺
 ZH	h502	需要飞针冲刺
 ZH	n503	飞针冲刺
 ZH	h503	需要飞针冲刺
+ZH	n504	钟居钥匙
+ZH	h504	
+ZH	n505	简易钥匙
+ZH	h505	
+ZH	n506	潜钟钥匙
+ZH	h506	
+ZH	n507	简易钥匙
+ZH	h507	
+ZH	n508	简易钥匙
+ZH	h508	
+ZH	n509	简易钥匙
+ZH	h509	
+ZH	n510	建筑师钥匙
+ZH	h510	
+ZH	n511	白愈钥匙
+ZH	h511	
+ZH	n512	医师钥匙
+ZH	h512	
+ZH	n513	异端之钥
+ZH	h513	
+ZH	n514	叛教之钥
+ZH	h514	
+ZH	n515	异端之钥
+ZH	h515	
+ZH	n516	异端之钥
+ZH	h516	
+ZH	n517	叛教之钥
+ZH	h517	
+ZH	n518	叛教之钥
+ZH	h518	
+ZH	n519	怠惰之钥
+ZH	h519	
+ZH	n520	怠惰之钥
+ZH	h520	
+ZH	n521	异端之钥
+ZH	h521	
+ZH	n522	叛教之钥
+ZH	h522	
+ZH	n523	怠惰之钥
+ZH	h523	
 ZH	q0	迷途跳蚤
 ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
 ZH	q1	针匠秘油
@@ -12130,29 +12558,31 @@ ZH	s13	灵丝轴碎片 · 芙蕾 · 270 念珠
 ZH	s14	制造金属 · 格林德尔 · 120 念珠
 ZH	s15	磁石胸针 · 格林德尔 · 220 念珠
 ZH	s16	工具袋 · 格林德尔 · 220 念珠
-ZH	s17	忆境纪念盒 · 格林德尔 · 250 念珠
-ZH	s18	磁石骰 · 格林德尔 · 300 念珠
-ZH	s19	面具碎片 · 格林德尔 · 320 念珠
-ZH	s20	窃贼印记 · 格林德尔 · 350 念珠
-ZH	s21	灵丝轴碎片 · 格林德尔 · 680 念珠
-ZH	s22	制作匣 · 格林德尔 · 700 念珠
-ZH	s23	撬赃钩 · 格林德尔 · 740 念珠
-ZH	s24	储备缚丝 · 格林德尔 · 800 念珠
-ZH	s25	制造金属 · 朱比拉娜 · 180 念珠
-ZH	s26	蛛丝弦 · 朱比拉娜 · 320 念珠
-ZH	s27	登极握爪 · 朱比拉娜 · 350 念珠
-ZH	s28	灵丝轴碎片 · 朱比拉娜 · 500 念珠
-ZH	s29	丝轴延展器 · 朱比拉娜 · 720 念珠
-ZH	s30	面具碎片 · 朱比拉娜 · 750 念珠
-ZH	s31	弧爪 · 白斑 斯卡尔 · 140 念珠
-ZH	s32	裂痕面具 · 白斑 斯卡尔 · 260 念珠
-ZH	s33	忆境纪念盒 · 莫特 · 150 念珠
-ZH	s34	负重环带 · 莫特 · 160 念珠
-ZH	s35	工具袋 · 莫特 · 220 念珠
-ZH	s36	制造金属 · 佩珀 · 60 念珠
-ZH	s37	磁石胸针 · 佩珀 · 120 念珠
-ZH	s38	面具碎片 · 佩珀 · 300 念珠
-ZH	s39	罗盘 · 沙克拉 · 70 念珠
+ZH	s17	圣咏音筒 · 格林德尔 · 240 念珠
+ZH	s18	忆境纪念盒 · 格林德尔 · 250 念珠
+ZH	s19	磁石骰 · 格林德尔 · 300 念珠
+ZH	s20	面具碎片 · 格林德尔 · 320 念珠
+ZH	s21	窃贼印记 · 格林德尔 · 350 念珠
+ZH	s22	灵丝轴碎片 · 格林德尔 · 680 念珠
+ZH	s23	制作匣 · 格林德尔 · 700 念珠
+ZH	s24	撬赃钩 · 格林德尔 · 740 念珠
+ZH	s25	储备缚丝 · 格林德尔 · 800 念珠
+ZH	s26	圣咏诫律 · 朱比拉娜 · 180 念珠
+ZH	s27	制造金属 · 朱比拉娜 · 180 念珠
+ZH	s28	蛛丝弦 · 朱比拉娜 · 320 念珠
+ZH	s29	登极握爪 · 朱比拉娜 · 350 念珠
+ZH	s30	灵丝轴碎片 · 朱比拉娜 · 500 念珠
+ZH	s31	丝轴延展器 · 朱比拉娜 · 720 念珠
+ZH	s32	面具碎片 · 朱比拉娜 · 750 念珠
+ZH	s33	弧爪 · 白斑 斯卡尔 · 140 念珠
+ZH	s34	裂痕面具 · 白斑 斯卡尔 · 260 念珠
+ZH	s35	忆境纪念盒 · 莫特 · 150 念珠
+ZH	s36	负重环带 · 莫特 · 160 念珠
+ZH	s37	工具袋 · 莫特 · 220 念珠
+ZH	s38	制造金属 · 佩珀 · 60 念珠
+ZH	s39	磁石胸针 · 佩珀 · 120 念珠
+ZH	s40	面具碎片 · 佩珀 · 300 念珠
+ZH	s41	罗盘 · 沙克拉 · 70 念珠
 ZH	progress	完成度：{p}
 ZH	shop	商店 ({n})
 ZH	wishes	进行中的愿望（{n}）
@@ -12167,6 +12597,7 @@ ZH_TW	ccrest	紋章
 ZH_TW	cflea	走失的跳蚤
 ZH_TW	cgate	需要能力的通路
 ZH_TW	ckey	鑰匙
+ZH_TW	clock	上鎖的門
 ZH_TW	clocket	墜飾
 ZH_TW	cmap	地圖
 ZH_TW	cmapper	沙克拉
@@ -13221,6 +13652,46 @@ ZH_TW	n502	飛針衝刺
 ZH_TW	h502	需要飛針衝刺
 ZH_TW	n503	飛針衝刺
 ZH_TW	h503	需要飛針衝刺
+ZH_TW	n504	鐘屋鑰匙
+ZH_TW	h504	
+ZH_TW	n505	簡易鑰匙
+ZH_TW	h505	
+ZH_TW	n506	潛鐘鑰匙
+ZH_TW	h506	
+ZH_TW	n507	簡易鑰匙
+ZH_TW	h507	
+ZH_TW	n508	簡易鑰匙
+ZH_TW	h508	
+ZH_TW	n509	簡易鑰匙
+ZH_TW	h509	
+ZH_TW	n510	建築師鑰匙
+ZH_TW	h510	
+ZH_TW	n511	白色鑰匙
+ZH_TW	h511	
+ZH_TW	n512	醫師鑰匙
+ZH_TW	h512	
+ZH_TW	n513	異端之鑰
+ZH_TW	h513	
+ZH_TW	n514	叛教之鑰
+ZH_TW	h514	
+ZH_TW	n515	異端之鑰
+ZH_TW	h515	
+ZH_TW	n516	異端之鑰
+ZH_TW	h516	
+ZH_TW	n517	叛教之鑰
+ZH_TW	h517	
+ZH_TW	n518	叛教之鑰
+ZH_TW	h518	
+ZH_TW	n519	怠惰之鑰
+ZH_TW	h519	
+ZH_TW	n520	怠惰之鑰
+ZH_TW	h520	
+ZH_TW	n521	異端之鑰
+ZH_TW	h521	
+ZH_TW	n522	叛教之鑰
+ZH_TW	h522	
+ZH_TW	n523	怠惰之鑰
+ZH_TW	h523	
 ZH_TW	q0	迷途跳蚤
 ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
 ZH_TW	q1	針匠祕油
@@ -13346,29 +13817,31 @@ ZH_TW	s13	靈絲軸碎片 · 芙蕾 · 270 念珠
 ZH_TW	s14	工匠金屬 · 格林德爾 · 120 念珠
 ZH_TW	s15	磁石胸針 · 格林德爾 · 220 念珠
 ZH_TW	s16	工具袋 · 格林德爾 · 220 念珠
-ZH_TW	s17	回憶掛墜盒 · 格林德爾 · 250 念珠
-ZH_TW	s18	磁石骰子 · 格林德爾 · 300 念珠
-ZH_TW	s19	面具碎片 · 格林德爾 · 320 念珠
-ZH_TW	s20	竊賊印記 · 格林德爾 · 350 念珠
-ZH_TW	s21	靈絲軸碎片 · 格林德爾 · 680 念珠
-ZH_TW	s22	製作匣 · 格林德爾 · 700 念珠
-ZH_TW	s23	扒手鉤 · 格林德爾 · 740 念珠
-ZH_TW	s24	儲備縛絲 · 格林德爾 · 800 念珠
-ZH_TW	s25	工匠金屬 · 朱比拉娜 · 180 念珠
-ZH_TW	s26	蛛絲弦 · 朱比拉娜 · 320 念珠
-ZH_TW	s27	登峰之爪 · 朱比拉娜 · 350 念珠
-ZH_TW	s28	靈絲軸碎片 · 朱比拉娜 · 500 念珠
-ZH_TW	s29	絲軸擴充器 · 朱比拉娜 · 720 念珠
-ZH_TW	s30	面具碎片 · 朱比拉娜 · 750 念珠
-ZH_TW	s31	弧爪 · 白斑 斯卡爾 · 140 念珠
-ZH_TW	s32	裂痕面具 · 白斑 斯卡爾 · 260 念珠
-ZH_TW	s33	回憶掛墜盒 · 莫特 · 150 念珠
-ZH_TW	s34	負重腰帶 · 莫特 · 160 念珠
-ZH_TW	s35	工具袋 · 莫特 · 220 念珠
-ZH_TW	s36	工匠金屬 · 佩珀 · 60 念珠
-ZH_TW	s37	磁石胸針 · 佩珀 · 120 念珠
-ZH_TW	s38	面具碎片 · 佩珀 · 300 念珠
-ZH_TW	s39	羅盤 · 沙克拉 · 70 念珠
+ZH_TW	s17	聖詠音筒 · 格林德爾 · 240 念珠
+ZH_TW	s18	回憶掛墜盒 · 格林德爾 · 250 念珠
+ZH_TW	s19	磁石骰子 · 格林德爾 · 300 念珠
+ZH_TW	s20	面具碎片 · 格林德爾 · 320 念珠
+ZH_TW	s21	竊賊印記 · 格林德爾 · 350 念珠
+ZH_TW	s22	靈絲軸碎片 · 格林德爾 · 680 念珠
+ZH_TW	s23	製作匣 · 格林德爾 · 700 念珠
+ZH_TW	s24	扒手鉤 · 格林德爾 · 740 念珠
+ZH_TW	s25	儲備縛絲 · 格林德爾 · 800 念珠
+ZH_TW	s26	聖詠誡律 · 朱比拉娜 · 180 念珠
+ZH_TW	s27	工匠金屬 · 朱比拉娜 · 180 念珠
+ZH_TW	s28	蛛絲弦 · 朱比拉娜 · 320 念珠
+ZH_TW	s29	登峰之爪 · 朱比拉娜 · 350 念珠
+ZH_TW	s30	靈絲軸碎片 · 朱比拉娜 · 500 念珠
+ZH_TW	s31	絲軸擴充器 · 朱比拉娜 · 720 念珠
+ZH_TW	s32	面具碎片 · 朱比拉娜 · 750 念珠
+ZH_TW	s33	弧爪 · 白斑 斯卡爾 · 140 念珠
+ZH_TW	s34	裂痕面具 · 白斑 斯卡爾 · 260 念珠
+ZH_TW	s35	回憶掛墜盒 · 莫特 · 150 念珠
+ZH_TW	s36	負重腰帶 · 莫特 · 160 念珠
+ZH_TW	s37	工具袋 · 莫特 · 220 念珠
+ZH_TW	s38	工匠金屬 · 佩珀 · 60 念珠
+ZH_TW	s39	磁石胸針 · 佩珀 · 120 念珠
+ZH_TW	s40	面具碎片 · 佩珀 · 300 念珠
+ZH_TW	s41	羅盤 · 沙克拉 · 70 念珠
 ZH_TW	progress	完成度：{p}
 ZH_TW	shop	商店 ({n})
 ZH_TW	wishes	進行中的願望（{n}）
@@ -13878,6 +14351,26 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i501	Ability Harpoon Dash
 *	i502	Ability Harpoon Dash
 *	i503	Ability Harpoon Dash
+*	i504	Belltown House Key
+*	i505	Simple Key
+*	i506	Dock Key
+*	i507	Simple Key
+*	i508	Simple Key
+*	i509	Simple Key
+*	i510	Architect Key
+*	i511	Ward Key
+*	i512	Ward Boss Key
+*	i513	Slab Key B
+*	i514	Slab Key C
+*	i515	Slab Key B
+*	i516	Slab Key B
+*	i517	Slab Key C
+*	i518	Slab Key C
+*	i519	Slab Key A
+*	i520	Slab Key A
+*	i521	Slab Key B
+*	i522	Slab Key C
+*	i523	Slab Key A
 *	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver
 *	sh1	Under|tool||Scuttlebrace
 *	sh2	Under|tool||Brolly Spike
@@ -13895,29 +14388,31 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	sh14	Blasted_Steps|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
 *	sh15	Blasted_Steps|tool||Rosary Magnet
 *	sh16	Blasted_Steps|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
-*	sh17	Blasted_Steps|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
-*	sh18	Blasted_Steps|tool||Magnetite Dice
-*	sh19	Blasted_Steps|mask|PurchasedBonebottomHeartPiece|Heart Piece
-*	sh20	Blasted_Steps|tool||Thief Charm
-*	sh21	Blasted_Steps|spool|purchasedGrindleSpoolPiece|Silk Spool
-*	sh22	Blasted_Steps|kit|purchasedGrindleToolKit|Tool Kit Pickup
-*	sh23	Blasted_Steps|tool||Thief Claw
-*	sh24	Blasted_Steps|tool||Reserve Bind
-*	sh25	Song|craftmetal|MerchantEnclaveToolMetal|Tool Metal
-*	sh26	Song|tool||Musician Charm
-*	sh27	Song|tool||Wallcling
-*	sh28	Song|spool|MerchantEnclaveSpoolPiece|Silk Spool
-*	sh29	Song|tool||Spool Extender
-*	sh30	Song|mask|MerchantEnclaveShellFragment|Heart Piece
-*	sh31	Ant|tool||Curve Claws
-*	sh32	Ant|tool||Fractured Mask
-*	sh33	Wilds|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
-*	sh34	Wilds|tool||Weighted Anklet
-*	sh35	Wilds|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
-*	sh36	Bonetown|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
-*	sh37	Bonetown|tool||Rosary Magnet
-*	sh38	Bonetown|mask|PurchasedBonebottomHeartPiece|Heart Piece
-*	sh39	Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood|tool||Compass
+*	sh17	Blasted_Steps|misc||Psalm Cylinder Grindle
+*	sh18	Blasted_Steps|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
+*	sh19	Blasted_Steps|tool||Magnetite Dice
+*	sh20	Blasted_Steps|mask|PurchasedBonebottomHeartPiece|Heart Piece
+*	sh21	Blasted_Steps|tool||Thief Charm
+*	sh22	Blasted_Steps|spool|purchasedGrindleSpoolPiece|Silk Spool
+*	sh23	Blasted_Steps|kit|purchasedGrindleToolKit|Tool Kit Pickup
+*	sh24	Blasted_Steps|tool||Thief Claw
+*	sh25	Blasted_Steps|tool||Reserve Bind
+*	sh26	Song|misc||Seal Chit City Merchant
+*	sh27	Song|craftmetal|MerchantEnclaveToolMetal|Tool Metal
+*	sh28	Song|tool||Musician Charm
+*	sh29	Song|tool||Wallcling
+*	sh30	Song|spool|MerchantEnclaveSpoolPiece|Silk Spool
+*	sh31	Song|tool||Spool Extender
+*	sh32	Song|mask|MerchantEnclaveShellFragment|Heart Piece
+*	sh33	Ant|tool||Curve Claws
+*	sh34	Ant|tool||Fractured Mask
+*	sh35	Wilds|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
+*	sh36	Wilds|tool||Weighted Anklet
+*	sh37	Wilds|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
+*	sh38	Bonetown|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
+*	sh39	Bonetown|tool||Rosary Magnet
+*	sh40	Bonetown|mask|PurchasedBonebottomHeartPiece|Heart Piece
+*	sh41	Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood|tool||Compass
 *	qs0	Save the Fleas Pre|Save the Fleas
 *	qs1	A Pinsmiths Tools
 *	qi1	214

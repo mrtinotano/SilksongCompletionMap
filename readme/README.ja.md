@@ -94,7 +94,7 @@
 | フォルダ | 内容 |
 |---|---|
 | `web/` | インタラクティブマップ（HTMLとJS、依存なし）。アプリとしてインストール可能。 |
-| `web/data/` | `items.json`（503か所）、`rooms.json`、`map.json`、`shops.json`、`i18n/`（11言語）。 |
+| `web/data/` | `items.json`（524か所）、`rooms.json`、`map.json`、`shops.json`、`i18n/`（11言語）。 |
 | `web/img/` | `map.webp`（ゲームの地図）と `icons/`。 |
 | `mod/` | BepInEx 5 プラグイン。`powershell -File mod/build.ps1` で .NET Framework の `csc.exe` を使ってビルド（SDK不要）。 |
 | `tools/` | ゲームファイルを読むスクリプト。`readme.py` がこれらの README を書き出します。 |

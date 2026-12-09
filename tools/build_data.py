@@ -180,6 +180,18 @@ for scene, sv in scenes.items():
         out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME[pd], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
                     "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                     "key": None, "pd": pd, "icon": None, "check": None, "req": [pd], "hint": []})
+# Key-locked doors (lockscan.py): one marker per door, on the lock. Not part of the 100%; hidden once the door is open
+# (its scene save flag, or the PlayerData bool when the door has no flag of its own).
+for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
+    sv = scenes[scene]; room, b = room_for(scene); size = sv["size"]
+    for e in locks:
+        if not e["flag"] and not e.get("pd"): continue  # the boss-arena hatch's way back: same lock as the way in
+        if any(i["cat"] == "lock" and i["scene"] == sv["scene"] and abs(i["pos"][0] - e["pos"][0]) < 6 and abs(i["pos"][1] - e["pos"][1]) < 6 for i in out): continue  # a cell door with a lock on each side
+        u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
+        out.append({"id": f'{scene}:lock:{e["go"].split("/")[-1]}', "cat": "lock", "name": e["key"], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
+                    "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3), "pos": e["pos"],
+                    "key": e["flag"], "pd": e.get("pd"), "icon": e["key"], "check": None, "req": [], "hint": []})
+for i in out: i.pop("pos", None)
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

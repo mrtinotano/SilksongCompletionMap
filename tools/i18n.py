@@ -121,7 +121,8 @@ SHOP_AREA = {"Pebb": "Bonetown", "Frey": "Belltown", "Bellhart (mobiliario)": "B
              "Grindle": "Blasted_Steps", "Mort": "Wilds", "Mercader de la Senda del Cazador": "Ant",
              # Shakra: every zone with a spot of hers (scenes with her "MAPPER CALL" FSM)
              "Shakra": "Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood"}
-buy = [e for e in shops if e["vendor"] in SHOP_AREA and e["cat"] in ("mask", "spool", "tool", "locket", "craftmetal", "kit", "pouch")]
+buy = [e for e in shops if e["vendor"] in SHOP_AREA and (e["cat"] in ("mask", "spool", "tool", "locket", "craftmetal", "kit", "pouch")
+                                                   or e["item"].startswith(("Psalm Cylinder", "Seal Chit")))]  # relics sold in shops
 with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
     for lang, d in out.items():
         T = d["ui"]
