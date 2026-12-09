@@ -10,7 +10,9 @@ COMPS = ("CollectableItemPickup", "RestBench", "BellBench", "RosaryCache", "Rosa
 ROOM_ABIL = [(re.compile(r"^Harpoon Ring"), "hasHarpoonDash"), (re.compile(r"^Weaver_super_jump_pad$"), "hasSuperJump")]
 # Components that need an ability to get past (Clawline anchors, Needolin-opened weaver doors, Drifter's Cloak updrafts):
 # one map marker per room and ability, on the first one found.
-GATES = {"HarpoonHook": "hasHarpoonDash", "SongGateString": "hasNeedolin", "UmbrellaWindRegion": "hasBrolly"}
+# (Not HarpoonHook: it is on everything the Clawline can latch onto, flies and bounce pods included. The anchors are the
+# "Harpoon Ring" objects, in ROOM_ABIL.)
+GATES = {"SongGateString": "hasNeedolin", "SongGateStringControl": "hasNeedolin", "UmbrellaWindRegion": "hasBrolly"}  # Weave_02 has only the Control
 HINTS = [(r"Breakable Wall|explode_wall|Secret|smash_floor|Collapser|One Way Wall", "wall"), (r"Battle Scene|Battle Gate", "arena"),
          (r"Boss Scene", "boss"), (r"[Cc]age", "cage"), (r"Chest", "chest"), (r"Reward", "reward"), (r"Hang Sack|string", "hanging"),
          (r"Black ?Silk|BlackThread|Black_Thread", "blackthread"), (r"Sleeping", "sleeping"), (r"Barrel", "barrel"), (r"Branches", "branches")]

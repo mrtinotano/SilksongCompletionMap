@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.1")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.2")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -31,7 +31,7 @@ public class Silksong100Map : BaseUnityPlugin
     };
     // gate ring colour by ability, so the Clawline, Needolin and Drifter's Cloak (similar icons) tell apart
     static readonly Dictionary<string, Color> GateColors = new Dictionary<string, Color> {
-        {"hasHarpoonDash", Hex(0x26c6da)}, {"hasNeedolin", Hex(0xff7043)}, {"hasBrolly", Hex(0xb388ff)},
+        {"hasHarpoonDash", Hex(0x26c6da)}, {"hasNeedolin", Hex(0xff7043)}, {"hasBrolly", Hex(0xb388ff)}, {"hasWalljump", Hex(0x9ccc65)}, {"hasDoubleJump", Hex(0xf48fb1)}, {"hasSuperJump", Hex(0x448aff)},
     };
     // Categories hidden unless F7 is pressed (not needed for 100%).
     static readonly HashSet<string> Extra = new HashSet<string> { "bench", "rosary", "shards", "bellway", "mapper", "misc" };
@@ -284,6 +284,8 @@ public class Silksong100Map : BaseUnityPlugin
     // Collected if any source says so: its PlayerData bool, its scene save flag, or (unique items) the item's own save data.
     bool Collected(Item it)
     {
+        // a weaver door saves nothing when opened, and having Needolin is just when you need to find them: never hide
+        if (it.cat == "gate" && it.pd == "hasNeedolin") return false;
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
         if (!string.IsNullOrEmpty(it.keyId))
         {
@@ -409,6 +411,8 @@ public class Silksong100Map : BaseUnityPlugin
         int hidden = 0, icons = 0;
         foreach (Item it in items) { if (it.marker && !it.marker.activeSelf) hidden++; if (it.marker && it.marker.transform.childCount > 0) icons++; }
         Debug.Log("[Silksong100Map] lang=" + T("pending", "?"));
+        Debug.Log("[Silksong100Map] scene=" + UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
+            + " hero=" + (HeroController.instance != null ? HeroController.instance.transform.position.ToString("F2") : "?"));  // to add a marker at the exact spot
         Debug.Log("[Silksong100Map] map=" + t.name + " active=" + map.gameObject.activeInHierarchy + " pos=" + t.position.ToString("F3") +
                   " lossy=" + t.lossyScale.ToString("F3") + " markers=" + root.transform.childCount + " withIcon=" + icons + " collected=" + hidden +
                   " savedItems=" + (savedItems == null ? 0 : savedItems.Count) + " mapped=" + (mapped == null ? -1 : mapped.Count));

@@ -74,7 +74,6 @@ flea	-6.491	-8.146	Pulga perdida			SavedFlea_Bone_06			Atrapada entre ramas: có
 craftmetal	-3.089	-9.650	Tool Metal	Bone_07	Collectable Item Pickup - Tool Metal		Tool Metal			Bone	Bone_07
 bench	-5.840	-10.504	Banco							Bone	Bone_10
 rosary	-6.093	-10.059	Alijo de rosarios							Bone	Bone_10
-locket	-5.928	-10.492	Crest Socket Unlocker	Bone_10	Collectable Item Pickup Locket		Crest Socket Unlocker			Bone	Bone_10
 rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_Set_Frayed			Bone	Bone_10
 spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown	Bone_11b
 bench	-1.924	-10.549	Banco							Bone	Bone_12
@@ -369,145 +368,107 @@ tool	1.027	-3.535	Pimpillo				Pimpilo	item		Greymoor	Wisp_06
 mask	7.475	-1.818	Fragmento de máscara	Wisp_07	Heart Piece		Heart Piece			Wisp	Wisp_07
 relic	4.594	-0.869	Bone Record Wisp Top	Wisp_08	Collectable Item Pickup		Bone Record Wisp Top	item		Wisp	Wisp_08
 gate	2.682	16.934	Capa (planear)			hasBrolly			Requiere Capa (planear)	Surface	Abandoned_Town
-gate	4.869	-18.327	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_02
-gate	1.293	-18.297	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_02b
-gate	7.212	-17.568	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_03
-gate	0.252	-19.378	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_04
-gate	3.469	-19.772	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_05
-gate	3.469	-19.772	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_05
-gate	6.108	-19.735	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_08
-gate	2.416	-8.767	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_09
-gate	1.780	-20.322	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12
-gate	4.441	-17.023	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Abyss	Abyss_13
-gate	-0.594	-9.725	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_02
-gate	0.926	-9.211	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_03
-gate	4.457	-8.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_04
-gate	2.502	-8.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_04_left
-gate	3.300	-8.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_04_mid
+gate	4.683	-19.086	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_05
+gate	1.719	-20.204	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12
 gate	10.791	-7.890	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_09
-gate	7.800	-8.429	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_14
 gate	10.875	-8.858	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_19
-gate	9.665	-9.014	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_20
 gate	23.097	7.963	Needolin			hasNeedolin			Requiere Needolin	Aqueduct	Aqueduct_05
-gate	7.590	9.344	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Arborium	Arborium_03
-gate	6.272	9.657	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Arborium	Arborium_05
-gate	8.102	9.200	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Arborium	Arborium_10
-gate	-1.742	-1.945	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Belltown_08
-gate	-2.988	-9.161	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bone	Bone_07
-gate	-3.731	-8.387	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bone	Bone_19
-gate	16.115	-11.198	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09b
-gate	19.560	-12.343	Needolin			hasNeedolin			Requiere Needolin	Wilds	Bone_East_14b
-gate	8.873	-10.274	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_15
+gate	16.180	-12.144	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09
+gate	22.013	-12.773	Needolin			hasNeedolin			Requiere Needolin	Wilds	Bone_East_14b
+gate	19.560	-12.343	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_14b
 gate	20.675	-9.542	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_18b
+gate	15.046	-7.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_24
 gate	19.035	-8.278	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_26
-gate	23.601	-13.341	Needolin			hasNeedolin			Requiere Needolin	Wilds	Bone_East_Weavehome
-gate	23.478	-4.542	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Clover	Clover_02c
-gate	25.398	-4.057	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Clover	Clover_03
-gate	23.479	-3.028	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Clover	Clover_04b
-gate	20.171	-3.208	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Clover	Clover_16
-gate	27.259	-3.687	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Clover	Clover_18
-gate	-15.956	-3.272	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_02
+gate	2.719	9.988	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_08
+gate	2.694	8.295	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_Dancers
 gate	-15.956	-3.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_02
-gate	-13.464	-2.176	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_03
 gate	-13.464	-2.176	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_03
 gate	-15.466	-2.017	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11
 gate	-17.161	-2.031	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11b
-gate	-12.239	-2.446	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_12
 gate	-12.239	-2.446	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_12
 gate	-18.533	-3.581	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_19b
-gate	-18.313	0.931	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Coral_Caves	Coral_23
 gate	-18.313	0.931	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_23
-gate	-13.645	1.990	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Coral_Caves	Coral_24
 gate	-13.645	1.990	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_24
 gate	-20.687	0.058	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_25
-gate	-11.888	2.040	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Coral_Caves	Coral_26
 gate	-11.888	2.040	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_26
-gate	-17.311	3.590	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Coral_Caves	Coral_27
 gate	-17.311	3.590	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_27
 gate	-19.882	4.230	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_28
-gate	-11.589	0.139	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_32
 gate	-11.589	0.139	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_32
 gate	-18.084	-1.300	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_33
 gate	-19.859	-1.505	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_34
 gate	-19.859	-1.505	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_34
 gate	-20.598	1.756	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_39
-gate	-13.646	3.065	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Coral_Caves	Coral_44
 gate	-13.646	3.065	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_44
-gate	2.682	16.502	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Surface	Cradle_Destroyed_Challenge_01
-gate	-18.550	-8.420	Needolin			hasNeedolin			Requiere Needolin	Crawl	Crawl_03
-gate	-21.788	-8.737	Needolin			hasNeedolin			Requiere Needolin	Crawl	Crawl_05
+gate	-19.895	-8.837	Needolin			hasNeedolin			Requiere Needolin	Crawl	Crawl_03
+gate	10.797	-12.850	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03
 gate	10.771	-13.309	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03c
-gate	14.228	-4.183	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Greymoor_02
-gate	7.374	-4.118	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Greymoor_03
-gate	4.809	-3.461	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Greymoor_11
-gate	16.858	-4.336	Needolin			hasNeedolin			Requiere Needolin	Greymoor	Greymoor_15b
-gate	16.858	-4.336	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Greymoor_15b
-gate	17.594	-2.750	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Greymoor_22
-gate	8.071	4.678	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_16
-gate	-11.517	-8.746	Needolin			hasNeedolin			Requiere Needolin	Bonetown	Mosstown_02
-gate	-8.470	-7.675	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Mosstown_03
-gate	-12.403	6.146	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_01
+gate	17.502	-3.396	Needolin			hasNeedolin			Requiere Needolin	Greymoor	Greymoor_15b
+gate	-3.790	8.684	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Hang_01
+gate	-2.498	9.601	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_02
+gate	-1.328	10.122	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03
+gate	-1.328	11.264	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03_top
+gate	0.715	10.785	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_08
+gate	-0.283	11.047	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_13
+gate	12.342	5.401	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_07
+gate	11.052	7.691	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_09
+gate	6.510	0.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Library_11b
+gate	-11.426	-8.704	Needolin			hasNeedolin			Requiere Needolin	Bonetown	Mosstown_02
 gate	-12.403	6.146	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_01
-gate	-14.124	6.446	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_02
+gate	-12.403	6.146	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_01
 gate	-19.720	6.489	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_04
-gate	-21.911	6.455	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_04c
-gate	-19.821	8.323	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05
 gate	-19.821	8.323	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05
-gate	-19.089	7.798	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05c
-gate	-19.398	9.760	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05d
+gate	-19.821	8.323	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05
 gate	-19.398	9.760	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05d
-gate	-15.943	8.313	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05e
-gate	-14.607	8.838	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_06
-gate	-12.180	9.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_07
 gate	-12.180	9.971	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_07
-gate	-16.542	11.374	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_08
+gate	-12.180	9.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_07
 gate	-16.542	11.374	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08
-gate	-14.305	12.458	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_08b
+gate	-12.513	12.819	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_08b
 gate	-14.305	12.458	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08b
-gate	-15.722	4.717	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_10
-gate	17.692	-5.264	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Greymoor	Room_CrowCourt
-gate	15.130	5.456	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_01
-gate	15.124	1.993	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_02
-gate	13.046	0.296	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_04b
-gate	19.286	-0.503	Needolin			hasNeedolin			Requiere Needolin	Swamp	Shadow_09
-gate	21.878	5.914	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_19
-gate	12.219	1.839	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_20
-gate	16.549	1.204	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_21
-gate	17.958	4.303	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Swamp	Shadow_27
-gate	21.935	-1.046	Needolin			hasNeedolin			Requiere Needolin	Swamp	Shadow_Weavehome
-gate	-8.403	-5.422	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_03
-gate	-12.097	-5.335	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_04c
-gate	-7.458	-3.892	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_10
-gate	-7.458	-3.892	Needolin			hasNeedolin			Requiere Needolin	Shellwood	Shellwood_10
-gate	-8.903	-3.348	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_11
-gate	-3.450	-3.599	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_13
-gate	-7.000	-4.887	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_14
-gate	-7.356	-6.302	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_16
-gate	-6.115	-4.168	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Shellwood	Shellwood_20
-gate	0.027	5.114	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Song_05
-gate	5.207	5.299	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Song_20
-gate	5.207	5.936	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Song_20b
-gate	-3.687	7.000	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Song_26
-gate	-12.737	-12.697	Needolin			hasNeedolin			Requiere Needolin	Tut	Tut_01b
-gate	2.402	0.409	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_13
+gate	-14.899	4.967	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_10
+gate	20.443	-0.685	Needolin			hasNeedolin			Requiere Needolin	Swamp	Shadow_09
+gate	-7.473	-4.481	Needolin			hasNeedolin			Requiere Needolin	Shellwood	Shellwood_10
+gate	-11.653	-12.484	Needolin			hasNeedolin			Requiere Needolin	Tut	Tut_01b
+gate	4.213	1.383	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_17
 gate	4.146	0.548	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_18
-gate	4.247	-0.471	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_19
-gate	3.921	-0.061	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_19b
-gate	5.301	0.268	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_19c
-gate	-7.335	-1.441	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song_Gate	Under_27
-gate	-10.936	-13.103	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_04
-gate	-7.567	-12.943	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Weavehome	Weave_05b
-gate	-8.857	-12.432	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_12
-gate	1.282	-2.344	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_02
-gate	3.848	-2.559	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_04
-gate	5.776	-1.904	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_07
-gate	4.668	-1.699	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_08
+gate	4.608	3.662	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ward	Ward_07
+gate	-10.034	-12.437	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_02
+gate	-9.144	-12.450	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_12
 gate	-7.121	-9.143	Needolin			bellShrineBoneForest	Ability Needolin		Requiere Needolin	Bone	Bellshrine
 gate	13.717	-4.674	Needolin			bellShrineGreymoor	Ability Needolin		Requiere Needolin	Greymoor	Bellshrine_02
 gate	-10.887	-4.476	Needolin			bellShrineShellwood	Ability Needolin		Requiere Needolin	Shellwood	Bellshrine_03
 gate	6.593	-11.525	Needolin			bellShrineWilds	Ability Needolin		Requiere Needolin	Dock	Bellshrine_05
 gate	-1.305	-5.207	Needolin			bellShrineBellhart	Ability Needolin		Requiere Needolin	Belltown	Belltown_Shrine
 gate	8.656	7.794	Needolin			bellShrineEnclave	Ability Needolin		Requiere Needolin	Song	Bellshrine_Enclave
+gate	14.749	-11.308	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Wilds	Bellway_03
+gate	7.404	-9.920	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Dock	Bone_East_04
+gate	-1.056	-10.986	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_09
+gate	-2.749	-11.210	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_16
+gate	7.660	-7.978	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_14
+gate	9.113	-8.453	Silk Soar (supersalto)			hasSuperJump			Requiere Silk Soar (supersalto)	Ant	Ant_05c
+gate	-6.158	-8.389	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_18
+gate	-15.893	-0.013	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Blasted_Steps	Coral_42
+gate	-10.554	-13.359	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Weavehome	Weave_11
+gate	13.422	-3.350	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Dust	Dust_03
+misc	-9.443	-10.065	Rock Roller Item	Bone_01	Rock Roller	rockRollerDefeated_bone01	Rock Roller Item			Bone	Bone_01
+misc	-7.967	-9.480	Rock Roller Item	Bone_04	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_04
+misc	-6.768	-7.871	Rock Roller Item	Bone_06	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_06
+misc	-2.759	-9.332	Rock Roller Item	Bone_07	Rock Roller	rockRollerDefeated_bone07	Rock Roller Item			Bone	Bone_07
+misc	-3.830	-5.304	Shell Flower	Shellwood_01	Nectar Pickup		Shell Flower			Shellwood	Shellwood_01
+misc	-5.446	-5.340	Shell Flower	Shellwood_02	Nectar Pickup		Shell Flower			Shellwood	Shellwood_02
+misc	-7.917	-4.245	Shell Flower	Shellwood_10	Nectar Pickup		Shell Flower			Shellwood	Shellwood_10
+misc	-4.439	-4.849	Shell Flower	Shellwood_15	Nectar Pickup		Shell Flower			Shellwood	Shellwood_15
+misc	-6.191	-3.962	Shell Flower	Shellwood_20	Nectar Pickup		Shell Flower			Shellwood	Shellwood_20
+misc	-6.408	-2.818	Shell Flower	Shellwood_26	Nectar Pickup		Shell Flower			Shellwood	Shellwood_26
+misc	6.314	8.742	Mossberry	Arborium_04	moss_berry_fruit		Mossberry			Arborium	Arborium_04
+misc	-12.606	-11.950	Mossberry	Tut_01b	moss_berry_fruit		Mossberry			Tut	Tut_01b
+misc	-14.226	-12.627	Mossberry	Tut_02	moss_berry_fruit		Mossberry			Tut	Tut_02
+misc	-13.009	-13.590	Mossberry	Weave_03	moss_berry_fruit		Mossberry			Weavehome	Weave_03
+misc	-9.831	-8.881	Mossberry				Mossberry			Bonetown	Bone_05b
+misc	-17.720	-10.963	Mossberry				Mossberry			Bonetown	Bonegrave
+misc	-11.526	-10.607	Mossberry				Mossberry			Bonetown	Bonetown
+misc	14.219	-12.618	Beastfly Remains	Bone_East_08_boss_beastfly	Collectable Item Pickup		Beastfly Remains			Wilds	Bone_East_08
+misc	-15.292	-11.318	Snare Soul Churchkeeper				Snare Soul Churchkeeper			Bonetown	Bonetown
+misc	-2.768	-7.712	Snare Soul Bell Hermit				Snare Soul Bell Hermit			Belltown	Belltown_basement_03
 lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown
 lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02
 lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12

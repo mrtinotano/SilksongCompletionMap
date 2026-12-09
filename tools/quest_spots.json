@@ -1,0 +1,22 @@
+[
+{"scene": "bone_01", "go": "Rock Roller", "item": "Rock Roller Item", "pd": "rockRollerDefeated_bone01", "pos": [78.5, 78.9]},
+{"scene": "bone_04", "go": "Rock Roller", "item": "Rock Roller Item", "pd": "rockRollerDefeated_bone06", "pos": [165.9, 22.3]},
+{"scene": "bone_06", "go": "Rock Roller", "item": "Rock Roller Item", "pd": "rockRollerDefeated_bone06", "pos": [84.9, 40.4]},
+{"scene": "bone_07", "go": "Rock Roller", "item": "Rock Roller Item", "pd": "rockRollerDefeated_bone07", "pos": [60.6, 25.8]},
+{"scene": "shellwood_01", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [92.3, 83.4]},
+{"scene": "shellwood_02", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [75.5, 79.8]},
+{"scene": "shellwood_10", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [9.5, 27.3]},
+{"scene": "shellwood_15", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [13.3, 6.4]},
+{"scene": "shellwood_20", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [42.6, 34.7]},
+{"scene": "shellwood_26", "go": "Nectar Pickup", "item": "Shell Flower", "pos": [25.5, 84.4]},
+{"scene": "arborium_04", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [69.6, 14.6]},
+{"scene": "tut_01b", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [87.8, 93.8]},
+{"scene": "tut_02", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [138.1, 53.1]},
+{"scene": "weave_03", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [164.1, 30.5]},
+{"scene": "bone_05b", "go": "Aspid Collector (5)", "item": "Mossberry", "pos": [60.2, 25.1], "nokey": true},
+{"scene": "bonegrave", "go": "Aspid Collector (4)", "item": "Mossberry", "pos": [252.6, 42.3], "nokey": true},
+{"scene": "bonetown", "go": "Aspid Collector (3)", "item": "Mossberry", "pos": [282.3, 49.3], "nokey": true},
+{"scene": "bone_east_08", "keyscene": "Bone_East_08_boss_beastfly", "go": "Collectable Item Pickup", "item": "Beastfly Remains", "pos": [80.9, 7.1]},
+{"scene": "bonetown", "go": "Churchkeeper", "item": "Snare Soul Churchkeeper", "pos": [72.0, 8.3], "nokey": true},
+{"scene": "belltown_basement_03", "go": "Bell Hermit", "item": "Snare Soul Bell Hermit", "pos": [1.0, 103.9], "nokey": true}
+]

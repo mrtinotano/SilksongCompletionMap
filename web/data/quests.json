@@ -66,7 +66,15 @@
 "Mossberry Collection 1"
 ],
 "act": "1",
-"items": []
+"items": [
+"arborium_04:moss_berry_fruit",
+"tut_01b:moss_berry_fruit",
+"tut_02:moss_berry_fruit",
+"weave_03:moss_berry_fruit",
+"bone_05b:Aspid Collector (5)",
+"bonegrave:Aspid Collector (4)",
+"bonetown:Aspid Collector (3)"
+]
 },
 {
 "id": "Pilgrim Rags",
@@ -118,7 +126,12 @@
 "Rock Rollers"
 ],
 "act": "1",
-"items": []
+"items": [
+"bone_01:Rock Roller",
+"bone_04:Rock Roller",
+"bone_06:Rock Roller",
+"bone_07:Rock Roller"
+]
 },
 {
 "id": "Skull King",
@@ -252,7 +265,14 @@
 "Shell Flowers"
 ],
 "act": "1",
-"items": []
+"items": [
+"shellwood_01:Nectar Pickup",
+"shellwood_02:Nectar Pickup",
+"shellwood_10:Nectar Pickup",
+"shellwood_15:Nectar Pickup",
+"shellwood_20:Nectar Pickup",
+"shellwood_26:Nectar Pickup"
+]
 },
 {
 "id": "Extractor Blue",
@@ -674,7 +694,9 @@
 "Beastfly Hunt"
 ],
 "act": "2",
-"items": []
+"items": [
+"bone_east_08_boss_beastfly:Collectable Item Pickup"
+]
 },
 {
 "id": "Broodmother Hunt",
@@ -906,7 +928,9 @@
 ],
 "act": "2",
 "items": [
-"shadow_bilehaven_room:Collectable Item Pickup (1)"
+"shadow_bilehaven_room:Collectable Item Pickup (1)",
+"bonetown:Churchkeeper",
+"belltown_basement_03:Bell Hermit"
 ]
 },
 {

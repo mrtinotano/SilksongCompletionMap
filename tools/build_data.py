@@ -174,9 +174,15 @@ for scene, sv in scenes.items():
     while not room_for(base)[0] and "_" in base: base = base.rsplit("_", 1)[0]
     room, b = room_for(base)
     if not room: continue
-    for pd in sv.get("gates", {}):
+    gates = {k: v for k, v in sv.get("gates", {}).items() if k != "hasHarpoonDash"}  # old scenes.json: HarpoonHook was flies and pods too
+    if "hasHarpoonDash" in sv.get("room_abil", []): gates["hasHarpoonDash"] = None  # Clawline anchors ("Harpoon Ring")
+    for pd in gates:
         if any(i["cat"] == "gate" and i["room"] == room and i["pd"] == pd for i in out): continue
-        u = v = 0.5  # the room's centre: the gate is "somewhere in this room", not a spot (one anchor's place read as "use it here")
+        u = v = 0.5  # the room's centre: Clawline anchors and updrafts are all over the room (one anchor's place read as "use it here")
+        if pd == "hasNeedolin" and sv["size"] and room_for(scene)[0]:  # a weaver door is one door: mark it where it is
+            u, v = sv["gates"][pd][0] / sv["size"][0], sv["gates"][pd][1] / sv["size"][1]
+            x, y = b[0] + u * b[2], b[1] + v * b[3]  # a door between two rooms is in both scenes: one ring
+            if any(i["cat"] == "gate" and i["pd"] == pd and abs(i["x"] - x) < 0.5 and abs(i["y"] - y) < 0.5 for i in out): continue
         out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME[pd], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
                     "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                     "key": None, "pd": pd, "icon": None, "check": None, "req": [pd], "hint": []})
@@ -189,6 +195,24 @@ for scene, pd in SHRINES.items():
     out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME["hasNeedolin"], "scene": scenes[scene]["scene"], "room": room, "area": rooms[room]["area"],
                 "u": 0.5, "v": 0.5, "x": round(b[0] + 0.5 * b[2], 3), "y": round(b[1] + 0.5 * b[3], 3),
                 "key": None, "pd": pd, "icon": "Ability Needolin", "check": None, "req": ["hasNeedolin"], "hint": []})
+# Gates with no object to find (a wall too high without Cling Grip, a gap without the double jump...): spots the player
+# reported with F8 (it logs scene and hero position), in manual_gates.json. A marker at that exact spot.
+for e in json.load(open(os.path.join(HERE, "manual_gates.json"))):
+    sv = scenes[e["scene"]]; room, b = room_for(e["scene"]); size = sv["size"]
+    u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
+    out.append({"id": f'{e["scene"]}:gate:{e["pd"]}:{e["pos"][0]:.0f}', "cat": "gate", "name": ABIL_NAME[e["pd"]], "scene": sv["scene"], "room": room,
+                "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
+                "key": None, "pd": e["pd"], "icon": None, "check": None, "req": [e["pd"]], "hint": []})
+# Bone_04's Rock Roller moves to Bone_06 once the Bone_03 trapdoor is open: one bug, two spots, one "pd" for both.
+# Wish targets that lie in the world (Rock Rollers, Shell Flowers): "misc", so shown only while the wish is in progress
+# (quests.py links them to it by icon) or with F7; hidden once killed or picked up (their PersistentBoolItem; "nokey": NPCs
+# and berry-carrying aspids save nothing, so they show until the wish is done).
+for e in json.load(open(os.path.join(HERE, "quest_spots.json"))):
+    sv = scenes[e["scene"]]; room, b = room_for(e["scene"]); size = sv["size"]
+    u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
+    out.append({"id": f'{e.get("keyscene", e["scene"]).lower()}:{e["go"]}', "cat": "misc", "name": e["item"], "scene": sv["scene"], "room": room,
+                "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
+                "key": None if e.get("nokey") else [e.get("keyscene", sv["scene"]), e["go"]], "pd": e.get("pd"), "icon": e["item"], "check": None, "req": [], "hint": []})
 # Key-locked doors (lockscan.py): one marker per door, on the lock. Not part of the 100%; hidden once the door is open
 # (its scene save flag, or the PlayerData bool when the door has no flag of its own).
 for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
@@ -201,6 +225,8 @@ for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
                     "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3), "pos": e["pos"],
                     "key": e["flag"], "pd": e.get("pd"), "icon": e["key"], "check": None, "req": [], "hint": []})
 for i in out: i.pop("pos", None)
+# Bone_10's locket only appears in Act 3 when Rock Rollers was never done: it is that wish's reward, not a locket of its own
+out = [i for i in out if i["id"] != "bone_10:Collectable Item Pickup Locket"]
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

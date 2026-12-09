@@ -1,0 +1,12 @@
+[
+{"scene": "bellway_03", "pd": "hasWalljump", "pos": [109.34, 5.57]},
+{"scene": "bone_east_04", "pd": "hasWalljump", "pos": [77.07, 73.57]},
+{"scene": "bone_09", "pd": "hasWalljump", "pos": [69.87, 29.57]},
+{"scene": "bone_16", "pd": "hasWalljump", "pos": [105.44, 21.33]},
+{"scene": "ant_14", "pd": "hasHarpoonDash", "pos": [6.39, 92.57]},
+{"scene": "ant_05c", "pd": "hasSuperJump", "pos": [67.78, 4.57]},
+{"scene": "bone_18", "pd": "hasWalljump", "pos": [10.09, 6.57]},
+{"scene": "coral_42", "pd": "hasDoubleJump", "pos": [48.0, 4.57]},
+{"scene": "weave_11", "pd": "hasDoubleJump", "pos": [96.08, 6.57]},
+{"scene": "dust_03", "pd": "hasDoubleJump", "pos": [132.26, 9.24]}
+]
