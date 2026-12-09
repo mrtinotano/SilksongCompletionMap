@@ -502,6 +502,12 @@ gate	1.282	-2.344	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio
 gate	3.848	-2.559	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_04
 gate	5.776	-1.904	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_07
 gate	4.668	-1.699	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wisp	Wisp_08
+gate	-7.121	-9.143	Needolin			bellShrineBoneForest	Ability Needolin		Requiere Needolin	Bone	Bellshrine
+gate	13.717	-4.674	Needolin			bellShrineGreymoor	Ability Needolin		Requiere Needolin	Greymoor	Bellshrine_02
+gate	-10.887	-4.476	Needolin			bellShrineShellwood	Ability Needolin		Requiere Needolin	Shellwood	Bellshrine_03
+gate	6.593	-11.525	Needolin			bellShrineWilds	Ability Needolin		Requiere Needolin	Dock	Bellshrine_05
+gate	-1.305	-5.207	Needolin			bellShrineBellhart	Ability Needolin		Requiere Needolin	Belltown	Belltown_Shrine
+gate	8.656	7.794	Needolin			bellShrineEnclave	Ability Needolin		Requiere Needolin	Song	Bellshrine_Enclave
 lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown
 lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02
 lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12

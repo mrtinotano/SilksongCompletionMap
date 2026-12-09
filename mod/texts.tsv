@@ -1062,46 +1062,58 @@ ES	n502	Garra elongada
 ES	h502	Requiere Garra elongada
 ES	n503	Garra elongada
 ES	h503	Requiere Garra elongada
-ES	n504	Llave de hogar campana
-ES	h504	
-ES	n505	Llave sencilla
-ES	h505	
-ES	n506	Llave de campana de buceo
-ES	h506	
-ES	n507	Llave sencilla
-ES	h507	
-ES	n508	Llave sencilla
-ES	h508	
-ES	n509	Llave sencilla
-ES	h509	
-ES	n510	Llave de los Arquitectos
+ES	n504	Pasos que piden habilidad
+ES	h504	Requiere Agujolín
+ES	n505	Pasos que piden habilidad
+ES	h505	Requiere Agujolín
+ES	n506	Pasos que piden habilidad
+ES	h506	Requiere Agujolín
+ES	n507	Pasos que piden habilidad
+ES	h507	Requiere Agujolín
+ES	n508	Pasos que piden habilidad
+ES	h508	Requiere Agujolín
+ES	n509	Pasos que piden habilidad
+ES	h509	Requiere Agujolín
+ES	n510	Llave de hogar campana
 ES	h510	
-ES	n511	Llave blanca
+ES	n511	Llave sencilla
 ES	h511	
-ES	n512	Llave del cirujano
+ES	n512	Llave de campana de buceo
 ES	h512	
-ES	n513	Llave del Hereje
+ES	n513	Llave sencilla
 ES	h513	
-ES	n514	Llave del Apóstata
+ES	n514	Llave sencilla
 ES	h514	
-ES	n515	Llave del Hereje
+ES	n515	Llave sencilla
 ES	h515	
-ES	n516	Llave del Hereje
+ES	n516	Llave de los Arquitectos
 ES	h516	
-ES	n517	Llave del Apóstata
+ES	n517	Llave blanca
 ES	h517	
-ES	n518	Llave del Apóstata
+ES	n518	Llave del cirujano
 ES	h518	
-ES	n519	Llave del Indolente
+ES	n519	Llave del Hereje
 ES	h519	
-ES	n520	Llave del Indolente
+ES	n520	Llave del Apóstata
 ES	h520	
 ES	n521	Llave del Hereje
 ES	h521	
-ES	n522	Llave del Apóstata
+ES	n522	Llave del Hereje
 ES	h522	
-ES	n523	Llave del Indolente
+ES	n523	Llave del Apóstata
 ES	h523	
+ES	n524	Llave del Apóstata
+ES	h524	
+ES	n525	Llave del Indolente
+ES	h525	
+ES	n526	Llave del Indolente
+ES	h526	
+ES	n527	Llave del Hereje
+ES	h527	
+ES	n528	Llave del Apóstata
+ES	h528	
+ES	n529	Llave del Indolente
+ES	h529	
 ES	q0	Las pulgas perdidas
 ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
 ES	q1	Aceite de maestro alfilero
@@ -2321,46 +2333,58 @@ EN	n502	Clawline
 EN	h502	Requires Clawline
 EN	n503	Clawline
 EN	h503	Requires Clawline
-EN	n504	Bellhome Key
-EN	h504	
-EN	n505	Simple Key
-EN	h505	
-EN	n506	Diving Bell Key
-EN	h506	
-EN	n507	Simple Key
-EN	h507	
-EN	n508	Simple Key
-EN	h508	
-EN	n509	Simple Key
-EN	h509	
-EN	n510	Architect’s Key
+EN	n504	Ability gates
+EN	h504	Requires Needolin
+EN	n505	Ability gates
+EN	h505	Requires Needolin
+EN	n506	Ability gates
+EN	h506	Requires Needolin
+EN	n507	Ability gates
+EN	h507	Requires Needolin
+EN	n508	Ability gates
+EN	h508	Requires Needolin
+EN	n509	Ability gates
+EN	h509	Requires Needolin
+EN	n510	Bellhome Key
 EN	h510	
-EN	n511	White Key
+EN	n511	Simple Key
 EN	h511	
-EN	n512	Surgeon’s Key
+EN	n512	Diving Bell Key
 EN	h512	
-EN	n513	Key of Heretic
+EN	n513	Simple Key
 EN	h513	
-EN	n514	Key of Apostate
+EN	n514	Simple Key
 EN	h514	
-EN	n515	Key of Heretic
+EN	n515	Simple Key
 EN	h515	
-EN	n516	Key of Heretic
+EN	n516	Architect’s Key
 EN	h516	
-EN	n517	Key of Apostate
+EN	n517	White Key
 EN	h517	
-EN	n518	Key of Apostate
+EN	n518	Surgeon’s Key
 EN	h518	
-EN	n519	Key of Indolent
+EN	n519	Key of Heretic
 EN	h519	
-EN	n520	Key of Indolent
+EN	n520	Key of Apostate
 EN	h520	
 EN	n521	Key of Heretic
 EN	h521	
-EN	n522	Key of Apostate
+EN	n522	Key of Heretic
 EN	h522	
-EN	n523	Key of Indolent
+EN	n523	Key of Apostate
 EN	h523	
+EN	n524	Key of Apostate
+EN	h524	
+EN	n525	Key of Indolent
+EN	h525	
+EN	n526	Key of Indolent
+EN	h526	
+EN	n527	Key of Heretic
+EN	h527	
+EN	n528	Key of Apostate
+EN	h528	
+EN	n529	Key of Indolent
+EN	h529	
 EN	q0	The Lost Fleas
 EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
 EN	q1	Pinmaster’s Oil
@@ -3580,46 +3604,58 @@ FR	n502	Serrefil
 FR	h502	Nécessite Serrefil
 FR	n503	Serrefil
 FR	h503	Nécessite Serrefil
-FR	n504	Clé d’un Clochetoit
-FR	h504	
-FR	n505	Clé simple
-FR	h505	
-FR	n506	Clé de la cloche de plongée
-FR	h506	
-FR	n507	Clé simple
-FR	h507	
-FR	n508	Clé simple
-FR	h508	
-FR	n509	Clé simple
-FR	h509	
-FR	n510	Clé de l’architecte
+FR	n504	Passages à capacité
+FR	h504	Nécessite Aiguilline
+FR	n505	Passages à capacité
+FR	h505	Nécessite Aiguilline
+FR	n506	Passages à capacité
+FR	h506	Nécessite Aiguilline
+FR	n507	Passages à capacité
+FR	h507	Nécessite Aiguilline
+FR	n508	Passages à capacité
+FR	h508	Nécessite Aiguilline
+FR	n509	Passages à capacité
+FR	h509	Nécessite Aiguilline
+FR	n510	Clé d’un Clochetoit
 FR	h510	
-FR	n511	Clé blanche
+FR	n511	Clé simple
 FR	h511	
-FR	n512	Clé du chirurgien
+FR	n512	Clé de la cloche de plongée
 FR	h512	
-FR	n513	Clé de l’Hérétique
+FR	n513	Clé simple
 FR	h513	
-FR	n514	Clé de l’Apostat
+FR	n514	Clé simple
 FR	h514	
-FR	n515	Clé de l’Hérétique
+FR	n515	Clé simple
 FR	h515	
-FR	n516	Clé de l’Hérétique
+FR	n516	Clé de l’architecte
 FR	h516	
-FR	n517	Clé de l’Apostat
+FR	n517	Clé blanche
 FR	h517	
-FR	n518	Clé de l’Apostat
+FR	n518	Clé du chirurgien
 FR	h518	
-FR	n519	Clé de l’Indolent
+FR	n519	Clé de l’Hérétique
 FR	h519	
-FR	n520	Clé de l’Indolent
+FR	n520	Clé de l’Apostat
 FR	h520	
 FR	n521	Clé de l’Hérétique
 FR	h521	
-FR	n522	Clé de l’Apostat
+FR	n522	Clé de l’Hérétique
 FR	h522	
-FR	n523	Clé de l’Indolent
+FR	n523	Clé de l’Apostat
 FR	h523	
+FR	n524	Clé de l’Apostat
+FR	h524	
+FR	n525	Clé de l’Indolent
+FR	h525	
+FR	n526	Clé de l’Indolent
+FR	h526	
+FR	n527	Clé de l’Hérétique
+FR	h527	
+FR	n528	Clé de l’Apostat
+FR	h528	
+FR	n529	Clé de l’Indolent
+FR	h529	
 FR	q0	Les puces perdues
 FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
 FR	q1	Huile du maître aiguiseur
@@ -4839,46 +4875,58 @@ DE	n502	Greifschnur
 DE	h502	Benötigt Greifschnur
 DE	n503	Greifschnur
 DE	h503	Benötigt Greifschnur
-DE	n504	Glockenheimschlüssel
-DE	h504	
-DE	n505	Einfacher Schlüssel
-DE	h505	
-DE	n506	Taucherglocken-Schlüssel
-DE	h506	
-DE	n507	Einfacher Schlüssel
-DE	h507	
-DE	n508	Einfacher Schlüssel
-DE	h508	
-DE	n509	Einfacher Schlüssel
-DE	h509	
-DE	n510	Architektenschlüssel
+DE	n504	Fähigkeitssperren
+DE	h504	Benötigt Nadoline
+DE	n505	Fähigkeitssperren
+DE	h505	Benötigt Nadoline
+DE	n506	Fähigkeitssperren
+DE	h506	Benötigt Nadoline
+DE	n507	Fähigkeitssperren
+DE	h507	Benötigt Nadoline
+DE	n508	Fähigkeitssperren
+DE	h508	Benötigt Nadoline
+DE	n509	Fähigkeitssperren
+DE	h509	Benötigt Nadoline
+DE	n510	Glockenheimschlüssel
 DE	h510	
-DE	n511	Weißer Schlüssel
+DE	n511	Einfacher Schlüssel
 DE	h511	
-DE	n512	Chirurgenschlüssel
+DE	n512	Taucherglocken-Schlüssel
 DE	h512	
-DE	n513	Schlüssel des Ketzers
+DE	n513	Einfacher Schlüssel
 DE	h513	
-DE	n514	Schlüssel des Abtrünnigen
+DE	n514	Einfacher Schlüssel
 DE	h514	
-DE	n515	Schlüssel des Ketzers
+DE	n515	Einfacher Schlüssel
 DE	h515	
-DE	n516	Schlüssel des Ketzers
+DE	n516	Architektenschlüssel
 DE	h516	
-DE	n517	Schlüssel des Abtrünnigen
+DE	n517	Weißer Schlüssel
 DE	h517	
-DE	n518	Schlüssel des Abtrünnigen
+DE	n518	Chirurgenschlüssel
 DE	h518	
-DE	n519	Schlüssel des Trägen
+DE	n519	Schlüssel des Ketzers
 DE	h519	
-DE	n520	Schlüssel des Trägen
+DE	n520	Schlüssel des Abtrünnigen
 DE	h520	
 DE	n521	Schlüssel des Ketzers
 DE	h521	
-DE	n522	Schlüssel des Abtrünnigen
+DE	n522	Schlüssel des Ketzers
 DE	h522	
-DE	n523	Schlüssel des Trägen
+DE	n523	Schlüssel des Abtrünnigen
 DE	h523	
+DE	n524	Schlüssel des Abtrünnigen
+DE	h524	
+DE	n525	Schlüssel des Trägen
+DE	h525	
+DE	n526	Schlüssel des Trägen
+DE	h526	
+DE	n527	Schlüssel des Ketzers
+DE	h527	
+DE	n528	Schlüssel des Abtrünnigen
+DE	h528	
+DE	n529	Schlüssel des Trägen
+DE	h529	
 DE	q0	Die verirrten Flöhe
 DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
 DE	q1	Öl des Nadelmeisters
@@ -6098,46 +6146,58 @@ IT	n502	Pescartiglio
 IT	h502	Richiede Pescartiglio
 IT	n503	Pescartiglio
 IT	h503	Richiede Pescartiglio
-IT	n504	Chiave della casacampana
-IT	h504	
-IT	n505	Chiave semplice
-IT	h505	
-IT	n506	Chiave della campana mobile
-IT	h506	
-IT	n507	Chiave semplice
-IT	h507	
-IT	n508	Chiave semplice
-IT	h508	
-IT	n509	Chiave semplice
-IT	h509	
-IT	n510	Chiave dell’Artefice
+IT	n504	Passaggi con abilità
+IT	h504	Richiede Aghironda
+IT	n505	Passaggi con abilità
+IT	h505	Richiede Aghironda
+IT	n506	Passaggi con abilità
+IT	h506	Richiede Aghironda
+IT	n507	Passaggi con abilità
+IT	h507	Richiede Aghironda
+IT	n508	Passaggi con abilità
+IT	h508	Richiede Aghironda
+IT	n509	Passaggi con abilità
+IT	h509	Richiede Aghironda
+IT	n510	Chiave della casacampana
 IT	h510	
-IT	n511	Chiave bianca
+IT	n511	Chiave semplice
 IT	h511	
-IT	n512	Chiave del Chirurgo
+IT	n512	Chiave della campana mobile
 IT	h512	
-IT	n513	Chiave dell’Eretico
+IT	n513	Chiave semplice
 IT	h513	
-IT	n514	Chiave dell’Apostata
+IT	n514	Chiave semplice
 IT	h514	
-IT	n515	Chiave dell’Eretico
+IT	n515	Chiave semplice
 IT	h515	
-IT	n516	Chiave dell’Eretico
+IT	n516	Chiave dell’Artefice
 IT	h516	
-IT	n517	Chiave dell’Apostata
+IT	n517	Chiave bianca
 IT	h517	
-IT	n518	Chiave dell’Apostata
+IT	n518	Chiave del Chirurgo
 IT	h518	
-IT	n519	Chiave dell’Indolente
+IT	n519	Chiave dell’Eretico
 IT	h519	
-IT	n520	Chiave dell’Indolente
+IT	n520	Chiave dell’Apostata
 IT	h520	
 IT	n521	Chiave dell’Eretico
 IT	h521	
-IT	n522	Chiave dell’Apostata
+IT	n522	Chiave dell’Eretico
 IT	h522	
-IT	n523	Chiave dell’Indolente
+IT	n523	Chiave dell’Apostata
 IT	h523	
+IT	n524	Chiave dell’Apostata
+IT	h524	
+IT	n525	Chiave dell’Indolente
+IT	h525	
+IT	n526	Chiave dell’Indolente
+IT	h526	
+IT	n527	Chiave dell’Eretico
+IT	h527	
+IT	n528	Chiave dell’Apostata
+IT	h528	
+IT	n529	Chiave dell’Indolente
+IT	h529	
 IT	q0	Le pulci perdute
 IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
 IT	q1	L’olio del Mastro Spillaio
@@ -7357,46 +7417,58 @@ PT	n502	Garra de Seda
 PT	h502	Requer Garra de Seda
 PT	n503	Garra de Seda
 PT	h503	Requer Garra de Seda
-PT	n504	Chave do Campalar
-PT	h504	
-PT	n505	Chave Simples
-PT	h505	
-PT	n506	Chave do Sino de Mergulho
-PT	h506	
-PT	n507	Chave Simples
-PT	h507	
-PT	n508	Chave Simples
-PT	h508	
-PT	n509	Chave Simples
-PT	h509	
-PT	n510	Chave de Arquiteto
+PT	n504	Passagens com habilidade
+PT	h504	Requer Agulino
+PT	n505	Passagens com habilidade
+PT	h505	Requer Agulino
+PT	n506	Passagens com habilidade
+PT	h506	Requer Agulino
+PT	n507	Passagens com habilidade
+PT	h507	Requer Agulino
+PT	n508	Passagens com habilidade
+PT	h508	Requer Agulino
+PT	n509	Passagens com habilidade
+PT	h509	Requer Agulino
+PT	n510	Chave do Campalar
 PT	h510	
-PT	n511	Chave Branca
+PT	n511	Chave Simples
 PT	h511	
-PT	n512	Chave do Cirurgião.
+PT	n512	Chave do Sino de Mergulho
 PT	h512	
-PT	n513	Chave de Herege
+PT	n513	Chave Simples
 PT	h513	
-PT	n514	Chave de Apóstata
+PT	n514	Chave Simples
 PT	h514	
-PT	n515	Chave de Herege
+PT	n515	Chave Simples
 PT	h515	
-PT	n516	Chave de Herege
+PT	n516	Chave de Arquiteto
 PT	h516	
-PT	n517	Chave de Apóstata
+PT	n517	Chave Branca
 PT	h517	
-PT	n518	Chave de Apóstata
+PT	n518	Chave do Cirurgião.
 PT	h518	
-PT	n519	Chave de Indolente
+PT	n519	Chave de Herege
 PT	h519	
-PT	n520	Chave de Indolente
+PT	n520	Chave de Apóstata
 PT	h520	
 PT	n521	Chave de Herege
 PT	h521	
-PT	n522	Chave de Apóstata
+PT	n522	Chave de Herege
 PT	h522	
-PT	n523	Chave de Indolente
+PT	n523	Chave de Apóstata
 PT	h523	
+PT	n524	Chave de Apóstata
+PT	h524	
+PT	n525	Chave de Indolente
+PT	h525	
+PT	n526	Chave de Indolente
+PT	h526	
+PT	n527	Chave de Herege
+PT	h527	
+PT	n528	Chave de Apóstata
+PT	h528	
+PT	n529	Chave de Indolente
+PT	h529	
 PT	q0	As Pulgas Perdidas
 PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
 PT	q1	Óleo do Mestre Alfineteiro
@@ -8616,46 +8688,58 @@ RU	n502	Цепкая нить
 RU	h502	Нужно: Цепкая нить
 RU	n503	Цепкая нить
 RU	h503	Нужно: Цепкая нить
-RU	n504	Ключ от Звонкого дома
-RU	h504	
-RU	n505	Простой ключ
-RU	h505	
-RU	n506	Ключ от водолазного колокола
-RU	h506	
-RU	n507	Простой ключ
-RU	h507	
-RU	n508	Простой ключ
-RU	h508	
-RU	n509	Простой ключ
-RU	h509	
-RU	n510	Ключ Архитектора
+RU	n504	Проходы под умения
+RU	h504	Нужно: Иглончель
+RU	n505	Проходы под умения
+RU	h505	Нужно: Иглончель
+RU	n506	Проходы под умения
+RU	h506	Нужно: Иглончель
+RU	n507	Проходы под умения
+RU	h507	Нужно: Иглончель
+RU	n508	Проходы под умения
+RU	h508	Нужно: Иглончель
+RU	n509	Проходы под умения
+RU	h509	Нужно: Иглончель
+RU	n510	Ключ от Звонкого дома
 RU	h510	
-RU	n511	Белый ключ
+RU	n511	Простой ключ
 RU	h511	
-RU	n512	Ключ Хирурга
+RU	n512	Ключ от водолазного колокола
 RU	h512	
-RU	n513	Ключ «Еретик»
+RU	n513	Простой ключ
 RU	h513	
-RU	n514	Ключ «Отступник»
+RU	n514	Простой ключ
 RU	h514	
-RU	n515	Ключ «Еретик»
+RU	n515	Простой ключ
 RU	h515	
-RU	n516	Ключ «Еретик»
+RU	n516	Ключ Архитектора
 RU	h516	
-RU	n517	Ключ «Отступник»
+RU	n517	Белый ключ
 RU	h517	
-RU	n518	Ключ «Отступник»
+RU	n518	Ключ Хирурга
 RU	h518	
-RU	n519	Ключ «Лентяй»
+RU	n519	Ключ «Еретик»
 RU	h519	
-RU	n520	Ключ «Лентяй»
+RU	n520	Ключ «Отступник»
 RU	h520	
 RU	n521	Ключ «Еретик»
 RU	h521	
-RU	n522	Ключ «Отступник»
+RU	n522	Ключ «Еретик»
 RU	h522	
-RU	n523	Ключ «Лентяй»
+RU	n523	Ключ «Отступник»
 RU	h523	
+RU	n524	Ключ «Отступник»
+RU	h524	
+RU	n525	Ключ «Лентяй»
+RU	h525	
+RU	n526	Ключ «Лентяй»
+RU	h526	
+RU	n527	Ключ «Еретик»
+RU	h527	
+RU	n528	Ключ «Отступник»
+RU	h528	
+RU	n529	Ключ «Лентяй»
+RU	h529	
 RU	q0	Потерявшиеся блохи
 RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
 RU	q1	Масло булавника
@@ -9875,46 +9959,58 @@ JA	n502	シルクの銛
 JA	h502	シルクの銛 が必要
 JA	n503	シルクの銛
 JA	h503	シルクの銛 が必要
-JA	n504	鐘の家の鍵
-JA	h504	
-JA	n505	単純な鍵
-JA	h505	
-JA	n506	潜水鐘の鍵
-JA	h506	
-JA	n507	単純な鍵
-JA	h507	
-JA	n508	単純な鍵
-JA	h508	
-JA	n509	単純な鍵
-JA	h509	
-JA	n510	設計者の鍵
+JA	n504	能力が必要な場所
+JA	h504	ニードリン が必要
+JA	n505	能力が必要な場所
+JA	h505	ニードリン が必要
+JA	n506	能力が必要な場所
+JA	h506	ニードリン が必要
+JA	n507	能力が必要な場所
+JA	h507	ニードリン が必要
+JA	n508	能力が必要な場所
+JA	h508	ニードリン が必要
+JA	n509	能力が必要な場所
+JA	h509	ニードリン が必要
+JA	n510	鐘の家の鍵
 JA	h510	
-JA	n511	白い鍵
+JA	n511	単純な鍵
 JA	h511	
-JA	n512	外科医の鍵
+JA	n512	潜水鐘の鍵
 JA	h512	
-JA	n513	異端者の鍵
+JA	n513	単純な鍵
 JA	h513	
-JA	n514	背教者の鍵
+JA	n514	単純な鍵
 JA	h514	
-JA	n515	異端者の鍵
+JA	n515	単純な鍵
 JA	h515	
-JA	n516	異端者の鍵
+JA	n516	設計者の鍵
 JA	h516	
-JA	n517	背教者の鍵
+JA	n517	白い鍵
 JA	h517	
-JA	n518	背教者の鍵
+JA	n518	外科医の鍵
 JA	h518	
-JA	n519	怠惰者の鍵
+JA	n519	異端者の鍵
 JA	h519	
-JA	n520	怠惰者の鍵
+JA	n520	背教者の鍵
 JA	h520	
 JA	n521	異端者の鍵
 JA	h521	
-JA	n522	背教者の鍵
+JA	n522	異端者の鍵
 JA	h522	
-JA	n523	怠惰者の鍵
+JA	n523	背教者の鍵
 JA	h523	
+JA	n524	背教者の鍵
+JA	h524	
+JA	n525	怠惰者の鍵
+JA	h525	
+JA	n526	怠惰者の鍵
+JA	h526	
+JA	n527	異端者の鍵
+JA	h527	
+JA	n528	背教者の鍵
+JA	h528	
+JA	n529	怠惰者の鍵
+JA	h529	
 JA	q0	迷子のノミたち
 JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
 JA	q1	ピン鍛冶の油
@@ -11134,46 +11230,58 @@ KO	n502	발톱 실
 KO	h502	발톱 실 필요
 KO	n503	발톱 실
 KO	h503	발톱 실 필요
-KO	n504	종의 집 열쇠
-KO	h504	
-KO	n505	단순한 열쇠
-KO	h505	
-KO	n506	잠수종 열쇠
-KO	h506	
-KO	n507	단순한 열쇠
-KO	h507	
-KO	n508	단순한 열쇠
-KO	h508	
-KO	n509	단순한 열쇠
-KO	h509	
-KO	n510	설계자의 열쇠
+KO	n504	능력이 필요한 곳
+KO	h504	바늘의 선율 필요
+KO	n505	능력이 필요한 곳
+KO	h505	바늘의 선율 필요
+KO	n506	능력이 필요한 곳
+KO	h506	바늘의 선율 필요
+KO	n507	능력이 필요한 곳
+KO	h507	바늘의 선율 필요
+KO	n508	능력이 필요한 곳
+KO	h508	바늘의 선율 필요
+KO	n509	능력이 필요한 곳
+KO	h509	바늘의 선율 필요
+KO	n510	종의 집 열쇠
 KO	h510	
-KO	n511	흰색 열쇠
+KO	n511	단순한 열쇠
 KO	h511	
-KO	n512	외과의사의 열쇠
+KO	n512	잠수종 열쇠
 KO	h512	
-KO	n513	이단의 열쇠
+KO	n513	단순한 열쇠
 KO	h513	
-KO	n514	변절의 열쇠
+KO	n514	단순한 열쇠
 KO	h514	
-KO	n515	이단의 열쇠
+KO	n515	단순한 열쇠
 KO	h515	
-KO	n516	이단의 열쇠
+KO	n516	설계자의 열쇠
 KO	h516	
-KO	n517	변절의 열쇠
+KO	n517	흰색 열쇠
 KO	h517	
-KO	n518	변절의 열쇠
+KO	n518	외과의사의 열쇠
 KO	h518	
-KO	n519	나태의 열쇠
+KO	n519	이단의 열쇠
 KO	h519	
-KO	n520	나태의 열쇠
+KO	n520	변절의 열쇠
 KO	h520	
 KO	n521	이단의 열쇠
 KO	h521	
-KO	n522	변절의 열쇠
+KO	n522	이단의 열쇠
 KO	h522	
-KO	n523	나태의 열쇠
+KO	n523	변절의 열쇠
 KO	h523	
+KO	n524	변절의 열쇠
+KO	h524	
+KO	n525	나태의 열쇠
+KO	h525	
+KO	n526	나태의 열쇠
+KO	h526	
+KO	n527	이단의 열쇠
+KO	h527	
+KO	n528	변절의 열쇠
+KO	h528	
+KO	n529	나태의 열쇠
+KO	h529	
 KO	q0	길 잃은 벼룩들
 KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
 KO	q1	핀 장인의 기름
@@ -12393,46 +12501,58 @@ ZH	n502	飞针冲刺
 ZH	h502	需要飞针冲刺
 ZH	n503	飞针冲刺
 ZH	h503	需要飞针冲刺
-ZH	n504	钟居钥匙
-ZH	h504	
-ZH	n505	简易钥匙
-ZH	h505	
-ZH	n506	潜钟钥匙
-ZH	h506	
-ZH	n507	简易钥匙
-ZH	h507	
-ZH	n508	简易钥匙
-ZH	h508	
-ZH	n509	简易钥匙
-ZH	h509	
-ZH	n510	建筑师钥匙
+ZH	n504	需要能力的通路
+ZH	h504	需要织忆弦针
+ZH	n505	需要能力的通路
+ZH	h505	需要织忆弦针
+ZH	n506	需要能力的通路
+ZH	h506	需要织忆弦针
+ZH	n507	需要能力的通路
+ZH	h507	需要织忆弦针
+ZH	n508	需要能力的通路
+ZH	h508	需要织忆弦针
+ZH	n509	需要能力的通路
+ZH	h509	需要织忆弦针
+ZH	n510	钟居钥匙
 ZH	h510	
-ZH	n511	白愈钥匙
+ZH	n511	简易钥匙
 ZH	h511	
-ZH	n512	医师钥匙
+ZH	n512	潜钟钥匙
 ZH	h512	
-ZH	n513	异端之钥
+ZH	n513	简易钥匙
 ZH	h513	
-ZH	n514	叛教之钥
+ZH	n514	简易钥匙
 ZH	h514	
-ZH	n515	异端之钥
+ZH	n515	简易钥匙
 ZH	h515	
-ZH	n516	异端之钥
+ZH	n516	建筑师钥匙
 ZH	h516	
-ZH	n517	叛教之钥
+ZH	n517	白愈钥匙
 ZH	h517	
-ZH	n518	叛教之钥
+ZH	n518	医师钥匙
 ZH	h518	
-ZH	n519	怠惰之钥
+ZH	n519	异端之钥
 ZH	h519	
-ZH	n520	怠惰之钥
+ZH	n520	叛教之钥
 ZH	h520	
 ZH	n521	异端之钥
 ZH	h521	
-ZH	n522	叛教之钥
+ZH	n522	异端之钥
 ZH	h522	
-ZH	n523	怠惰之钥
+ZH	n523	叛教之钥
 ZH	h523	
+ZH	n524	叛教之钥
+ZH	h524	
+ZH	n525	怠惰之钥
+ZH	h525	
+ZH	n526	怠惰之钥
+ZH	h526	
+ZH	n527	异端之钥
+ZH	h527	
+ZH	n528	叛教之钥
+ZH	h528	
+ZH	n529	怠惰之钥
+ZH	h529	
 ZH	q0	迷途跳蚤
 ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
 ZH	q1	针匠秘油
@@ -13652,46 +13772,58 @@ ZH_TW	n502	飛針衝刺
 ZH_TW	h502	需要飛針衝刺
 ZH_TW	n503	飛針衝刺
 ZH_TW	h503	需要飛針衝刺
-ZH_TW	n504	鐘屋鑰匙
-ZH_TW	h504	
-ZH_TW	n505	簡易鑰匙
-ZH_TW	h505	
-ZH_TW	n506	潛鐘鑰匙
-ZH_TW	h506	
-ZH_TW	n507	簡易鑰匙
-ZH_TW	h507	
-ZH_TW	n508	簡易鑰匙
-ZH_TW	h508	
-ZH_TW	n509	簡易鑰匙
-ZH_TW	h509	
-ZH_TW	n510	建築師鑰匙
+ZH_TW	n504	需要能力的通路
+ZH_TW	h504	需要織憶弦針
+ZH_TW	n505	需要能力的通路
+ZH_TW	h505	需要織憶弦針
+ZH_TW	n506	需要能力的通路
+ZH_TW	h506	需要織憶弦針
+ZH_TW	n507	需要能力的通路
+ZH_TW	h507	需要織憶弦針
+ZH_TW	n508	需要能力的通路
+ZH_TW	h508	需要織憶弦針
+ZH_TW	n509	需要能力的通路
+ZH_TW	h509	需要織憶弦針
+ZH_TW	n510	鐘屋鑰匙
 ZH_TW	h510	
-ZH_TW	n511	白色鑰匙
+ZH_TW	n511	簡易鑰匙
 ZH_TW	h511	
-ZH_TW	n512	醫師鑰匙
+ZH_TW	n512	潛鐘鑰匙
 ZH_TW	h512	
-ZH_TW	n513	異端之鑰
+ZH_TW	n513	簡易鑰匙
 ZH_TW	h513	
-ZH_TW	n514	叛教之鑰
+ZH_TW	n514	簡易鑰匙
 ZH_TW	h514	
-ZH_TW	n515	異端之鑰
+ZH_TW	n515	簡易鑰匙
 ZH_TW	h515	
-ZH_TW	n516	異端之鑰
+ZH_TW	n516	建築師鑰匙
 ZH_TW	h516	
-ZH_TW	n517	叛教之鑰
+ZH_TW	n517	白色鑰匙
 ZH_TW	h517	
-ZH_TW	n518	叛教之鑰
+ZH_TW	n518	醫師鑰匙
 ZH_TW	h518	
-ZH_TW	n519	怠惰之鑰
+ZH_TW	n519	異端之鑰
 ZH_TW	h519	
-ZH_TW	n520	怠惰之鑰
+ZH_TW	n520	叛教之鑰
 ZH_TW	h520	
 ZH_TW	n521	異端之鑰
 ZH_TW	h521	
-ZH_TW	n522	叛教之鑰
+ZH_TW	n522	異端之鑰
 ZH_TW	h522	
-ZH_TW	n523	怠惰之鑰
+ZH_TW	n523	叛教之鑰
 ZH_TW	h523	
+ZH_TW	n524	叛教之鑰
+ZH_TW	h524	
+ZH_TW	n525	怠惰之鑰
+ZH_TW	h525	
+ZH_TW	n526	怠惰之鑰
+ZH_TW	h526	
+ZH_TW	n527	異端之鑰
+ZH_TW	h527	
+ZH_TW	n528	叛教之鑰
+ZH_TW	h528	
+ZH_TW	n529	怠惰之鑰
+ZH_TW	h529	
 ZH_TW	q0	迷途跳蚤
 ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
 ZH_TW	q1	針匠祕油
@@ -14351,26 +14483,32 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i501	Ability Harpoon Dash
 *	i502	Ability Harpoon Dash
 *	i503	Ability Harpoon Dash
-*	i504	Belltown House Key
-*	i505	Simple Key
-*	i506	Dock Key
-*	i507	Simple Key
-*	i508	Simple Key
-*	i509	Simple Key
-*	i510	Architect Key
-*	i511	Ward Key
-*	i512	Ward Boss Key
-*	i513	Slab Key B
-*	i514	Slab Key C
-*	i515	Slab Key B
-*	i516	Slab Key B
-*	i517	Slab Key C
-*	i518	Slab Key C
-*	i519	Slab Key A
-*	i520	Slab Key A
+*	i504	Ability Needolin
+*	i505	Ability Needolin
+*	i506	Ability Needolin
+*	i507	Ability Needolin
+*	i508	Ability Needolin
+*	i509	Ability Needolin
+*	i510	Belltown House Key
+*	i511	Simple Key
+*	i512	Dock Key
+*	i513	Simple Key
+*	i514	Simple Key
+*	i515	Simple Key
+*	i516	Architect Key
+*	i517	Ward Key
+*	i518	Ward Boss Key
+*	i519	Slab Key B
+*	i520	Slab Key C
 *	i521	Slab Key B
-*	i522	Slab Key C
-*	i523	Slab Key A
+*	i522	Slab Key B
+*	i523	Slab Key C
+*	i524	Slab Key C
+*	i525	Slab Key A
+*	i526	Slab Key A
+*	i527	Slab Key B
+*	i528	Slab Key C
+*	i529	Slab Key A
 *	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver
 *	sh1	Under|tool||Scuttlebrace
 *	sh2	Under|tool||Brolly Spike

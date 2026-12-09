@@ -182,7 +182,7 @@ function render(){
     if(!on.has(i.cat)||(hide&&done.has(i.id)))continue;
     if(q&&!`${nameOf(i)} ${zone(i.area)} ${t("cat."+i.cat)}`.toLowerCase().includes(q))continue;
     const g=el("g",{class:"mk"+(done.has(i.id)?" done":""),transform:`translate(${i.x} ${-i.y})`});
-    if(i.cat=="gate"||i.cat=="lock")g.append(el("circle",{r:s*.5,fill:"rgba(0,0,0,.55)",style:`stroke:${i.cat=="lock"?COL.lock:GATE_COL[i.pd]||COL.gate};stroke-width:${s*.09}`,"stroke-dasharray":`${s*.2} ${s*.12}`}),
+    if(i.cat=="gate"||i.cat=="lock")g.append(el("circle",{r:s*.5,fill:"rgba(0,0,0,.55)",style:`stroke:${i.cat=="lock"?COL.lock:GATE_COL[i.pd?.startsWith("bellShrine")?"hasNeedolin":i.pd]||COL.gate};stroke-width:${s*.09}`,"stroke-dasharray":`${s*.2} ${s*.12}`}),
       el("image",{href:`img/icons/${i.img}.png`,x:-s*.3,y:-s*.3,width:s*.6,height:s*.6,opacity:.85}));  // a hint, not a pickup: dashed ring, small icon
     else g.append(i.img?el("image",{href:`img/icons/${i.img}.png`,x:-s/2,y:-s/2,width:s,height:s}):el("circle",{r:s/3,fill:COL[i.cat]}));
     g.onclick=e=>{e.stopPropagation();show(i)};g.ondblclick=e=>{e.stopPropagation();toggle(i)};M.append(g);

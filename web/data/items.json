@@ -11117,6 +11117,138 @@
 "img": "Ability Harpoon Dash"
 },
 {
+"id": "bellshrine:gate:bellShrineBoneForest",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Bellshrine",
+"room": "Bellshrine",
+"area": "Bone",
+"u": 0.5,
+"v": 0.5,
+"x": -401.169,
+"y": 57.613,
+"key": null,
+"pd": "bellShrineBoneForest",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
+"id": "bellshrine_02:gate:bellShrineGreymoor",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Bellshrine_02",
+"room": "Bellshrine_02",
+"area": "Greymoor",
+"u": 0.5,
+"v": 0.5,
+"x": -380.331,
+"y": 62.082,
+"key": null,
+"pd": "bellShrineGreymoor",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
+"id": "bellshrine_03:gate:bellShrineShellwood",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Bellshrine_03",
+"room": "Bellshrine_03",
+"area": "Shellwood",
+"u": 0.5,
+"v": 0.5,
+"x": -404.935,
+"y": 62.28,
+"key": null,
+"pd": "bellShrineShellwood",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
+"id": "bellshrine_05:gate:bellShrineWilds",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Bellshrine_05",
+"room": "Bellshrine_05",
+"area": "Dock",
+"u": 0.5,
+"v": 0.5,
+"x": -387.455,
+"y": 55.231,
+"key": null,
+"pd": "bellShrineWilds",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
+"id": "belltown_shrine:gate:bellShrineBellhart",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Belltown_Shrine",
+"room": "Belltown_Shrine",
+"area": "Belltown",
+"u": 0.5,
+"v": 0.5,
+"x": -395.353,
+"y": 61.549,
+"key": null,
+"pd": "bellShrineBellhart",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
+"id": "bellshrine_enclave:gate:bellShrineEnclave",
+"cat": "gate",
+"name": "Needolin",
+"scene": "Bellshrine_Enclave",
+"room": "Bellshrine_Enclave",
+"area": "Song",
+"u": 0.5,
+"v": 0.5,
+"x": -385.392,
+"y": 74.55,
+"key": null,
+"pd": "bellShrineEnclave",
+"icon": "Ability Needolin",
+"check": null,
+"req": [
+"hasNeedolin"
+],
+"hint": [],
+"nk": "ui:cat.gate",
+"img": "Ability Needolin"
+},
+{
 "id": "belltown:lock:Door Lock",
 "cat": "lock",
 "name": "Belltown House Key",

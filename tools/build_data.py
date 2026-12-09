@@ -180,6 +180,15 @@ for scene, sv in scenes.items():
         out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME[pd], "scene": sv["scene"], "room": room, "area": rooms[room]["area"],
                     "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                     "key": None, "pd": pd, "icon": None, "check": None, "req": [pd], "hint": []})
+# Bell shrines: rung with the Needolin (bsscan.py found each one's PlayerData bool). Needolin gates that hide once that shrine is rung.
+SHRINES = {"bellshrine": "bellShrineBoneForest", "bellshrine_02": "bellShrineGreymoor", "bellshrine_03": "bellShrineShellwood",
+           "bellshrine_05": "bellShrineWilds", "belltown_shrine": "bellShrineBellhart", "bellshrine_enclave": "bellShrineEnclave"}
+for scene, pd in SHRINES.items():
+    room, b = room_for(scene)
+    if not room: print("no room for", scene); continue
+    out.append({"id": f"{scene}:gate:{pd}", "cat": "gate", "name": ABIL_NAME["hasNeedolin"], "scene": scenes[scene]["scene"], "room": room, "area": rooms[room]["area"],
+                "u": 0.5, "v": 0.5, "x": round(b[0] + 0.5 * b[2], 3), "y": round(b[1] + 0.5 * b[3], 3),
+                "key": None, "pd": pd, "icon": "Ability Needolin", "check": None, "req": ["hasNeedolin"], "hint": []})
 # Key-locked doors (lockscan.py): one marker per door, on the lock. Not part of the 100%; hidden once the door is open
 # (its scene save flag, or the PlayerData bool when the door has no flag of its own).
 for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():

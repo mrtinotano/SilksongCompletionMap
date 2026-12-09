@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.1")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -218,7 +218,7 @@ public class Silksong100Map : BaseUnityPlugin
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
             bool gate = it.cat == "gate" || it.cat == "lock";  // key-locked doors: same ring, gold
-            if (gate && it.pd != null && GateColors.TryGetValue(it.pd, out c)) col = c;
+            if (gate && it.pd != null && GateColors.TryGetValue(it.pd.StartsWith("bellShrine") ? "hasNeedolin" : it.pd, out c)) col = c;  // bell shrines: rung with the Needolin
             float size = gate ? DotSize * 1.6f : DotSize;
             it.marker = Sprite(root.transform, it.cat + ": " + it.name, gate ? ring : dot, col, roomSr, 100);
             it.marker.transform.localPosition = new Vector3(it.pos.x, it.pos.y, -0.5f);
