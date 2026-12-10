@@ -55,6 +55,7 @@ for qid, w in WISH.items():
     if q["type"] == "Quests/TYPE_COURIER_TITLE": q["targets"] = []  # a parcel's "count" is its health
     q["steps"], q["act"] = steps, w["act"]
     q["items"] = [i["id"] for i in items if i["icon"] and i["icon"] in {t.get("item") for t in q["targets"]}]
+    q["items"] += [i["id"] for i in items if i.get("quest") == q["id"]]  # a wish with no item to find (find Tipp): its spots in quest_spots.json
     out.append(q)
 missing = set(quests) - {s for q in out for s in q["steps"]}
 json.dump(out, open(os.path.join(D, "quests.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

@@ -368,13 +368,13 @@ tool	1.027	-3.535	Pimpillo				Pimpilo	item		Greymoor	Wisp_06
 mask	7.475	-1.818	Fragmento de máscara	Wisp_07	Heart Piece		Heart Piece			Wisp	Wisp_07
 relic	4.594	-0.869	Bone Record Wisp Top	Wisp_08	Collectable Item Pickup		Bone Record Wisp Top	item		Wisp	Wisp_08
 gate	2.682	16.934	Capa (planear)			hasBrolly			Requiere Capa (planear)	Surface	Abandoned_Town
-gate	4.683	-19.086	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_05
+gate	4.683	-19.086	Needolin			hasNeedolin		visited:Abyss_08	Requiere Needolin	Abyss	Abyss_05
 gate	1.719	-20.204	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12
 gate	10.791	-7.890	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_09
 gate	10.875	-8.858	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_19
 gate	23.097	7.963	Needolin			hasNeedolin			Requiere Needolin	Aqueduct	Aqueduct_05
 gate	16.180	-12.144	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09
-gate	22.013	-12.773	Needolin			hasNeedolin			Requiere Needolin	Wilds	Bone_East_14b
+gate	22.013	-12.773	Needolin			hasNeedolin		visited:Bone_East_Weavehome	Requiere Needolin	Wilds	Bone_East_14b
 gate	19.560	-12.343	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_14b
 gate	20.675	-9.542	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_18b
 gate	15.046	-7.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_24
@@ -399,7 +399,7 @@ gate	-19.859	-1.505	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted
 gate	-19.859	-1.505	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_34
 gate	-20.598	1.756	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_39
 gate	-13.646	3.065	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_44
-gate	-19.895	-8.837	Needolin			hasNeedolin			Requiere Needolin	Crawl	Crawl_03
+gate	-19.895	-8.837	Needolin			hasNeedolin		visited:Crawl_05	Requiere Needolin	Crawl	Crawl_03
 gate	10.797	-12.850	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03
 gate	10.771	-13.309	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03c
 gate	17.502	-3.396	Needolin			hasNeedolin			Requiere Needolin	Greymoor	Greymoor_15b
@@ -424,15 +424,14 @@ gate	-12.180	9.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfi
 gate	-16.542	11.374	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08
 gate	-12.513	12.819	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_08b
 gate	-14.305	12.458	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08b
-gate	-14.899	4.967	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_10
-gate	20.443	-0.685	Needolin			hasNeedolin			Requiere Needolin	Swamp	Shadow_09
+gate	20.443	-0.685	Needolin			hasNeedolin		visited:Shadow_Weavehome	Requiere Needolin	Swamp	Shadow_09
 gate	-7.473	-4.481	Needolin			hasNeedolin			Requiere Needolin	Shellwood	Shellwood_10
-gate	-11.653	-12.484	Needolin			hasNeedolin			Requiere Needolin	Tut	Tut_01b
+gate	-11.653	-12.484	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Tut	Tut_01b
 gate	4.213	1.383	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_17
 gate	4.146	0.548	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_18
 gate	4.608	3.662	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ward	Ward_07
-gate	-10.034	-12.437	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_02
-gate	-9.144	-12.450	Needolin			hasNeedolin			Requiere Needolin	Weavehome	Weave_12
+gate	-10.034	-12.437	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Weavehome	Weave_02
+gate	-9.144	-12.450	Needolin			hasNeedolin		visited:Weave_02	Requiere Needolin	Weavehome	Weave_12
 gate	-7.121	-9.143	Needolin			bellShrineBoneForest	Ability Needolin		Requiere Needolin	Bone	Bellshrine
 gate	13.717	-4.674	Needolin			bellShrineGreymoor	Ability Needolin		Requiere Needolin	Greymoor	Bellshrine_02
 gate	-10.887	-4.476	Needolin			bellShrineShellwood	Ability Needolin		Requiere Needolin	Shellwood	Bellshrine_03
@@ -449,6 +448,7 @@ gate	-6.158	-8.389	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling 
 gate	-15.893	-0.013	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Blasted_Steps	Coral_42
 gate	-10.554	-13.359	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Weavehome	Weave_11
 gate	13.422	-3.350	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Dust	Dust_03
+gate	1.666	6.907	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Cog	Cog_05
 misc	-9.443	-10.065	Rock Roller Item	Bone_01	Rock Roller	rockRollerDefeated_bone01	Rock Roller Item			Bone	Bone_01
 misc	-7.967	-9.480	Rock Roller Item	Bone_04	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_04
 misc	-6.768	-7.871	Rock Roller Item	Bone_06	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_06
@@ -469,6 +469,25 @@ misc	-11.526	-10.607	Mossberry				Mossberry			Bonetown	Bonetown
 misc	14.219	-12.618	Beastfly Remains	Bone_East_08_boss_beastfly	Collectable Item Pickup		Beastfly Remains			Wilds	Bone_East_08
 misc	-15.292	-11.318	Snare Soul Churchkeeper				Snare Soul Churchkeeper			Bonetown	Bonetown
 misc	-2.768	-7.712	Snare Soul Bell Hermit				Snare Soul Bell Hermit			Belltown	Belltown_basement_03
+misc	-13.683	-7.884	Save Courier Short				Save Courier Short			Bonetown	Aspid_01
+misc	11.564	-1.803	Save Courier Tall				Save Courier Tall			Dust	Dust_04
+misc	-0.903	4.906	Save City Merchant				Save City Merchant			Song	Song_07
+misc	9.891	8.714	Save City Merchant Bridge				Save City Merchant Bridge			Arborium	Arborium_11
+misc	3.472	3.120	Save Sherma				Save Sherma			Ward	Ward_09
+misc	-12.523	10.249	Pinstress Battle				Pinstress Battle			Peak	Peak_07
+misc	-15.138	-11.714	Mr Mushroom				Mr Mushroom			Tut	Tut_03
+misc	3.396	-3.065	Mr Mushroom				Mr Mushroom			Greymoor	Greymoor_06
+misc	-11.253	-11.023	Mr Mushroom				Mr Mushroom			Bonetown	Bonetown
+misc	21.073	-12.605	Mr Mushroom				Mr Mushroom			Wilds	Bone_East_14b
+misc	-12.348	13.031	Mr Mushroom				Mr Mushroom			Peak	Peak_08b
+misc	-8.604	4.506	Mr Mushroom				Mr Mushroom			Slab	Slab_10c
+misc	2.761	20.540	Mr Mushroom				Mr Mushroom			Surface	Cradle_Destroyed_Challenge_01
+misc	6.726	4.829	Tormented Trobbio				Tormented Trobbio			Library	Library_13
+misc	-18.008	-1.761	Garmond Black Threaded				Garmond Black Threaded			Blasted_Steps	Coral_33
+misc	16.277	-2.598	Destroy Thread Cores				Destroy Thread Cores			Dust	Dust_11
+misc	22.038	-9.189	Sprintmaster Race				Sprintmaster Race			Wilds	Sprintmaster_Cave
+misc	24.785	6.410	Shakra Final Quest				Shakra Final Quest			Swamp	Shadow_24
+misc	1.603	8.975	Song Knight				Song Knight			Hang	Hang_17b
 lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown
 lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02
 lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12

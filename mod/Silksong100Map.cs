@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.2")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.3")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -47,10 +47,11 @@ public class Silksong100Map : BaseUnityPlugin
     GameObject root;
     bool show = true, showExtra, showList, showUnmapped;
     // buyable 100% items: zones, category, save bool set on purchase, tools to check when there is none
-    class Buy { public int n; public string pd; public string[] areas, tools; }
+    class Buy { public int n; public string pd; public string[] areas, tools, need; }
     readonly List<Buy> buys = new List<Buy>();
     readonly List<Wish> wishes = new List<Wish>(), active = new List<Wish>();
     readonly HashSet<int> wishItems = new HashSet<int>(), activeItems = new HashSet<int>();
+    HashSet<string> visited;  // PlayerData.scenesVisited, refreshed with mapped
     HashSet<string> mapped;  // rooms on the player's map (PlayerData.scenesMapped), refreshed with the markers
     float nextSearch, nextRefresh;
     Vector3 lastScale; bool zoomed;
@@ -101,7 +102,7 @@ public class Silksong100Map : BaseUnityPlugin
         for (int n = 0; texts.TryGetValue("*\tsh" + n, out st); n++)
         {
             string[] p = st.Split('|');
-            buys.Add(new Buy { n = n, areas = p[0].Split(','), pd = p[2], tools = p[3].Split(',') });
+            buys.Add(new Buy { n = n, areas = p[0].Split(','), pd = p[2], tools = p[3].Split(','), need = p.Length > 4 && p[4].Length > 0 ? p[4].Split(',') : new string[0] });
         }
         Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + wishes.Count + " wishes, " + texts.Count + " texts");
     }
@@ -163,6 +164,7 @@ public class Silksong100Map : BaseUnityPlugin
     // Extras (F7) show only with F7, except the objectives of a wish in progress.
     bool Visible(Item it)
     {
+        if (it.cat == "misc" && wishItems.Contains(it.idx)) return Pending(it) && activeItems.Contains(it.idx);  // a wish's objective: only while it is accepted
         return Pending(it) && (showExtra || !Extra.Contains(it.cat) || activeItems.Contains(it.idx));
     }
 
@@ -186,6 +188,7 @@ public class Silksong100Map : BaseUnityPlugin
     void LoadMapped()
     {
         PlayerData pd = PlayerData.instance;
+        visited = pd != null && pd.scenesVisited != null ? new HashSet<string>(pd.scenesVisited, System.StringComparer.OrdinalIgnoreCase) : null;
         mapped = pd != null && pd.scenesMapped != null ? new HashSet<string>(pd.scenesMapped, System.StringComparer.OrdinalIgnoreCase) : null;
         // a bought zone map shows all its rooms, which are not in scenesMapped until visited: ask the game
         if (mapped != null && map != null)
@@ -284,8 +287,9 @@ public class Silksong100Map : BaseUnityPlugin
     // Collected if any source says so: its PlayerData bool, its scene save flag, or (unique items) the item's own save data.
     bool Collected(Item it)
     {
-        // a weaver door saves nothing when opened, and having Needolin is just when you need to find them: never hide
-        if (it.cat == "gate" && it.pd == "hasNeedolin") return false;
+        // a weaver door saves nothing when opened, and having Needolin is just when you need to find them: hide once the room behind was visited
+        if (it.cat == "gate" && it.pd == "hasNeedolin")
+            return it.check != null && it.check.StartsWith("visited:") && visited != null && visited.Contains(it.check.Substring(8));
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
         if (!string.IsNullOrEmpty(it.keyId))
         {
@@ -330,6 +334,18 @@ public class Silksong100Map : BaseUnityPlugin
     }
 
     static readonly Dictionary<string, FieldInfo> pdFields = new Dictionary<string, FieldInfo>();
+    // the vendor offers it already: its save bools and wishes ("!" = not, "quest:" = completed) as the game checks them
+    static bool InShop(Buy b)
+    {
+        foreach (string c in b.need)
+        {
+            bool neg = c.StartsWith("!"); string k = neg ? c.Substring(1) : c; bool v = false;
+            try { v = k.StartsWith("quest:") ? PlayerData.instance.QuestCompletionData.GetData(k.Substring(6)).IsCompleted : PdBool(k); } catch { }
+            if (v == neg) return false;
+        }
+        return true;
+    }
+
     static bool PdBool(string name)
     {
         PlayerData pd = PlayerData.instance;
@@ -395,7 +411,7 @@ public class Silksong100Map : BaseUnityPlugin
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
         if (shop.Count > 0) GUILayout.Label("\n<b>" + T("shop", "In shops ({n})").Replace("{n}", shop.Count.ToString()) + "</b>", style);
-        foreach (Buy b in shop) GUILayout.Label(T("s" + b.n, ""), style);
+        foreach (Buy b in shop) GUILayout.Label(T("s" + b.n, "") + (InShop(b) ? "" : " — <i>" + T("sn" + b.n, "") + "</i>"), style);
         if (active.Count > 0) GUILayout.Label("\n<b>" + T("wishes", "Wishes ({n})").Replace("{n}", active.Count.ToString()) + "</b>", style);
         foreach (Wish w in active)
             GUILayout.Label("<b>" + T("q" + w.n, w.steps[w.steps.Length - 1]) + "</b>\n    " + T("qh" + w.n, ""), style);

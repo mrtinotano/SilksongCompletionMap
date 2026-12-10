@@ -912,17 +912,17 @@ ES	n427	Agujolín
 ES	h427	Requiere Agujolín
 ES	n428	Agujolín
 ES	h428	Requiere Agujolín
-ES	n429	Agujolín
-ES	h429	Requiere Agujolín
+ES	n429	Garra elongada
+ES	h429	Requiere Garra elongada
 ES	n430	Garra elongada
 ES	h430	Requiere Garra elongada
 ES	n431	Garra elongada
 ES	h431	Requiere Garra elongada
-ES	n432	Garra elongada
-ES	h432	Requiere Garra elongada
+ES	n432	Agujolín
+ES	h432	Requiere Agujolín
 ES	n433	Agujolín
 ES	h433	Requiere Agujolín
-ES	n434	Agujolín
+ES	n434	Pasos que piden habilidad
 ES	h434	Requiere Agujolín
 ES	n435	Pasos que piden habilidad
 ES	h435	Requiere Agujolín
@@ -934,22 +934,22 @@ ES	n438	Pasos que piden habilidad
 ES	h438	Requiere Agujolín
 ES	n439	Pasos que piden habilidad
 ES	h439	Requiere Agujolín
-ES	n440	Pasos que piden habilidad
-ES	h440	Requiere Agujolín
+ES	n440	Agarre de pinza
+ES	h440	Requiere Agarre de pinza
 ES	n441	Agarre de pinza
 ES	h441	Requiere Agarre de pinza
 ES	n442	Agarre de pinza
 ES	h442	Requiere Agarre de pinza
 ES	n443	Agarre de pinza
 ES	h443	Requiere Agarre de pinza
-ES	n444	Agarre de pinza
-ES	h444	Requiere Agarre de pinza
-ES	n445	Garra elongada
-ES	h445	Requiere Garra elongada
-ES	n446	Vuelo sedeño
-ES	h446	Requiere Vuelo sedeño
-ES	n447	Agarre de pinza
-ES	h447	Requiere Agarre de pinza
+ES	n444	Garra elongada
+ES	h444	Requiere Garra elongada
+ES	n445	Vuelo sedeño
+ES	h445	Requiere Vuelo sedeño
+ES	n446	Agarre de pinza
+ES	h446	Requiere Agarre de pinza
+ES	n447	Capa de fayforno
+ES	h447	Requiere Capa de fayforno
 ES	n448	Capa de fayforno
 ES	h448	Requiere Capa de fayforno
 ES	n449	Capa de fayforno
@@ -996,46 +996,84 @@ ES	n469	Alma de la Doncella
 ES	h469	
 ES	n470	Alma del Ermitaño
 ES	h470	
-ES	n471	Llave de hogar campana
+ES	n471	Mi mensajero desaparecido
 ES	h471	
-ES	n472	Llave sencilla
+ES	n472	Mi hermano desparecido
 ES	h472	
-ES	n473	Llave de campana de buceo
+ES	n473	La comerciante ambulante
 ES	h473	
-ES	n474	Llave sencilla
+ES	n474	La comerciante perdida
 ES	h474	
-ES	n475	Llave sencilla
+ES	n475	Bálsamo para los heridos
 ES	h475	
-ES	n476	Llave sencilla
+ES	n476	Determinación fatal
 ES	h476	
-ES	n477	Llave de los Arquitectos
+ES	n477	Cambio de era
 ES	h477	
-ES	n478	Llave blanca
+ES	n478	Cambio de era
 ES	h478	
-ES	n479	Llave del cirujano
+ES	n479	Cambio de era
 ES	h479	
-ES	n480	Llave del Hereje
+ES	n480	Cambio de era
 ES	h480	
-ES	n481	Llave del Apóstata
+ES	n481	Cambio de era
 ES	h481	
-ES	n482	Llave del Hereje
+ES	n482	Cambio de era
 ES	h482	
-ES	n483	Llave del Hereje
+ES	n483	Cambio de era
 ES	h483	
-ES	n484	Llave del Apóstata
+ES	n484	Dolor, angustia y miseria
 ES	h484	
-ES	n485	Llave del Apóstata
+ES	n485	Se buscan héroes
 ES	h485	
-ES	n486	Llave del Indolente
+ES	n486	Corazones oscuros
 ES	h486	
-ES	n487	Llave del Indolente
+ES	n487	La más veloz de Telalejana
 ES	h487	
-ES	n488	Llave del Hereje
+ES	n488	Final del camino
 ES	h488	
-ES	n489	Llave del Apóstata
+ES	n489	Audiencia final
 ES	h489	
-ES	n490	Llave del Indolente
+ES	n490	Llave de hogar campana
 ES	h490	
+ES	n491	Llave sencilla
+ES	h491	
+ES	n492	Llave de campana de buceo
+ES	h492	
+ES	n493	Llave sencilla
+ES	h493	
+ES	n494	Llave sencilla
+ES	h494	
+ES	n495	Llave sencilla
+ES	h495	
+ES	n496	Llave de los Arquitectos
+ES	h496	
+ES	n497	Llave blanca
+ES	h497	
+ES	n498	Llave del cirujano
+ES	h498	
+ES	n499	Llave del Hereje
+ES	h499	
+ES	n500	Llave del Apóstata
+ES	h500	
+ES	n501	Llave del Hereje
+ES	h501	
+ES	n502	Llave del Hereje
+ES	h502	
+ES	n503	Llave del Apóstata
+ES	h503	
+ES	n504	Llave del Apóstata
+ES	h504	
+ES	n505	Llave del Indolente
+ES	h505	
+ES	n506	Llave del Indolente
+ES	h506	
+ES	n507	Llave del Hereje
+ES	h507	
+ES	n508	Llave del Apóstata
+ES	h508	
+ES	n509	Llave del Indolente
+ES	h509	
 ES	q0	Las pulgas perdidas
 ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
 ES	q1	Aceite de maestro alfilero
@@ -1186,6 +1224,23 @@ ES	s38	Metal artesano · Pebb · 60 rosarios
 ES	s39	Broche de magnetita · Pebb · 120 rosarios
 ES	s40	Fragmento de máscara · Pebb · 300 rosarios
 ES	s41	Brújula · Shakra · 70 rosarios
+ES	sn0	Cuando Duodécimo Arquitecto te habla de ella
+ES	sn2	Requiere Capa de flotador
+ES	sn5	Tras completar «Mi mensajero desaparecido»
+ES	sn11	Cuando Hija de la Forja te habla de ella
+ES	sn12	Antes de completar «Mi mensajero desaparecido»
+ES	sn13	Tras completar «Mi mensajero desaparecido»
+ES	sn14	Solo en el Acto 3
+ES	sn15	Solo en el Acto 3
+ES	sn16	Solo en el Acto 3
+ES	sn18	Solo en el Acto 3
+ES	sn19	Solo en el Acto 3
+ES	sn20	Solo en el Acto 3
+ES	sn24	Requiere Garra elongada
+ES	sn26	Tras completar «La comerciante perdida»
+ES	sn27	Tras completar «La comerciante perdida»
+ES	sn28	Tras completar «La comerciante perdida»
+ES	sn30	Tras completar «La comerciante perdida»
 ES	progress	Progreso: {p}
 ES	shop	En tienda ({n})
 ES	wishes	Deseos en curso ({n})
@@ -2105,17 +2160,17 @@ EN	n427	Needolin
 EN	h427	Requires Needolin
 EN	n428	Needolin
 EN	h428	Requires Needolin
-EN	n429	Needolin
-EN	h429	Requires Needolin
+EN	n429	Clawline
+EN	h429	Requires Clawline
 EN	n430	Clawline
 EN	h430	Requires Clawline
 EN	n431	Clawline
 EN	h431	Requires Clawline
-EN	n432	Clawline
-EN	h432	Requires Clawline
+EN	n432	Needolin
+EN	h432	Requires Needolin
 EN	n433	Needolin
 EN	h433	Requires Needolin
-EN	n434	Needolin
+EN	n434	Ability gates
 EN	h434	Requires Needolin
 EN	n435	Ability gates
 EN	h435	Requires Needolin
@@ -2127,22 +2182,22 @@ EN	n438	Ability gates
 EN	h438	Requires Needolin
 EN	n439	Ability gates
 EN	h439	Requires Needolin
-EN	n440	Ability gates
-EN	h440	Requires Needolin
+EN	n440	Cling Grip
+EN	h440	Requires Cling Grip
 EN	n441	Cling Grip
 EN	h441	Requires Cling Grip
 EN	n442	Cling Grip
 EN	h442	Requires Cling Grip
 EN	n443	Cling Grip
 EN	h443	Requires Cling Grip
-EN	n444	Cling Grip
-EN	h444	Requires Cling Grip
-EN	n445	Clawline
-EN	h445	Requires Clawline
-EN	n446	Silk Soar
-EN	h446	Requires Silk Soar
-EN	n447	Cling Grip
-EN	h447	Requires Cling Grip
+EN	n444	Clawline
+EN	h444	Requires Clawline
+EN	n445	Silk Soar
+EN	h445	Requires Silk Soar
+EN	n446	Cling Grip
+EN	h446	Requires Cling Grip
+EN	n447	Faydown Cloak
+EN	h447	Requires Faydown Cloak
 EN	n448	Faydown Cloak
 EN	h448	Requires Faydown Cloak
 EN	n449	Faydown Cloak
@@ -2189,46 +2244,84 @@ EN	n469	Maiden’s Soul
 EN	h469	
 EN	n470	Hermit’s Soul
 EN	h470	
-EN	n471	Bellhome Key
+EN	n471	My Missing Courier
 EN	h471	
-EN	n472	Simple Key
+EN	n472	My Missing Brother
 EN	h472	
-EN	n473	Diving Bell Key
+EN	n473	The Wandering Merchant
 EN	h473	
-EN	n474	Simple Key
+EN	n474	The Lost Merchant
 EN	h474	
-EN	n475	Simple Key
+EN	n475	Balm for the Wounded
 EN	h475	
-EN	n476	Simple Key
+EN	n476	Fatal Resolve
 EN	h476	
-EN	n477	Architect’s Key
+EN	n477	Passing of the Age
 EN	h477	
-EN	n478	White Key
+EN	n478	Passing of the Age
 EN	h478	
-EN	n479	Surgeon’s Key
+EN	n479	Passing of the Age
 EN	h479	
-EN	n480	Key of Heretic
+EN	n480	Passing of the Age
 EN	h480	
-EN	n481	Key of Apostate
+EN	n481	Passing of the Age
 EN	h481	
-EN	n482	Key of Heretic
+EN	n482	Passing of the Age
 EN	h482	
-EN	n483	Key of Heretic
+EN	n483	Passing of the Age
 EN	h483	
-EN	n484	Key of Apostate
+EN	n484	Pain, Anguish and Misery
 EN	h484	
-EN	n485	Key of Apostate
+EN	n485	Hero’s Call
 EN	h485	
-EN	n486	Key of Indolent
+EN	n486	Dark Hearts
 EN	h486	
-EN	n487	Key of Indolent
+EN	n487	Fastest in Pharloom
 EN	h487	
-EN	n488	Key of Heretic
+EN	n488	Trail’s End
 EN	h488	
-EN	n489	Key of Apostate
+EN	n489	Final Audience
 EN	h489	
-EN	n490	Key of Indolent
+EN	n490	Bellhome Key
 EN	h490	
+EN	n491	Simple Key
+EN	h491	
+EN	n492	Diving Bell Key
+EN	h492	
+EN	n493	Simple Key
+EN	h493	
+EN	n494	Simple Key
+EN	h494	
+EN	n495	Simple Key
+EN	h495	
+EN	n496	Architect’s Key
+EN	h496	
+EN	n497	White Key
+EN	h497	
+EN	n498	Surgeon’s Key
+EN	h498	
+EN	n499	Key of Heretic
+EN	h499	
+EN	n500	Key of Apostate
+EN	h500	
+EN	n501	Key of Heretic
+EN	h501	
+EN	n502	Key of Heretic
+EN	h502	
+EN	n503	Key of Apostate
+EN	h503	
+EN	n504	Key of Apostate
+EN	h504	
+EN	n505	Key of Indolent
+EN	h505	
+EN	n506	Key of Indolent
+EN	h506	
+EN	n507	Key of Heretic
+EN	h507	
+EN	n508	Key of Apostate
+EN	h508	
+EN	n509	Key of Indolent
+EN	h509	
 EN	q0	The Lost Fleas
 EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
 EN	q1	Pinmaster’s Oil
@@ -2379,6 +2472,23 @@ EN	s38	Craftmetal · Pebb · 60 rosaries
 EN	s39	Magnetite Brooch · Pebb · 120 rosaries
 EN	s40	Mask Shard · Pebb · 300 rosaries
 EN	s41	Compass · Shakra · 70 rosaries
+EN	sn0	Once Twelfth Architect mentions it
+EN	sn2	Requires Drifter’s Cloak
+EN	sn5	After completing “My Missing Courier”
+EN	sn11	Once Forge Daughter mentions it
+EN	sn12	Before completing “My Missing Courier”
+EN	sn13	After completing “My Missing Courier”
+EN	sn14	Act 3 only
+EN	sn15	Act 3 only
+EN	sn16	Act 3 only
+EN	sn18	Act 3 only
+EN	sn19	Act 3 only
+EN	sn20	Act 3 only
+EN	sn24	Requires Clawline
+EN	sn26	After completing “The Lost Merchant”
+EN	sn27	After completing “The Lost Merchant”
+EN	sn28	After completing “The Lost Merchant”
+EN	sn30	After completing “The Lost Merchant”
 EN	progress	Completion: {p}
 EN	shop	In shops ({n})
 EN	wishes	Wishes in progress ({n})
@@ -3298,17 +3408,17 @@ FR	n427	Aiguilline
 FR	h427	Nécessite Aiguilline
 FR	n428	Aiguilline
 FR	h428	Nécessite Aiguilline
-FR	n429	Aiguilline
-FR	h429	Nécessite Aiguilline
+FR	n429	Serrefil
+FR	h429	Nécessite Serrefil
 FR	n430	Serrefil
 FR	h430	Nécessite Serrefil
 FR	n431	Serrefil
 FR	h431	Nécessite Serrefil
-FR	n432	Serrefil
-FR	h432	Nécessite Serrefil
+FR	n432	Aiguilline
+FR	h432	Nécessite Aiguilline
 FR	n433	Aiguilline
 FR	h433	Nécessite Aiguilline
-FR	n434	Aiguilline
+FR	n434	Passages à capacité
 FR	h434	Nécessite Aiguilline
 FR	n435	Passages à capacité
 FR	h435	Nécessite Aiguilline
@@ -3320,22 +3430,22 @@ FR	n438	Passages à capacité
 FR	h438	Nécessite Aiguilline
 FR	n439	Passages à capacité
 FR	h439	Nécessite Aiguilline
-FR	n440	Passages à capacité
-FR	h440	Nécessite Aiguilline
+FR	n440	Prise ferme
+FR	h440	Nécessite Prise ferme
 FR	n441	Prise ferme
 FR	h441	Nécessite Prise ferme
 FR	n442	Prise ferme
 FR	h442	Nécessite Prise ferme
 FR	n443	Prise ferme
 FR	h443	Nécessite Prise ferme
-FR	n444	Prise ferme
-FR	h444	Nécessite Prise ferme
-FR	n445	Serrefil
-FR	h445	Nécessite Serrefil
-FR	n446	Élan de soie
-FR	h446	Nécessite Élan de soie
-FR	n447	Prise ferme
-FR	h447	Nécessite Prise ferme
+FR	n444	Serrefil
+FR	h444	Nécessite Serrefil
+FR	n445	Élan de soie
+FR	h445	Nécessite Élan de soie
+FR	n446	Prise ferme
+FR	h446	Nécessite Prise ferme
+FR	n447	Cape de plumes
+FR	h447	Nécessite Cape de plumes
 FR	n448	Cape de plumes
 FR	h448	Nécessite Cape de plumes
 FR	n449	Cape de plumes
@@ -3382,46 +3492,84 @@ FR	n469	L’âme de la jeune fille
 FR	h469	
 FR	n470	L’âme de l’ermite
 FR	h470	
-FR	n471	Clé d’un Clochetoit
+FR	n471	Mon coursier disparu
 FR	h471	
-FR	n472	Clé simple
+FR	n472	Mon frère disparu
 FR	h472	
-FR	n473	Clé de la cloche de plongée
+FR	n473	La marchande vagabonde
 FR	h473	
-FR	n474	Clé simple
+FR	n474	La marchande perdue
 FR	h474	
-FR	n475	Clé simple
+FR	n475	Remède pour les blessés
 FR	h475	
-FR	n476	Clé simple
+FR	n476	Résolution fatale
 FR	h476	
-FR	n477	Clé de l’architecte
+FR	n477	Passage des âges
 FR	h477	
-FR	n478	Clé blanche
+FR	n478	Passage des âges
 FR	h478	
-FR	n479	Clé du chirurgien
+FR	n479	Passage des âges
 FR	h479	
-FR	n480	Clé de l’Hérétique
+FR	n480	Passage des âges
 FR	h480	
-FR	n481	Clé de l’Apostat
+FR	n481	Passage des âges
 FR	h481	
-FR	n482	Clé de l’Hérétique
+FR	n482	Passage des âges
 FR	h482	
-FR	n483	Clé de l’Hérétique
+FR	n483	Passage des âges
 FR	h483	
-FR	n484	Clé de l’Apostat
+FR	n484	Douleur, angoisse et misère
 FR	h484	
-FR	n485	Clé de l’Apostat
+FR	n485	L’appel du héros
 FR	h485	
-FR	n486	Clé de l’Indolent
+FR	n486	Cœurs noirs
 FR	h486	
-FR	n487	Clé de l’Indolent
+FR	n487	Le plus rapide de Pharloom
 FR	h487	
-FR	n488	Clé de l’Hérétique
+FR	n488	Fin de la piste
 FR	h488	
-FR	n489	Clé de l’Apostat
+FR	n489	L’ultime audience
 FR	h489	
-FR	n490	Clé de l’Indolent
+FR	n490	Clé d’un Clochetoit
 FR	h490	
+FR	n491	Clé simple
+FR	h491	
+FR	n492	Clé de la cloche de plongée
+FR	h492	
+FR	n493	Clé simple
+FR	h493	
+FR	n494	Clé simple
+FR	h494	
+FR	n495	Clé simple
+FR	h495	
+FR	n496	Clé de l’architecte
+FR	h496	
+FR	n497	Clé blanche
+FR	h497	
+FR	n498	Clé du chirurgien
+FR	h498	
+FR	n499	Clé de l’Hérétique
+FR	h499	
+FR	n500	Clé de l’Apostat
+FR	h500	
+FR	n501	Clé de l’Hérétique
+FR	h501	
+FR	n502	Clé de l’Hérétique
+FR	h502	
+FR	n503	Clé de l’Apostat
+FR	h503	
+FR	n504	Clé de l’Apostat
+FR	h504	
+FR	n505	Clé de l’Indolent
+FR	h505	
+FR	n506	Clé de l’Indolent
+FR	h506	
+FR	n507	Clé de l’Hérétique
+FR	h507	
+FR	n508	Clé de l’Apostat
+FR	h508	
+FR	n509	Clé de l’Indolent
+FR	h509	
 FR	q0	Les puces perdues
 FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
 FR	q1	Huile du maître aiguiseur
@@ -3572,6 +3720,23 @@ FR	s38	Métal artisanal · Pebb · 60 chapelets
 FR	s39	Broche magnétite · Pebb · 120 chapelets
 FR	s40	Fragment de masque · Pebb · 300 chapelets
 FR	s41	Boussole · Shakra · 70 chapelets
+FR	sn0	Quand Douzième Architecte t'en parle
+FR	sn2	Nécessite Cape flottante
+FR	sn5	Après avoir terminé « Mon coursier disparu »
+FR	sn11	Quand Fille De La Forge t'en parle
+FR	sn12	Avant de terminer « Mon coursier disparu »
+FR	sn13	Après avoir terminé « Mon coursier disparu »
+FR	sn14	Seulement à l'acte 3
+FR	sn15	Seulement à l'acte 3
+FR	sn16	Seulement à l'acte 3
+FR	sn18	Seulement à l'acte 3
+FR	sn19	Seulement à l'acte 3
+FR	sn20	Seulement à l'acte 3
+FR	sn24	Nécessite Serrefil
+FR	sn26	Après avoir terminé « La marchande perdue »
+FR	sn27	Après avoir terminé « La marchande perdue »
+FR	sn28	Après avoir terminé « La marchande perdue »
+FR	sn30	Après avoir terminé « La marchande perdue »
 FR	progress	Progression : {p}
 FR	shop	En boutique ({n})
 FR	wishes	Vœux en cours ({n})
@@ -4491,17 +4656,17 @@ DE	n427	Nadoline
 DE	h427	Benötigt Nadoline
 DE	n428	Nadoline
 DE	h428	Benötigt Nadoline
-DE	n429	Nadoline
-DE	h429	Benötigt Nadoline
+DE	n429	Greifschnur
+DE	h429	Benötigt Greifschnur
 DE	n430	Greifschnur
 DE	h430	Benötigt Greifschnur
 DE	n431	Greifschnur
 DE	h431	Benötigt Greifschnur
-DE	n432	Greifschnur
-DE	h432	Benötigt Greifschnur
+DE	n432	Nadoline
+DE	h432	Benötigt Nadoline
 DE	n433	Nadoline
 DE	h433	Benötigt Nadoline
-DE	n434	Nadoline
+DE	n434	Fähigkeitssperren
 DE	h434	Benötigt Nadoline
 DE	n435	Fähigkeitssperren
 DE	h435	Benötigt Nadoline
@@ -4513,22 +4678,22 @@ DE	n438	Fähigkeitssperren
 DE	h438	Benötigt Nadoline
 DE	n439	Fähigkeitssperren
 DE	h439	Benötigt Nadoline
-DE	n440	Fähigkeitssperren
-DE	h440	Benötigt Nadoline
+DE	n440	Klammergriff
+DE	h440	Benötigt Klammergriff
 DE	n441	Klammergriff
 DE	h441	Benötigt Klammergriff
 DE	n442	Klammergriff
 DE	h442	Benötigt Klammergriff
 DE	n443	Klammergriff
 DE	h443	Benötigt Klammergriff
-DE	n444	Klammergriff
-DE	h444	Benötigt Klammergriff
-DE	n445	Greifschnur
-DE	h445	Benötigt Greifschnur
-DE	n446	Seidenaufschwung
-DE	h446	Benötigt Seidenaufschwung
-DE	n447	Klammergriff
-DE	h447	Benötigt Klammergriff
+DE	n444	Greifschnur
+DE	h444	Benötigt Greifschnur
+DE	n445	Seidenaufschwung
+DE	h445	Benötigt Seidenaufschwung
+DE	n446	Klammergriff
+DE	h446	Benötigt Klammergriff
+DE	n447	Feidaunen-Umhang
+DE	h447	Benötigt Feidaunen-Umhang
 DE	n448	Feidaunen-Umhang
 DE	h448	Benötigt Feidaunen-Umhang
 DE	n449	Feidaunen-Umhang
@@ -4575,46 +4740,84 @@ DE	n469	Jungfernseele
 DE	h469	
 DE	n470	Einsiedlerseele
 DE	h470	
-DE	n471	Glockenheimschlüssel
+DE	n471	Mein vermisster Kurier
 DE	h471	
-DE	n472	Einfacher Schlüssel
+DE	n472	Mein vermisster Bruder
 DE	h472	
-DE	n473	Taucherglocken-Schlüssel
+DE	n473	Die umherziehende Händlerin
 DE	h473	
-DE	n474	Einfacher Schlüssel
+DE	n474	Die verlorene Händlerin
 DE	h474	
-DE	n475	Einfacher Schlüssel
+DE	n475	Balsam für die Verwundeten
 DE	h475	
-DE	n476	Einfacher Schlüssel
+DE	n476	Tödliche Entschlossenheit
 DE	h476	
-DE	n477	Architektenschlüssel
+DE	n477	Das Ende einer Ära
 DE	h477	
-DE	n478	Weißer Schlüssel
+DE	n478	Das Ende einer Ära
 DE	h478	
-DE	n479	Chirurgenschlüssel
+DE	n479	Das Ende einer Ära
 DE	h479	
-DE	n480	Schlüssel des Ketzers
+DE	n480	Das Ende einer Ära
 DE	h480	
-DE	n481	Schlüssel des Abtrünnigen
+DE	n481	Das Ende einer Ära
 DE	h481	
-DE	n482	Schlüssel des Ketzers
+DE	n482	Das Ende einer Ära
 DE	h482	
-DE	n483	Schlüssel des Ketzers
+DE	n483	Das Ende einer Ära
 DE	h483	
-DE	n484	Schlüssel des Abtrünnigen
+DE	n484	Schmerz, Pein und Elend
 DE	h484	
-DE	n485	Schlüssel des Abtrünnigen
+DE	n485	Heldenruf
 DE	h485	
-DE	n486	Schlüssel des Trägen
+DE	n486	Dunkle Herzen
 DE	h486	
-DE	n487	Schlüssel des Trägen
+DE	n487	Schnellster in Pharloom
 DE	h487	
-DE	n488	Schlüssel des Ketzers
+DE	n488	Ende des Weges
 DE	h488	
-DE	n489	Schlüssel des Abtrünnigen
+DE	n489	Letzte Audienz
 DE	h489	
-DE	n490	Schlüssel des Trägen
+DE	n490	Glockenheimschlüssel
 DE	h490	
+DE	n491	Einfacher Schlüssel
+DE	h491	
+DE	n492	Taucherglocken-Schlüssel
+DE	h492	
+DE	n493	Einfacher Schlüssel
+DE	h493	
+DE	n494	Einfacher Schlüssel
+DE	h494	
+DE	n495	Einfacher Schlüssel
+DE	h495	
+DE	n496	Architektenschlüssel
+DE	h496	
+DE	n497	Weißer Schlüssel
+DE	h497	
+DE	n498	Chirurgenschlüssel
+DE	h498	
+DE	n499	Schlüssel des Ketzers
+DE	h499	
+DE	n500	Schlüssel des Abtrünnigen
+DE	h500	
+DE	n501	Schlüssel des Ketzers
+DE	h501	
+DE	n502	Schlüssel des Ketzers
+DE	h502	
+DE	n503	Schlüssel des Abtrünnigen
+DE	h503	
+DE	n504	Schlüssel des Abtrünnigen
+DE	h504	
+DE	n505	Schlüssel des Trägen
+DE	h505	
+DE	n506	Schlüssel des Trägen
+DE	h506	
+DE	n507	Schlüssel des Ketzers
+DE	h507	
+DE	n508	Schlüssel des Abtrünnigen
+DE	h508	
+DE	n509	Schlüssel des Trägen
+DE	h509	
 DE	q0	Die verirrten Flöhe
 DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
 DE	q1	Öl des Nadelmeisters
@@ -4765,6 +4968,23 @@ DE	s38	Fertigungsmetall · Pebb · 60 Rosenkränze
 DE	s39	Magnetit-Brosche · Pebb · 120 Rosenkränze
 DE	s40	Maskenscherbe · Pebb · 300 Rosenkränze
 DE	s41	Kompass · Shakra · 70 Rosenkränze
+DE	sn0	Sobald Zwölfter Architekt davon erzählt
+DE	sn2	Benötigt Schwebeumhang
+DE	sn5	Nach Abschluss von „Mein vermisster Kurier“
+DE	sn11	Sobald Schmiedetochter davon erzählt
+DE	sn12	Vor Abschluss von „Mein vermisster Kurier“
+DE	sn13	Nach Abschluss von „Mein vermisster Kurier“
+DE	sn14	Nur in Akt 3
+DE	sn15	Nur in Akt 3
+DE	sn16	Nur in Akt 3
+DE	sn18	Nur in Akt 3
+DE	sn19	Nur in Akt 3
+DE	sn20	Nur in Akt 3
+DE	sn24	Benötigt Greifschnur
+DE	sn26	Nach Abschluss von „Die verlorene Händlerin“
+DE	sn27	Nach Abschluss von „Die verlorene Händlerin“
+DE	sn28	Nach Abschluss von „Die verlorene Händlerin“
+DE	sn30	Nach Abschluss von „Die verlorene Händlerin“
 DE	progress	Fortschritt: {p}
 DE	shop	Im Laden ({n})
 DE	wishes	Laufende Wünsche ({n})
@@ -5684,17 +5904,17 @@ IT	n427	Aghironda
 IT	h427	Richiede Aghironda
 IT	n428	Aghironda
 IT	h428	Richiede Aghironda
-IT	n429	Aghironda
-IT	h429	Richiede Aghironda
+IT	n429	Pescartiglio
+IT	h429	Richiede Pescartiglio
 IT	n430	Pescartiglio
 IT	h430	Richiede Pescartiglio
 IT	n431	Pescartiglio
 IT	h431	Richiede Pescartiglio
-IT	n432	Pescartiglio
-IT	h432	Richiede Pescartiglio
+IT	n432	Aghironda
+IT	h432	Richiede Aghironda
 IT	n433	Aghironda
 IT	h433	Richiede Aghironda
-IT	n434	Aghironda
+IT	n434	Passaggi con abilità
 IT	h434	Richiede Aghironda
 IT	n435	Passaggi con abilità
 IT	h435	Richiede Aghironda
@@ -5706,22 +5926,22 @@ IT	n438	Passaggi con abilità
 IT	h438	Richiede Aghironda
 IT	n439	Passaggi con abilità
 IT	h439	Richiede Aghironda
-IT	n440	Passaggi con abilità
-IT	h440	Richiede Aghironda
+IT	n440	Presa Avvinghiante
+IT	h440	Richiede Presa Avvinghiante
 IT	n441	Presa Avvinghiante
 IT	h441	Richiede Presa Avvinghiante
 IT	n442	Presa Avvinghiante
 IT	h442	Richiede Presa Avvinghiante
 IT	n443	Presa Avvinghiante
 IT	h443	Richiede Presa Avvinghiante
-IT	n444	Presa Avvinghiante
-IT	h444	Richiede Presa Avvinghiante
-IT	n445	Pescartiglio
-IT	h445	Richiede Pescartiglio
-IT	n446	Seta Planante
-IT	h446	Richiede Seta Planante
-IT	n447	Presa Avvinghiante
-IT	h447	Richiede Presa Avvinghiante
+IT	n444	Pescartiglio
+IT	h444	Richiede Pescartiglio
+IT	n445	Seta Planante
+IT	h445	Richiede Seta Planante
+IT	n446	Presa Avvinghiante
+IT	h446	Richiede Presa Avvinghiante
+IT	n447	Mantello fatato
+IT	h447	Richiede Mantello fatato
 IT	n448	Mantello fatato
 IT	h448	Richiede Mantello fatato
 IT	n449	Mantello fatato
@@ -5768,46 +5988,84 @@ IT	n469	Anima della fanciulla
 IT	h469	
 IT	n470	Anima dell’eremita
 IT	h470	
-IT	n471	Chiave della casacampana
+IT	n471	Il mio corriere scomparso
 IT	h471	
-IT	n472	Chiave semplice
+IT	n472	Il mio fratello scomparso
 IT	h472	
-IT	n473	Chiave della campana mobile
+IT	n473	La mercantessa errante
 IT	h473	
-IT	n474	Chiave semplice
+IT	n474	La mercantessa perduta
 IT	h474	
-IT	n475	Chiave semplice
+IT	n475	Balsamo per i feriti
 IT	h475	
-IT	n476	Chiave semplice
+IT	n476	Determinazione fatale
 IT	h476	
-IT	n477	Chiave dell’Artefice
+IT	n477	Fine di un’era
 IT	h477	
-IT	n478	Chiave bianca
+IT	n478	Fine di un’era
 IT	h478	
-IT	n479	Chiave del Chirurgo
+IT	n479	Fine di un’era
 IT	h479	
-IT	n480	Chiave dell’Eretico
+IT	n480	Fine di un’era
 IT	h480	
-IT	n481	Chiave dell’Apostata
+IT	n481	Fine di un’era
 IT	h481	
-IT	n482	Chiave dell’Eretico
+IT	n482	Fine di un’era
 IT	h482	
-IT	n483	Chiave dell’Eretico
+IT	n483	Fine di un’era
 IT	h483	
-IT	n484	Chiave dell’Apostata
+IT	n484	Dolore, angoscia e miseria
 IT	h484	
-IT	n485	Chiave dell’Apostata
+IT	n485	Richiamo dell’eroe
 IT	h485	
-IT	n486	Chiave dell’Indolente
+IT	n486	Cuori oscuri
 IT	h486	
-IT	n487	Chiave dell’Indolente
+IT	n487	Primato a Lungitela
 IT	h487	
-IT	n488	Chiave dell’Eretico
+IT	n488	Fine del cammino
 IT	h488	
-IT	n489	Chiave dell’Apostata
+IT	n489	Incontro finale
 IT	h489	
-IT	n490	Chiave dell’Indolente
+IT	n490	Chiave della casacampana
 IT	h490	
+IT	n491	Chiave semplice
+IT	h491	
+IT	n492	Chiave della campana mobile
+IT	h492	
+IT	n493	Chiave semplice
+IT	h493	
+IT	n494	Chiave semplice
+IT	h494	
+IT	n495	Chiave semplice
+IT	h495	
+IT	n496	Chiave dell’Artefice
+IT	h496	
+IT	n497	Chiave bianca
+IT	h497	
+IT	n498	Chiave del Chirurgo
+IT	h498	
+IT	n499	Chiave dell’Eretico
+IT	h499	
+IT	n500	Chiave dell’Apostata
+IT	h500	
+IT	n501	Chiave dell’Eretico
+IT	h501	
+IT	n502	Chiave dell’Eretico
+IT	h502	
+IT	n503	Chiave dell’Apostata
+IT	h503	
+IT	n504	Chiave dell’Apostata
+IT	h504	
+IT	n505	Chiave dell’Indolente
+IT	h505	
+IT	n506	Chiave dell’Indolente
+IT	h506	
+IT	n507	Chiave dell’Eretico
+IT	h507	
+IT	n508	Chiave dell’Apostata
+IT	h508	
+IT	n509	Chiave dell’Indolente
+IT	h509	
 IT	q0	Le pulci perdute
 IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
 IT	q1	L’olio del Mastro Spillaio
@@ -5958,6 +6216,23 @@ IT	s38	Metallo artigiano · Pebb · 60 rosari
 IT	s39	Spilla di magnetite · Pebb · 120 rosari
 IT	s40	Frammento di maschera · Pebb · 300 rosari
 IT	s41	Bussola · Shakra · 70 rosari
+IT	sn0	Quando Artefice-12 te ne parla
+IT	sn2	Richiede Mantello del nomade
+IT	sn5	Dopo aver completato «Il mio corriere scomparso»
+IT	sn11	Quando Figlia della Forgia te ne parla
+IT	sn12	Prima di completare «Il mio corriere scomparso»
+IT	sn13	Dopo aver completato «Il mio corriere scomparso»
+IT	sn14	Solo nell'Atto 3
+IT	sn15	Solo nell'Atto 3
+IT	sn16	Solo nell'Atto 3
+IT	sn18	Solo nell'Atto 3
+IT	sn19	Solo nell'Atto 3
+IT	sn20	Solo nell'Atto 3
+IT	sn24	Richiede Pescartiglio
+IT	sn26	Dopo aver completato «La mercantessa perduta»
+IT	sn27	Dopo aver completato «La mercantessa perduta»
+IT	sn28	Dopo aver completato «La mercantessa perduta»
+IT	sn30	Dopo aver completato «La mercantessa perduta»
 IT	progress	Completamento: {p}
 IT	shop	Nei negozi ({n})
 IT	wishes	Desideri in corso ({n})
@@ -6877,17 +7152,17 @@ PT	n427	Agulino
 PT	h427	Requer Agulino
 PT	n428	Agulino
 PT	h428	Requer Agulino
-PT	n429	Agulino
-PT	h429	Requer Agulino
+PT	n429	Garra de Seda
+PT	h429	Requer Garra de Seda
 PT	n430	Garra de Seda
 PT	h430	Requer Garra de Seda
 PT	n431	Garra de Seda
 PT	h431	Requer Garra de Seda
-PT	n432	Garra de Seda
-PT	h432	Requer Garra de Seda
+PT	n432	Agulino
+PT	h432	Requer Agulino
 PT	n433	Agulino
 PT	h433	Requer Agulino
-PT	n434	Agulino
+PT	n434	Passagens com habilidade
 PT	h434	Requer Agulino
 PT	n435	Passagens com habilidade
 PT	h435	Requer Agulino
@@ -6899,22 +7174,22 @@ PT	n438	Passagens com habilidade
 PT	h438	Requer Agulino
 PT	n439	Passagens com habilidade
 PT	h439	Requer Agulino
-PT	n440	Passagens com habilidade
-PT	h440	Requer Agulino
+PT	n440	Garra Aderente
+PT	h440	Requer Garra Aderente
 PT	n441	Garra Aderente
 PT	h441	Requer Garra Aderente
 PT	n442	Garra Aderente
 PT	h442	Requer Garra Aderente
 PT	n443	Garra Aderente
 PT	h443	Requer Garra Aderente
-PT	n444	Garra Aderente
-PT	h444	Requer Garra Aderente
-PT	n445	Garra de Seda
-PT	h445	Requer Garra de Seda
-PT	n446	Impulso de Seda
-PT	h446	Requer Impulso de Seda
-PT	n447	Garra Aderente
-PT	h447	Requer Garra Aderente
+PT	n444	Garra de Seda
+PT	h444	Requer Garra de Seda
+PT	n445	Impulso de Seda
+PT	h445	Requer Impulso de Seda
+PT	n446	Garra Aderente
+PT	h446	Requer Garra Aderente
+PT	n447	Manto de Plumídio
+PT	h447	Requer Manto de Plumídio
 PT	n448	Manto de Plumídio
 PT	h448	Requer Manto de Plumídio
 PT	n449	Manto de Plumídio
@@ -6961,46 +7236,84 @@ PT	n469	Alma da Dama
 PT	h469	
 PT	n470	Alma do Eremita
 PT	h470	
-PT	n471	Chave do Campalar
+PT	n471	Meu Entregador Desaparecido
 PT	h471	
-PT	n472	Chave Simples
+PT	n472	Meu Irmão Desaparecido
 PT	h472	
-PT	n473	Chave do Sino de Mergulho
+PT	n473	A Mercadora Errante
 PT	h473	
-PT	n474	Chave Simples
+PT	n474	A Mercadora Perdida
 PT	h474	
-PT	n475	Chave Simples
+PT	n475	Alívio para os Feridos
 PT	h475	
-PT	n476	Chave Simples
+PT	n476	Resolução Fatal
 PT	h476	
-PT	n477	Chave de Arquiteto
+PT	n477	Passagem da Era
 PT	h477	
-PT	n478	Chave Branca
+PT	n478	Passagem da Era
 PT	h478	
-PT	n479	Chave do Cirurgião.
+PT	n479	Passagem da Era
 PT	h479	
-PT	n480	Chave de Herege
+PT	n480	Passagem da Era
 PT	h480	
-PT	n481	Chave de Apóstata
+PT	n481	Passagem da Era
 PT	h481	
-PT	n482	Chave de Herege
+PT	n482	Passagem da Era
 PT	h482	
-PT	n483	Chave de Herege
+PT	n483	Passagem da Era
 PT	h483	
-PT	n484	Chave de Apóstata
+PT	n484	Dor, Angústia e Miséria
 PT	h484	
-PT	n485	Chave de Apóstata
+PT	n485	O Chamado do Herói
 PT	h485	
-PT	n486	Chave de Indolente
+PT	n486	Corações Sombrios
 PT	h486	
-PT	n487	Chave de Indolente
+PT	n487	Mais Rápido de Fiarlongo
 PT	h487	
-PT	n488	Chave de Herege
+PT	n488	Fim da Trilha
 PT	h488	
-PT	n489	Chave de Apóstata
+PT	n489	Audiência Final
 PT	h489	
-PT	n490	Chave de Indolente
+PT	n490	Chave do Campalar
 PT	h490	
+PT	n491	Chave Simples
+PT	h491	
+PT	n492	Chave do Sino de Mergulho
+PT	h492	
+PT	n493	Chave Simples
+PT	h493	
+PT	n494	Chave Simples
+PT	h494	
+PT	n495	Chave Simples
+PT	h495	
+PT	n496	Chave de Arquiteto
+PT	h496	
+PT	n497	Chave Branca
+PT	h497	
+PT	n498	Chave do Cirurgião.
+PT	h498	
+PT	n499	Chave de Herege
+PT	h499	
+PT	n500	Chave de Apóstata
+PT	h500	
+PT	n501	Chave de Herege
+PT	h501	
+PT	n502	Chave de Herege
+PT	h502	
+PT	n503	Chave de Apóstata
+PT	h503	
+PT	n504	Chave de Apóstata
+PT	h504	
+PT	n505	Chave de Indolente
+PT	h505	
+PT	n506	Chave de Indolente
+PT	h506	
+PT	n507	Chave de Herege
+PT	h507	
+PT	n508	Chave de Apóstata
+PT	h508	
+PT	n509	Chave de Indolente
+PT	h509	
 PT	q0	As Pulgas Perdidas
 PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
 PT	q1	Óleo do Mestre Alfineteiro
@@ -7151,6 +7464,23 @@ PT	s38	Metal Artesanal · Pebb · 60 rosários
 PT	s39	Broche de Magnetita · Pebb · 120 rosários
 PT	s40	Fragmento de Máscara · Pebb · 300 rosários
 PT	s41	Bússola · Shakra · 70 rosários
+PT	sn0	Quando Duodécimo Arquiteto te fala disso
+PT	sn2	Requer Manto do Errante
+PT	sn5	Depois de concluir «Meu Entregador Desaparecido»
+PT	sn11	Quando Filha da Forja te fala disso
+PT	sn12	Antes de concluir «Meu Entregador Desaparecido»
+PT	sn13	Depois de concluir «Meu Entregador Desaparecido»
+PT	sn14	Só no Ato 3
+PT	sn15	Só no Ato 3
+PT	sn16	Só no Ato 3
+PT	sn18	Só no Ato 3
+PT	sn19	Só no Ato 3
+PT	sn20	Só no Ato 3
+PT	sn24	Requer Garra de Seda
+PT	sn26	Depois de concluir «A Mercadora Perdida»
+PT	sn27	Depois de concluir «A Mercadora Perdida»
+PT	sn28	Depois de concluir «A Mercadora Perdida»
+PT	sn30	Depois de concluir «A Mercadora Perdida»
 PT	progress	Progresso: {p}
 PT	shop	Nas lojas ({n})
 PT	wishes	Desejos em andamento ({n})
@@ -8070,17 +8400,17 @@ RU	n427	Иглончель
 RU	h427	Нужно: Иглончель
 RU	n428	Иглончель
 RU	h428	Нужно: Иглончель
-RU	n429	Иглончель
-RU	h429	Нужно: Иглончель
+RU	n429	Цепкая нить
+RU	h429	Нужно: Цепкая нить
 RU	n430	Цепкая нить
 RU	h430	Нужно: Цепкая нить
 RU	n431	Цепкая нить
 RU	h431	Нужно: Цепкая нить
-RU	n432	Цепкая нить
-RU	h432	Нужно: Цепкая нить
+RU	n432	Иглончель
+RU	h432	Нужно: Иглончель
 RU	n433	Иглончель
 RU	h433	Нужно: Иглончель
-RU	n434	Иглончель
+RU	n434	Проходы под умения
 RU	h434	Нужно: Иглончель
 RU	n435	Проходы под умения
 RU	h435	Нужно: Иглончель
@@ -8092,22 +8422,22 @@ RU	n438	Проходы под умения
 RU	h438	Нужно: Иглончель
 RU	n439	Проходы под умения
 RU	h439	Нужно: Иглончель
-RU	n440	Проходы под умения
-RU	h440	Нужно: Иглончель
+RU	n440	Цепкий захват
+RU	h440	Нужно: Цепкий захват
 RU	n441	Цепкий захват
 RU	h441	Нужно: Цепкий захват
 RU	n442	Цепкий захват
 RU	h442	Нужно: Цепкий захват
 RU	n443	Цепкий захват
 RU	h443	Нужно: Цепкий захват
-RU	n444	Цепкий захват
-RU	h444	Нужно: Цепкий захват
-RU	n445	Цепкая нить
-RU	h445	Нужно: Цепкая нить
-RU	n446	Окрыляющий Шёлк
-RU	h446	Нужно: Окрыляющий Шёлк
-RU	n447	Цепкий захват
-RU	h447	Нужно: Цепкий захват
+RU	n444	Цепкая нить
+RU	h444	Нужно: Цепкая нить
+RU	n445	Окрыляющий Шёлк
+RU	h445	Нужно: Окрыляющий Шёлк
+RU	n446	Цепкий захват
+RU	h446	Нужно: Цепкий захват
+RU	n447	Плащ из пуха фейфорнов
+RU	h447	Нужно: Плащ из пуха фейфорнов
 RU	n448	Плащ из пуха фейфорнов
 RU	h448	Нужно: Плащ из пуха фейфорнов
 RU	n449	Плащ из пуха фейфорнов
@@ -8154,46 +8484,84 @@ RU	n469	Душа прислужницы
 RU	h469	
 RU	n470	Душа отшельника
 RU	h470	
-RU	n471	Ключ от Звонкого дома
+RU	n471	Мой пропавший курьер
 RU	h471	
-RU	n472	Простой ключ
+RU	n472	Мой пропавший брат
 RU	h472	
-RU	n473	Ключ от водолазного колокола
+RU	n473	Странствующая торговка
 RU	h473	
-RU	n474	Простой ключ
+RU	n474	Потерявшаяся торговка
 RU	h474	
-RU	n475	Простой ключ
+RU	n475	Бальзам для раненых
 RU	h475	
-RU	n476	Простой ключ
+RU	n476	Фатальное упорство
 RU	h476	
-RU	n477	Ключ Архитектора
+RU	n477	Закат эпохи
 RU	h477	
-RU	n478	Белый ключ
+RU	n478	Закат эпохи
 RU	h478	
-RU	n479	Ключ Хирурга
+RU	n479	Закат эпохи
 RU	h479	
-RU	n480	Ключ «Еретик»
+RU	n480	Закат эпохи
 RU	h480	
-RU	n481	Ключ «Отступник»
+RU	n481	Закат эпохи
 RU	h481	
-RU	n482	Ключ «Еретик»
+RU	n482	Закат эпохи
 RU	h482	
-RU	n483	Ключ «Еретик»
+RU	n483	Закат эпохи
 RU	h483	
-RU	n484	Ключ «Отступник»
+RU	n484	Боль, муки и невзгоды
 RU	h484	
-RU	n485	Ключ «Отступник»
+RU	n485	Зов героя
 RU	h485	
-RU	n486	Ключ «Лентяй»
+RU	n486	Тёмные сердца
 RU	h486	
-RU	n487	Ключ «Лентяй»
+RU	n487	Быстрее всех в Фарлуме
 RU	h487	
-RU	n488	Ключ «Еретик»
+RU	n488	Конец пути
 RU	h488	
-RU	n489	Ключ «Отступник»
+RU	n489	Последняя аудиенция
 RU	h489	
-RU	n490	Ключ «Лентяй»
+RU	n490	Ключ от Звонкого дома
 RU	h490	
+RU	n491	Простой ключ
+RU	h491	
+RU	n492	Ключ от водолазного колокола
+RU	h492	
+RU	n493	Простой ключ
+RU	h493	
+RU	n494	Простой ключ
+RU	h494	
+RU	n495	Простой ключ
+RU	h495	
+RU	n496	Ключ Архитектора
+RU	h496	
+RU	n497	Белый ключ
+RU	h497	
+RU	n498	Ключ Хирурга
+RU	h498	
+RU	n499	Ключ «Еретик»
+RU	h499	
+RU	n500	Ключ «Отступник»
+RU	h500	
+RU	n501	Ключ «Еретик»
+RU	h501	
+RU	n502	Ключ «Еретик»
+RU	h502	
+RU	n503	Ключ «Отступник»
+RU	h503	
+RU	n504	Ключ «Отступник»
+RU	h504	
+RU	n505	Ключ «Лентяй»
+RU	h505	
+RU	n506	Ключ «Лентяй»
+RU	h506	
+RU	n507	Ключ «Еретик»
+RU	h507	
+RU	n508	Ключ «Отступник»
+RU	h508	
+RU	n509	Ключ «Лентяй»
+RU	h509	
 RU	q0	Потерявшиеся блохи
 RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
 RU	q1	Масло булавника
@@ -8344,6 +8712,23 @@ RU	s38	Ремесленный металл · Пебб · 60 чётки
 RU	s39	Магнетитовая брошь · Пебб · 120 чётки
 RU	s40	Обломок маски · Пебб · 300 чётки
 RU	s41	Компас · Шакра · 70 чётки
+RU	sn0	Когда Двенадцатый Архитектор расскажет об этом
+RU	sn2	Нужно: Плащ бродяги
+RU	sn5	После выполнения «Мой пропавший курьер»
+RU	sn11	Когда Дочь Кузни расскажет об этом
+RU	sn12	До выполнения «Мой пропавший курьер»
+RU	sn13	После выполнения «Мой пропавший курьер»
+RU	sn14	Только в акте 3
+RU	sn15	Только в акте 3
+RU	sn16	Только в акте 3
+RU	sn18	Только в акте 3
+RU	sn19	Только в акте 3
+RU	sn20	Только в акте 3
+RU	sn24	Нужно: Цепкая нить
+RU	sn26	После выполнения «Потерявшаяся торговка»
+RU	sn27	После выполнения «Потерявшаяся торговка»
+RU	sn28	После выполнения «Потерявшаяся торговка»
+RU	sn30	После выполнения «Потерявшаяся торговка»
 RU	progress	Прогресс: {p}
 RU	shop	В лавках ({n})
 RU	wishes	Желания в процессе ({n})
@@ -9263,17 +9648,17 @@ JA	n427	ニードリン
 JA	h427	ニードリン が必要
 JA	n428	ニードリン
 JA	h428	ニードリン が必要
-JA	n429	ニードリン
-JA	h429	ニードリン が必要
+JA	n429	シルクの銛
+JA	h429	シルクの銛 が必要
 JA	n430	シルクの銛
 JA	h430	シルクの銛 が必要
 JA	n431	シルクの銛
 JA	h431	シルクの銛 が必要
-JA	n432	シルクの銛
-JA	h432	シルクの銛 が必要
+JA	n432	ニードリン
+JA	h432	ニードリン が必要
 JA	n433	ニードリン
 JA	h433	ニードリン が必要
-JA	n434	ニードリン
+JA	n434	能力が必要な場所
 JA	h434	ニードリン が必要
 JA	n435	能力が必要な場所
 JA	h435	ニードリン が必要
@@ -9285,22 +9670,22 @@ JA	n438	能力が必要な場所
 JA	h438	ニードリン が必要
 JA	n439	能力が必要な場所
 JA	h439	ニードリン が必要
-JA	n440	能力が必要な場所
-JA	h440	ニードリン が必要
+JA	n440	接着の爪
+JA	h440	接着の爪 が必要
 JA	n441	接着の爪
 JA	h441	接着の爪 が必要
 JA	n442	接着の爪
 JA	h442	接着の爪 が必要
 JA	n443	接着の爪
 JA	h443	接着の爪 が必要
-JA	n444	接着の爪
-JA	h444	接着の爪 が必要
-JA	n445	シルクの銛
-JA	h445	シルクの銛 が必要
-JA	n446	シルクの跳躍
-JA	h446	シルクの跳躍 が必要
-JA	n447	接着の爪
-JA	h447	接着の爪 が必要
+JA	n444	シルクの銛
+JA	h444	シルクの銛 が必要
+JA	n445	シルクの跳躍
+JA	h445	シルクの跳躍 が必要
+JA	n446	接着の爪
+JA	h446	接着の爪 が必要
+JA	n447	フェイのクローク
+JA	h447	フェイのクローク が必要
 JA	n448	フェイのクローク
 JA	h448	フェイのクローク が必要
 JA	n449	フェイのクローク
@@ -9347,46 +9732,84 @@ JA	n469	乙女の魂
 JA	h469	
 JA	n470	隠者の魂
 JA	h470	
-JA	n471	鐘の家の鍵
+JA	n471	運び屋の捜索
 JA	h471	
-JA	n472	単純な鍵
+JA	n472	行方不明の兄
 JA	h472	
-JA	n473	潜水鐘の鍵
+JA	n473	放浪のよろず屋
 JA	h473	
-JA	n474	単純な鍵
+JA	n474	よろず屋捜索
 JA	h474	
-JA	n475	単純な鍵
+JA	n475	負傷者の治療
 JA	h475	
-JA	n476	単純な鍵
+JA	n476	命を賭した決着
 JA	h476	
-JA	n477	設計者の鍵
+JA	n477	時代の流れ
 JA	h477	
-JA	n478	白い鍵
+JA	n478	時代の流れ
 JA	h478	
-JA	n479	外科医の鍵
+JA	n479	時代の流れ
 JA	h479	
-JA	n480	異端者の鍵
+JA	n480	時代の流れ
 JA	h480	
-JA	n481	背教者の鍵
+JA	n481	時代の流れ
 JA	h481	
-JA	n482	異端者の鍵
+JA	n482	時代の流れ
 JA	h482	
-JA	n483	異端者の鍵
+JA	n483	時代の流れ
 JA	h483	
-JA	n484	背教者の鍵
+JA	n484	苦痛と悲嘆
 JA	h484	
-JA	n485	背教者の鍵
+JA	n485	英雄の呼び声
 JA	h485	
-JA	n486	怠惰者の鍵
+JA	n486	黒塊
 JA	h486	
-JA	n487	怠惰者の鍵
+JA	n487	最速のムシ
 JA	h487	
-JA	n488	異端者の鍵
+JA	n488	足跡の果て
 JA	h488	
-JA	n489	背教者の鍵
+JA	n489	最後の対面
 JA	h489	
-JA	n490	怠惰者の鍵
+JA	n490	鐘の家の鍵
 JA	h490	
+JA	n491	単純な鍵
+JA	h491	
+JA	n492	潜水鐘の鍵
+JA	h492	
+JA	n493	単純な鍵
+JA	h493	
+JA	n494	単純な鍵
+JA	h494	
+JA	n495	単純な鍵
+JA	h495	
+JA	n496	設計者の鍵
+JA	h496	
+JA	n497	白い鍵
+JA	h497	
+JA	n498	外科医の鍵
+JA	h498	
+JA	n499	異端者の鍵
+JA	h499	
+JA	n500	背教者の鍵
+JA	h500	
+JA	n501	異端者の鍵
+JA	h501	
+JA	n502	異端者の鍵
+JA	h502	
+JA	n503	背教者の鍵
+JA	h503	
+JA	n504	背教者の鍵
+JA	h504	
+JA	n505	怠惰者の鍵
+JA	h505	
+JA	n506	怠惰者の鍵
+JA	h506	
+JA	n507	異端者の鍵
+JA	h507	
+JA	n508	背教者の鍵
+JA	h508	
+JA	n509	怠惰者の鍵
+JA	h509	
 JA	q0	迷子のノミたち
 JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
 JA	q1	ピン鍛冶の油
@@ -9537,6 +9960,23 @@ JA	s38	素材金属 · ペブ · 60 ロザリオ
 JA	s39	マグネタイトの ブローチ · ペブ · 120 ロザリオ
 JA	s40	仮面の破片 · ペブ · 300 ロザリオ
 JA	s41	コンパス · シャクラ · 70 ロザリオ
+JA	sn0	十二番目の 設計者がそれについて話した後
+JA	sn2	漂流者のクローク が必要
+JA	sn5	「運び屋の捜索」を達成した後
+JA	sn11	炉の娘がそれについて話した後
+JA	sn12	「運び屋の捜索」を達成する前
+JA	sn13	「運び屋の捜索」を達成した後
+JA	sn14	第3幕のみ
+JA	sn15	第3幕のみ
+JA	sn16	第3幕のみ
+JA	sn18	第3幕のみ
+JA	sn19	第3幕のみ
+JA	sn20	第3幕のみ
+JA	sn24	シルクの銛 が必要
+JA	sn26	「よろず屋捜索」を達成した後
+JA	sn27	「よろず屋捜索」を達成した後
+JA	sn28	「よろず屋捜索」を達成した後
+JA	sn30	「よろず屋捜索」を達成した後
 JA	progress	達成率: {p}
 JA	shop	ショップ ({n})
 JA	wishes	進行中の願い（{n}）
@@ -10456,17 +10896,17 @@ KO	n427	바늘의 선율
 KO	h427	바늘의 선율 필요
 KO	n428	바늘의 선율
 KO	h428	바늘의 선율 필요
-KO	n429	바늘의 선율
-KO	h429	바늘의 선율 필요
+KO	n429	발톱 실
+KO	h429	발톱 실 필요
 KO	n430	발톱 실
 KO	h430	발톱 실 필요
 KO	n431	발톱 실
 KO	h431	발톱 실 필요
-KO	n432	발톱 실
-KO	h432	발톱 실 필요
+KO	n432	바늘의 선율
+KO	h432	바늘의 선율 필요
 KO	n433	바늘의 선율
 KO	h433	바늘의 선율 필요
-KO	n434	바늘의 선율
+KO	n434	능력이 필요한 곳
 KO	h434	바늘의 선율 필요
 KO	n435	능력이 필요한 곳
 KO	h435	바늘의 선율 필요
@@ -10478,22 +10918,22 @@ KO	n438	능력이 필요한 곳
 KO	h438	바늘의 선율 필요
 KO	n439	능력이 필요한 곳
 KO	h439	바늘의 선율 필요
-KO	n440	능력이 필요한 곳
-KO	h440	바늘의 선율 필요
+KO	n440	매달리기
+KO	h440	매달리기 필요
 KO	n441	매달리기
 KO	h441	매달리기 필요
 KO	n442	매달리기
 KO	h442	매달리기 필요
 KO	n443	매달리기
 KO	h443	매달리기 필요
-KO	n444	매달리기
-KO	h444	매달리기 필요
-KO	n445	발톱 실
-KO	h445	발톱 실 필요
-KO	n446	솟구치는 실크
-KO	h446	솟구치는 실크 필요
-KO	n447	매달리기
-KO	h447	매달리기 필요
+KO	n444	발톱 실
+KO	h444	발톱 실 필요
+KO	n445	솟구치는 실크
+KO	h445	솟구치는 실크 필요
+KO	n446	매달리기
+KO	h446	매달리기 필요
+KO	n447	페이 털 망토
+KO	h447	페이 털 망토 필요
 KO	n448	페이 털 망토
 KO	h448	페이 털 망토 필요
 KO	n449	페이 털 망토
@@ -10540,46 +10980,84 @@ KO	n469	여인의 영혼
 KO	h469	
 KO	n470	은둔자의 영혼
 KO	h470	
-KO	n471	종의 집 열쇠
+KO	n471	나의 실종된 배달부
 KO	h471	
-KO	n472	단순한 열쇠
+KO	n472	나의 실종된 형제
 KO	h472	
-KO	n473	잠수종 열쇠
+KO	n473	방랑하는 장사꾼
 KO	h473	
-KO	n474	단순한 열쇠
+KO	n474	길 잃은 장사꾼
 KO	h474	
-KO	n475	단순한 열쇠
+KO	n475	부상자들을 위한 연고
 KO	h475	
-KO	n476	단순한 열쇠
+KO	n476	마지막 결의
 KO	h476	
-KO	n477	설계자의 열쇠
+KO	n477	시대의 소멸
 KO	h477	
-KO	n478	흰색 열쇠
+KO	n478	시대의 소멸
 KO	h478	
-KO	n479	외과의사의 열쇠
+KO	n479	시대의 소멸
 KO	h479	
-KO	n480	이단의 열쇠
+KO	n480	시대의 소멸
 KO	h480	
-KO	n481	변절의 열쇠
+KO	n481	시대의 소멸
 KO	h481	
-KO	n482	이단의 열쇠
+KO	n482	시대의 소멸
 KO	h482	
-KO	n483	이단의 열쇠
+KO	n483	시대의 소멸
 KO	h483	
-KO	n484	변절의 열쇠
+KO	n484	고통, 비통 그리고 애통
 KO	h484	
-KO	n485	변절의 열쇠
+KO	n485	영웅의 부름
 KO	h485	
-KO	n486	나태의 열쇠
+KO	n486	어둠의 심장
 KO	h486	
-KO	n487	나태의 열쇠
+KO	n487	팔룸에서 제일 빠른 자
 KO	h487	
-KO	n488	이단의 열쇠
+KO	n488	흔적의 끝
 KO	h488	
-KO	n489	변절의 열쇠
+KO	n489	최후의 관객
 KO	h489	
-KO	n490	나태의 열쇠
+KO	n490	종의 집 열쇠
 KO	h490	
+KO	n491	단순한 열쇠
+KO	h491	
+KO	n492	잠수종 열쇠
+KO	h492	
+KO	n493	단순한 열쇠
+KO	h493	
+KO	n494	단순한 열쇠
+KO	h494	
+KO	n495	단순한 열쇠
+KO	h495	
+KO	n496	설계자의 열쇠
+KO	h496	
+KO	n497	흰색 열쇠
+KO	h497	
+KO	n498	외과의사의 열쇠
+KO	h498	
+KO	n499	이단의 열쇠
+KO	h499	
+KO	n500	변절의 열쇠
+KO	h500	
+KO	n501	이단의 열쇠
+KO	h501	
+KO	n502	이단의 열쇠
+KO	h502	
+KO	n503	변절의 열쇠
+KO	h503	
+KO	n504	변절의 열쇠
+KO	h504	
+KO	n505	나태의 열쇠
+KO	h505	
+KO	n506	나태의 열쇠
+KO	h506	
+KO	n507	이단의 열쇠
+KO	h507	
+KO	n508	변절의 열쇠
+KO	h508	
+KO	n509	나태의 열쇠
+KO	h509	
 KO	q0	길 잃은 벼룩들
 KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
 KO	q1	핀 장인의 기름
@@ -10730,6 +11208,23 @@ KO	s38	제작금속 · 펩 · 60 묵주
 KO	s39	자철석 브로치 · 펩 · 120 묵주
 KO	s40	가면 조각 · 펩 · 300 묵주
 KO	s41	나침반 · 샤크라 · 70 묵주
+KO	sn0	열두 번째 설계자이(가) 언급한 후
+KO	sn2	방랑자의 망토 필요
+KO	sn5	「나의 실종된 배달부」 완료 후
+KO	sn11	화로의 여식이(가) 언급한 후
+KO	sn12	「나의 실종된 배달부」 완료 전
+KO	sn13	「나의 실종된 배달부」 완료 후
+KO	sn14	3막에서만
+KO	sn15	3막에서만
+KO	sn16	3막에서만
+KO	sn18	3막에서만
+KO	sn19	3막에서만
+KO	sn20	3막에서만
+KO	sn24	발톱 실 필요
+KO	sn26	「길 잃은 장사꾼」 완료 후
+KO	sn27	「길 잃은 장사꾼」 완료 후
+KO	sn28	「길 잃은 장사꾼」 완료 후
+KO	sn30	「길 잃은 장사꾼」 완료 후
 KO	progress	달성률: {p}
 KO	shop	상점 ({n})
 KO	wishes	진행 중인 소원 ({n})
@@ -11649,17 +12144,17 @@ ZH	n427	织忆弦针
 ZH	h427	需要织忆弦针
 ZH	n428	织忆弦针
 ZH	h428	需要织忆弦针
-ZH	n429	织忆弦针
-ZH	h429	需要织忆弦针
+ZH	n429	飞针冲刺
+ZH	h429	需要飞针冲刺
 ZH	n430	飞针冲刺
 ZH	h430	需要飞针冲刺
 ZH	n431	飞针冲刺
 ZH	h431	需要飞针冲刺
-ZH	n432	飞针冲刺
-ZH	h432	需要飞针冲刺
+ZH	n432	织忆弦针
+ZH	h432	需要织忆弦针
 ZH	n433	织忆弦针
 ZH	h433	需要织忆弦针
-ZH	n434	织忆弦针
+ZH	n434	需要能力的通路
 ZH	h434	需要织忆弦针
 ZH	n435	需要能力的通路
 ZH	h435	需要织忆弦针
@@ -11671,22 +12166,22 @@ ZH	n438	需要能力的通路
 ZH	h438	需要织忆弦针
 ZH	n439	需要能力的通路
 ZH	h439	需要织忆弦针
-ZH	n440	需要能力的通路
-ZH	h440	需要织忆弦针
+ZH	n440	蛛攀术
+ZH	h440	需要蛛攀术
 ZH	n441	蛛攀术
 ZH	h441	需要蛛攀术
 ZH	n442	蛛攀术
 ZH	h442	需要蛛攀术
 ZH	n443	蛛攀术
 ZH	h443	需要蛛攀术
-ZH	n444	蛛攀术
-ZH	h444	需要蛛攀术
-ZH	n445	飞针冲刺
-ZH	h445	需要飞针冲刺
-ZH	n446	灵丝升腾
-ZH	h446	需要灵丝升腾
-ZH	n447	蛛攀术
-ZH	h447	需要蛛攀术
+ZH	n444	飞针冲刺
+ZH	h444	需要飞针冲刺
+ZH	n445	灵丝升腾
+ZH	h445	需要灵丝升腾
+ZH	n446	蛛攀术
+ZH	h446	需要蛛攀术
+ZH	n447	雪灵披风
+ZH	h447	需要雪灵披风
 ZH	n448	雪灵披风
 ZH	h448	需要雪灵披风
 ZH	n449	雪灵披风
@@ -11733,46 +12228,84 @@ ZH	n469	侍女之魂
 ZH	h469	
 ZH	n470	隐者之魂
 ZH	h470	
-ZH	n471	钟居钥匙
+ZH	n471	失踪送货员
 ZH	h471	
-ZH	n472	简易钥匙
+ZH	n472	寻虫启事
 ZH	h472	
-ZH	n473	潜钟钥匙
+ZH	n473	失踪商人
 ZH	h473	
-ZH	n474	简易钥匙
+ZH	n474	再寻商人
 ZH	h474	
-ZH	n475	简易钥匙
+ZH	n475	愈伤良方
 ZH	h475	
-ZH	n476	简易钥匙
+ZH	n476	针锋对决
 ZH	h476	
-ZH	n477	建筑师钥匙
+ZH	n477	时代的终结
 ZH	h477	
-ZH	n478	白愈钥匙
+ZH	n478	时代的终结
 ZH	h478	
-ZH	n479	医师钥匙
+ZH	n479	时代的终结
 ZH	h479	
-ZH	n480	异端之钥
+ZH	n480	时代的终结
 ZH	h480	
-ZH	n481	叛教之钥
+ZH	n481	时代的终结
 ZH	h481	
-ZH	n482	异端之钥
+ZH	n482	时代的终结
 ZH	h482	
-ZH	n483	异端之钥
+ZH	n483	时代的终结
 ZH	h483	
-ZH	n484	叛教之钥
+ZH	n484	苦痛巡礼
 ZH	h484	
-ZH	n485	叛教之钥
+ZH	n485	英雄的呼唤
 ZH	h485	
-ZH	n486	怠惰之钥
+ZH	n486	暗蚀之心
 ZH	h486	
-ZH	n487	怠惰之钥
+ZH	n487	纺络竞速冠军
 ZH	h487	
-ZH	n488	异端之钥
+ZH	n488	终迹
 ZH	h488	
-ZH	n489	叛教之钥
+ZH	n489	最终会面
 ZH	h489	
-ZH	n490	怠惰之钥
+ZH	n490	钟居钥匙
 ZH	h490	
+ZH	n491	简易钥匙
+ZH	h491	
+ZH	n492	潜钟钥匙
+ZH	h492	
+ZH	n493	简易钥匙
+ZH	h493	
+ZH	n494	简易钥匙
+ZH	h494	
+ZH	n495	简易钥匙
+ZH	h495	
+ZH	n496	建筑师钥匙
+ZH	h496	
+ZH	n497	白愈钥匙
+ZH	h497	
+ZH	n498	医师钥匙
+ZH	h498	
+ZH	n499	异端之钥
+ZH	h499	
+ZH	n500	叛教之钥
+ZH	h500	
+ZH	n501	异端之钥
+ZH	h501	
+ZH	n502	异端之钥
+ZH	h502	
+ZH	n503	叛教之钥
+ZH	h503	
+ZH	n504	叛教之钥
+ZH	h504	
+ZH	n505	怠惰之钥
+ZH	h505	
+ZH	n506	怠惰之钥
+ZH	h506	
+ZH	n507	异端之钥
+ZH	h507	
+ZH	n508	叛教之钥
+ZH	h508	
+ZH	n509	怠惰之钥
+ZH	h509	
 ZH	q0	迷途跳蚤
 ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
 ZH	q1	针匠秘油
@@ -11923,6 +12456,23 @@ ZH	s38	制造金属 · 佩珀 · 60 念珠
 ZH	s39	磁石胸针 · 佩珀 · 120 念珠
 ZH	s40	面具碎片 · 佩珀 · 300 念珠
 ZH	s41	罗盘 · 沙克拉 · 70 念珠
+ZH	sn0	第十二席 建筑师提到它之后
+ZH	sn2	需要飘泊者披风
+ZH	sn5	完成「失踪送货员」后
+ZH	sn11	熔炉之女提到它之后
+ZH	sn12	完成「失踪送货员」前
+ZH	sn13	完成「失踪送货员」后
+ZH	sn14	仅限第三幕
+ZH	sn15	仅限第三幕
+ZH	sn16	仅限第三幕
+ZH	sn18	仅限第三幕
+ZH	sn19	仅限第三幕
+ZH	sn20	仅限第三幕
+ZH	sn24	需要飞针冲刺
+ZH	sn26	完成「再寻商人」后
+ZH	sn27	完成「再寻商人」后
+ZH	sn28	完成「再寻商人」后
+ZH	sn30	完成「再寻商人」后
 ZH	progress	完成度：{p}
 ZH	shop	商店 ({n})
 ZH	wishes	进行中的愿望（{n}）
@@ -12842,17 +13392,17 @@ ZH_TW	n427	織憶弦針
 ZH_TW	h427	需要織憶弦針
 ZH_TW	n428	織憶弦針
 ZH_TW	h428	需要織憶弦針
-ZH_TW	n429	織憶弦針
-ZH_TW	h429	需要織憶弦針
+ZH_TW	n429	飛針衝刺
+ZH_TW	h429	需要飛針衝刺
 ZH_TW	n430	飛針衝刺
 ZH_TW	h430	需要飛針衝刺
 ZH_TW	n431	飛針衝刺
 ZH_TW	h431	需要飛針衝刺
-ZH_TW	n432	飛針衝刺
-ZH_TW	h432	需要飛針衝刺
+ZH_TW	n432	織憶弦針
+ZH_TW	h432	需要織憶弦針
 ZH_TW	n433	織憶弦針
 ZH_TW	h433	需要織憶弦針
-ZH_TW	n434	織憶弦針
+ZH_TW	n434	需要能力的通路
 ZH_TW	h434	需要織憶弦針
 ZH_TW	n435	需要能力的通路
 ZH_TW	h435	需要織憶弦針
@@ -12864,22 +13414,22 @@ ZH_TW	n438	需要能力的通路
 ZH_TW	h438	需要織憶弦針
 ZH_TW	n439	需要能力的通路
 ZH_TW	h439	需要織憶弦針
-ZH_TW	n440	需要能力的通路
-ZH_TW	h440	需要織憶弦針
+ZH_TW	n440	蛛攀術
+ZH_TW	h440	需要蛛攀術
 ZH_TW	n441	蛛攀術
 ZH_TW	h441	需要蛛攀術
 ZH_TW	n442	蛛攀術
 ZH_TW	h442	需要蛛攀術
 ZH_TW	n443	蛛攀術
 ZH_TW	h443	需要蛛攀術
-ZH_TW	n444	蛛攀術
-ZH_TW	h444	需要蛛攀術
-ZH_TW	n445	飛針衝刺
-ZH_TW	h445	需要飛針衝刺
-ZH_TW	n446	靈絲升騰
-ZH_TW	h446	需要靈絲升騰
-ZH_TW	n447	蛛攀術
-ZH_TW	h447	需要蛛攀術
+ZH_TW	n444	飛針衝刺
+ZH_TW	h444	需要飛針衝刺
+ZH_TW	n445	靈絲升騰
+ZH_TW	h445	需要靈絲升騰
+ZH_TW	n446	蛛攀術
+ZH_TW	h446	需要蛛攀術
+ZH_TW	n447	雪靈斗篷
+ZH_TW	h447	需要雪靈斗篷
 ZH_TW	n448	雪靈斗篷
 ZH_TW	h448	需要雪靈斗篷
 ZH_TW	n449	雪靈斗篷
@@ -12926,46 +13476,84 @@ ZH_TW	n469	嬤嬤之魂
 ZH_TW	h469	
 ZH_TW	n470	隱士之魂
 ZH_TW	h470	
-ZH_TW	n471	鐘屋鑰匙
+ZH_TW	n471	失蹤送貨員
 ZH_TW	h471	
-ZH_TW	n472	簡易鑰匙
+ZH_TW	n472	失蹤兄弟
 ZH_TW	h472	
-ZH_TW	n473	潛鐘鑰匙
+ZH_TW	n473	迷途商販
 ZH_TW	h473	
-ZH_TW	n474	簡易鑰匙
+ZH_TW	n474	再尋商販
 ZH_TW	h474	
-ZH_TW	n475	簡易鑰匙
+ZH_TW	n475	癒傷良方
 ZH_TW	h475	
-ZH_TW	n476	簡易鑰匙
+ZH_TW	n476	針鋒對決
 ZH_TW	h476	
-ZH_TW	n477	建築師鑰匙
+ZH_TW	n477	時代的終結
 ZH_TW	h477	
-ZH_TW	n478	白色鑰匙
+ZH_TW	n478	時代的終結
 ZH_TW	h478	
-ZH_TW	n479	醫師鑰匙
+ZH_TW	n479	時代的終結
 ZH_TW	h479	
-ZH_TW	n480	異端之鑰
+ZH_TW	n480	時代的終結
 ZH_TW	h480	
-ZH_TW	n481	叛教之鑰
+ZH_TW	n481	時代的終結
 ZH_TW	h481	
-ZH_TW	n482	異端之鑰
+ZH_TW	n482	時代的終結
 ZH_TW	h482	
-ZH_TW	n483	異端之鑰
+ZH_TW	n483	時代的終結
 ZH_TW	h483	
-ZH_TW	n484	叛教之鑰
+ZH_TW	n484	苦痛巡禮
 ZH_TW	h484	
-ZH_TW	n485	叛教之鑰
+ZH_TW	n485	英雄的呼喚
 ZH_TW	h485	
-ZH_TW	n486	怠惰之鑰
+ZH_TW	n486	暗蝕之心
 ZH_TW	h486	
-ZH_TW	n487	怠惰之鑰
+ZH_TW	n487	紡絡競速冠軍
 ZH_TW	h487	
-ZH_TW	n488	異端之鑰
+ZH_TW	n488	蹤跡的盡頭
 ZH_TW	h488	
-ZH_TW	n489	叛教之鑰
+ZH_TW	n489	最終會面
 ZH_TW	h489	
-ZH_TW	n490	怠惰之鑰
+ZH_TW	n490	鐘屋鑰匙
 ZH_TW	h490	
+ZH_TW	n491	簡易鑰匙
+ZH_TW	h491	
+ZH_TW	n492	潛鐘鑰匙
+ZH_TW	h492	
+ZH_TW	n493	簡易鑰匙
+ZH_TW	h493	
+ZH_TW	n494	簡易鑰匙
+ZH_TW	h494	
+ZH_TW	n495	簡易鑰匙
+ZH_TW	h495	
+ZH_TW	n496	建築師鑰匙
+ZH_TW	h496	
+ZH_TW	n497	白色鑰匙
+ZH_TW	h497	
+ZH_TW	n498	醫師鑰匙
+ZH_TW	h498	
+ZH_TW	n499	異端之鑰
+ZH_TW	h499	
+ZH_TW	n500	叛教之鑰
+ZH_TW	h500	
+ZH_TW	n501	異端之鑰
+ZH_TW	h501	
+ZH_TW	n502	異端之鑰
+ZH_TW	h502	
+ZH_TW	n503	叛教之鑰
+ZH_TW	h503	
+ZH_TW	n504	叛教之鑰
+ZH_TW	h504	
+ZH_TW	n505	怠惰之鑰
+ZH_TW	h505	
+ZH_TW	n506	怠惰之鑰
+ZH_TW	h506	
+ZH_TW	n507	異端之鑰
+ZH_TW	h507	
+ZH_TW	n508	叛教之鑰
+ZH_TW	h508	
+ZH_TW	n509	怠惰之鑰
+ZH_TW	h509	
 ZH_TW	q0	迷途跳蚤
 ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
 ZH_TW	q1	針匠祕油
@@ -13116,6 +13704,23 @@ ZH_TW	s38	工匠金屬 · 佩珀 · 60 念珠
 ZH_TW	s39	磁石胸針 · 佩珀 · 120 念珠
 ZH_TW	s40	面具碎片 · 佩珀 · 300 念珠
 ZH_TW	s41	羅盤 · 沙克拉 · 70 念珠
+ZH_TW	sn0	第十二 建築師提到它之後
+ZH_TW	sn2	需要飄泊者斗篷
+ZH_TW	sn5	完成「失蹤送貨員」後
+ZH_TW	sn11	熔爐之女提到它之後
+ZH_TW	sn12	完成「失蹤送貨員」前
+ZH_TW	sn13	完成「失蹤送貨員」後
+ZH_TW	sn14	僅限第三幕
+ZH_TW	sn15	僅限第三幕
+ZH_TW	sn16	僅限第三幕
+ZH_TW	sn18	僅限第三幕
+ZH_TW	sn19	僅限第三幕
+ZH_TW	sn20	僅限第三幕
+ZH_TW	sn24	需要飛針衝刺
+ZH_TW	sn26	完成「再尋商販」後
+ZH_TW	sn27	完成「再尋商販」後
+ZH_TW	sn28	完成「再尋商販」後
+ZH_TW	sn30	完成「再尋商販」後
 ZH_TW	progress	完成度：{p}
 ZH_TW	shop	商店 ({n})
 ZH_TW	wishes	進行中的願望（{n}）
@@ -13550,10 +14155,10 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i426	Ability Needolin
 *	i427	Ability Needolin
 *	i428	Ability Needolin
-*	i429	Ability Needolin
+*	i429	Ability Harpoon Dash
 *	i430	Ability Harpoon Dash
 *	i431	Ability Harpoon Dash
-*	i432	Ability Harpoon Dash
+*	i432	Ability Needolin
 *	i433	Ability Needolin
 *	i434	Ability Needolin
 *	i435	Ability Needolin
@@ -13561,14 +14166,14 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i437	Ability Needolin
 *	i438	Ability Needolin
 *	i439	Ability Needolin
-*	i440	Ability Needolin
+*	i440	Ability Wall Jump
 *	i441	Ability Wall Jump
 *	i442	Ability Wall Jump
 *	i443	Ability Wall Jump
-*	i444	Ability Wall Jump
-*	i445	Ability Harpoon Dash
-*	i446	Ability Super Jump
-*	i447	Ability Wall Jump
+*	i444	Ability Harpoon Dash
+*	i445	Ability Super Jump
+*	i446	Ability Wall Jump
+*	i447	Ability Faydown Cloak
 *	i448	Ability Faydown Cloak
 *	i449	Ability Faydown Cloak
 *	i450	Ability Faydown Cloak
@@ -13592,68 +14197,68 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	i468	Beastfly Remains
 *	i469	Snare Soul Churchkeeper
 *	i470	Snare Soul Bell Hermit
-*	i471	Belltown House Key
-*	i472	Simple Key
-*	i473	Dock Key
-*	i474	Simple Key
-*	i475	Simple Key
-*	i476	Simple Key
-*	i477	Architect Key
-*	i478	Ward Key
-*	i479	Ward Boss Key
-*	i480	Slab Key B
-*	i481	Slab Key C
-*	i482	Slab Key B
-*	i483	Slab Key B
-*	i484	Slab Key C
-*	i485	Slab Key C
-*	i486	Slab Key A
-*	i487	Slab Key A
-*	i488	Slab Key B
-*	i489	Slab Key C
-*	i490	Slab Key A
-*	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver
-*	sh1	Under|tool||Scuttlebrace
-*	sh2	Under|tool||Brolly Spike
-*	sh3	Under|tool||Cogwork Saw
-*	sh4	Under|kit|PurchasedArchitectToolKit|Tool Kit Pickup
-*	sh5	Belltown|tool||Multibind
-*	sh6	Belltown|locket|PurchasedBelltownMemoryLocket|Crest Socket Unlocker
-*	sh7	Dock|tool||Tack
-*	sh8	Dock|tool||Lava Charm
-*	sh9	Dock|tool||Sting Shard
-*	sh10	Dock|kit|PurchasedForgeToolKit|Tool Kit Pickup
-*	sh11	Dock|tool||WebShot Architect,WebShot Forge,WebShot Weaver
-*	sh12	Belltown|pouch|PurchasedBelltownToolPouch|Tool Pouch Pickup
-*	sh13	Belltown|spool|PurchasedBelltownSpoolSegment|Silk Spool
-*	sh14	Blasted_Steps|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
-*	sh15	Blasted_Steps|tool||Rosary Magnet
-*	sh16	Blasted_Steps|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
-*	sh17	Blasted_Steps|misc||Psalm Cylinder Grindle
-*	sh18	Blasted_Steps|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
-*	sh19	Blasted_Steps|tool||Magnetite Dice
-*	sh20	Blasted_Steps|mask|PurchasedBonebottomHeartPiece|Heart Piece
-*	sh21	Blasted_Steps|tool||Thief Charm
-*	sh22	Blasted_Steps|spool|purchasedGrindleSpoolPiece|Silk Spool
-*	sh23	Blasted_Steps|kit|purchasedGrindleToolKit|Tool Kit Pickup
-*	sh24	Blasted_Steps|tool||Thief Claw
-*	sh25	Blasted_Steps|tool||Reserve Bind
-*	sh26	Song|misc||Seal Chit City Merchant
-*	sh27	Song|craftmetal|MerchantEnclaveToolMetal|Tool Metal
-*	sh28	Song|tool||Musician Charm
-*	sh29	Song|tool||Wallcling
-*	sh30	Song|spool|MerchantEnclaveSpoolPiece|Silk Spool
-*	sh31	Song|tool||Spool Extender
-*	sh32	Song|mask|MerchantEnclaveShellFragment|Heart Piece
-*	sh33	Ant|tool||Curve Claws
-*	sh34	Ant|tool||Fractured Mask
-*	sh35	Wilds|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker
-*	sh36	Wilds|tool||Weighted Anklet
-*	sh37	Wilds|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup
-*	sh38	Bonetown|craftmetal|PurchasedBonebottomToolMetal|Tool Metal
-*	sh39	Bonetown|tool||Rosary Magnet
-*	sh40	Bonetown|mask|PurchasedBonebottomHeartPiece|Heart Piece
-*	sh41	Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood|tool||Compass
+*	i490	Belltown House Key
+*	i491	Simple Key
+*	i492	Dock Key
+*	i493	Simple Key
+*	i494	Simple Key
+*	i495	Simple Key
+*	i496	Architect Key
+*	i497	Ward Key
+*	i498	Ward Boss Key
+*	i499	Slab Key B
+*	i500	Slab Key C
+*	i501	Slab Key B
+*	i502	Slab Key B
+*	i503	Slab Key C
+*	i504	Slab Key C
+*	i505	Slab Key A
+*	i506	Slab Key A
+*	i507	Slab Key B
+*	i508	Slab Key C
+*	i509	Slab Key A
+*	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver|ArchitectMentionedWebShot
+*	sh1	Under|tool||Scuttlebrace|
+*	sh2	Under|tool||Brolly Spike|hasBrolly
+*	sh3	Under|tool||Cogwork Saw|
+*	sh4	Under|kit|PurchasedArchitectToolKit|Tool Kit Pickup|
+*	sh5	Belltown|tool||Multibind|quest:Save Courier Short
+*	sh6	Belltown|locket|PurchasedBelltownMemoryLocket|Crest Socket Unlocker|
+*	sh7	Dock|tool||Tack|
+*	sh8	Dock|tool||Lava Charm|
+*	sh9	Dock|tool||Sting Shard|
+*	sh10	Dock|kit|PurchasedForgeToolKit|Tool Kit Pickup|
+*	sh11	Dock|tool||WebShot Architect,WebShot Forge,WebShot Weaver|ForgeDaughterMentionedWebShot
+*	sh12	Belltown|pouch|PurchasedBelltownToolPouch|Tool Pouch Pickup|!quest:Save Courier Short
+*	sh13	Belltown|spool|PurchasedBelltownSpoolSegment|Silk Spool|quest:Save Courier Short
+*	sh14	Blasted_Steps|craftmetal|PurchasedBonebottomToolMetal|Tool Metal|blackThreadWorld
+*	sh15	Blasted_Steps|tool||Rosary Magnet|blackThreadWorld
+*	sh16	Blasted_Steps|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup|blackThreadWorld
+*	sh17	Blasted_Steps|misc||Psalm Cylinder Grindle|
+*	sh18	Blasted_Steps|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker|blackThreadWorld
+*	sh19	Blasted_Steps|tool||Magnetite Dice|blackThreadWorld
+*	sh20	Blasted_Steps|mask|PurchasedBonebottomHeartPiece|Heart Piece|blackThreadWorld
+*	sh21	Blasted_Steps|tool||Thief Charm|
+*	sh22	Blasted_Steps|spool|purchasedGrindleSpoolPiece|Silk Spool|
+*	sh23	Blasted_Steps|kit|purchasedGrindleToolKit|Tool Kit Pickup|
+*	sh24	Blasted_Steps|tool||Thief Claw|hasHarpoonDash
+*	sh25	Blasted_Steps|tool||Reserve Bind|
+*	sh26	Song|misc||Seal Chit City Merchant|quest:Save City Merchant Bridge
+*	sh27	Song|craftmetal|MerchantEnclaveToolMetal|Tool Metal|quest:Save City Merchant Bridge
+*	sh28	Song|tool||Musician Charm|quest:Save City Merchant Bridge
+*	sh29	Song|tool||Wallcling|
+*	sh30	Song|spool|MerchantEnclaveSpoolPiece|Silk Spool|quest:Save City Merchant Bridge
+*	sh31	Song|tool||Spool Extender|
+*	sh32	Song|mask|MerchantEnclaveShellFragment|Heart Piece|
+*	sh33	Ant|tool||Curve Claws|
+*	sh34	Ant|tool||Fractured Mask|
+*	sh35	Wilds|locket|PurchasedPilgrimsRestMemoryLocket|Crest Socket Unlocker|
+*	sh36	Wilds|tool||Weighted Anklet|
+*	sh37	Wilds|pouch|PurchasedPilgrimsRestToolPouch|Tool Pouch Pickup|
+*	sh38	Bonetown|craftmetal|PurchasedBonebottomToolMetal|Tool Metal|
+*	sh39	Bonetown|tool||Rosary Magnet|
+*	sh40	Bonetown|mask|PurchasedBonebottomHeartPiece|Heart Piece|
+*	sh41	Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood|tool||Compass|
 *	qs0	Save the Fleas Pre|Save the Fleas
 *	qs1	A Pinsmiths Tools
 *	qi1	213
@@ -13672,15 +14277,20 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	qi10	455,456,457,458,459,460
 *	qs11	Extractor Blue
 *	qs12	Save Courier Short
+*	qi12	471
 *	qs13	Shiny Bell Goomba
 *	qs14	Crow Feathers Pre|Crow Feathers
 *	qs15	Belltown House Start
 *	qs16	Huntress Quest
 *	qs17	Belltown House Mid
 *	qs18	Save Courier Tall
+*	qi18	472
 *	qs19	Save Sherma
+*	qi19	475
 *	qs20	Save City Merchant
+*	qi20	473
 *	qs21	Save City Merchant Bridge
+*	qi21	474
 *	qs22	Wood Witch Curse
 *	qs23	Doctor Curse Cure
 *	qs24	Great Gourmand
@@ -13701,20 +14311,28 @@ ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 *	qs36	Courier Delivery Dustpens Slave
 *	qs37	Courier Delivery Mask Maker
 *	qs38	Shakra Final Quest
+*	qi38	488
 *	qs39	Song Knight
+*	qi39	489
 *	qs40	Soul Snare Pre|Soul Snare
 *	qi40	269,469,470
 *	qs41	Building Materials (Statue)
 *	qs42	Pinstress Battle Pre|Pinstress Battle
+*	qi42	476
 *	qs43	Tormented Trobbio
+*	qi43	484
 *	qs44	Garmond Black Threaded
+*	qi44	485
 *	qs45	Flea Games Pre|Flea Games
 *	qs46	Extractor Blue Worms
 *	qs47	Destroy Thread Cores
+*	qi47	486
 *	qs48	Ant Trapper
 *	qi48	98
 *	qs49	Huntress Quest Runt
 *	qs50	Courier Delivery Fixer
 *	qs51	Sprintmaster Pre|Sprintmaster Race
+*	qi51	487
 *	qs52	Mr Mushroom
+*	qi52	477,478,479,480,481,482,483
 *	qs53	Steel Sentinel|Steel Sentinel Pt2

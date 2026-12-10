@@ -312,7 +312,9 @@
 "Save Courier Short"
 ],
 "act": "1",
-"items": []
+"items": [
+"aspid_01:Courier Short"
+]
 },
 {
 "id": "Shiny Bell Goomba",
@@ -457,7 +459,9 @@
 "Save Courier Tall"
 ],
 "act": "2",
-"items": []
+"items": [
+"dust_04:Courier Tall"
+]
 },
 {
 "id": "Save Sherma",
@@ -473,7 +477,9 @@
 "Save Sherma"
 ],
 "act": "2",
-"items": []
+"items": [
+"ward_09:Sherma Rescue NPC"
+]
 },
 {
 "id": "Save City Merchant",
@@ -487,7 +493,9 @@
 "Save City Merchant"
 ],
 "act": "2",
-"items": []
+"items": [
+"song_07:City Merchant Meet"
+]
 },
 {
 "id": "Save City Merchant Bridge",
@@ -501,7 +509,9 @@
 "Save City Merchant Bridge"
 ],
 "act": "2",
-"items": []
+"items": [
+"arborium_11:City Merchant Bridge"
+]
 },
 {
 "id": "Wood Witch Curse",
@@ -877,7 +887,9 @@
 "Shakra Final Quest"
 ],
 "act": "2",
-"items": []
+"items": [
+"shadow_24:Mapper Master NPC#2"
+]
 },
 {
 "id": "Song Knight",
@@ -893,7 +905,9 @@
 "Song Knight"
 ],
 "act": "2",
-"items": []
+"items": [
+"hang_17b:Song Knight"
+]
 },
 {
 "id": "Soul Snare",
@@ -972,7 +986,9 @@
 "Pinstress Battle"
 ],
 "act": "3",
-"items": []
+"items": [
+"peak_07:Pinstress Boss"
+]
 },
 {
 "id": "Tormented Trobbio",
@@ -988,7 +1004,9 @@
 "Tormented Trobbio"
 ],
 "act": "3",
-"items": []
+"items": [
+"library_13:Trobbio"
+]
 },
 {
 "id": "Garmond Black Threaded",
@@ -1004,7 +1022,9 @@
 "Garmond Black Threaded"
 ],
 "act": "3",
-"items": []
+"items": [
+"coral_33:Garmond Black Threaded Scene"
+]
 },
 {
 "id": "Flea Games",
@@ -1066,7 +1086,9 @@
 "Destroy Thread Cores"
 ],
 "act": "3",
-"items": []
+"items": [
+"dust_11:Act 3 Thread Cores"
+]
 },
 {
 "id": "Ant Trapper",
@@ -1168,7 +1190,9 @@
 "Sprintmaster Race"
 ],
 "act": "3",
-"items": []
+"items": [
+"sprintmaster_cave:Sprintmaster"
+]
 },
 {
 "id": "Mr Mushroom",
@@ -1182,7 +1206,15 @@
 "Mr Mushroom"
 ],
 "act": "3",
-"items": []
+"items": [
+"tut_03:Mr Mushroom NPC",
+"greymoor_06:Mr Mushroom NPC",
+"bonetown:Mr Mushroom NPC",
+"bone_east_14b:Mr Mushroom NPC",
+"peak_08b:Mr Mushroom NPC",
+"slab_10c:Mr Mushroom NPC",
+"cradle_destroyed_challenge_01:Mr Mushroom NPC"
+]
 },
 {
 "id": "Steel Sentinel",

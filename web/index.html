@@ -211,7 +211,7 @@ function show(i){
 function toggle(i){done.has(i.id)?done.delete(i.id):done.add(i.id);save();render()}
 function drawShops(){
   const by={};for(const s of shops)(by[s.vendor]||(by[s.vendor]=[])).push(s);
-  $("#shops").innerHTML=Object.entries(by).map(([v,l])=>`<h2>${esc(T.vendors[v]||v)}</h2><table>${l.map(s=>`<tr><td>${s.img?`<img class="ico" src="img/icons/${s.img}.png" alt="">`:`<span class="dot" style="display:inline-block;background:${COL[s.cat]||COL.misc}"></span>`} ${esc(T.names[s.nk]||s.item)}</td><td>${s.cost??""} ◈</td></tr>`).join("")}</table>`).join("");
+  $("#shops").innerHTML=Object.entries(by).map(([v,l])=>`<h2>${esc(T.vendors[v]||v)}</h2><table>${l.map(s=>`<tr><td>${s.img?`<img class="ico" src="img/icons/${s.img}.png" alt="">`:`<span class="dot" style="display:inline-block;background:${COL[s.cat]||COL.misc}"></span>`} ${esc(T.names[s.nk]||s.item)}${s.need?.length?`<div class="sub">${esc(s.need.map(cond).join(" · "))}</div>`:""}</td><td>${s.cost??""} ◈</td></tr>`).join("")}</table>`).join("");
 }
 // Wishes: done ones are kept in the same progress list as "q:<save name>"
 function drawWishes(){

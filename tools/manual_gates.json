@@ -8,5 +8,6 @@
 {"scene": "bone_18", "pd": "hasWalljump", "pos": [10.09, 6.57]},
 {"scene": "coral_42", "pd": "hasDoubleJump", "pos": [48.0, 4.57]},
 {"scene": "weave_11", "pd": "hasDoubleJump", "pos": [96.08, 6.57]},
-{"scene": "dust_03", "pd": "hasDoubleJump", "pos": [132.26, 9.24]}
+{"scene": "dust_03", "pd": "hasDoubleJump", "pos": [132.26, 9.24]},
+{"scene": "cog_05", "pd": "hasDoubleJump", "pos": [95.31, 18.53]}
 ]

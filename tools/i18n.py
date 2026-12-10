@@ -52,7 +52,7 @@ VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja
 for i in items:
     ic = (i["icon"] or "").split("|")[0]  # "A|B": named and drawn as A
     i["nk"] = (NAMEKEY.get(ic) or (icons.get(ic) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
-               or CAT_NAME.get(i["cat"]) or "ui:" + CAT_ONE.get(i["cat"], "cat." + i["cat"]))
+               or next((q["name"] for q in quests if q["id"] == i.get("quest")), None) or CAT_NAME.get(i["cat"]) or "ui:" + CAT_ONE.get(i["cat"], "cat." + i["cat"]))
     i["img"] = ic if ic in ICONS else ABIL_IMG.get(i["pd"]) or CAT_IMG.get(i["cat"])
 for s in shops:
     s["nk"] = (icons.get(s["shopItem"]) or {}).get("name") or (icons.get(s["item"]) or {}).get("name")
@@ -76,7 +76,12 @@ COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NA
         "CollectedDustCageKey": ("c.beforeCageKey", "c.beforeCageKey", ["Map Zones/DUSTPENS"]),
         "gotPickledRoachEgg": ("req.before", "req.before", ["UI/INV_NAME_PICKLEDEGG"]),
         "HasSlabKeyC": ("req.needs", "req.before", ["UI/INV_NAME_SLAB_KEY_C"]),
-        "HasCradleMap": ("req.needs", "req.before", ["Inspect/CRADLE_MAP_GET_MSG"])}
+        "HasCradleMap": ("req.needs", "req.before", ["Inspect/CRADLE_MAP_GET_MSG"]),
+        # when a shop item shows up (shops.py "need")
+        "ArchitectMentionedWebShot": ("c.mentioned", "c.mentioned", ["vendor:ARCHITECT"]),
+        "ForgeDaughterMentionedWebShot": ("c.mentioned", "c.mentioned", ["vendor:FORGEDAUGHTER"]),
+        "quest:Save Courier Short": ("c.questDone", "c.questBefore", ["Quests/QUEST_SAVE_COURIER_SHORT_NAME"]),
+        "quest:Save City Merchant Bridge": ("c.questDone", "c.questBefore", ["Quests/QUEST_SAVE_CITYMERCHANT_BRIDGE_NAME"])}
 unknown = {c.lstrip("!") for i in items for c in i["req"] if not c.startswith("room:")} - set(COND) - set(ABIL) - {"blackThreadWorld"}
 assert not unknown, f"conditions without a translation: {unknown}"
 # zone of each map folder: its main on-map label (a sub-label if it has none)
@@ -123,6 +128,10 @@ SHOP_AREA = {"Pebb": "Bonetown", "Frey": "Belltown", "Bellhart (mobiliario)": "B
              "Shakra": "Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood"}
 buy = [e for e in shops if e["vendor"] in SHOP_AREA and (e["cat"] in ("mask", "spool", "tool", "locket", "craftmetal", "kit", "pouch")
                                                    or e["item"].startswith(("Psalm Cylinder", "Seal Chit")))]  # relics sold in shops
+for e in shops:  # only the 100% ones say when they show up: the rest (maps, pins...) hang on flags with no wording
+    if e not in buy: e["need"] = []
+unknown = {c.lstrip("!") for e in buy for c in e["need"]} - set(COND) - set(ABIL) - {"blackThreadWorld"}
+assert not unknown, f"shop conditions without a translation: {unknown}"
 with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", newline="\n") as mod:
     for lang, d in out.items():
         T = d["ui"]
@@ -144,12 +153,13 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
             rows += [(f"q{n}", d["names"][q["name"]]), (f"qh{n}", " · ".join(filter(None, [d["wish"].get(q["id"]), r and f"{T['reward']}: {r}"])))]
         # s<i> = name · vendor · cost of buyable 100% item i (same order as the "*\tsh<i>" rows below)
         rows += [(f"s{n}", f"{d['names'].get(e['nk']) or e['item']} · {d['vendors'][e['vendor']]} · {e['cost']} {T['cat.rosary'] if lang == 'DE' else T['cat.rosary'].lower()}") for n, e in enumerate(buy)]
+        rows += [(f"sn{n}", " · ".join(cond(c) for c in e["need"])) for n, e in enumerate(buy) if e["need"]]  # shown while not yet in the shop
         rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"])]
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])
-    # sh<i> = zone|cat|save bool set on purchase, or the tool to check if there is none
-    mod.writelines(f"*\tsh{n}\t{SHOP_AREA[e['vendor']]}|{e['cat']}|{e['pd'] or ''}|{'WebShot Architect,WebShot Forge,WebShot Weaver' if e['item'].startswith('WebShot') else e['item']}\n" for n, e in enumerate(buy))
+    # sh<i> = zone|cat|save bool set on purchase, or the tool to check if there is none|when it shows up ("!" = not; "quest:" = wish completed)
+    mod.writelines(f"*\tsh{n}\t{SHOP_AREA[e['vendor']]}|{e['cat']}|{e['pd'] or ''}|{'WebShot Architect,WebShot Forge,WebShot Weaver' if e['item'].startswith('WebShot') else e['item']}|{','.join(e['need'])}\n" for n, e in enumerate(buy))
     # qs<i> = save names of wish i's steps; qi<i> = lines of items.tsv that are its objectives (shown while it is in progress)
     row = {i["id"]: n for n, i in enumerate(items)}
     for n, q in enumerate(quests):

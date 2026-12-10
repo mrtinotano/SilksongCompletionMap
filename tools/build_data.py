@@ -212,7 +212,7 @@ for e in json.load(open(os.path.join(HERE, "quest_spots.json"))):
     u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
     out.append({"id": f'{e.get("keyscene", e["scene"]).lower()}:{e["go"]}', "cat": "misc", "name": e["item"], "scene": sv["scene"], "room": room,
                 "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
-                "key": None if e.get("nokey") else [e.get("keyscene", sv["scene"]), e["go"]], "pd": e.get("pd"), "icon": e["item"], "check": None, "req": [], "hint": []})
+                "key": None if e.get("nokey") else [e.get("keyscene", sv["scene"]), e["go"]], "pd": e.get("pd"), "icon": e["item"], "check": None, "req": [], "hint": [], **({"quest": e["quest"]} if "quest" in e else {})})
 # Key-locked doors (lockscan.py): one marker per door, on the lock. Not part of the 100%; hidden once the door is open
 # (its scene save flag, or the PlayerData bool when the door has no flag of its own).
 for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
@@ -226,7 +226,13 @@ for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
                     "key": e["flag"], "pd": e.get("pd"), "icon": e["key"], "check": None, "req": [], "hint": []})
 for i in out: i.pop("pos", None)
 # Bone_10's locket only appears in Act 3 when Rock Rollers was never done: it is that wish's reward, not a locket of its own
-out = [i for i in out if i["id"] != "bone_10:Collectable Item Pickup Locket"]
+# A weaver door saves nothing when opened: hide it once the room behind it was visited (the nearest exit to the door, tpscan.py).
+# Doors in the middle of a room (Abyss_12, Aqueduct_05, Mosstown_02, Peak_08b, Shellwood_10, Greymoor_15b) have no such room: they stay.
+BEHIND = {"Abyss_05": "Abyss_08", "Bone_East_14b": "Bone_East_Weavehome", "Crawl_03": "Crawl_05", "Shadow_09": "Shadow_Weavehome",
+          "Tut_01b": "Weave_04", "Weave_02": "Weave_04", "Weave_12": "Weave_02"}
+for i in out:
+    if i["cat"] == "gate" and i["pd"] == "hasNeedolin" and i["scene"] in BEHIND: i["check"] = "visited:" + BEHIND[i["scene"]]
+out = [i for i in out if i["id"] not in ("bone_10:Collectable Item Pickup Locket", "peak_10:gate:hasNeedolin")]  # peak_10: inactive song gate (Song_Gate_set off), not in the wiki
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

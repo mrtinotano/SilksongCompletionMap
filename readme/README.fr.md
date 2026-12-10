@@ -94,7 +94,7 @@ Tout vient du jeu installé : les scripts de `tools/` (Python, UnityPy) régén�
 | Dossier | Contenu |
 |---|---|
 | `web/` | La carte interactive (HTML et JS, sans dépendances), installable comme application. |
-| `web/data/` | `items.json` (489 emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues). |
+| `web/data/` | `items.json` (510 emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues). |
 | `web/img/` | `map.webp` (la carte du jeu) et `icons/`. |
 | `mod/` | Le plugin BepInEx 5 : `powershell -File mod/build.ps1` le compile avec le `csc.exe` de .NET Framework (pas besoin de SDK). |
 | `tools/` | Les scripts qui lisent les fichiers du jeu ; `readme.py` écrit ces README. |
