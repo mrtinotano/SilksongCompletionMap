@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map</h1>
+<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Hollow Knight: Silksong 인터랙티브 지도, 100% 공략 가이드, 게임 내 모드.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ko"><img src="../web/img/og.png" width="860" alt="Silksong 100% 지도 — 수집품 인터랙티브 가이드"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ko"><img src="../web/img/og.png" width="860" alt="Silksong 100% 지도 + DLC 비탄의 바다 — 수집품 인터랙티브 가이드"></a>
 </p>
 
 ## 주요 기능

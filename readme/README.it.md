@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map</h1>
+<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Mappa interattiva di Hollow Knight: Silksong, guida al 100% e mod per il gioco.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=it"><img src="../web/img/og.png" width="860" alt="Mappa Silksong 100% — Guida interattiva ai collezionabili"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=it"><img src="../web/img/og.png" width="860" alt="Mappa Silksong 100% + DLC Mar degli Afflitti — Guida interattiva ai collezionabili"></a>
 </p>
 
 ## In evidenza

@@ -11,6 +11,7 @@ d = ImageDraw.Draw(bg)
 d.rectangle((0, 380, 1200, 630), fill=(10, 8, 9, 215))
 font = lambda n, s: ImageFont.truetype(os.path.join(os.environ["WINDIR"], "Fonts", n), s)
 d.text((60, 400), "Silksong 100% Map", font=font("georgiab.ttf", 78), fill=(243, 234, 216))
+d.text((1140, 570), "+ Sea of Sorrow DLC", font=font("georgiab.ttf", 44), fill=(201, 164, 107), anchor="rs")  # right of the icon row
 d.text((62, 495), "Interactive map · every collectible · in-game icons · 11 languages · in-game mod",
        font=font("segoeui.ttf", 30), fill=(200, 188, 180))
 for k, n in enumerate(["Heart Piece", "Silk Spool", "pin_flea", "Silk Spear", "Hunter_v3", "Weaver Totem Witch", "Silk Heart", "Abyss Map"]):
