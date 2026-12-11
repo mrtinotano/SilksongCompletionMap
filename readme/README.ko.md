@@ -94,7 +94,7 @@
 | 폴더 | 내용 |
 |---|---|
 | `web/` | 인터랙티브 지도 (HTML과 JS, 의존성 없음), 앱으로 설치 가능. |
-| `web/data/` | `items.json` (510곳), `rooms.json`, `map.json`, `shops.json`, `i18n/` (11개 언어). |
+| `web/data/` | `items.json` (583곳), `rooms.json`, `map.json`, `shops.json`, `i18n/` (11개 언어). |
 | `web/img/` | `map.webp` (게임 지도)와 `icons/`. |
 | `mod/` | BepInEx 5 플러그인: `powershell -File mod/build.ps1`이 .NET Framework의 `csc.exe`로 빌드합니다 (SDK 불필요). |
 | `tools/` | 게임 파일을 읽는 스크립트. `readme.py`가 이 README들을 씁니다. |

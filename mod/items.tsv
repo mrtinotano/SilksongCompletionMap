@@ -31,6 +31,60 @@ spool	3.887	8.945	Fragmento de carrete	Arborium_09	Silk Spool		Silk Spool			Arbo
 misc	8.079	9.099	Cog Heart Pieces	Arborium_10	Collectable Item Pickup		Cog Heart Pieces			Arborium	Arborium_10
 shards	11.179	8.690	Shard Pouch	Arborium_11	Collectable Item Pickup		Shard Pouch			Arborium	Arborium_11
 relic	-13.121	-8.652	Seal Chit Aspid 01	Aspid_01	Collectable Item Pickup (2)		Seal Chit Aspid_01	item		Bonetown	Aspid_01
+bench	23.503	0.508	Banco							Pharloom_Bay	Bay_01
+bench	24.457	0.479	Banco							Pharloom_Bay	Bay_01
+misc	24.884	2.231	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (4)		Bay Gull Egg			Pharloom_Bay	Bay_02
+misc	25.428	3.133	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (1)		Bay Gull Egg			Pharloom_Bay	Bay_02
+misc	23.896	4.337	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg		Bay Gull Egg			Pharloom_Bay	Bay_02
+misc	26.496	4.948	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (3)		Bay Gull Egg			Pharloom_Bay	Bay_02
+misc	25.750	4.266	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (2)		Bay Gull Egg			Pharloom_Bay	Bay_02
+misc	26.420	4.958	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (5)		Bay Gull Egg			Pharloom_Bay	Bay_02
+rosary	24.047	2.779	Rosary Set Medium	Bay_02	Collectable Item Pickup		Rosary_Set_Medium			Pharloom_Bay	Bay_02
+misc	22.927	4.311	Fishing Hook	Bay_06	Collectable Item Pickup		Fishing Hook			Pharloom_Bay	Bay_06
+rosary	35.179	-0.367	Rosary Set Huge Pearl	Bay_Cave_05	Collectable Item Pickup		Rosary_Set_Huge_Pearl			Kelp_Forest	Bay_Cave_05
+bench	40.311	-2.595	Banco							Kelp_Forest	Bay_Cave_07
+relic	39.330	-2.119	Psalm Cylinder Bay Kelp Caves	Bay_Cave_07	Collectable Item Pickup Snag	collectedBayKelpPsalmCylinder	Psalm Cylinder Bay Kelp Caves	item		Kelp_Forest	Bay_Cave_07
+map	27.800	-2.432	Bay Kelp Cave Map			HasBayKelpForestMap	Bay Kelp Cave Map	item	Supera la arena de combate	Kelp_Forest	Bay_Cave_08
+tool	36.392	-5.572	Deep Pearl	Bay_Cave_10	Pickup Return		Deep Pearl	item	Aparece al derrotar al jefe de la sala	Kelp_Forest	Bay_Cave_10
+bench	42.678	-0.824	Banco							Kelp_Forest	Bay_Cave_11
+misc	44.266	-0.148	Bay Wayfinder Stone	Bay_Cave_11	Collectable Item Pickup Return		Bay Wayfinder Stone		Tras derrotar a kelp pirate crew	Kelp_Forest	Bay_Cave_11
+bench	34.491	-2.095	Banco							Kelp_Forest	Bay_Cave_Sub
+bench	32.074	0.534	Banco							Bay_Fort	Bay_Fort_01
+relic	36.393	1.289	Bone Record Bay Fort	Bay_Fort_07	Collectable Item Pickup		Bone Record Bay Fort	item	En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_07
+crest	35.108	5.700	Emblema del Navegante	Bay_Fort_08	One Way Wall		Seafarer	item		Bay_Fort	Bay_Fort_08
+shards	37.901	3.611	Shard Pouch	Bay_Fort_10	Collectable Item Pickup		Shard Pouch		En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_10
+tool	36.811	2.397	Dustpilo	Bay_Fort_11	Collectable Item Pickup		Dustpilo	item		Bay_Fort	Bay_Fort_11
+map	34.905	2.335	Bay Fort Map			HasBayFortMap	Bay Fort Map	item		Bay_Fort	Bay_Fort_11
+bench	33.924	4.188	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_12
+bench	36.258	3.916	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_14
+locket	36.346	0.544	Crest Socket Unlocker	Bay_Fort_Sub	BayFortMemoryLocket		Crest Socket Unlocker			Bay_Fort	Bay_Fort_Sub
+bench	22.613	0.587	Banco							Pharloom_Bay	Bay_House
+rosary	33.629	0.894	Rosary Set Small	Bay_Island	Collectable Item Pickup		Rosary_Set_Small			BlueIsland	Bay_Island
+bench	32.517	0.513	Banco							BlueIsland	Bay_Island
+bench	34.984	-1.767	Banco							BlueIsland	Bay_Island_Basement
+misc	34.652	0.532	Fishing Hook	Bay_Island_Clam	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Clam
+bench	32.425	0.528	Banco							Undersea	Bay_Island_Clam
+key	34.635	2.566	Bay Island Lab Key	Bay_Island_Lab	Collectable Item Pickup		Bay Island Lab Key			BlueIsland	Bay_Island_Lab
+map	34.589	2.748	Blue Island Map			HasBlueIslandMap	Blue Island Map	item		BlueIsland	Bay_Island_Lab
+misc	32.416	2.743	Giant Gull Remains	Bay_Island_Pillars	Collectable Item Pickup		Giant Gull Remains		Tras derrotar a bay gull	Undersea	Bay_Island_Pillars
+bench	32.114	0.491	Banco							Undersea	Bay_Island_Pillars
+bench	32.175	0.518	Banco							Undersea	Bay_Island_Tavern
+bench	32.835	0.516	Banco							Undersea	Bay_Island_Tavern_Interior
+misc	33.096	0.516	Fishing Hook	Bay_Island_Test	Collectable Item Pickup Fishing Hook		Fishing Hook			Undersea	Bay_Island_Test
+shards	36.569	0.774	Shard Pouch	Bay_Island_Test	Collectable Item Pickup		Shard Pouch		Cuelga de un hilo: golpéalo para que caiga	Undersea	Bay_Island_Test
+key	39.590	0.501	Fort Cell Key	Bay_Island_Test	Collectable Item Pickup Brig Key		Fort Cell Key			Undersea	Bay_Island_Test
+bench	32.305	0.471	Banco							Undersea	Bay_Island_Test
+misc	32.966	1.274	Fishing Hook	Bay_Island_Twins	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Twins
+bench	32.104	0.509	Banco							Undersea	Bay_Island_Twins
+rosary	33.190	2.485	Rosary Set Large	Bay_Mansion	Collectable Item Pickup		Rosary_Set_Large			Undersea	Bay_Mansion
+bench	32.098	0.529	Banco							Undersea	Bay_Mansion
+relic	34.201	-0.184	Seal Chit Bay Mansion Basement	Bay_Mansion_Basement	Collectable Item Pickup		Seal Chit Bay Mansion Basement	item		Undersea	Bay_Mansion_Basement
+bench	33.318	1.546	Banco							Undersea	Bay_Mansion_Interior_top
+misc	34.099	1.843	Mansion Locket	Bay_Mansion_Interior_top	Collectable Item Pickup (1)		Mansion Locket			Undersea	Bay_Mansion_Interior_top
+bench	34.803	0.361	Banco							Undersea	Bay_Raft
+bench	38.067	2.237	Banco							Galleon	Bay_Ship_01
+map	35.961	2.175	BayGalleonMap			HasBayGalleonMap	BayGalleonMap	item		Galleon	Bay_Ship_01
+bench	36.714	1.719	Banco							Galleon	Bay_Ship_09
 bench	-7.137	-9.257	Banco							Bone	Bellshrine
 bench	13.701	-4.796	Banco							Greymoor	Bellshrine_02
 bench	-10.903	-4.591	Banco							Shellwood	Bellshrine_03
@@ -263,7 +317,7 @@ bench	14.169	5.597	Banco	Shadow_15	Fake Bench Collapser				Tras una pared o suel
 bench	16.703	6.219	Banco							Swamp	Shadow_18
 misc	12.105	2.104	Wood Witch Item	Shadow_20	Collectable Item Pickup (1)		Wood Witch Item			Swamp	Shadow_20
 locket	10.641	1.699	Crest Socket Unlocker	Shadow_20	Collectable Item Pickup		Crest Socket Unlocker			Swamp	Shadow_20
-mapper	16.358	1.563	Shakra (mapas)	Shadow_23	Mapper Sit NPC					Swamp	Shadow_23
+mapper	16.358	1.572	Shakra (mapas)	Shadow_23	Mapper Sit NPC					Swamp	Shadow_23
 mapper	24.785	6.411	Shakra (mapas)							Swamp	Shadow_24
 locket	19.507	4.289	Crest Socket Unlocker	Shadow_27	Sack Corpse Pickup		Crest Socket Unlocker		Cuelga de un hilo: golpéalo para que caiga	Swamp	Shadow_27
 flea	17.794	0.076	Pulga perdida			SavedFlea_Shadow_28				Swamp	Shadow_28
@@ -373,6 +427,25 @@ gate	1.719	-20.204	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12
 gate	10.791	-7.890	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_09
 gate	10.875	-8.858	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_19
 gate	23.097	7.963	Needolin			hasNeedolin			Requiere Needolin	Aqueduct	Aqueduct_05
+gate	30.647	0.880	Capa (planear)			hasBrolly			Requiere Capa (planear)	Bay_Fort	Bay_Fort_12
+gate	30.647	0.880	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_12
+gate	34.950	3.341	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_05
+gate	29.700	2.961	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_06
+gate	39.543	0.970	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_07
+gate	35.641	1.775	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_09
+gate	40.042	3.109	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_10
+gate	35.650	4.592	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_13
+gate	36.081	4.016	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_14
+gate	34.805	1.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_01
+gate	33.266	1.188	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_02
+gate	32.361	1.257	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_03
+gate	34.395	1.072	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_04
+gate	35.145	1.155	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_05
+gate	34.488	1.187	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_06
+gate	34.488	1.187	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Galleon	Bay_Ship_06
+gate	32.763	1.043	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_07
+gate	32.593	0.853	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_08
+gate	36.790	1.830	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_09
 gate	16.180	-12.144	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09
 gate	22.013	-12.773	Needolin			hasNeedolin		visited:Bone_East_Weavehome	Requiere Needolin	Wilds	Bone_East_14b
 gate	19.560	-12.343	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_14b

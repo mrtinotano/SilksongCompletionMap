@@ -1,4 +1,4 @@
-// Silksong 100% Map — BepInEx 5 plugin.
+// Silksong 100% Map + Sea of Sorrow DLC — BepInEx 5 plugin.
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
 // F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
 // F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
@@ -10,7 +10,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map", "1.5.3")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item

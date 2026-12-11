@@ -48,7 +48,7 @@ CAT_IMG = {"bench": "pin_bench", "bellway": "pin_bench_bell", "flea": "pin_flea"
            "mapper": "Abyss Map", "mask": "Heart Piece", "spool": "Silk Spool"}
 VENDOR = {"Arquitecto": "ARCHITECT", "Bellhart (mobiliario)": "BELLHART", "Forja": "FORGEDAUGHTER", "Frey": "BELLHART_SHOPKEEP", "Grindle": "GRINDLE",
           "Jubilana": "CITY_MERCHANT", "Mercader de la Senda del Cazador": "ANT_MERCHANT", "Mort": "PILGRIM_REST_SHOP", "Pebb": "BB_SHOPKEEP",
-          "Shakra": "MAPPER"}  # Titles sheet: <KEY>_SUPER + _MAIN + _SUB
+          "Shakra": "MAPPER", "Escila": "BAY_SHOPKEEP"}  # Titles sheet: <KEY>_SUPER + _MAIN + _SUB
 for i in items:
     ic = (i["icon"] or "").split("|")[0]  # "A|B": named and drawn as A
     i["nk"] = (NAMEKEY.get(ic) or (icons.get(ic) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
@@ -65,6 +65,8 @@ COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NA
         "defeatedLastJudge": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_LAST_JUDGE"]),
         "defeatedSongChevalierBoss": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_SONG_KNIGHT"]),
         "defeatedZapCoreEnemy": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_ZAP_CORE_ENEMY"]),
+        "defeatedBayGull": ("req.defeated", "req.beforeDefeat", ["Bay/NAME_GULL_BOSS"]),
+        "defeatedKelpPirateCrew": ("req.defeated", "req.beforeDefeat", ["Bay/NAME_PIRATE_BOSS_KELP"]),
         "skullKingDefeated": ("req.defeated", "req.beforeDefeat", ["Journal/NAME_SKULL_KING"]),
         "skullKingInvaded": ("c.appeared", "c.beforeAppeared", ["Journal/NAME_SKULL_KING"]),
         "skullKingWillInvade": ("c.appeared", "c.beforeAppeared", ["Journal/NAME_SKULL_KING"]),
@@ -85,7 +87,7 @@ COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NA
 unknown = {c.lstrip("!") for i in items for c in i["req"] if not c.startswith("room:")} - set(COND) - set(ABIL) - {"blackThreadWorld"}
 assert not unknown, f"conditions without a translation: {unknown}"
 # zone of each map folder: its main on-map label (a sub-label if it has none)
-area_key = {"Dust Maze": "DUST_MAZE", "Bonetown": "BONETOWN", "Surface": "SURFACE"}
+area_key = {"Dust Maze": "DUST_MAZE", "Bonetown": "BONETOWN", "Surface": "SURFACE", "Undersea": "UNDERSEA", "Cog": "COG_CORE", "Hang": "HANG"}  # Cog/Hang: one map folder since the DLC  # Undersea: no label on the map
 for sub in (False, True):
     for l in gmap["labels"]:
         if l["sub"] == sub: area_key.setdefault(l["area"], l["key"])
@@ -112,7 +114,7 @@ for lang, u in ui.items():
     for f, (pos, neg, ks) in COND.items():
         a = dict(zip("xy", map(nm, ks)))
         conds[f], conds["!" + f] = (u[t].replace("{x}", a["x"]).replace("{y}", a.get("y", "")) for t in (pos, neg))
-    zones = dict(L["Map Zones"], SURFACE=get("MainMenu/UI_MENU_STYLE_SURFACE"))
+    zones = dict(L["Bay"], **L["Map Zones"], SURFACE=get("MainMenu/UI_MENU_STYLE_SURFACE"))
     names = {k: get(k) for k in keys if not k.startswith("ui:") and get(k)}
     name = lambda k: title(k[6:]) if k.startswith("title:") else get(k)
     fill = lambda m: name(HOWN[m[1]]) if m[1] in HOWN else zones[m[1]]
@@ -123,7 +125,7 @@ for lang, u in ui.items():
 # Mod texts: lang, key, text. n<i> / h<i> = name / hints of line i of items.tsv (same order as items.json).
 # Shop items that count for 100%, with the zone(s) their vendor is in
 SHOP_AREA = {"Pebb": "Bonetown", "Frey": "Belltown", "Bellhart (mobiliario)": "Belltown", "Jubilana": "Song", "Forja": "Dock", "Arquitecto": "Under",
-             "Grindle": "Blasted_Steps", "Mort": "Wilds", "Mercader de la Senda del Cazador": "Ant",
+             "Grindle": "Blasted_Steps", "Mort": "Wilds", "Mercader de la Senda del Cazador": "Ant", "Escila": "Pharloom_Bay",
              # Shakra: every zone with a spot of hers (scenes with her "MAPPER CALL" FSM)
              "Shakra": "Ant,Belltown,Bonetown,Bone,Dock,Blasted_Steps,Crawl,Greymoor,Peak,Shellwood"}
 buy = [e for e in shops if e["vendor"] in SHOP_AREA and (e["cat"] in ("mask", "spool", "tool", "locket", "craftmetal", "kit", "pouch")

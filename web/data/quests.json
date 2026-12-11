@@ -1235,5 +1235,197 @@
 ],
 "act": "steel",
 "items": []
+},
+{
+"id": "Courier Bay Access",
+"name": "Bay/QUEST_COURIER_BAY_ACCESS_TITLE",
+"giver": "Bay/QUEST_COURIER_BAY_ACCESS_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Bay/QUEST_COURIER_BAY_ACCESS_INV",
+"targets": [],
+"reward": null,
+"steps": [
+"Courier Bay Access Pre",
+"Courier Bay Access",
+"Courier Bay Access Pt2"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Bay Gull Eggs",
+"name": "Bay/QUEST_GULLEGGS_TITLE",
+"giver": "Bay/QUEST_BAY_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Bay/QUEST_GULLEGGS_DESC_INV",
+"targets": [
+{
+"item": "Bay Gull Egg",
+"n": 6,
+"nk": "Bay/INV_NAME_GULLEGG",
+"img": "Bay Gull Egg"
+}
+],
+"reward": {
+"item": "Rosary_Set_Large",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_M2",
+"img": "Rosary_Set_Large"
+},
+"steps": [
+"Bay Gull Eggs"
+],
+"act": "2",
+"items": [
+"bay_02:Collectable Item Pickup Egg (4)",
+"bay_02:Collectable Item Pickup Egg (1)",
+"bay_02:Collectable Item Pickup Egg",
+"bay_02:Collectable Item Pickup Egg (3)",
+"bay_02:Collectable Item Pickup Egg (2)",
+"bay_02:Collectable Item Pickup Egg (5)"
+]
+},
+{
+"id": "Retrieve Fishing Hooks",
+"name": "Bay/QUEST_FISHERGEAR_TITLE",
+"giver": "Bay/QUEST_BAY_LOC",
+"type": "Quests/TYPE_GATHER_1_TITLE",
+"desc": "Bay/QUEST_FISHERGEAR_DESC_INV",
+"targets": [
+{
+"item": "Fishing Hook",
+"n": 4,
+"nk": "Bay/INV_NAME_LURE",
+"img": "Fishing Hook"
+}
+],
+"reward": {
+"item": "Salt Satchel",
+"n": 1,
+"nk": "Bay/SALT_SATCHEL_NAME",
+"img": "Salt Satchel"
+},
+"steps": [
+"Retrieve Fishing Hooks"
+],
+"act": "2",
+"items": [
+"bay_06:Collectable Item Pickup",
+"bay_island_clam:Collectable Item Pickup",
+"bay_island_test:Collectable Item Pickup Fishing Hook",
+"bay_island_twins:Collectable Item Pickup"
+]
+},
+{
+"id": "Giant Gull Hunt",
+"name": "Bay/QUEST_GIANT_GULL_TITLE",
+"giver": "Bay/QUEST_BAY_LOC",
+"type": "Quests/TYPE_HUNT_2_TITLE",
+"desc": "Bay/QUEST_GIANT_GULL_DESC",
+"targets": [
+{
+"item": "Giant Gull Remains",
+"n": 1,
+"nk": "Bay/INV_NAME_GIANT_GULL_REMAINS",
+"img": "Giant Gull Remains"
+}
+],
+"reward": {
+"item": "Rosary_Set_Huge_White",
+"n": 1,
+"nk": "UI/INV_NAME_COIN_SET_L",
+"img": "Rosary_Set_Huge_White"
+},
+"steps": [
+"Giant Gull Hunt Pre",
+"Giant Gull Hunt"
+],
+"act": "2",
+"items": [
+"bay_island_pillars:Collectable Item Pickup"
+]
+},
+{
+"id": "Bay Donation 1",
+"name": "Bay/QUEST_BAY_DONATE_1_TITLE",
+"giver": "Bay/QUEST_BAY_DONATE_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Bay/QUEST_BAY_DONATE_1_DESC_WALL",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 360
+}
+],
+"reward": null,
+"steps": [
+"Bay Donation 1"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Bay Donation 2",
+"name": "Bay/QUEST_BAY_DONATE_2_TITLE",
+"giver": "Bay/QUEST_BAY_DONATE_LOC",
+"type": "Quests/TYPE_DONATE_1_TITLE",
+"desc": "Bay/QUEST_BAY_DONATE_2_DESC_WALL",
+"targets": [
+{
+"nk": "UI/INV_NAME_COIN",
+"n": 580
+}
+],
+"reward": null,
+"steps": [
+"Bay Donation 2"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Bay Linecaster",
+"name": "Bay/QUEST_ROD_TITLE",
+"giver": null,
+"type": "Bay/QUEST_TYPE_CATCH_TITLE",
+"desc": "Bay/QUEST_ROD_DESC",
+"targets": [],
+"reward": {
+"item": "Crest Socket Unlocker",
+"n": 1,
+"nk": "UI/INV_NAME_CREST_SOCKET",
+"img": "Crest Socket Unlocker"
+},
+"steps": [
+"Bay Linecaster"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Bay Final Treasure",
+"name": "Bay/QUEST_BAY_FINAL_TREASURE",
+"giver": "Bay/QUEST_BAY_FINAL_TREASURE_PRE_LOC",
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Bay/QUEST_BAY_FINAL_TREASURE_DESC",
+"targets": [
+{
+"item": "Bay Wayfinder Stone",
+"n": 1,
+"nk": "Bay/INV_NAME_BAY_WAYSTONE",
+"img": "Bay Wayfinder Stone"
+}
+],
+"reward": null,
+"steps": [
+"Bay Final Treasure Pre",
+"Bay Final Treasure",
+"Bay Final Treasure 2",
+"Bay Final Treasure Final"
+],
+"act": "2",
+"items": [
+"bay_cave_11:Collectable Item Pickup Return"
+]
 }
 ]

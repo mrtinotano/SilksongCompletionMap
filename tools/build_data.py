@@ -7,7 +7,10 @@ scenes = json.load(open(os.path.join(RAW, "scenes.json")))
 gmap = json.load(open(os.path.join(RAW, "map.json")))
 sizes = {k: v["size"] for k, v in scenes.items()}
 
-AREA = {"Abyss":"El Abismo","Ant":"Marcha del Cazador","Aqueduct":"Conductos Putrefactos","Arborium":"Memorium","Belltown":"Campanilla","Blasted_Steps":"Escalones Ajados","Bone":"La Médula","Bonetown":"Valle Óseo","Clover":"Verdania","Cog":"Núcleo Mecánico","Coral_Caves":"Arenas de Karak","Cradle":"La Cuna","Crawl":"Gusaneras","Dock":"Muelles Profundos","Dust":"Camino del Pecador","Dust Maze":"Camino del Pecador (laberinto)","Greymoor":"Páramo Gris","Hang":"Altos Salones","Library":"Bóvedas Susurrantes","Peak":"Monte Fay","Shellwood":"Bosque Coraza","Slab":"La Losa","Song":"Cámaras Corales","Song_Gate":"Gran Vía Campana","Surface":"Superficie","Swamp":"Aguas Biliares","Tut":"Gruta de Musgo","Under":"Talleres Inferiores","Ward":"Ala Blanca","Weavehome":"Nido de Tejedora Atla","Wilds":"Campos Lejanos","Wisp":"Espesura de Fuegos Fatuos"}
+AREA = {"Abyss":"El Abismo","Ant":"Marcha del Cazador","Aqueduct":"Conductos Putrefactos","Arborium":"Memorium","Belltown":"Campanilla","Blasted_Steps":"Escalones Ajados","Bone":"La Médula","Bonetown":"Valle Óseo","Clover":"Verdania","Cog":"Núcleo Mecánico","Coral_Caves":"Arenas de Karak","Cradle":"La Cuna","Crawl":"Gusaneras","Dock":"Muelles Profundos","Dust":"Camino del Pecador","Dust Maze":"Camino del Pecador (laberinto)","Greymoor":"Páramo Gris","Hang":"Altos Salones","Library":"Bóvedas Susurrantes","Peak":"Monte Fay","Shellwood":"Bosque Coraza","Slab":"La Losa","Song":"Cámaras Corales","Song_Gate":"Gran Vía Campana","Surface":"Superficie","Swamp":"Aguas Biliares","Tut":"Gruta de Musgo","Under":"Talleres Inferiores","Ward":"Ala Blanca","Weavehome":"Nido de Tejedora Atla","Wilds":"Campos Lejanos","Wisp":"Espesura de Fuegos Fatuos",
+        # Sea of Sorrow (DLC)
+        "Pharloom_Bay":"Bahía de Telalejana","Bay_Fort":"Fortaleza de los saqueadores","BlueIsland":"Gamorga","Galleon":"Bravilus",
+        "Kelp_Forest":"Profundidades Ahogadas","Undersea":"Sotomar"}
 
 ABIL_NAME = {"hasNeedleThrow": "Silkspear", "hasDash": "Swift Step (carrera)", "hasThreadSphere": "Thread Storm", "hasWalljump": "Cling Grip (agarre a paredes)",
              "hasSilkCharge": "Sharpdart", "hasHarpoonDash": "Clawline (garfio)", "hasSuperJump": "Silk Soar (supersalto)", "hasNeedolin": "Needolin",
@@ -35,12 +38,16 @@ SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("has
           "shellwood_10": ("hasWalljump", None), "crawl_05": ("hasSilkCharge", "Silk Charge"), "under_18": ("hasHarpoonDash", None),
           "abyss_08": ("hasSuperJump", None)}
 CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c": ("Reaper", "Emblema del Segador"), "ant_19": ("Warrior", "Emblema de la Bestia"),
-         "under_20": ("Toolmaster", "Emblema del Arquitecto"), "tut_04": ("Spell", "Emblema del Chamán"), "tut_05": ("Spell", "Emblema del Chamán")}
+         "under_20": ("Toolmaster", "Emblema del Arquitecto"), "tut_04": ("Spell", "Emblema del Chamán"), "tut_05": ("Spell", "Emblema del Chamán"),
+         # Seafarer: its shell is in Bay_02's chapel until the pirate captain steals it (Bay_01_Boss); you bind it back in the fort.
+         # (The Hatchery Rock shrine, Bay_Treasure_Island, is its upgrade: that rock has no room on the game map.)
+         "bay_fort_08": ("Seafarer", "Emblema del Navegante")}
 # only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
 CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
 SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower", "ward_02": "wardBossDefeated"}
 MAP_PD = {"Abyss Map": "HasAbyssMap", "Aqueduct Map": "HasAqueductMap", "Clover Map": "HasCloverMap", "Cog Map": "HasCogMap",
-          "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap"}
+          "Cradle Map": "HasCradleMap", "Slab Map": "HasSlabMap", "Understore Map": "HasCitadelUnderstoreMap", "Weavehome Map": "HasWeavehomeMap",
+          "Bay Kelp Cave Map": "HasBayKelpForestMap", "Bay Fort Map": "HasBayFortMap", "Blue Island Map": "HasBlueIslandMap", "BayGalleonMap": "HasBayGalleonMap"}
 HINT = {"boss": "Aparece al derrotar al jefe de la sala", "arena": "Supera la arena de combate", "cage": "Está en una jaula: rómpela",
         "reward": "Recompensa de un evento o personaje", "hanging": "Cuelga de un hilo: golpéalo para que caiga", "sleeping": "Pulga dormida: despiértala",
         "barrel": "Dentro de un barril: rómpelo", "branches": "Atrapada entre ramas: córtalas", "blackthread": "Envuelta en seda negra", "sleepingAct3": "Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)",
@@ -63,6 +70,7 @@ def readable(cond):
 
 rooms = {}
 for name, v in gmap.items():
+    if v["path"][1] == "Cog" and name.startswith("Hang"): v["path"][1] = "Hang"  # the DLC patch moved High Halls into the Cog folder
     if isinstance(v["b"], list) and v["b"][2] > 0.05: rooms[name] = {"area": v["path"][1], "b": v["b"]}
     else:
         # no map sprite (shrines, small rooms): estimate from scene size; median map scale is 1/60.5 units, centred pivot
@@ -87,7 +95,7 @@ def cat_from_item(name, klass):
     if klass == "CollectableRelic": return "relic"
     if klass == "CollectableItemMemento": return "memento"
     if name == "Crest Socket Unlocker": return "locket"
-    if name.endswith(" Map") and klass == "PlayerDataCollectable": return "map"
+    if name.endswith("Map") and klass == "PlayerDataCollectable": return "map"  # also BayGalleonMap
     if name == "Tool Metal": return "craftmetal"
     if name == "Pale_Oil": return "paleoil"
     if name.startswith("Rosary_Set"): return "rosary"
@@ -140,14 +148,15 @@ for scene, sv in scenes.items():
                       "req": req, "hint": e["hint"]})
 
 # Pickups that only exist until you own them: "before you get <this item>" tells the player nothing.
-SELF = {"gotPickledRoachEgg", "HasSlabKeyC", "HasCradleMap"}
+# (UnlockedBaySubmersible: Boatbug's moorings are a bench until the submersible replaces the boat.)
+SELF = {"gotPickledRoachEgg", "HasSlabKeyC", "HasCradleMap", "collectedBayKelpPsalmCylinder", "UnlockedBaySubmersible"}
 out = []
 for i in items:
     # The game places one collectible as several objects, one per state (before/after a boss, Act 3, a re-entry copy...).
     # Same item at the same spot = one entry; only conditions shared by every copy are real requirements.
     twin = next((o for o in out if (o["scene"], o["cat"]) == (i["scene"], i["cat"]) and (
         (round(o["u"], 2), round(o["v"], 2)) == (round(i["u"], 2), round(i["v"], 2))
-        or o["name"] == i["name"] and math.hypot(o["x"] - i["x"], o["y"] - i["y"]) < .6)), None)
+        or o["name"] == i["name"] and math.hypot(o["x"] - i["x"], o["y"] - i["y"]) < .6 and i["icon"] != "Bay Gull Egg")), None)  # 6 eggs, two side by side
     if twin:
         twin["req"] = [r for r in twin["req"] if r in i["req"]]
         twin["hint"] += [h for h in i["hint"] if h not in twin["hint"]]
@@ -164,6 +173,9 @@ json.dump({"areas": AREA, "rooms": rooms}, open(os.path.join(OUT, "rooms.json"),
 out = [i for i in out if i["name"] != "Memento Garmond" or i["id"].startswith("coral_43:")]
 # the wiki has the Key of Apostate only in the Putrified Ducts; the copy in the Slab gauntlet room is a leftover
 out = [i for i in out if i["id"] != "slab_16b:Collectable Item Pickup"]
+# Seafarer: only the fort's shrine gives the crest (see CREST); the Dauntilus map is one map lying in three rooms: the first one counts
+out = [i for i in out if i["id"] not in ("bay_02:Crest Get Shrine", "bay_ship_06:Map Inspect", "bay_ship_08:Map Inspect")
+       and (i["id"], i["cat"]) != ("bay_fort_07:Collectable Item Pickup", "locket")]  # the fort's locket: saved as Bay_Fort_Sub's, where it lies
 # this spot gives Dead Man's Purse, or the Shell Satchel in Steel Soul mode: either one counts
 for i in out:
     if i["id"] == "crawl_01:Collectable Item Pickup - Satchel": i["name"], i["icon"] = "Dead Mans Purse", "Dead Mans Purse|Shell Satchel"

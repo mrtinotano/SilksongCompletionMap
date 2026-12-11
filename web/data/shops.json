@@ -160,6 +160,94 @@
 "img": "Bellhart Furnishing Spa"
 },
 {
+"vendor": "Escila",
+"shopItem": "Bay Rosary String Medium",
+"item": "Rosary_Set_Medium",
+"cat": "misc",
+"cost": 50,
+"pd": null,
+"need": [],
+"nk": "UI/INV_NAME_COIN_SET_M",
+"img": "Rosary_Set_Medium"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Town Map",
+"item": "Town Map",
+"cat": "map",
+"cost": 80,
+"pd": "HasBayTownMap",
+"need": [],
+"nk": "Bay/MAPPER_ITEM_MAP_BAYTOWN_NAME",
+"img": "Bay Town Map"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Shard Pouch",
+"item": "Shard Pouch",
+"cat": "misc",
+"cost": 100,
+"pd": null,
+"need": [],
+"nk": "UI/INV_NAME_SHARD_POUCH",
+"img": "Shard Pouch"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Undersea Map",
+"item": "Undersea Map",
+"cat": "map",
+"cost": 120,
+"pd": "HasBaySeaMap",
+"need": [],
+"nk": "Bay/MAPPER_ITEM_MAP_UNDERSEA_NAME",
+"img": "Bay Undersea Map"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Memory Locket",
+"item": "Crest Socket Unlocker",
+"cat": "locket",
+"cost": 320,
+"pd": "PurchasedBayMemoryLocket",
+"need": [],
+"nk": "UI/INV_NAME_CREST_SOCKET",
+"img": "Crest Socket Unlocker"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Treasure Tracker",
+"item": "Treasure Tracker",
+"cat": "tool",
+"cost": 350,
+"pd": "PurchasedBayTreasureTracker",
+"need": [],
+"nk": "Bay/TREASURE_TRACKER_NAME",
+"img": "Treasure Tracker"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Saltpilo",
+"item": "Dustpilo",
+"cat": "tool",
+"cost": 360,
+"pd": null,
+"need": [],
+"nk": "Bay/BAY_TOOL_SALTPILO_NAME",
+"img": "Dustpilo"
+},
+{
+"vendor": "Escila",
+"shopItem": "Bay Simple Key",
+"item": "Simple Key",
+"cat": "misc",
+"cost": 660,
+"pd": "PurchasedBaySimpleKey",
+"need": [],
+"nk": "UI/INV_NAME_TOKEN_FAITH",
+"img": "Simple Key"
+},
+{
 "vendor": "Forja",
 "shopItem": "Forge Tacks Tool",
 "item": "Tack",
