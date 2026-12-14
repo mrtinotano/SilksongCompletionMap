@@ -1,5 +1,6 @@
 {
-"_names": {"GURLY": "Bay/BAY_TAVERN_BARTENDER_MAIN", "SALTYSHELL": "Bay/BAY_TAVERN_MAIN", "ABERSHAM": "Bay/NAME_GULL_BOSS", "PLUME": "Bay/INV_NAME_GIANT_GULL_REMAINS", "SCRATCH": "Bay/BAY_MANSION_ATTENDANT_MAIN", "MANOR": "Bay/BAY_MANSION_MAIN", "MEEGO": "Bay/BAY_SMEEBUG_MAIN", "LODESTONE": "Bay/INV_NAME_BAY_WAYSTONE", "DREADCLAW": "Bay/NAME_PIRATE_BOSS_KELP", "BOATBUG": "Bay/BAY_BOATBUG_MAIN", "GROLLEGG": "Bay/INV_NAME_GULLEGG", "JIG": "Bay/INV_NAME_LURE",
+"_names": {"BRACK": "Bay/BAY_GREETER_MAIN", "RAFT": "Bay/BAY_LOCATION_RAFT", "BULB": "Bay/INV_NAME_LIGHTNING_ROD", "LINECASTER": "Bay/BAY_LINECASTER_NAME", "REELMEMENTO": "Bay/INV_NAME_MEMENTO_REELBUG",
+ "GURLY": "Bay/BAY_TAVERN_BARTENDER_MAIN", "SALTYSHELL": "Bay/BAY_TAVERN_MAIN", "ABERSHAM": "Bay/NAME_GULL_BOSS", "PLUME": "Bay/INV_NAME_GIANT_GULL_REMAINS", "SCRATCH": "Bay/BAY_MANSION_ATTENDANT_MAIN", "MANOR": "Bay/BAY_MANSION_MAIN", "MEEGO": "Bay/BAY_SMEEBUG_MAIN", "LODESTONE": "Bay/INV_NAME_BAY_WAYSTONE", "DREADCLAW": "Bay/NAME_PIRATE_BOSS_KELP", "BOATBUG": "Bay/BAY_BOATBUG_MAIN", "GROLLEGG": "Bay/INV_NAME_GULLEGG", "JIG": "Bay/INV_NAME_LURE",
  "TIPP": "Titles/COURIER_SHORT_MAIN", "PILL": "Titles/COURIER_TALL_MAIN", "FREY": "Titles/BELLHART_SHOPKEEP_MAIN", "PAVO": "Titles/BELLHART_GREETER_MAIN",
  "SHERMA": "Titles/SHERMA_MAIN", "MERGWIN": "Titles/GOURMAND_SERVANT_MAIN", "ZYLOTOL": "Titles/BLUE_SCIENTIST_MAIN", "DRUID": "Titles/MOSSCREEP_MAIN",
  "MOOSHKA": "Titles/FLEAMASTER_MAIN", "MASKMAKER": "Titles/MASK_MAKER_MAIN", "NUU": "Titles/HUNTER_FAN_MAIN", "SWIFTNPC": "Titles/SPEEDMASTER_MAIN",
@@ -761,5 +762,29 @@
  "JA": "{BAY_FORT}の頂上で{MEEGO}から受ける。{LODESTONE}が必要：{KELP_FOREST}で{DREADCLAW}を倒した後に手に入る。",
  "KO": "{BAY_FORT} 꼭대기의 {MEEGO}에게서 받는다. {LODESTONE}이(가) 필요하다: {KELP_FOREST}에서 {DREADCLAW}을(를) 쓰러뜨린 뒤 얻는다.",
  "ZH": "在{BAY_FORT}顶上由{MEEGO}给出。需要{LODESTONE}：在{KELP_FOREST}击败{DREADCLAW}后获得。",
- "ZH_TW": "在{BAY_FORT}頂上由{MEEGO}給出。需要{LODESTONE}：在{KELP_FOREST}擊敗{DREADCLAW}後獲得。"}}
+ "ZH_TW": "在{BAY_FORT}頂上由{MEEGO}給出。需要{LODESTONE}：在{KELP_FOREST}擊敗{DREADCLAW}後獲得。"}},
+"Courier Delivery Bay": {"act": "2", "rk": "UI/INV_NAME_COIN", "how": {
+ "ES": "Paquete de {TIPP} y {PILL} para {BRACK} en {PHARLOOM_BAY}. Los golpes lo dañan. Se puede repetir.",
+ "EN": "Parcel from {TIPP} and {PILL} for {BRACK} in {PHARLOOM_BAY}. Hits damage it. Repeatable.",
+ "FR": "Colis de {TIPP} et {PILL} pour {BRACK} à {PHARLOOM_BAY}. Les coups l'abîment. Répétable.",
+ "DE": "Paket von {TIPP} und {PILL} für {BRACK} in {PHARLOOM_BAY}. Treffer beschädigen es. Wiederholbar.",
+ "IT": "Pacco da {TIPP} e {PILL} per {BRACK} a {PHARLOOM_BAY}. I colpi lo danneggiano. Ripetibile.",
+ "PT": "Pacote de {TIPP} e {PILL} para {BRACK} em {PHARLOOM_BAY}. Golpes o danificam. Repetível.",
+ "RU": "Посылка от «{TIPP}» и «{PILL}» для персонажа «{BRACK}» в локации {PHARLOOM_BAY}. Удары её повреждают. Можно повторять.",
+ "JA": "{TIPP}と{PILL}から{PHARLOOM_BAY}の{BRACK}への荷物。攻撃を受けると傷む。繰り返し可能。",
+ "KO": "{TIPP}와(과) {PILL}이(가) {PHARLOOM_BAY}의 {BRACK}에게 보내는 소포. 맞으면 손상된다. 반복 가능.",
+ "ZH": "{TIPP}和{PILL}送给{PHARLOOM_BAY}的{BRACK}的包裹。受击会损坏。可重复。",
+ "ZH_TW": "{TIPP}和{PILL}送給{PHARLOOM_BAY}的{BRACK}的包裹。受擊會損壞。可重複。"}},
+"Obtain Lightning Shield": {"act": "2", "how": {
+ "ES": "Al aceptarlo, {BOATBUG} te lleva a {RAFT}. Da {BULB}, necesario para ir en barca a {BAY_BLUEISLAND}.",
+ "EN": "Once accepted, {BOATBUG} takes you to {RAFT}. It gives the {BULB}, needed to sail to {BAY_BLUEISLAND}.",
+ "FR": "Une fois accepté, {BOATBUG} vous emmène vers {RAFT}. Il donne « {BULB} », nécessaire pour naviguer jusqu'à {BAY_BLUEISLAND}.",
+ "DE": "Nach der Annahme bringt dich {BOATBUG} nach {RAFT}. Es gibt „{BULB}“, nötig für die Fahrt nach {BAY_BLUEISLAND}.",
+ "IT": "Una volta accettato, {BOATBUG} ti porta a {RAFT}. Dà «{BULB}», necessario per navigare fino a {BAY_BLUEISLAND}.",
+ "PT": "Ao aceitar, {BOATBUG} leva você a {RAFT}. Dá “{BULB}”, necessário para navegar até {BAY_BLUEISLAND}.",
+ "RU": "После принятия «{BOATBUG}» отвезёт вас в «{RAFT}». Награда — «{BULB}», без него не доплыть до {BAY_BLUEISLAND}.",
+ "JA": "受けると{BOATBUG}が{RAFT}へ連れて行く。{BULB}が手に入り、船で{BAY_BLUEISLAND}へ行くのに必要。",
+ "KO": "받으면 {BOATBUG}이(가) {RAFT}(으)로 데려간다. {BULB}을(를) 얻으며, 배로 {BAY_BLUEISLAND}에 가려면 필요하다.",
+ "ZH": "接取后{BOATBUG}会带你去{RAFT}。获得{BULB}，乘船前往{BAY_BLUEISLAND}需要它。",
+ "ZH_TW": "接取後{BOATBUG}會帶你去{RAFT}。獲得{BULB}，乘船前往{BAY_BLUEISLAND}需要它。"}}
 }

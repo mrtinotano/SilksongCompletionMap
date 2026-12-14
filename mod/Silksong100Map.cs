@@ -2,6 +2,7 @@
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
 // F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
 // F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
+// The keys can be changed in BepInEx/config/mrtinotano.silksong100map.cfg.
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -10,7 +11,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.1")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -58,8 +59,15 @@ public class Silksong100Map : BaseUnityPlugin
     float percent = -1;  // the game's own completion %, as on the save file screen
     Vector2 scroll;
 
+    KeyCode kShow, kExtra, kDiag, kList, kUnmapped;
+
     void Awake()
     {
+        kShow = Config.Bind("Keys", "ShowMarkers", KeyCode.F6, "Show / hide the markers").Value;
+        kExtra = Config.Bind("Keys", "ShowExtras", KeyCode.F7, "Also show benches, rosaries and other extras").Value;
+        kDiag = Config.Bind("Keys", "Diagnostics", KeyCode.F8, "Write a diagnostic to Player.log").Value;
+        kList = Config.Bind("Keys", "PendingList", KeyCode.F9, "Open / close the panel with what you lack").Value;
+        kUnmapped = Config.Bind("Keys", "ShowUnmapped", KeyCode.F10, "Also show what you lack in rooms not on your map yet").Value;
         // The save slots show the completion % only once Farsight is built in Bellhart (SaveStats.UnlockedCompletionRate):
         // show it always (the mod recounts it while you play, so the saved value is current).
         try
@@ -109,10 +117,10 @@ public class Silksong100Map : BaseUnityPlugin
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F6)) { show = !show; if (root) root.SetActive(show); }
-        if (Input.GetKeyDown(KeyCode.F7)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
-        if (Input.GetKeyDown(KeyCode.F8)) Diag();
-        if (Input.GetKeyDown(KeyCode.F9)) showList = !showList;
+        if (Input.GetKeyDown(kShow)) { show = !show; if (root) root.SetActive(show); }
+        if (Input.GetKeyDown(kExtra)) { showExtra = !showExtra; if (root) Destroy(root); root = null; }
+        if (Input.GetKeyDown(kDiag)) Diag();
+        if (Input.GetKeyDown(kList)) showList = !showList;
         // the game hides the cursor, so the panel scrolls with the wheel anywhere or PgUp / PgDn (GUI clamps the range)
         if (showList)
         {
@@ -120,7 +128,7 @@ public class Silksong100Map : BaseUnityPlugin
             scroll.y = Mathf.Max(0, scroll.y - Input.mouseScrollDelta.y * page / 4
                 + (Input.GetKeyDown(KeyCode.PageDown) ? page : 0) - (Input.GetKeyDown(KeyCode.PageUp) ? page : 0));
         }
-        if (Input.GetKeyDown(KeyCode.F10)) { showUnmapped = !showUnmapped; nextRefresh = 0; }
+        if (Input.GetKeyDown(kUnmapped)) { showUnmapped = !showUnmapped; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
         if (map == null && Time.unscaledTime > nextSearch)
@@ -202,6 +210,12 @@ public class Silksong100Map : BaseUnityPlugin
 
     void Build()
     {
+        // The Sea of Sorrow patch left the High Halls rooms (Hang_*) in Cogwork Core's map folder: the High Halls quick map
+        // came out empty and the compass showed Hornet in Cogwork Core. Put them back where they were.
+        Transform cog = map.transform.Find("Cog"), hang = map.transform.Find("Hang");
+        if (cog != null && hang != null)
+            for (int i = cog.childCount - 1; i >= 0; i--)
+                if (cog.GetChild(i).name.StartsWith("Hang_")) cog.GetChild(i).SetParent(hang, true);
         // Use the room sprites' layer/sorting so the map camera renders our markers on top of them.
         SpriteRenderer roomSr = map.GetComponentInChildren<SpriteRenderer>(true);
         root = new GameObject("Silksong100Map Markers");
@@ -401,7 +415,7 @@ public class Silksong100Map : BaseUnityPlugin
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>\n<size=" + (style.fontSize * 4 / 5) + "><i>" +
-                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")) + " · PgUp / PgDn</i></size>" +
+                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")).Replace("F10", kUnmapped.ToString()) + " · PgUp / PgDn</i></size>" +
                         (percent >= 0 ? "\n<b>" + T("progress", "{p}").Replace("{p}", Mathf.FloorToInt(percent) + "%") + "</b>" : ""), style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)

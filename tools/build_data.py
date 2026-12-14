@@ -32,7 +32,10 @@ GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"], "abili
            ("belltown_basement", "Bone Beast NPC", [17.73, 95.22], "UnlockedFastTravelTeleport", ["bellEater"], "melody", None, "Llamada bestial"),
            ("cog_09", "puzzle cylinders", [29.86, 68.62], "HasMelodyArchitect", [], "melody", None, "Melodía de la Arquitecta"),
            ("hang_12", "Last Conductor NPC", [12.17, 8.1], "HasMelodyConductor", [], "melody", None, "Melodía del Director"),
-           ("library_08", "Librarian", [29.49, 11.73], "HasMelodyLibrarian", [], "melody", None, "Melodía de la Guardiana")]
+           ("library_08", "Librarian", [29.49, 11.73], "HasMelodyLibrarian", [], "melody", None, "Melodía de la Guardiana"),
+           # Saltservant Scratch (Saltbreak Manor, lower room) gives the Linecaster, and the memento once every reelbug is caught
+           ("bay_mansion_interior", "Bay Mansion Attendant", [361.08, 42.62], None, [], "tool", "Linecaster", "Linecaster"),
+           ("bay_mansion_interior", "Reelbug Board Groups", [355.73, 50.44], None, ["reward"], "memento", "Reelbug Memento", "Reelbug Memento")]
 # Weaver shrine "Ability" enum (GlobalEnums.WeaverSpireAbility) read from each scene's FSM -> PlayerData bool + icon item.
 SHRINE = {"mosstown_02": ("hasNeedleThrow", "Silk Spear"), "bone_east_05": ("hasDash", None), "greymoor_22": ("hasThreadSphere", "Thread Sphere"),
           "shellwood_10": ("hasWalljump", None), "crawl_05": ("hasSilkCharge", "Silk Charge"), "under_18": ("hasHarpoonDash", None),

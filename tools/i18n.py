@@ -39,7 +39,8 @@ ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKI
         "HasMelodyLibrarian": "Quests/SQ_MELODY_LIBRARIAN_NAME", "hasSilkBomb": "UI/INV_NAME_SKILL_SILKBOMB", "hasSilkBossNeedle": "UI/INV_NAME_SKILL_SILKBOSS_NEEDLE"}
 CAT_NAME = {"bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
             "spool": "UI/INV_NAME_SPOOL_PIECE_HALF", "silkheart": "Prompts/MEMORY_MSG_TITLE_SILKHEART"}
-NAMEKEY = {"Dead Mans Purse": "Tools/DEAD_MANS_PURSE_NAME", "Pimpilo": "Tools/PIMPILO_NAME", "Cogwork Flier": "Tools/COGWORK_FLIER_NAME", "Tool Pouch Pickup": "UI/INV_NAME_TOOLPOUCH"}  # no icon of their own in icons.json
+NAMEKEY = {"Dead Mans Purse": "Tools/DEAD_MANS_PURSE_NAME", "Pimpilo": "Tools/PIMPILO_NAME", "Cogwork Flier": "Tools/COGWORK_FLIER_NAME", "Tool Pouch Pickup": "UI/INV_NAME_TOOLPOUCH",
+           "Linecaster": "Bay/BAY_LINECASTER_NAME", "Reelbug Memento": "Bay/INV_NAME_MEMENTO_REELBUG"}  # no icon of their own in icons.json
 CAT_ONE = {"rosary": "one.rosary", "craftmetal": "one.craft", "flea": "one.flea", "crest": "one.crest", "ability": "one.ability"}
 ABIL_IMG = {"hasDash": "Ability Sprint", "hasWalljump": "Ability Wall Jump", "hasHarpoonDash": "Ability Harpoon Dash", "hasSuperJump": "Ability Super Jump", "hasNeedolin": "Ability Needolin", "hasDoubleJump": "Ability Faydown Cloak", "hasBrolly": "Ability Drifters Cloak", "hasChargeSlash": "Ability Needle Strike",
             "HasBoundCrestUpgrader": "Melody Sylphsong", "hasNeedolinMemoryPowerup": "Melody Elegy", "UnlockedFastTravelTeleport": "Melody Beastling Call",

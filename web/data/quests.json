@@ -1427,5 +1427,35 @@
 "items": [
 "bay_cave_11:Collectable Item Pickup Return"
 ]
+},
+{
+"id": "Courier Delivery Bay",
+"name": "Bay/QUEST_COURIER_BAY_NAME",
+"giver": "Bay/QUEST_COURIER_BAY_LOC",
+"type": "Quests/TYPE_COURIER_TITLE",
+"desc": "Bay/QUEST_COURIER_BAY_DESC",
+"targets": [],
+"reward": {
+"nk": "UI/INV_NAME_COIN"
+},
+"steps": [
+"Courier Delivery Bay"
+],
+"act": "2",
+"items": []
+},
+{
+"id": "Obtain Lightning Shield",
+"name": "Bay/QUEST_OBTAIN_LIGHTNING_SHIELD_NAME",
+"giver": null,
+"type": "Quests/TYPE_WAYFARER_1_TITLE",
+"desc": "Bay/QUEST_OBTAIN_LIGHTNING_SHIELD_DESC",
+"targets": [],
+"reward": null,
+"steps": [
+"Obtain Lightning Shield"
+],
+"act": "2",
+"items": []
 }
 ]

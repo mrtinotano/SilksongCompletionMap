@@ -79,6 +79,8 @@ bench	32.104	0.509	Banco							Undersea	Bay_Island_Twins
 rosary	33.190	2.485	Rosary Set Large	Bay_Mansion	Collectable Item Pickup		Rosary_Set_Large			Undersea	Bay_Mansion
 bench	32.098	0.529	Banco							Undersea	Bay_Mansion
 relic	34.201	-0.184	Seal Chit Bay Mansion Basement	Bay_Mansion_Basement	Collectable Item Pickup		Seal Chit Bay Mansion Basement	item		Undersea	Bay_Mansion_Basement
+tool	33.319	1.133	Linecaster				Linecaster	item		Undersea	Bay_Mansion_Interior
+memento	33.228	1.264	Reelbug Memento				Reelbug Memento	item	Recompensa de un evento o personaje	Undersea	Bay_Mansion_Interior
 bench	33.318	1.546	Banco							Undersea	Bay_Mansion_Interior_top
 misc	34.099	1.843	Mansion Locket	Bay_Mansion_Interior_top	Collectable Item Pickup (1)		Mansion Locket			Undersea	Bay_Mansion_Interior_top
 bench	34.803	0.361	Banco							Undersea	Bay_Raft

@@ -1809,6 +1809,48 @@
 "img": "Seal Chit Bay Mansion Basement"
 },
 {
+"id": "bay_mansion_interior:Bay Mansion Attendant",
+"cat": "tool",
+"name": "Linecaster",
+"scene": "Bay_Mansion_Interior",
+"room": "Bay_Mansion_Interior",
+"area": "Undersea",
+"u": 0.8597,
+"v": 0.6765,
+"x": -360.729,
+"y": 67.889,
+"key": null,
+"pd": null,
+"icon": "Linecaster",
+"check": "item",
+"req": [],
+"hint": [],
+"nk": "Bay/BAY_LINECASTER_NAME",
+"img": null
+},
+{
+"id": "bay_mansion_interior:Reelbug Board Groups",
+"cat": "memento",
+"name": "Reelbug Memento",
+"scene": "Bay_Mansion_Interior",
+"room": "Bay_Mansion_Interior",
+"area": "Undersea",
+"u": 0.847,
+"v": 0.8006,
+"x": -360.82,
+"y": 68.02,
+"key": null,
+"pd": null,
+"icon": "Reelbug Memento",
+"check": "item",
+"req": [],
+"hint": [
+"reward"
+],
+"nk": "Bay/INV_NAME_MEMENTO_REELBUG",
+"img": null
+},
+{
 "id": "bay_mansion_interior_top:RestBench",
 "cat": "bench",
 "name": "Banco",
