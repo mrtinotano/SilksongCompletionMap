@@ -2,6 +2,7 @@
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
 // F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
 // F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
+// Fishing spots show once you have the Linecaster, until you have caught every reelbug they give.
 // The keys can be changed in BepInEx/config/mrtinotano.silksong100map.cfg.
 using System.Collections.Generic;
 using System.Globalization;
@@ -11,7 +12,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.3")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.7.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -19,6 +20,7 @@ public class Silksong100Map : BaseUnityPlugin
         public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id, room;
         public int idx;
         public Vector2 pos;
+        public string[][] fish;  // fishing spot: reelbug item, % chance, lure needed (1 lava, 2 lifeblood, 0 none)
         public GameObject marker;
     }
 
@@ -28,7 +30,7 @@ public class Silksong100Map : BaseUnityPlugin
         {"mask", Hex(0xff5d73)}, {"spool", Hex(0xf0e6ff)}, {"flea", Hex(0xffb347)}, {"tool", Hex(0x4fc3f7)},
         {"crest", Hex(0xc792ea)}, {"ability", Hex(0xffd54f)}, {"melody", Hex(0x7fdbff)}, {"silkheart", Hex(0xe53935)}, {"locket", Hex(0x80cbc4)},
         {"relic", Hex(0xa1887f)}, {"memento", Hex(0xf48fb1)}, {"map", Hex(0xaed581)}, {"craftmetal", Hex(0x90a4ae)},
-        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)}, {"lock", Hex(0xffd740)},
+        {"paleoil", Hex(0xfff59d)}, {"key", Hex(0xffcc80)}, {"gate", Hex(0x26c6da)}, {"lock", Hex(0xffd740)}, {"fish", Hex(0x4db6ac)},
     };
     // gate ring colour by ability, so the Clawline, Needolin and Drifter's Cloak (similar icons) tell apart
     static readonly Dictionary<string, Color> GateColors = new Dictionary<string, Color> {
@@ -84,7 +86,8 @@ public class Silksong100Map : BaseUnityPlugin
             items.Add(new Item {
                 cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
                 area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", id = items.Count.ToString(), idx = items.Count,
-                pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture))
+                pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture)),
+                fish = p[8].StartsWith("fish:") ? System.Array.ConvertAll(p[8].Substring(5).Split(','), f => f.Split('=')) : null
             });
         }
         foreach (string line in File.ReadAllLines(Path.Combine(Path.GetDirectoryName(path), "areas.tsv")))
@@ -166,6 +169,7 @@ public class Silksong100Map : BaseUnityPlugin
     // On the map only while you lack it and its room is on your map (F10: any room).
     bool Pending(Item it)
     {
+        if (it.fish != null && !Owned("Linecaster")) return false;
         return !Collected(it) && (showUnmapped || string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
     }
 
@@ -298,6 +302,11 @@ public class Silksong100Map : BaseUnityPlugin
         // a weaver door saves nothing when opened, and having Needolin is just when you need to find them: hide once the room behind was visited
         if (it.cat == "gate" && it.pd == "hasNeedolin")
             return it.check != null && it.check.StartsWith("visited:") && visited != null && visited.Contains(it.check.Substring(8));
+        if (it.fish != null)
+        {
+            foreach (string[] f in it.fish) if (!Owned(f[0])) return false;
+            return true;
+        }
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
         if (!string.IsNullOrEmpty(it.keyId))
         {
@@ -326,6 +335,12 @@ public class Silksong100Map : BaseUnityPlugin
         return false;
     }
 
+    bool Owned(string name)
+    {
+        SavedItem s;
+        return savedItems != null && savedItems.TryGetValue(name, out s) && ItemOwned(s);
+    }
+
     static bool ItemOwned(SavedItem s)
     {
         try
@@ -335,6 +350,7 @@ public class Silksong100Map : BaseUnityPlugin
             // relics and handed-in mementos keep their own save data; SavedItem.GetSavedAmount() is not implemented for relics (logs an error)
             var relic = s as CollectableRelic; if (relic != null) return relic.SavedData.IsCollected || relic.SavedData.IsDeposited;
             if (s is CollectableItemMemento && PlayerData.instance.MementosDeposited.GetData(s.name).IsDeposited) return true;
+            if (s is CollectableItemReelbug && PlayerData.instance.ReelbugsDeposited.GetData(s.name).IsDeposited) return true;  // pinned on the reelbug board
             return (s is CollectableItem || s is PlayerDataCollectable) && s.GetSavedAmount() > 0;
         }
         catch { }
@@ -399,12 +415,12 @@ public class Silksong100Map : BaseUnityPlugin
             panel = new GUIStyle(GUI.skin.box) { padding = new RectOffset(14, 14, 12, 12) };
             panel.normal.background = tex;
         }
+        if (savedItems == null) LoadSavedItems();  // the map may not have been opened yet
         var pending = new List<Item>();
         foreach (Item it in items)
             // ability gates ("gate") are map hints, not something you lack for 100%
             if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.cat != "gate" && it.cat != "lock" && it.area == area && Pending(it)) pending.Add(it);
 
-        if (savedItems == null) LoadSavedItems();  // the map may not have been opened yet
         var shop = new List<Buy>();
         foreach (Buy b in buys) if (System.Array.IndexOf(b.areas, area) >= 0 && !Bought(b)) shop.Add(b);
 
@@ -416,6 +432,13 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (Item it in pending)
         {
             string hint = T("h" + it.id, it.hint);
+            if (it.fish != null)  // the reelbugs this spot gives that you have not caught yet, with their chance and lure
+            {
+                var left = new List<string>();
+                foreach (string[] f in it.fish)
+                    if (!Owned(f[0])) left.Add(T("rb:" + f[0], f[0]) + " (" + f[1] + "%" + (f[2] != "0" ? ", " + T("lure" + f[2], "") : "") + ")");
+                hint = string.Join(", ", left.ToArray()) + (hint.Length > 0 ? "\n    <i>" + hint + "</i>" : "");
+            }
             GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) +
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }

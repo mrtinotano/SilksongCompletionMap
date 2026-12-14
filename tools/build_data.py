@@ -247,6 +247,41 @@ BEHIND = {"Abyss_05": "Abyss_08", "Bone_East_14b": "Bone_East_Weavehome", "Crawl
 for i in out:
     if i["cat"] == "gate" and i["pd"] == "hasNeedolin" and i["scene"] in BEHIND: i["check"] = "visited:" + BEHIND[i["scene"]]
 out = [i for i in out if i["id"] not in ("bone_10:Collectable Item Pickup Locket", "peak_10:gate:hasNeedolin")]  # peak_10: inactive song gate (Song_Gate_set off), not in the wiki
+# Fishing spots (fishing.py): one marker per room and catch list, on the water's surface. Not part of the 100%; "fish" = each
+# reelbug the spot can give: [item, % chance, lure needed (1 lava, 2 lifeblood, 0 none)]. Lava pools need the Lava Lure.
+F = json.load(open(os.path.join(RAW, "fishing.json")))
+FG, FB, FI = F["groups"], F["bugs"], F["items"]
+
+
+def catches(e):
+    out = {}
+    for gid, share in ((e["group"], 1 - (e["chance"] if e["persist"] else 0)), (e["persist"], e["chance"])):
+        g = FG.get(str(gid))
+        if not g or not share or g["name"].startswith("Test"): continue
+        lava = g["name"].startswith("Lava")
+        tot = sum(p for p, _ in g["bugs"]) or 1
+        for p, b in g["bugs"]:
+            if b in FB and FB[b]["item"] in FI:
+                n = FI[FB[b]["item"]]["name"]; o = out.setdefault(n, [n, 0, 1 if lava else max(FB[b]["lure"], 0)])
+                o[1] += 100 * share * p / tot
+    return sorted(([n, max(1, round(p)), l] for n, p, l in out.values()), key=lambda c: -c[1])
+
+
+for scene, spots in sorted(F["spots"].items()):
+    base = scene
+    while not room_for(base)[0] and "_" in base: base = base.rsplit("_", 1)[0]
+    room, b = room_for(base); sv = scenes.get(scene)
+    if not room or not sv or not sv["size"] or not sv["size"][0]: continue
+    for e in spots:
+        c = catches(e)
+        if not c or any(i["cat"] == "fish" and i["room"] == room and i["fish"] == c for i in out): continue
+        u, v = e["pos"][0] / sv["size"][0], (e["pos"][1] + e["h"] / 2) / sv["size"][1]
+        u, v = min(max(u, 0), 1), min(max(v, 0), 1)
+        region = F["regions"].get(FI[next(k for k, x in FI.items() if x["name"] == c[0][0])]["region"], {}).get("hint")
+        out.append({"id": f"{scene}:fish:{len([i for i in out if i['cat'] == 'fish' and i['scene'] == sv['scene']])}", "cat": "fish", "name": "Reelbugs",
+                    "scene": sv["scene"], "room": room, "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4),
+                    "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3), "key": None, "pd": None, "icon": c[0][0],
+                    "check": "fish:" + ",".join(f"{n}={p}={l}" for n, p, l in c), "req": [], "hint": [], "fish": c, "region": region})
 # two pickups can share a scene and object name (Weavenest Cindril): the later ones get "#2"... so saved progress stays apart
 seen = {}
 for i in out:

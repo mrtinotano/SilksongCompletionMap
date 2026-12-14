@@ -37,7 +37,7 @@ ABIL = {"hasNeedleThrow": "UI/INV_NAME_SKILL_THROW", "hasDash": "UI/INV_NAME_SKI
         "hasNeedolinMemoryPowerup": "UI/INV_NAME_SKILL_MEMORY_MELODY", "UnlockedFastTravelTeleport": "UI/INV_NAME_SKILL_BELLBEAST_MELODY",
         "HasMelodyArchitect": "Quests/SQ_MELODY_ARCHITECT_NAME", "HasMelodyConductor": "Quests/SQ_MELODY_CONDUCTOR_NAME",
         "HasMelodyLibrarian": "Quests/SQ_MELODY_LIBRARIAN_NAME", "hasSilkBomb": "UI/INV_NAME_SKILL_SILKBOMB", "hasSilkBossNeedle": "UI/INV_NAME_SKILL_SILKBOSS_NEEDLE"}
-CAT_NAME = {"bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
+CAT_NAME = {"fish": "Bay/COLLECTION_HEADING_REELBUGS", "bench": "UI/KEY_BENCH", "bellway": "UI/KEY_BELLWAY", "mapper": "Titles/MAPPER_MAIN", "mask": "UI/INV_NAME_HEART_PIECE_1",
             "spool": "UI/INV_NAME_SPOOL_PIECE_HALF", "silkheart": "Prompts/MEMORY_MSG_TITLE_SILKHEART"}
 NAMEKEY = {"Dead Mans Purse": "Tools/DEAD_MANS_PURSE_NAME", "Pimpilo": "Tools/PIMPILO_NAME", "Cogwork Flier": "Tools/COGWORK_FLIER_NAME", "Tool Pouch Pickup": "UI/INV_NAME_TOOLPOUCH",
            "Linecaster": "Bay/BAY_LINECASTER_NAME", "Reelbug Memento": "Bay/INV_NAME_MEMENTO_REELBUG"}  # no icon of their own in icons.json
@@ -55,6 +55,9 @@ for i in items:
     i["nk"] = (NAMEKEY.get(ic) or (icons.get(ic) or {}).get("name") or ABIL.get(i["pd"]) or ("Journal/NAME_GIANT_FLEA" if i["pd"] == "uncagedGiantFlea" else None)
                or next((q["name"] for q in quests if q["id"] == i.get("quest")), None) or CAT_NAME.get(i["cat"]) or "ui:" + CAT_ONE.get(i["cat"], "cat." + i["cat"]))
     i["img"] = ic if ic in ICONS else ABIL_IMG.get(i["pd"]) or CAT_IMG.get(i["cat"])
+    if i["cat"] == "fish":  # a fishing spot: named as the category; each reelbug it gives with its own name and icon
+        i["nk"] = CAT_NAME["fish"]
+        i["fish"] = [{"item": n, "nk": icons[n]["name"], "img": n if n in ICONS else None, "pct": p, "lure": l} for n, p, l in i["fish"]]
 for s in shops:
     s["nk"] = (icons.get(s["shopItem"]) or {}).get("name") or (icons.get(s["item"]) or {}).get("name")
     s["img"] = next((n for n in (s["item"], s["shopItem"]) if n in ICONS), None)
@@ -101,13 +104,15 @@ WISH = json.load(open(os.path.join(HERE, "wishes.json"), encoding="utf-8"))  # w
 HOWN.update(WISH.pop("_names"))
 assert set(HOW) <= {i["id"] for i in items}, set(HOW) - {i["id"] for i in items}
 keys = ({i["nk"] for i in items} | {s["nk"] for s in shops if s["nk"]} | {q[k] for q in quests for k in ("name", "giver", "type", "desc") if q[k]}
-        | {t["nk"] for q in quests for t in q["targets"] + [q["reward"] or {}] if t.get("nk")})
+        | {t["nk"] for q in quests for t in q["targets"] + [q["reward"] or {}] if t.get("nk")}
+        | {f["nk"] for i in items for f in i.get("fish", [])} | {"Bay/" + i["region"] for i in items if i.get("region")})
 os.makedirs(os.path.join(D, "i18n"), exist_ok=True)
 out = {}
 for lang, u in ui.items():
     L = loc[lang]; get = lambda k: L.get(k.split("/")[0], {}).get(k.split("/")[1])
     u = dict(u, **{"cat.mapper": get("Titles/MAPPER_MAIN"), "cat.bellway": get("UI/KEY_BELLWAY"), "reward": get("Quests/UI_BOARD_REWARD_TITLE"),
-                   "act.steel": get("MainMenu/MODE_STEEL")}, **{f"act.{n}": get(f"General/ACT_{n}_SUPER") for n in "123"})
+                   "act.steel": get("MainMenu/MODE_STEEL"),
+                   "cat.fish": get(CAT_NAME["fish"]), "lure.1": get("Bay/INV_NAME_LAVA_LURE"), "lure.2": get("Bay/INV_NAME_LOCKET_LURE")}, **{f"act.{n}": get(f"General/ACT_{n}_SUPER") for n in "123"})
     title = lambda k: " ".join(filter(None, (get(f"Titles/{k}_{p}") for p in ("SUPER", "MAIN", "SUB"))))
     vendors = {v: title(k) for v, k in VENDOR.items()}
     nm = lambda k: title(k[7:]) if k.startswith("vendor:") else get(k)
@@ -149,7 +154,7 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         rows += [("z" + a, d["zones"][k]) for a, k in area_key.items()]
         for n, i in enumerate(items):
             rows += [(f"n{n}", T[i["nk"][3:]] if i["nk"].startswith("ui:") else d["names"][i["nk"]]),
-                     (f"h{n}", " · ".join(dict.fromkeys([d["how"].get(i["id"])] * (i["id"] in d["how"]) + [T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
+                     (f"h{n}", d["names"].get("Bay/" + str(i.get("region")), "") if i["cat"] == "fish" else " · ".join(dict.fromkeys([d["how"].get(i["id"])] * (i["id"] in d["how"]) + [T["hint." + h] for h in i["hint"]] + [cond(c) for c in i["req"]])))]
         # q<i> / qh<i> = name / tip and reward of wish i of quests.json
         for n, q in enumerate(quests):
             r = q["reward"] and d["names"].get(q["reward"]["nk"])
@@ -157,7 +162,8 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         # s<i> = name · vendor · cost of buyable 100% item i (same order as the "*\tsh<i>" rows below)
         rows += [(f"s{n}", f"{d['names'].get(e['nk']) or e['item']} · {d['vendors'][e['vendor']]} · {e['cost']} {T['cat.rosary'] if lang == 'DE' else T['cat.rosary'].lower()}") for n, e in enumerate(buy)]
         rows += [(f"sn{n}", " · ".join(cond(c) for c in e["need"])) for n, e in enumerate(buy) if e["need"]]  # shown while not yet in the shop
-        rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"]), ("kofi", T["mod.kofi"])]
+        rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"]), ("kofi", T["mod.kofi"]), ("lure1", T["lure.1"]), ("lure2", T["lure.2"])]
+        rows += [("rb:" + n, d["names"][k]) for n, k in sorted({(f["item"], f["nk"]) for i in items for f in i.get("fish", [])})]  # reelbug names, for the F9 panel
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])

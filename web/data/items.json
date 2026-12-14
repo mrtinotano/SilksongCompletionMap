@@ -12888,5 +12888,7755 @@
 "hint": [],
 "nk": "UI/INV_NAME_SLAB_KEY_A",
 "img": "Slab Key A"
+},
+{
+"id": "abyss_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Abyss_03",
+"room": "Abyss_03",
+"area": "Abyss",
+"u": 0.057,
+"v": 0.7161,
+"x": -387.434,
+"y": 49.534,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "abyss_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Abyss_09",
+"room": "Abyss_09",
+"area": "Abyss",
+"u": 0.9753,
+"v": 0.6106,
+"x": -391.19,
+"y": 59.751,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "aqueduct_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_01",
+"room": "Aqueduct_01",
+"area": "Aqueduct",
+"u": 0.6774,
+"v": 0.0343,
+"x": -379.816,
+"y": 75.32,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 12,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "aqueduct_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_03",
+"room": "Aqueduct_03",
+"area": "Aqueduct",
+"u": 0.5153,
+"v": 0.0327,
+"x": -375.642,
+"y": 73.978,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 33,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 13,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "aqueduct_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_04",
+"room": "Aqueduct_04",
+"area": "Aqueduct",
+"u": 0.3021,
+"v": 0.116,
+"x": -380.408,
+"y": 73.881,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 33,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 13,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "aqueduct_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_05",
+"room": "Aqueduct_05",
+"area": "Aqueduct",
+"u": 0.0801,
+"v": 0.0491,
+"x": -373.256,
+"y": 73.975,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 12,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "aqueduct_05:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_05",
+"room": "Aqueduct_05",
+"area": "Aqueduct",
+"u": 0.7788,
+"v": 0.0408,
+"x": -369.421,
+"y": 73.961,
+"key": null,
+"pd": null,
+"icon": "Reelbug White Flit",
+"check": "fish:Reelbug White Flit=45=0,Reelbug Redwing=23=0,Reelbug Long Kite=23=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug White Flit",
+"nk": "Bay/INV_NAME_RB_WHITEFLIT",
+"img": "Reelbug White Flit",
+"pct": 45,
+"lure": 0
+},
+{
+"item": "Reelbug Redwing",
+"nk": "Bay/INV_NAME_RB_REDWING",
+"img": "Reelbug Redwing",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Long Kite",
+"nk": "Bay/INV_NAME_RB_LONGKITE",
+"img": "Reelbug Long Kite",
+"pct": 23,
+"lure": 0
+}
+],
+"region": "RB_HINT_WHITELAKE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug White Flit"
+},
+{
+"id": "aqueduct_06:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_06",
+"room": "Aqueduct_06",
+"area": "Aqueduct",
+"u": 0.8029,
+"v": 0.0302,
+"x": -374.962,
+"y": 74.671,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 12,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "aqueduct_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Aqueduct_08",
+"room": "Aqueduct_08",
+"area": "Aqueduct",
+"u": 0.3633,
+"v": 0.02,
+"x": -377.554,
+"y": 74.618,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Spit Larva",
+"check": "fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Spit Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"img": "Reelbug Mosquito Spit Larva",
+"pct": 33,
+"lure": 0
+},
+{
+"item": "Reelbug Gourd",
+"nk": "Bay/INV_NAME_RB_GOURD",
+"img": "Reelbug Gourd",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 13,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_AQUEDUCT",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Spit Larva"
+},
+{
+"id": "arborium_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Arborium_05",
+"room": "Arborium_05",
+"area": "Arborium",
+"u": 0.1711,
+"v": 0.1707,
+"x": -388.478,
+"y": 76.265,
+"key": null,
+"pd": null,
+"icon": "Reelbug Pondskater",
+"check": "fish:Reelbug Pondskater=35=0,Reelbug Stick Insect=22=0,Reelbug Scuttler=17=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 17,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Pondskater"
+},
+{
+"id": "arborium_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Arborium_09",
+"room": "Arborium_09",
+"area": "Arborium",
+"u": 0.7703,
+"v": 0.6947,
+"x": -389.631,
+"y": 76.448,
+"key": null,
+"pd": null,
+"icon": "Reelbug Cloverleaf",
+"check": "fish:Reelbug Cloverleaf=48=0,Reelbug Dragonfly=24=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Cloverleaf",
+"nk": "Bay/INV_NAME_RB_CLOVERLEAF",
+"img": "Reelbug Cloverleaf",
+"pct": 48,
+"lure": 0
+},
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 24,
+"lure": 0
+}
+],
+"region": "RB_HINT_VERDANIA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Cloverleaf"
+},
+{
+"id": "bay_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_01",
+"room": "Bay_01",
+"area": "Pharloom_Bay",
+"u": 0,
+"v": 0.0489,
+"x": -372.228,
+"y": 67.187,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sea Slug",
+"check": "fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 38,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sea Slug"
+},
+{
+"id": "bay_01:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_01",
+"room": "Bay_01",
+"area": "Pharloom_Bay",
+"u": 1,
+"v": 0.0489,
+"x": -367.337,
+"y": 67.187,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sea Slug",
+"check": "fish:Reelbug Sea Slug=32=0,Reelbug Prawn Baby=32=0,Reelbug Sea Crab=16=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Crab",
+"nk": "Bay/INV_NAME_RB_SEA_CRAB",
+"img": "Reelbug Sea Crab",
+"pct": 16,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sea Slug"
+},
+{
+"id": "bay_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_03",
+"room": "Bay_03",
+"area": "Pharloom_Bay",
+"u": 0.4538,
+"v": 0.1676,
+"x": -372.164,
+"y": 67.377,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sea Slug",
+"check": "fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 38,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sea Slug"
+},
+{
+"id": "bay_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_04",
+"room": "Bay_04",
+"area": "Pharloom_Bay",
+"u": 0.5182,
+"v": 0.212,
+"x": -374.85,
+"y": 68.225,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sea Slug",
+"check": "fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 38,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 38,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sea Slug"
+},
+{
+"id": "bay_04:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_04",
+"room": "Bay_04",
+"area": "Pharloom_Bay",
+"u": 0.0782,
+"v": 0.1212,
+"x": -377.09,
+"y": 68.186,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "bay_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_05",
+"room": "Bay_05",
+"area": "Aqueduct",
+"u": 0.5572,
+"v": 0.5648,
+"x": -367.128,
+"y": 73.241,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redwing",
+"check": "fish:Reelbug Redwing=40=0,Reelbug Long Kite=32=0,Reelbug White Flit=20=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redwing",
+"nk": "Bay/INV_NAME_RB_REDWING",
+"img": "Reelbug Redwing",
+"pct": 40,
+"lure": 0
+},
+{
+"item": "Reelbug Long Kite",
+"nk": "Bay/INV_NAME_RB_LONGKITE",
+"img": "Reelbug Long Kite",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug White Flit",
+"nk": "Bay/INV_NAME_RB_WHITEFLIT",
+"img": "Reelbug White Flit",
+"pct": 20,
+"lure": 0
+}
+],
+"region": "RB_HINT_WHITELAKE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redwing"
+},
+{
+"id": "bay_06:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_06",
+"room": "Bay_06",
+"area": "Pharloom_Bay",
+"u": 0.4631,
+"v": 0.0657,
+"x": -371.105,
+"y": 69.95,
+"key": null,
+"pd": null,
+"icon": "Reelbug Muckbaby",
+"check": "fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 26,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 13,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Muckbaby"
+},
+{
+"id": "bay_cave_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_01",
+"room": "Bay_Cave_01",
+"area": "Kelp_Forest",
+"u": 0.1269,
+"v": 0.447,
+"x": -361.923,
+"y": 67.614,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=22=0,Reelbug Worm=22=0,Reelbug Sea Slug=22=0,Reelbug Blue Jelly=11=2,Reelbug Deep Worm=7=2,Reelbug Kelp Jelly=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 11,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 7,
+"lure": 2
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_01:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_01",
+"room": "Bay_Cave_01",
+"area": "Kelp_Forest",
+"u": 0.6759,
+"v": 0.4268,
+"x": -360.688,
+"y": 67.603,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 10,
+"lure": 2
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 6,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_02",
+"room": "Bay_Cave_02",
+"area": "Kelp_Forest",
+"u": 0.5213,
+"v": 0.153,
+"x": -354.445,
+"y": 65.484,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 17,
+"lure": 2
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 14,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 8,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_03",
+"room": "Bay_Cave_03",
+"area": "Kelp_Forest",
+"u": 0.7363,
+"v": 0.0419,
+"x": -361.99,
+"y": 64.275,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 20,
+"lure": 2
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 10,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_04",
+"room": "Bay_Cave_04",
+"area": "Kelp_Forest",
+"u": 0.7859,
+"v": 0.0112,
+"x": -357.231,
+"y": 64.65,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 10,
+"lure": 2
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 6,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_05",
+"room": "Bay_Cave_05",
+"area": "Kelp_Forest",
+"u": 0.2635,
+"v": 0.3362,
+"x": -359.018,
+"y": 65.782,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 10,
+"lure": 2
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 6,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_06:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_06",
+"room": "Bay_Cave_06",
+"area": "Kelp_Forest",
+"u": 0.3891,
+"v": 0.0072,
+"x": -360.684,
+"y": 64.305,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 20,
+"lure": 2
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 10,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_07",
+"room": "Bay_Cave_07",
+"area": "Kelp_Forest",
+"u": 0.6906,
+"v": 0.0542,
+"x": -353.945,
+"y": 63.448,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 19,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 15,
+"lure": 2
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 9,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_08",
+"room": "Bay_Cave_08",
+"area": "Kelp_Forest",
+"u": 0.6957,
+"v": 0.2789,
+"x": -365.14,
+"y": 64.249,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 20,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 20,
+"lure": 2
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 10,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 10,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_10:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_10",
+"room": "Bay_Cave_10",
+"area": "Kelp_Forest",
+"u": 0.3185,
+"v": 0.0553,
+"x": -357.891,
+"y": 61.107,
+"key": null,
+"pd": null,
+"icon": "Reelbug Deep Fly",
+"check": "fish:Reelbug Deep Fly=36=0,Reelbug Grand Jelly=23=0,Reelbug Deep Worm=14=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Deep Fly",
+"nk": "Bay/INV_NAME_RB_DEEPFLY",
+"img": "Reelbug Deep Fly",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Grand Jelly",
+"nk": "Bay/INV_NAME_RB_JELLYGRAND",
+"img": "Reelbug Grand Jelly",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 14,
+"lure": 2
+}
+],
+"region": "RB_HINT_DEEPCAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Deep Fly"
+},
+{
+"id": "bay_cave_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_11",
+"room": "Bay_Cave_11",
+"area": "Kelp_Forest",
+"u": 0.3461,
+"v": 0.514,
+"x": -351.566,
+"y": 66.335,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 17,
+"lure": 2
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 14,
+"lure": 0
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 8,
+"lure": 2
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_12",
+"room": "Bay_Cave_12",
+"area": "Kelp_Forest",
+"u": 0.4106,
+"v": 0.0482,
+"x": -356.102,
+"y": 62.635,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 19,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 15,
+"lure": 2
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 9,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_cave_sub:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Cave_Sub",
+"room": "Bay_Cave_Sub",
+"area": "Kelp_Forest",
+"u": 0.1192,
+"v": 0.1678,
+"x": -360.069,
+"y": 64.52,
+"key": null,
+"pd": null,
+"icon": "Reelbug Seahorse",
+"check": "fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Seahorse",
+"nk": "Bay/INV_NAME_RB_SEAHORSE",
+"img": "Reelbug Seahorse",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Worm",
+"nk": "Bay/INV_NAME_RB_WORM",
+"img": "Reelbug Worm",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Jelly",
+"nk": "Bay/INV_NAME_RB_BLUEJELLY",
+"img": "Reelbug Blue Jelly",
+"pct": 19,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Worm",
+"nk": "Bay/INV_NAME_RB_DEEPWORM",
+"img": "Reelbug Deep Worm",
+"pct": 15,
+"lure": 2
+},
+{
+"item": "Reelbug Jelly",
+"nk": "Bay/INV_NAME_RB_JELLY",
+"img": "Reelbug Jelly",
+"pct": 9,
+"lure": 0
+},
+{
+"item": "Reelbug Kelp Jelly",
+"nk": "Bay/INV_NAME_RB_KELP_JELLY",
+"img": "Reelbug Kelp Jelly",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_KELPCAVES",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Seahorse"
+},
+{
+"id": "bay_fort_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Fort_01",
+"room": "Bay_Fort_01",
+"area": "Bay_Fort",
+"u": 0.5225,
+"v": 0.066,
+"x": -364.176,
+"y": 67.238,
+"key": null,
+"pd": null,
+"icon": "Reelbug Prawn Baby",
+"check": "fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 34,
+"lure": 0
+},
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 10,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Prawn Baby"
+},
+{
+"id": "bay_fort_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Fort_02",
+"room": "Bay_Fort_02",
+"area": "Bay_Fort",
+"u": 0.5122,
+"v": 0.0695,
+"x": -360.341,
+"y": 67.356,
+"key": null,
+"pd": null,
+"icon": "Reelbug Prawn Baby",
+"check": "fish:Reelbug Prawn Baby=40=0,Reelbug Sea Slug=20=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 40,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 20,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Prawn Baby"
+},
+{
+"id": "bay_fort_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Fort_07",
+"room": "Bay_Fort_07",
+"area": "Bay_Fort",
+"u": 0.3483,
+"v": 0.0519,
+"x": -355.972,
+"y": 67.23,
+"key": null,
+"pd": null,
+"icon": "Reelbug Prawn Baby",
+"check": "fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 34,
+"lure": 0
+},
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 10,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Prawn Baby"
+},
+{
+"id": "bay_island:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island",
+"room": "Bay_Island",
+"area": "BlueIsland",
+"u": 0.4556,
+"v": 0.0183,
+"x": -360.149,
+"y": 67.221,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=28=2,Reelbug Deep Jelly=24=2,Reelbug Blue Tock=14=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 28,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Jelly",
+"nk": "Bay/INV_NAME_RB_DEEPJELLY",
+"img": "Reelbug Deep Jelly",
+"pct": 24,
+"lure": 2
+},
+{
+"item": "Reelbug Blue Tock",
+"nk": "Bay/INV_NAME_RB_BLUETOCK",
+"img": "Reelbug Blue Tock",
+"pct": 14,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_island:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island",
+"room": "Bay_Island",
+"area": "BlueIsland",
+"u": 1,
+"v": 0.0183,
+"x": -354.47,
+"y": 67.221,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Tock",
+"check": "fish:Reelbug Blue Tock=36=2,Reelbug Blue Prawn=18=2,Reelbug Deep Jelly=11=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Tock",
+"nk": "Bay/INV_NAME_RB_BLUETOCK",
+"img": "Reelbug Blue Tock",
+"pct": 36,
+"lure": 2
+},
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 18,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Jelly",
+"nk": "Bay/INV_NAME_RB_DEEPJELLY",
+"img": "Reelbug Deep Jelly",
+"pct": 11,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Tock"
+},
+{
+"id": "bay_island:fish:2",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island",
+"room": "Bay_Island",
+"area": "BlueIsland",
+"u": 0,
+"v": 0.0183,
+"x": -364.903,
+"y": 67.221,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=33=2,Reelbug Blue Tock=20=2,Reelbug Deep Jelly=13=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 33,
+"lure": 2
+},
+{
+"item": "Reelbug Blue Tock",
+"nk": "Bay/INV_NAME_RB_BLUETOCK",
+"img": "Reelbug Blue Tock",
+"pct": 20,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Jelly",
+"nk": "Bay/INV_NAME_RB_DEEPJELLY",
+"img": "Reelbug Deep Jelly",
+"pct": 13,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_island_basement:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Basement",
+"room": "Bay_Island_Basement",
+"area": "BlueIsland",
+"u": 0.8683,
+"v": 0.0158,
+"x": -359.46,
+"y": 62.993,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 26,
+"lure": 2
+},
+{
+"item": "Reelbug Blue Tock",
+"nk": "Bay/INV_NAME_RB_BLUETOCK",
+"img": "Reelbug Blue Tock",
+"pct": 13,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Jelly",
+"nk": "Bay/INV_NAME_RB_DEEPJELLY",
+"img": "Reelbug Deep Jelly",
+"pct": 8,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_island_basement_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Basement_03",
+"room": "Bay_Island_Basement_03",
+"area": "BlueIsland",
+"u": 0,
+"v": 0.055,
+"x": -364.828,
+"y": 62.933,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 26,
+"lure": 2
+},
+{
+"item": "Reelbug Blue Tock",
+"nk": "Bay/INV_NAME_RB_BLUETOCK",
+"img": "Reelbug Blue Tock",
+"pct": 13,
+"lure": 2
+},
+{
+"item": "Reelbug Deep Jelly",
+"nk": "Bay/INV_NAME_RB_DEEPJELLY",
+"img": "Reelbug Deep Jelly",
+"pct": 8,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_island_clam:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Clam",
+"room": "Bay_Island_Clam",
+"area": "Undersea",
+"u": 0.3483,
+"v": 0.0145,
+"x": -362.917,
+"y": 67.237,
+"key": null,
+"pd": null,
+"icon": "Reelbug Urchin",
+"check": "fish:Reelbug Urchin=32=0,Reelbug Sea Crab=32=0,Reelbug Red Crab=16=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Urchin",
+"nk": "Bay/INV_NAME_RB_URCHIN",
+"img": "Reelbug Urchin",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Crab",
+"nk": "Bay/INV_NAME_RB_SEA_CRAB",
+"img": "Reelbug Sea Crab",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug Red Crab",
+"nk": "Bay/INV_NAME_RB_RED_CRAB",
+"img": "Reelbug Red Crab",
+"pct": 16,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Urchin"
+},
+{
+"id": "bay_island_pillars:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Pillars",
+"room": "Bay_Island_Pillars",
+"area": "Undersea",
+"u": 0.5672,
+"v": 0.0192,
+"x": -360.08,
+"y": 67.208,
+"key": null,
+"pd": null,
+"icon": "Reelbug Spindle",
+"check": "fish:Reelbug Spindle=25=0,Reelbug Cucumber=25=0,Reelbug Red Crab=25=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Spindle",
+"nk": "Bay/INV_NAME_RB_SPINDLE",
+"img": "Reelbug Spindle",
+"pct": 25,
+"lure": 0
+},
+{
+"item": "Reelbug Cucumber",
+"nk": "Bay/INV_NAME_RB_CUCUMBER",
+"img": "Reelbug Cucumber",
+"pct": 25,
+"lure": 0
+},
+{
+"item": "Reelbug Red Crab",
+"nk": "Bay/INV_NAME_RB_RED_CRAB",
+"img": "Reelbug Red Crab",
+"pct": 25,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Spindle"
+},
+{
+"id": "bay_island_tavern:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Tavern",
+"room": "Bay_Island_Tavern",
+"area": "Undersea",
+"u": 0.3483,
+"v": 0.0242,
+"x": -362.576,
+"y": 67.222,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sea Slug",
+"check": "fish:Reelbug Sea Slug=30=0,Reelbug Urchin=30=0,Reelbug Spindle=15=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Urchin",
+"nk": "Bay/INV_NAME_RB_URCHIN",
+"img": "Reelbug Urchin",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Spindle",
+"nk": "Bay/INV_NAME_RB_SPINDLE",
+"img": "Reelbug Spindle",
+"pct": 15,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sea Slug"
+},
+{
+"id": "bay_island_test:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Test",
+"room": "Bay_Island_Test",
+"area": "Undersea",
+"u": 0.4344,
+"v": 0.0242,
+"x": -358.642,
+"y": 67.182,
+"key": null,
+"pd": null,
+"icon": "Reelbug Hermit Basic",
+"check": "fish:Reelbug Hermit Basic=30=0,Reelbug Hermit Point=30=0,Reelbug Hermit Pod=19=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Hermit Basic",
+"nk": "Bay/INV_NAME_RB_HERMITBASIC",
+"img": "Reelbug Hermit Basic",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Point",
+"nk": "Bay/INV_NAME_RB_HERMITPOINT",
+"img": "Reelbug Hermit Point",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Pod",
+"nk": "Bay/INV_NAME_RB_HERMITPOD",
+"img": "Reelbug Hermit Pod",
+"pct": 19,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Hermit Basic"
+},
+{
+"id": "bay_island_test:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Test",
+"room": "Bay_Island_Test",
+"area": "Undersea",
+"u": 1,
+"v": 0.0242,
+"x": -349.314,
+"y": 67.182,
+"key": null,
+"pd": null,
+"icon": "Reelbug Hermit Point",
+"check": "fish:Reelbug Hermit Point=48=0,Reelbug Hermit Pod=24=0,Reelbug Hermit Basic=19=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Hermit Point",
+"nk": "Bay/INV_NAME_RB_HERMITPOINT",
+"img": "Reelbug Hermit Point",
+"pct": 48,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Pod",
+"nk": "Bay/INV_NAME_RB_HERMITPOD",
+"img": "Reelbug Hermit Pod",
+"pct": 24,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Basic",
+"nk": "Bay/INV_NAME_RB_HERMITBASIC",
+"img": "Reelbug Hermit Basic",
+"pct": 19,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Hermit Point"
+},
+{
+"id": "bay_island_test:fish:2",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Test",
+"room": "Bay_Island_Test",
+"area": "Undersea",
+"u": 0,
+"v": 0.0242,
+"x": -365.807,
+"y": 67.182,
+"key": null,
+"pd": null,
+"icon": "Reelbug Hermit Basic",
+"check": "fish:Reelbug Hermit Basic=53=0,Reelbug Hermit Point=21=0,Reelbug Hermit Pod=16=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Hermit Basic",
+"nk": "Bay/INV_NAME_RB_HERMITBASIC",
+"img": "Reelbug Hermit Basic",
+"pct": 53,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Point",
+"nk": "Bay/INV_NAME_RB_HERMITPOINT",
+"img": "Reelbug Hermit Point",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Hermit Pod",
+"nk": "Bay/INV_NAME_RB_HERMITPOD",
+"img": "Reelbug Hermit Pod",
+"pct": 16,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Hermit Basic"
+},
+{
+"id": "bay_island_twins:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Island_Twins",
+"room": "Bay_Island_Twins",
+"area": "Undersea",
+"u": 0.3483,
+"v": 0.0259,
+"x": -360.801,
+"y": 67.211,
+"key": null,
+"pd": null,
+"icon": "Reelbug Spindle",
+"check": "fish:Reelbug Spindle=28=0,Reelbug Sea Slug=22=0,Reelbug Prawn Baby=22=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Spindle",
+"nk": "Bay/INV_NAME_RB_SPINDLE",
+"img": "Reelbug Spindle",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 22,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Spindle"
+},
+{
+"id": "bay_mansion:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Mansion",
+"room": "Bay_Mansion",
+"area": "Undersea",
+"u": 0.3483,
+"v": 0.0242,
+"x": -364.137,
+"y": 67.224,
+"key": null,
+"pd": null,
+"icon": "Reelbug Flit",
+"check": "fish:Reelbug Flit=28=0,Reelbug Cucumber=28=0,Reelbug Prawn Baby=28=0,Reelbug Blue Prawn=4=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Cucumber",
+"nk": "Bay/INV_NAME_RB_CUCUMBER",
+"img": "Reelbug Cucumber",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 4,
+"lure": 2
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Flit"
+},
+{
+"id": "bay_mansion_basement:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Mansion_Basement",
+"room": "Bay_Mansion_Basement",
+"area": "Undersea",
+"u": 0.1937,
+"v": 0.2467,
+"x": -361.335,
+"y": 66.496,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=50=2",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 50,
+"lure": 2
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_open_sea:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Open_Sea",
+"room": "Bay_Fort_12",
+"area": "Bay_Fort",
+"u": 0.3483,
+"v": 0.0259,
+"x": -367.675,
+"y": 61.344,
+"key": null,
+"pd": null,
+"icon": "Reelbug Flit",
+"check": "fish:Reelbug Flit=100=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 100,
+"lure": 0
+}
+],
+"region": "RB_HINT_UNDERSEA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Flit"
+},
+{
+"id": "bay_raft:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Raft",
+"room": "Bay_Raft",
+"area": "Undersea",
+"u": 0.3483,
+"v": 0.0259,
+"x": -361.113,
+"y": 67.069,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=36=2,Reelbug Flit=21=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 36,
+"lure": 2
+},
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 21,
+"lure": 0
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bay_treasure_island:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bay_Treasure_Island",
+"room": "Bay_Fort_12",
+"area": "Bay_Fort",
+"u": 0.3483,
+"v": 0.2612,
+"x": -367.675,
+"y": 64.467,
+"key": null,
+"pd": null,
+"icon": "Reelbug Blue Prawn",
+"check": "fish:Reelbug Blue Prawn=29=2,Reelbug Red Crab=29=0,Reelbug Flit=6=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Blue Prawn",
+"nk": "Bay/INV_NAME_RB_BLUEPRAWN",
+"img": "Reelbug Blue Prawn",
+"pct": 29,
+"lure": 2
+},
+{
+"item": "Reelbug Red Crab",
+"nk": "Bay/INV_NAME_RB_RED_CRAB",
+"img": "Reelbug Red Crab",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Flit",
+"nk": "Bay/INV_NAME_RB_FLIT",
+"img": "Reelbug Flit",
+"pct": 6,
+"lure": 0
+}
+],
+"region": "RB_HINT_GAMORGA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Blue Prawn"
+},
+{
+"id": "bone_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_02",
+"room": "Bone_02",
+"area": "Bone",
+"u": 0.5187,
+"v": 0.0596,
+"x": -399.801,
+"y": 55.297,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 18,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 4,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "bone_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_09",
+"room": "Bone_09",
+"area": "Bone",
+"u": 0.5821,
+"v": 0.0111,
+"x": -394.656,
+"y": 55.24,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Worm",
+"check": "fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 22,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 22,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 8,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Worm"
+},
+{
+"id": "bone_16:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_16",
+"room": "Bone_16",
+"area": "Bone",
+"u": 0.5721,
+"v": 0.1023,
+"x": -397.256,
+"y": 55.339,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 18,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 4,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "bone_east_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_01",
+"room": "Bone_East_01",
+"area": "Dock",
+"u": 0.7702,
+"v": 0.0343,
+"x": -390.575,
+"y": 54.966,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 20,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 12,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 8,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 8,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "bone_east_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_02",
+"room": "Bone_East_02",
+"area": "Wilds",
+"u": 0.9972,
+"v": 0.032,
+"x": -384.716,
+"y": 54.994,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 6,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_02b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_02b",
+"room": "Bone_East_02b",
+"area": "Wilds",
+"u": 0.4781,
+"v": 0.0194,
+"x": -384.634,
+"y": 54.986,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 6,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_07",
+"room": "Bone_East_07",
+"area": "Wilds",
+"u": 0.8482,
+"v": 0.0211,
+"x": -381.276,
+"y": 54.139,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 6,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_08",
+"room": "Bone_East_08",
+"area": "Wilds",
+"u": 0.5327,
+"v": 0.08,
+"x": -379.846,
+"y": 54.083,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 5,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_09",
+"room": "Bone_East_09",
+"area": "Wilds",
+"u": 0.5401,
+"v": 0.0302,
+"x": -377.803,
+"y": 53.813,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 5,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_12",
+"room": "Bone_East_12",
+"area": "Dock",
+"u": 0.5281,
+"v": 0.0753,
+"x": -388.997,
+"y": 55.018,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 20,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 12,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 8,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 8,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "bone_east_14:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_14",
+"room": "Bone_East_14",
+"area": "Wilds",
+"u": 1,
+"v": 0.0617,
+"x": -374.709,
+"y": 53.864,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 5,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_14b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_14b",
+"room": "Bone_East_14b",
+"area": "Wilds",
+"u": 0.1539,
+"v": 0.0549,
+"x": -376.256,
+"y": 53.87,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Urchin",
+"check": "fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 24,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 5,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_FARFIELDS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Urchin"
+},
+{
+"id": "bone_east_14b:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_14b",
+"room": "Bone_East_14b",
+"area": "Wilds",
+"u": 1,
+"v": 0.0549,
+"x": -371.933,
+"y": 53.87,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Worm Tiny",
+"check": "fish:Reelbug Bone Worm Tiny=1=1,Reelbug Bone Urchin=1=1,Reelbug Rock=1=1,Reelbug Shardswimmer=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Worm Tiny"
+},
+{
+"id": "bone_east_lavachallenge:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bone_East_LavaChallenge",
+"room": "Bone_East_LavaChallenge",
+"area": "Wilds",
+"u": 1,
+"v": 0.0047,
+"x": -373.687,
+"y": 51.933,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "bonegrave:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Bonegrave",
+"room": "Bonegrave",
+"area": "Bonetown",
+"u": 0.8274,
+"v": 0.0487,
+"x": -411.622,
+"y": 55.107,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Worm Tiny",
+"check": "fish:Reelbug Bone Worm Tiny=1=0,Reelbug Moss=1=0,Reelbug Dragonfly=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Moss",
+"nk": "Bay/INV_NAME_RB_MOSS",
+"img": "Reelbug Moss",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Worm Tiny"
+},
+{
+"id": "crawl_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Crawl_02",
+"room": "Crawl_02",
+"area": "Crawl",
+"u": 0.1907,
+"v": 0.0049,
+"x": -410.96,
+"y": 56.994,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Worm Tiny",
+"check": "fish:Reelbug Bone Worm Tiny=30=0,Reelbug Moss=22=0,Reelbug Dragonfly=11=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Moss",
+"nk": "Bay/INV_NAME_RB_MOSS",
+"img": "Reelbug Moss",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 11,
+"lure": 0
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Worm Tiny"
+},
+{
+"id": "dock_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_02",
+"room": "Dock_02",
+"area": "Dock",
+"u": 0.9535,
+"v": 0.0148,
+"x": -386.234,
+"y": 52.897,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 26,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 21,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_02b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_02b",
+"room": "Dock_02b",
+"area": "Dock",
+"u": 0.6829,
+"v": 0.0075,
+"x": -385.117,
+"y": 52.843,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 26,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 21,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_03c:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_03c",
+"room": "Dock_03c",
+"area": "Dock",
+"u": 0.5801,
+"v": 0.0163,
+"x": -383.057,
+"y": 52.857,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 26,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 21,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_03d:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_03d",
+"room": "Dock_03d",
+"area": "Dock",
+"u": 0.8596,
+"v": 0.0191,
+"x": -383.112,
+"y": 52.967,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "dock_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_04",
+"room": "Dock_04",
+"area": "Dock",
+"u": 0.4647,
+"v": 0.0262,
+"x": -390.799,
+"y": 52.459,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 26,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 21,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_05",
+"room": "Dock_05",
+"area": "Dock",
+"u": 1,
+"v": 0.1811,
+"x": -389.926,
+"y": 55.438,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "dock_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_08",
+"room": "Dock_08",
+"area": "Dock",
+"u": 0.8641,
+"v": 0.0689,
+"x": -391.996,
+"y": 55.359,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "dock_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_09",
+"room": "Dock_09",
+"area": "Dock",
+"u": 0.6412,
+"v": 0.1463,
+"x": -388.654,
+"y": 52.777,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "dock_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_11",
+"room": "Dock_11",
+"area": "Dock",
+"u": 0.2837,
+"v": 0.0038,
+"x": -388.807,
+"y": 50.911,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_12",
+"room": "Dock_12",
+"area": "Dock",
+"u": 1,
+"v": 0.2628,
+"x": -386.306,
+"y": 51.721,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_13",
+"room": "Dock_13",
+"area": "Dock",
+"u": 0.786,
+"v": 0.0218,
+"x": -390.054,
+"y": 51.263,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_15:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_15",
+"room": "Dock_15",
+"area": "Dock",
+"u": 1,
+"v": 0.0397,
+"x": -389.488,
+"y": 51.781,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 29,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 14,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "dock_16:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dock_16",
+"room": "Dock_16",
+"area": "Dock",
+"u": 0.6261,
+"v": 0.09,
+"x": -392.675,
+"y": 54.657,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Worm",
+"check": "fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 22,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 22,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 8,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Worm"
+},
+{
+"id": "dust_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_02",
+"room": "Dust_02",
+"area": "Dust",
+"u": 0.2895,
+"v": 0.0092,
+"x": -383.307,
+"y": 63.193,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mucklip",
+"check": "fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 6,
+"lure": 0
+}
+],
+"region": "RB_HINT_SINNERSROAD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mucklip"
+},
+{
+"id": "dust_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_04",
+"room": "Dust_04",
+"area": "Dust",
+"u": 0.1405,
+"v": 0.2028,
+"x": -382.577,
+"y": 64.104,
+"key": null,
+"pd": null,
+"icon": "Reelbug Swamp Worm",
+"check": "fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Swamp Worm"
+},
+{
+"id": "dust_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_05",
+"room": "Dust_05",
+"area": "Dust",
+"u": 0.1974,
+"v": 0.0558,
+"x": -384.647,
+"y": 65.365,
+"key": null,
+"pd": null,
+"icon": "Reelbug Swamp Worm",
+"check": "fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 24,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 3,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Swamp Worm"
+},
+{
+"id": "dust_06:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_06",
+"room": "Dust_06",
+"area": "Dust",
+"u": 0.4503,
+"v": 0.0461,
+"x": -379.74,
+"y": 64.197,
+"key": null,
+"pd": null,
+"icon": "Reelbug Swamp Worm",
+"check": "fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 24,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 3,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Swamp Worm"
+},
+{
+"id": "dust_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_09",
+"room": "Dust_09",
+"area": "Swamp",
+"u": 0.1124,
+"v": 0.5819,
+"x": -385.457,
+"y": 67.046,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "dust_10:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_10",
+"room": "Dust_10",
+"area": "Dust",
+"u": 0.8926,
+"v": 0.433,
+"x": -383.783,
+"y": 64.351,
+"key": null,
+"pd": null,
+"icon": "Reelbug Swamp Worm",
+"check": "fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 4,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Swamp Worm"
+},
+{
+"id": "dust_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_11",
+"room": "Dust_11",
+"area": "Dust",
+"u": 0.2135,
+"v": 0.259,
+"x": -378.92,
+"y": 64.103,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mucklip",
+"check": "fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 6,
+"lure": 0
+}
+],
+"region": "RB_HINT_SINNERSROAD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mucklip"
+},
+{
+"id": "dust_barb:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Dust_Barb",
+"room": "Dust_Barb",
+"area": "Dust",
+"u": 0.2573,
+"v": 0.0406,
+"x": -381.068,
+"y": 62.736,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mucklip",
+"check": "fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 6,
+"lure": 0
+}
+],
+"region": "RB_HINT_SINNERSROAD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mucklip"
+},
+{
+"id": "greymoor_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_03",
+"room": "Greymoor_03",
+"area": "Greymoor",
+"u": 0.2469,
+"v": 0.0508,
+"x": -387.16,
+"y": 61.636,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "greymoor_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_08",
+"room": "Greymoor_08",
+"area": "Greymoor",
+"u": 0.8355,
+"v": 0.0195,
+"x": -391.175,
+"y": 60.088,
+"key": null,
+"pd": null,
+"icon": "Reelbug Greyrag",
+"check": "fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 33,
+"lure": 0
+},
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 27,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 3,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Greyrag"
+},
+{
+"id": "greymoor_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_12",
+"room": "Greymoor_12",
+"area": "Greymoor",
+"u": 0.5743,
+"v": 0.07,
+"x": -384.001,
+"y": 62.111,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "greymoor_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_13",
+"room": "Greymoor_13",
+"area": "Greymoor",
+"u": 0.6539,
+"v": 0.0917,
+"x": -383.763,
+"y": 61.652,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "greymoor_15:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_15",
+"room": "Greymoor_15",
+"area": "Greymoor",
+"u": 0.5283,
+"v": 0.0711,
+"x": -378.354,
+"y": 61.323,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "greymoor_15b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_15b",
+"room": "Greymoor_15b",
+"area": "Greymoor",
+"u": 0.6198,
+"v": 0.0427,
+"x": -376.76,
+"y": 61.364,
+"key": null,
+"pd": null,
+"icon": "Reelbug Chunky",
+"check": "fish:Reelbug Chunky=42=0,Reelbug Redleaf=21=0,Reelbug Greyrag=21=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 42,
+"lure": 0
+},
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 21,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Chunky"
+},
+{
+"id": "greymoor_16:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_16",
+"room": "Greymoor_16",
+"area": "Greymoor",
+"u": 0.3546,
+"v": 0.0645,
+"x": -389.819,
+"y": 59.905,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=1=0,Reelbug Scuttler=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "greymoor_21:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_21",
+"room": "Greymoor_21",
+"area": "Greymoor",
+"u": 0.4824,
+"v": 0.2432,
+"x": -383.904,
+"y": 61.252,
+"key": null,
+"pd": null,
+"icon": "Reelbug Greyrag",
+"check": "fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 33,
+"lure": 0
+},
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 27,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 3,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Greyrag"
+},
+{
+"id": "greymoor_24:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Greymoor_24",
+"room": "Greymoor_24",
+"area": "Greymoor",
+"u": 0.3465,
+"v": 0.3308,
+"x": -385.178,
+"y": 62.776,
+"key": null,
+"pd": null,
+"icon": "Reelbug Redleaf",
+"check": "fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Redleaf"
+},
+{
+"id": "hang_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_02",
+"room": "Hang_02",
+"area": "Hang",
+"u": 0.6502,
+"v": 0.4548,
+"x": -396.282,
+"y": 76.318,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "hang_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_03",
+"room": "Hang_03",
+"area": "Hang",
+"u": 0.5353,
+"v": 0.0332,
+"x": -395.355,
+"y": 76.061,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "hang_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_09",
+"room": "Hang_09",
+"area": "Hang",
+"u": 0.7869,
+"v": 0.5655,
+"x": -394.005,
+"y": 76.993,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 24,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "hang_09:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_09",
+"room": "Hang_09",
+"area": "Hang",
+"u": 0.4778,
+"v": 0.2546,
+"x": -394.62,
+"y": 76.747,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=1=0,Reelbug Angel=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "hang_10:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_10",
+"room": "Hang_10",
+"area": "Hang",
+"u": 0.4247,
+"v": 0.0683,
+"x": -394.491,
+"y": 76.08,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "hang_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Hang_13",
+"room": "Hang_13",
+"area": "Hang",
+"u": 0.7628,
+"v": 0.3103,
+"x": -393.934,
+"y": 77.587,
+"key": null,
+"pd": null,
+"icon": "Reelbug Gold Spindle",
+"check": "fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Gold Spindle",
+"nk": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"img": "Reelbug Gold Spindle",
+"pct": 30,
+"lure": 0
+},
+{
+"item": "Reelbug Angel",
+"nk": "Bay/INV_NAME_RB_ANGEL",
+"img": "Reelbug Angel",
+"pct": 24,
+"lure": 0
+}
+],
+"region": "RB_HINT_CITADEL",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Gold Spindle"
+},
+{
+"id": "peak_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_02",
+"room": "Peak_02",
+"area": "Peak",
+"u": 0.1454,
+"v": 0.0169,
+"x": -408.807,
+"y": 71.487,
+"key": null,
+"pd": null,
+"icon": "Reelbug Iceshard",
+"check": "fish:Reelbug Iceshard=45=0,Reelbug Iceflake=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 45,
+"lure": 0
+},
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Iceshard"
+},
+{
+"id": "peak_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_04",
+"room": "Peak_04",
+"area": "Peak",
+"u": 0.6711,
+"v": 0.258,
+"x": -412.774,
+"y": 73.08,
+"key": null,
+"pd": null,
+"icon": "Reelbug Iceshard",
+"check": "fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 22,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Iceshard"
+},
+{
+"id": "peak_05c:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_05c",
+"room": "Peak_05c",
+"area": "Peak",
+"u": 0.8547,
+"v": 0.1926,
+"x": -411.566,
+"y": 73.918,
+"key": null,
+"pd": null,
+"icon": "Reelbug Iceshard",
+"check": "fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 22,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Iceshard"
+},
+{
+"id": "peak_05e:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_05e",
+"room": "Peak_05e",
+"area": "Peak",
+"u": 0.8519,
+"v": 0.6148,
+"x": -409.329,
+"y": 75.188,
+"key": null,
+"pd": null,
+"icon": "Reelbug Iceflake",
+"check": "fish:Reelbug Iceflake=39=0,Reelbug Iceshard=12=0,Reelbug Grand Iceflake=10=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 39,
+"lure": 0
+},
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 12,
+"lure": 0
+},
+{
+"item": "Reelbug Grand Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKEGRAND",
+"img": "Reelbug Grand Iceflake",
+"pct": 10,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Iceflake"
+},
+{
+"id": "peak_05e:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_05e",
+"room": "Peak_05e",
+"area": "Peak",
+"u": 0.4787,
+"v": 0.0523,
+"x": -410.031,
+"y": 74.603,
+"key": null,
+"pd": null,
+"icon": "Reelbug Iceshard",
+"check": "fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 22,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Iceshard"
+},
+{
+"id": "peak_06:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Peak_06",
+"room": "Peak_06",
+"area": "Peak",
+"u": 0.579,
+"v": 0.0104,
+"x": -408.588,
+"y": 73.709,
+"key": null,
+"pd": null,
+"icon": "Reelbug Grand Iceflake",
+"check": "fish:Reelbug Grand Iceflake=42=0,Reelbug Iceflake=21=0,Reelbug Iceshard=21=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Grand Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKEGRAND",
+"img": "Reelbug Grand Iceflake",
+"pct": 42,
+"lure": 0
+},
+{
+"item": "Reelbug Iceflake",
+"nk": "Bay/INV_NAME_RB_ICEFLAKE",
+"img": "Reelbug Iceflake",
+"pct": 21,
+"lure": 0
+},
+{
+"item": "Reelbug Iceshard",
+"nk": "Bay/INV_NAME_RB_ICESHARD",
+"img": "Reelbug Iceshard",
+"pct": 21,
+"lure": 0
+}
+],
+"region": "RB_HINT_PEAK",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Grand Iceflake"
+},
+{
+"id": "room_crowcourt_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Room_CrowCourt_02",
+"room": "Room_CrowCourt_02",
+"area": "Greymoor",
+"u": 0.9223,
+"v": 0.7704,
+"x": -375.868,
+"y": 61.504,
+"key": null,
+"pd": null,
+"icon": "Reelbug Chunky",
+"check": "fish:Reelbug Chunky=42=0,Reelbug Greyrag=21=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Chunky",
+"nk": "Bay/INV_NAME_RB_CHUNKY",
+"img": "Reelbug Chunky",
+"pct": 42,
+"lure": 0
+},
+{
+"item": "Reelbug Greyrag",
+"nk": "Bay/INV_NAME_RB_GREYRAG",
+"img": "Reelbug Greyrag",
+"pct": 21,
+"lure": 0
+}
+],
+"region": "RB_HINT_GREYMOOR",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Chunky"
+},
+{
+"id": "room_forge:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Room_Forge",
+"room": "Room_Forge",
+"area": "Dock",
+"u": 1,
+"v": 0.058,
+"x": -388.178,
+"y": 54.004,
+"key": null,
+"pd": null,
+"icon": "Reelbug Tar Slug",
+"check": "fish:Reelbug Tar Slug=1=1,Reelbug Rock=1=1,Reelbug Rock Glow=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_DOCKS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Tar Slug"
+},
+{
+"id": "shadow_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_01",
+"room": "Shadow_01",
+"area": "Swamp",
+"u": 0.5791,
+"v": 0.0103,
+"x": -378.827,
+"y": 70.748,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_02",
+"room": "Shadow_02",
+"area": "Swamp",
+"u": 0.465,
+"v": 0.096,
+"x": -378.964,
+"y": 67.359,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_03",
+"room": "Shadow_03",
+"area": "Swamp",
+"u": 0.3136,
+"v": 0.2098,
+"x": -377.557,
+"y": 67.178,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_04:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_04",
+"room": "Shadow_04",
+"area": "Swamp",
+"u": 0.529,
+"v": 0.0351,
+"x": -381.988,
+"y": 66.595,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_04b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_04b",
+"room": "Shadow_04b",
+"area": "Swamp",
+"u": 0.4321,
+"v": 0.7907,
+"x": -381.209,
+"y": 67.511,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_05:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_05",
+"room": "Shadow_05",
+"area": "Swamp",
+"u": 0.255,
+"v": 0.0345,
+"x": -378.485,
+"y": 65.374,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_08",
+"room": "Shadow_08",
+"area": "Swamp",
+"u": 0.7557,
+"v": 0.0295,
+"x": -373.264,
+"y": 70.856,
+"key": null,
+"pd": null,
+"icon": "Reelbug Muckbaby",
+"check": "fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 26,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 13,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Muckbaby"
+},
+{
+"id": "shadow_09:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_09",
+"room": "Shadow_09",
+"area": "Swamp",
+"u": 0.5969,
+"v": 0.3688,
+"x": -374.51,
+"y": 65.955,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_10:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_10",
+"room": "Shadow_10",
+"area": "Swamp",
+"u": 0.8508,
+"v": 0.0131,
+"x": -373.397,
+"y": 71.773,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_11",
+"room": "Shadow_11",
+"area": "Swamp",
+"u": 0.3483,
+"v": 0.0389,
+"x": -377.655,
+"y": 69.092,
+"key": null,
+"pd": null,
+"icon": "Reelbug Muckbaby",
+"check": "fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 26,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 13,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Muckbaby"
+},
+{
+"id": "shadow_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_12",
+"room": "Shadow_12",
+"area": "Swamp",
+"u": 0.4233,
+"v": 0.1992,
+"x": -374.931,
+"y": 72.955,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_13",
+"room": "Shadow_13",
+"area": "Swamp",
+"u": 0.3598,
+"v": 0.1793,
+"x": -375.562,
+"y": 69.751,
+"key": null,
+"pd": null,
+"icon": "Reelbug Muckbaby",
+"check": "fish:Reelbug Muckbaby=62=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 62,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Muckbaby"
+},
+{
+"id": "shadow_15:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_15",
+"room": "Shadow_15",
+"area": "Swamp",
+"u": 0.5013,
+"v": 0.0641,
+"x": -379.753,
+"y": 71.639,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_16:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_16",
+"room": "Shadow_16",
+"area": "Swamp",
+"u": 0.5399,
+"v": 0.1069,
+"x": -377.259,
+"y": 71.567,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_18:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_18",
+"room": "Shadow_18",
+"area": "Swamp",
+"u": 0.4717,
+"v": 0.1533,
+"x": -377.442,
+"y": 72.913,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_19:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_19",
+"room": "Shadow_19",
+"area": "Swamp",
+"u": 0.532,
+"v": 0.0467,
+"x": -372.124,
+"y": 71.927,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 14,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_20:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_20",
+"room": "Shadow_20",
+"area": "Swamp",
+"u": 0.9076,
+"v": 0.0969,
+"x": -380.309,
+"y": 68.172,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_21:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_21",
+"room": "Shadow_21",
+"area": "Swamp",
+"u": 0.6499,
+"v": 0.0208,
+"x": -377.216,
+"y": 67.744,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_22:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_22",
+"room": "Shadow_22",
+"area": "Swamp",
+"u": 0.3279,
+"v": 0.0437,
+"x": -381.341,
+"y": 69.201,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Goldsack=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_24:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_24",
+"room": "Shadow_24",
+"area": "Swamp",
+"u": 0.9256,
+"v": 0.1197,
+"x": -369.213,
+"y": 73.081,
+"key": null,
+"pd": null,
+"icon": "Reelbug Long Kite",
+"check": "fish:Reelbug Long Kite=28=0,Reelbug Redwing=11=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Long Kite",
+"nk": "Bay/INV_NAME_RB_LONGKITE",
+"img": "Reelbug Long Kite",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Redwing",
+"nk": "Bay/INV_NAME_RB_REDWING",
+"img": "Reelbug Redwing",
+"pct": 11,
+"lure": 0
+}
+],
+"region": "RB_HINT_WHITELAKE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Long Kite"
+},
+{
+"id": "shadow_24:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_24",
+"room": "Shadow_24",
+"area": "Swamp",
+"u": 0.6169,
+"v": 0.1197,
+"x": -370.71,
+"y": 73.081,
+"key": null,
+"pd": null,
+"icon": "Reelbug Long Kite",
+"check": "fish:Reelbug Long Kite=35=0,Reelbug Redwing=35=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Long Kite",
+"nk": "Bay/INV_NAME_RB_LONGKITE",
+"img": "Reelbug Long Kite",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Redwing",
+"nk": "Bay/INV_NAME_RB_REDWING",
+"img": "Reelbug Redwing",
+"pct": 35,
+"lure": 0
+}
+],
+"region": "RB_HINT_WHITELAKE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Long Kite"
+},
+{
+"id": "shadow_27:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_27",
+"room": "Shadow_27",
+"area": "Swamp",
+"u": 0.8704,
+"v": 0.214,
+"x": -374.819,
+"y": 70.922,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Muckbaby=1=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 1,
+"lure": 0
+},
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 1,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_27:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_27",
+"room": "Shadow_27",
+"area": "Swamp",
+"u": 0.4251,
+"v": 0.214,
+"x": -376.347,
+"y": 70.922,
+"key": null,
+"pd": null,
+"icon": "Reelbug Muckbaby",
+"check": "fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Muckbaby",
+"nk": "Bay/INV_NAME_RB_MUCKBABY",
+"img": "Reelbug Muckbaby",
+"pct": 26,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 22,
+"lure": 0
+},
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 13,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Muckbaby"
+},
+{
+"id": "shadow_28:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_28",
+"room": "Shadow_28",
+"area": "Swamp",
+"u": 0.8109,
+"v": 0.0565,
+"x": -375.809,
+"y": 66.471,
+"key": null,
+"pd": null,
+"icon": "Reelbug Mosquito Larva",
+"check": "fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 18,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 11,
+"lure": 0
+},
+{
+"item": "Reelbug Goldsack",
+"nk": "Bay/INV_NAME_RB_GOLDSACK",
+"img": "Reelbug Goldsack",
+"pct": 2,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Mosquito Larva"
+},
+{
+"id": "shadow_weavehome:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_Weavehome",
+"room": "Shadow_Weavehome",
+"area": "Swamp",
+"u": 0.9236,
+"v": 0.5003,
+"x": -370.876,
+"y": 65.71,
+"key": null,
+"pd": null,
+"icon": "Reelbug Servitor",
+"check": "fish:Reelbug Servitor=36=0,Reelbug Sea Slug=23=0,Reelbug Prawn Baby=23=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Servitor",
+"nk": "Bay/INV_NAME_RB_SERVITOR",
+"img": "Reelbug Servitor",
+"pct": 36,
+"lure": 0
+},
+{
+"item": "Reelbug Sea Slug",
+"nk": "Bay/INV_NAME_RB_SEASLUG",
+"img": "Reelbug Sea Slug",
+"pct": 23,
+"lure": 0
+},
+{
+"item": "Reelbug Prawn Baby",
+"nk": "Bay/INV_NAME_RB_PRAWNBABY",
+"img": "Reelbug Prawn Baby",
+"pct": 23,
+"lure": 0
+}
+],
+"region": "RB_HINT_WEAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Servitor"
+},
+{
+"id": "shadow_weavehome:fish:1",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shadow_Weavehome",
+"room": "Shadow_Weavehome",
+"area": "Swamp",
+"u": 0.3676,
+"v": 0.5022,
+"x": -372.5,
+"y": 65.712,
+"key": null,
+"pd": null,
+"icon": "Reelbug Servitor",
+"check": "fish:Reelbug Servitor=34=0,Reelbug Mosquito Larva=28=0,Reelbug Swamp Worm=17=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Servitor",
+"nk": "Bay/INV_NAME_RB_SERVITOR",
+"img": "Reelbug Servitor",
+"pct": 34,
+"lure": 0
+},
+{
+"item": "Reelbug Mosquito Larva",
+"nk": "Bay/INV_NAME_RB_MOSQUITO",
+"img": "Reelbug Mosquito Larva",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 17,
+"lure": 0
+}
+],
+"region": "RB_HINT_WEAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Servitor"
+},
+{
+"id": "shellwood_01:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_01",
+"room": "Shellwood_01",
+"area": "Shellwood",
+"u": 0.4464,
+"v": 0.0187,
+"x": -398.437,
+"y": 60.095,
+"key": null,
+"pd": null,
+"icon": "Reelbug Pondskater",
+"check": "fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 37,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 7,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Pondskater"
+},
+{
+"id": "shellwood_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_02",
+"room": "Shellwood_02",
+"area": "Shellwood",
+"u": 0.4945,
+"v": 0.0256,
+"x": -400.06,
+"y": 60.205,
+"key": null,
+"pd": null,
+"icon": "Reelbug Pondskater",
+"check": "fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 37,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 7,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Pondskater"
+},
+{
+"id": "shellwood_04b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_04b",
+"room": "Shellwood_04b",
+"area": "Shellwood",
+"u": 0.6411,
+"v": 0.0538,
+"x": -404.275,
+"y": 60.294,
+"key": null,
+"pd": null,
+"icon": "Reelbug Pondskater",
+"check": "fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 37,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 7,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Pondskater"
+},
+{
+"id": "shellwood_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_11",
+"room": "Shellwood_11",
+"area": "Shellwood",
+"u": 0.6962,
+"v": 0.0665,
+"x": -402.621,
+"y": 62.849,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_13",
+"room": "Shellwood_13",
+"area": "Shellwood",
+"u": 0.2311,
+"v": 0.0219,
+"x": -398.1,
+"y": 62.521,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_14:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_14",
+"room": "Shellwood_14",
+"area": "Shellwood",
+"u": 0.1208,
+"v": 0.0968,
+"x": -401.856,
+"y": 61.728,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_16:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_16",
+"room": "Shellwood_16",
+"area": "Shellwood",
+"u": 0.2267,
+"v": 0.0336,
+"x": -401.798,
+"y": 60.305,
+"key": null,
+"pd": null,
+"icon": "Reelbug Pondskater",
+"check": "fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 37,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 7,
+"lure": 0
+},
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 7,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Pondskater"
+},
+{
+"id": "shellwood_18:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_18",
+"room": "Shellwood_18",
+"area": "Shellwood",
+"u": 0.8019,
+"v": 0.1366,
+"x": -399.065,
+"y": 63.025,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_19:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_19",
+"room": "Shellwood_19",
+"area": "Shellwood",
+"u": 0.2728,
+"v": 0.1321,
+"x": -404.157,
+"y": 62.069,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_20:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_20",
+"room": "Shellwood_20",
+"area": "Shellwood",
+"u": 0.5085,
+"v": 0.1076,
+"x": -400.15,
+"y": 62.325,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_25:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_25",
+"room": "Shellwood_25",
+"area": "Shellwood",
+"u": 0.77,
+"v": 0.1946,
+"x": -398.568,
+"y": 59.606,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=34=0,Reelbug Pondskater=34=0,Reelbug Scuttler=17=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 34,
+"lure": 0
+},
+{
+"item": "Reelbug Pondskater",
+"nk": "Bay/INV_NAME_RB_PONDSKATER",
+"img": "Reelbug Pondskater",
+"pct": 34,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 17,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "shellwood_26:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Shellwood_26",
+"room": "Shellwood_26",
+"area": "Shellwood",
+"u": 0.1824,
+"v": 0.7375,
+"x": -400.471,
+"y": 64.138,
+"key": null,
+"pd": null,
+"icon": "Reelbug Stick Insect",
+"check": "fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Stick Insect",
+"nk": "Bay/INV_NAME_RB_STICKINSECT",
+"img": "Reelbug Stick Insect",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Kite",
+"nk": "Bay/INV_NAME_RB_KITE",
+"img": "Reelbug Kite",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_SHELLWOOD",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Stick Insect"
+},
+{
+"id": "slab_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Slab_03",
+"room": "Slab_03",
+"area": "Slab",
+"u": 0.3897,
+"v": 0.0058,
+"x": -403.774,
+"y": 70.897,
+"key": null,
+"pd": null,
+"icon": "Reelbug Coralnut",
+"check": "fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Coralnut",
+"nk": "Bay/INV_NAME_RB_CORALNUT",
+"img": "Reelbug Coralnut",
+"pct": 40,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 20,
+"lure": 0
+}
+],
+"region": "RB_HINT_SLAB",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Coralnut"
+},
+{
+"id": "slab_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Slab_07",
+"room": "Slab_07",
+"area": "Slab",
+"u": 0.5497,
+"v": 0.0732,
+"x": -404.543,
+"y": 70.811,
+"key": null,
+"pd": null,
+"icon": "Reelbug Coralnut",
+"check": "fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Coralnut",
+"nk": "Bay/INV_NAME_RB_CORALNUT",
+"img": "Reelbug Coralnut",
+"pct": 40,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 20,
+"lure": 0
+}
+],
+"region": "RB_HINT_SLAB",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Coralnut"
+},
+{
+"id": "slab_12:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Slab_12",
+"room": "Slab_12",
+"area": "Slab",
+"u": 0.2341,
+"v": 0.2995,
+"x": -403.014,
+"y": 70.604,
+"key": null,
+"pd": null,
+"icon": "Reelbug Coralnut",
+"check": "fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Coralnut",
+"nk": "Bay/INV_NAME_RB_CORALNUT",
+"img": "Reelbug Coralnut",
+"pct": 40,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 20,
+"lure": 0
+}
+],
+"region": "RB_HINT_SLAB",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Coralnut"
+},
+{
+"id": "sprintmaster_cave:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Sprintmaster_Cave",
+"room": "Sprintmaster_Cave",
+"area": "Wilds",
+"u": 0.5745,
+"v": 0.1243,
+"x": -370.455,
+"y": 57.446,
+"key": null,
+"pd": null,
+"icon": "Reelbug Sail",
+"check": "fish:Reelbug Sail=56=0,Reelbug Redwing=28=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Sail",
+"nk": "Bay/INV_NAME_RB_SAIL",
+"img": "Reelbug Sail",
+"pct": 56,
+"lure": 0
+},
+{
+"item": "Reelbug Redwing",
+"nk": "Bay/INV_NAME_RB_REDWING",
+"img": "Reelbug Redwing",
+"pct": 28,
+"lure": 0
+}
+],
+"region": "RB_HINT_SPRINTMASTER_CAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Sail"
+},
+{
+"id": "tut_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Tut_02",
+"room": "Tut_02",
+"area": "Tut",
+"u": 0.2133,
+"v": 0.1447,
+"x": -409.915,
+"y": 53.412,
+"key": null,
+"pd": null,
+"icon": "Reelbug Dragonfly",
+"check": "fish:Reelbug Dragonfly=32=0,Reelbug Moss=19=0,Reelbug Bone Worm Tiny=10=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 32,
+"lure": 0
+},
+{
+"item": "Reelbug Moss",
+"nk": "Bay/INV_NAME_RB_MOSS",
+"img": "Reelbug Moss",
+"pct": 19,
+"lure": 0
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 10,
+"lure": 0
+}
+],
+"region": "RB_HINT_MOSS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Dragonfly"
+},
+{
+"id": "under_13:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Under_13",
+"room": "Under_13",
+"area": "Under",
+"u": 0.9002,
+"v": 0.0542,
+"x": -391.302,
+"y": 66.208,
+"key": null,
+"pd": null,
+"icon": "Reelbug Shardswimmer",
+"check": "fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 13,
+"lure": 1
+},
+{
+"item": "Reelbug Cauldron Bug",
+"nk": "Bay/INV_NAME_RB_CAULDRONBUG",
+"img": "Reelbug Cauldron Bug",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_UNDERSTORE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Shardswimmer"
+},
+{
+"id": "under_18:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Under_18",
+"room": "Under_18",
+"area": "Under",
+"u": 0.4076,
+"v": 0.1678,
+"x": -390.148,
+"y": 67.028,
+"key": null,
+"pd": null,
+"icon": "Reelbug Shardswimmer",
+"check": "fish:Reelbug Shardswimmer=1=1,Reelbug Cauldron Bug=1=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 1,
+"lure": 1
+},
+{
+"item": "Reelbug Cauldron Bug",
+"nk": "Bay/INV_NAME_RB_CAULDRONBUG",
+"img": "Reelbug Cauldron Bug",
+"pct": 1,
+"lure": 1
+}
+],
+"region": "RB_HINT_UNDERSTORE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Shardswimmer"
+},
+{
+"id": "under_19:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Under_19",
+"room": "Under_19",
+"area": "Under",
+"u": 0.5129,
+"v": 0.2938,
+"x": -389.764,
+"y": 66.209,
+"key": null,
+"pd": null,
+"icon": "Reelbug Shardswimmer",
+"check": "fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 13,
+"lure": 1
+},
+{
+"item": "Reelbug Cauldron Bug",
+"nk": "Bay/INV_NAME_RB_CAULDRONBUG",
+"img": "Reelbug Cauldron Bug",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_UNDERSTORE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Shardswimmer"
+},
+{
+"id": "under_19b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Under_19b",
+"room": "Under_19b",
+"area": "Under",
+"u": 0.7734,
+"v": 0.1873,
+"x": -389.539,
+"y": 66.561,
+"key": null,
+"pd": null,
+"icon": "Reelbug Shardswimmer",
+"check": "fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Shardswimmer",
+"nk": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"img": "Reelbug Shardswimmer",
+"pct": 13,
+"lure": 1
+},
+{
+"item": "Reelbug Cauldron Bug",
+"nk": "Bay/INV_NAME_RB_CAULDRONBUG",
+"img": "Reelbug Cauldron Bug",
+"pct": 13,
+"lure": 1
+}
+],
+"region": "RB_HINT_UNDERSTORE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Shardswimmer"
+},
+{
+"id": "weave_03:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Weave_03",
+"room": "Weave_03",
+"area": "Weavehome",
+"u": 0.1559,
+"v": 0.0974,
+"x": -409.01,
+"y": 52.733,
+"key": null,
+"pd": null,
+"icon": "Reelbug Servitor",
+"check": "fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Servitor",
+"nk": "Bay/INV_NAME_RB_SERVITOR",
+"img": "Reelbug Servitor",
+"pct": 45,
+"lure": 0
+},
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 36,
+"lure": 0
+}
+],
+"region": "RB_HINT_WEAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Servitor"
+},
+{
+"id": "weave_05b:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Weave_05b",
+"room": "Weave_05b",
+"area": "Weavehome",
+"u": 0.99,
+"v": 0.0074,
+"x": -399.753,
+"y": 53.444,
+"key": null,
+"pd": null,
+"icon": "Reelbug Rock",
+"check": "fish:Reelbug Rock=23=1,Reelbug Bone Worm=14=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock Glow=5=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 23,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 14,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 5,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Rock"
+},
+{
+"id": "weave_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Weave_07",
+"room": "Weave_07",
+"area": "Weavehome",
+"u": 0.315,
+"v": 0.8412,
+"x": -404.834,
+"y": 52.962,
+"key": null,
+"pd": null,
+"icon": "Reelbug Servitor",
+"check": "fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Servitor",
+"nk": "Bay/INV_NAME_RB_SERVITOR",
+"img": "Reelbug Servitor",
+"pct": 45,
+"lure": 0
+},
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 36,
+"lure": 0
+}
+],
+"region": "RB_HINT_WEAVE",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Servitor"
+},
+{
+"id": "weave_08:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Weave_08",
+"room": "Weave_08",
+"area": "Weavehome",
+"u": 1,
+"v": 0.0567,
+"x": -401.648,
+"y": 53.44,
+"key": null,
+"pd": null,
+"icon": "Reelbug Bone Basic",
+"check": "fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Bone Basic",
+"nk": "Bay/INV_NAME_RB_BONEBASIC",
+"img": "Reelbug Bone Basic",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm",
+"nk": "Bay/INV_NAME_RB_BONEWORM",
+"img": "Reelbug Bone Worm",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Bone Urchin",
+"nk": "Bay/INV_NAME_RB_BONEURCHIN",
+"img": "Reelbug Bone Urchin",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Tar Slug",
+"nk": "Bay/INV_NAME_RB_TARSLUG",
+"img": "Reelbug Tar Slug",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock",
+"nk": "Bay/INV_NAME_RB_ROCK",
+"img": "Reelbug Rock",
+"pct": 11,
+"lure": 1
+},
+{
+"item": "Reelbug Rock Glow",
+"nk": "Bay/INV_NAME_RB_ROCKGLOW",
+"img": "Reelbug Rock Glow",
+"pct": 11,
+"lure": 1
+}
+],
+"region": "RB_HINT_LAVA",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Bone Basic"
+},
+{
+"id": "weave_11:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Weave_11",
+"room": "Weave_11",
+"area": "Weavehome",
+"u": 0.1072,
+"v": 0.0781,
+"x": -405.879,
+"y": 53.336,
+"key": null,
+"pd": null,
+"icon": "Reelbug Dragonfly",
+"check": "fish:Reelbug Dragonfly=28=0,Reelbug Moss=17=0,Reelbug Scuttler=14=0,Reelbug Bone Worm Tiny=8=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Dragonfly",
+"nk": "Bay/INV_NAME_RB_DRAGONFLY",
+"img": "Reelbug Dragonfly",
+"pct": 28,
+"lure": 0
+},
+{
+"item": "Reelbug Moss",
+"nk": "Bay/INV_NAME_RB_MOSS",
+"img": "Reelbug Moss",
+"pct": 17,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 14,
+"lure": 0
+},
+{
+"item": "Reelbug Bone Worm Tiny",
+"nk": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"img": "Reelbug Bone Worm Tiny",
+"pct": 8,
+"lure": 0
+}
+],
+"region": "RB_HINT_MOSS",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Dragonfly"
+},
+{
+"id": "wisp_02:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Wisp_02",
+"room": "Wisp_02",
+"area": "Wisp",
+"u": 0.517,
+"v": 0.2117,
+"x": -392.699,
+"y": 64.216,
+"key": null,
+"pd": null,
+"icon": "Reelbug Wispcroak",
+"check": "fish:Reelbug Wispcroak=43=0,Reelbug Scuttler=35=0,Reelbug Redleaf=9=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Wispcroak",
+"nk": "Bay/INV_NAME_RB_WISPCROAK",
+"img": "Reelbug Wispcroak",
+"pct": 43,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 35,
+"lure": 0
+},
+{
+"item": "Reelbug Redleaf",
+"nk": "Bay/INV_NAME_RB_REDLEAF",
+"img": "Reelbug Redleaf",
+"pct": 9,
+"lure": 0
+}
+],
+"region": "RB_HINT_WISP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Wispcroak"
+},
+{
+"id": "wisp_07:fish:0",
+"cat": "fish",
+"name": "Reelbugs",
+"scene": "Wisp_07",
+"room": "Wisp_07",
+"area": "Wisp",
+"u": 0.8781,
+"v": 0.0733,
+"x": -386.521,
+"y": 64.587,
+"key": null,
+"pd": null,
+"icon": "Reelbug Swamp Worm",
+"check": "fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0",
+"req": [],
+"hint": [],
+"fish": [
+{
+"item": "Reelbug Swamp Worm",
+"nk": "Bay/INV_NAME_RB_SWAMPWORM",
+"img": "Reelbug Swamp Worm",
+"pct": 29,
+"lure": 0
+},
+{
+"item": "Reelbug Mucklip",
+"nk": "Bay/INV_NAME_RB_MUCKLIP",
+"img": "Reelbug Mucklip",
+"pct": 24,
+"lure": 0
+},
+{
+"item": "Reelbug Scuttler",
+"nk": "Bay/INV_NAME_RB_SCUTTLER",
+"img": "Reelbug Scuttler",
+"pct": 3,
+"lure": 0
+}
+],
+"region": "RB_HINT_SWAMP",
+"nk": "Bay/COLLECTION_HEADING_REELBUGS",
+"img": "Reelbug Swamp Worm"
 }
 ]

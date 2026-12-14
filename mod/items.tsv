@@ -583,3 +583,168 @@ lock	-10.211	7.459	Slab Key A	Slab_15	Slab Lock (1)		Slab Key A			Slab	Slab_15
 lock	-10.188	8.198	Slab Key B	Slab_16	Slab Lock (2)		Slab Key B			Slab	Slab_16
 lock	-8.143	8.191	Slab Key C	Slab_21	Slab Lock		Slab Key C			Slab	Slab_21
 lock	-8.675	6.596	Slab Key A	Slab_23	Slab Lock L		Slab Key A			Slab	Slab_23
+fish	6.614	-17.222	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Abyss	Abyss_03
+fish	2.858	-7.005	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Abyss	Abyss_09
+fish	14.232	8.564	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_01
+fish	18.406	7.222	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_03
+fish	13.640	7.125	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_04
+fish	20.792	7.219	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_05
+fish	24.627	7.205	Reelbugs				Reelbug White Flit	fish:Reelbug White Flit=45=0,Reelbug Redwing=23=0,Reelbug Long Kite=23=0		Aqueduct	Aqueduct_05
+fish	19.086	7.915	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_06
+fish	16.494	7.862	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_08
+fish	5.570	9.509	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=35=0,Reelbug Stick Insect=22=0,Reelbug Scuttler=17=0		Arborium	Arborium_05
+fish	4.417	9.692	Reelbugs				Reelbug Cloverleaf	fish:Reelbug Cloverleaf=48=0,Reelbug Dragonfly=24=0		Arborium	Arborium_09
+fish	21.820	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_01
+fish	26.711	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=32=0,Reelbug Prawn Baby=32=0,Reelbug Sea Crab=16=0		Pharloom_Bay	Bay_01
+fish	21.884	0.621	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_03
+fish	19.198	1.469	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_04
+fish	16.958	1.430	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Pharloom_Bay	Bay_04
+fish	26.920	6.485	Reelbugs				Reelbug Redwing	fish:Reelbug Redwing=40=0,Reelbug Long Kite=32=0,Reelbug White Flit=20=0		Aqueduct	Bay_05
+fish	22.943	3.194	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Pharloom_Bay	Bay_06
+fish	32.125	0.858	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=22=0,Reelbug Worm=22=0,Reelbug Sea Slug=22=0,Reelbug Blue Jelly=11=2,Reelbug Deep Worm=7=2,Reelbug Kelp Jelly=4=0		Kelp_Forest	Bay_Cave_01
+fish	33.360	0.847	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_01
+fish	39.603	-1.272	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_02
+fish	32.058	-2.481	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_03
+fish	36.817	-2.106	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_04
+fish	35.030	-0.974	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_05
+fish	33.364	-2.451	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_06
+fish	40.103	-3.308	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_07
+fish	28.908	-2.507	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_08
+fish	36.157	-5.649	Reelbugs				Reelbug Deep Fly	fish:Reelbug Deep Fly=36=0,Reelbug Grand Jelly=23=0,Reelbug Deep Worm=14=2		Kelp_Forest	Bay_Cave_10
+fish	42.482	-0.421	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_11
+fish	37.946	-4.121	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_12
+fish	33.979	-2.236	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_Sub
+fish	29.872	0.482	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_01
+fish	33.707	0.600	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=40=0,Reelbug Sea Slug=20=0		Bay_Fort	Bay_Fort_02
+fish	38.076	0.474	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_07
+fish	33.899	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=28=2,Reelbug Deep Jelly=24=2,Reelbug Blue Tock=14=2		BlueIsland	Bay_Island
+fish	39.578	0.465	Reelbugs				Reelbug Blue Tock	fish:Reelbug Blue Tock=36=2,Reelbug Blue Prawn=18=2,Reelbug Deep Jelly=11=2		BlueIsland	Bay_Island
+fish	29.145	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=33=2,Reelbug Blue Tock=20=2,Reelbug Deep Jelly=13=2		BlueIsland	Bay_Island
+fish	34.588	-3.763	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement
+fish	29.220	-3.823	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement_03
+fish	31.131	0.481	Reelbugs				Reelbug Urchin	fish:Reelbug Urchin=32=0,Reelbug Sea Crab=32=0,Reelbug Red Crab=16=0		Undersea	Bay_Island_Clam
+fish	33.968	0.452	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=25=0,Reelbug Cucumber=25=0,Reelbug Red Crab=25=0		Undersea	Bay_Island_Pillars
+fish	31.472	0.466	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=30=0,Reelbug Urchin=30=0,Reelbug Spindle=15=0		Undersea	Bay_Island_Tavern
+fish	35.406	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=30=0,Reelbug Hermit Point=30=0,Reelbug Hermit Pod=19=0		Undersea	Bay_Island_Test
+fish	44.734	0.426	Reelbugs				Reelbug Hermit Point	fish:Reelbug Hermit Point=48=0,Reelbug Hermit Pod=24=0,Reelbug Hermit Basic=19=0		Undersea	Bay_Island_Test
+fish	28.241	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=53=0,Reelbug Hermit Point=21=0,Reelbug Hermit Pod=16=0		Undersea	Bay_Island_Test
+fish	33.247	0.455	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=28=0,Reelbug Sea Slug=22=0,Reelbug Prawn Baby=22=0		Undersea	Bay_Island_Twins
+fish	29.911	0.468	Reelbugs				Reelbug Flit	fish:Reelbug Flit=28=0,Reelbug Cucumber=28=0,Reelbug Prawn Baby=28=0,Reelbug Blue Prawn=4=2		Undersea	Bay_Mansion
+fish	32.713	-0.260	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=50=2		Undersea	Bay_Mansion_Basement
+fish	26.373	-5.412	Reelbugs				Reelbug Flit	fish:Reelbug Flit=100=0		Bay_Fort	Bay_Fort_12
+fish	32.935	0.313	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=36=2,Reelbug Flit=21=0		Undersea	Bay_Raft
+fish	26.373	-2.289	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=29=2,Reelbug Red Crab=29=0,Reelbug Flit=6=0		Bay_Fort	Bay_Fort_12
+fish	-5.753	-11.459	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_02
+fish	-0.608	-11.516	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Bone	Bone_09
+fish	-3.208	-11.417	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_16
+fish	3.473	-11.790	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_01
+fish	9.332	-11.762	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02
+fish	9.414	-11.770	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02b
+fish	12.772	-12.617	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_07
+fish	14.202	-12.673	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_08
+fish	16.245	-12.943	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_09
+fish	5.051	-11.738	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_12
+fish	19.339	-12.892	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14
+fish	17.792	-12.886	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14b
+fish	22.115	-12.886	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=1,Reelbug Bone Urchin=1=1,Reelbug Rock=1=1,Reelbug Shardswimmer=1=1		Wilds	Bone_East_14b
+fish	20.361	-14.823	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Wilds	Bone_East_LavaChallenge
+fish	-17.574	-11.649	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=0,Reelbug Moss=1=0,Reelbug Dragonfly=1=0		Bonetown	Bonegrave
+fish	-16.912	-9.762	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=30=0,Reelbug Moss=22=0,Reelbug Dragonfly=11=0		Crawl	Crawl_02
+fish	7.814	-13.859	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02
+fish	8.931	-13.913	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02b
+fish	10.991	-13.899	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_03c
+fish	10.936	-13.789	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_03d
+fish	3.249	-14.297	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_04
+fish	4.122	-11.318	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_05
+fish	2.052	-11.397	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_08
+fish	5.394	-13.979	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_09
+fish	5.241	-15.845	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_11
+fish	7.742	-15.035	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_12
+fish	3.994	-15.493	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_13
+fish	4.560	-14.975	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_15
+fish	1.373	-12.099	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Dock	Dock_16
+fish	10.741	-3.563	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_02
+fish	11.471	-2.652	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_04
+fish	9.401	-1.391	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_05
+fish	14.308	-2.559	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_06
+fish	8.591	0.290	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Dust_09
+fish	10.265	-2.405	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_10
+fish	15.128	-2.653	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_11
+fish	12.980	-4.020	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_Barb
+fish	6.888	-5.120	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_03
+fish	2.873	-6.668	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_08
+fish	10.047	-4.645	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_12
+fish	10.285	-5.104	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_13
+fish	15.694	-5.433	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_15
+fish	17.288	-5.392	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Redleaf=21=0,Reelbug Greyrag=21=0		Greymoor	Greymoor_15b
+fish	4.229	-6.851	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Scuttler=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_16
+fish	10.144	-5.504	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_21
+fish	8.870	-3.980	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_24
+fish	-2.234	9.562	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_02
+fish	-1.307	9.305	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_03
+fish	0.043	10.237	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_09
+fish	-0.572	9.991	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=1=0,Reelbug Angel=1=0		Hang	Hang_09
+fish	-0.443	9.324	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_10
+fish	0.114	10.831	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_13
+fish	-14.759	4.731	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=45=0,Reelbug Iceflake=9=0		Peak	Peak_02
+fish	-18.726	6.324	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_04
+fish	-17.518	7.162	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05c
+fish	-15.281	8.432	Reelbugs				Reelbug Iceflake	fish:Reelbug Iceflake=39=0,Reelbug Iceshard=12=0,Reelbug Grand Iceflake=10=0		Peak	Peak_05e
+fish	-15.983	7.847	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05e
+fish	-14.540	6.953	Reelbugs				Reelbug Grand Iceflake	fish:Reelbug Grand Iceflake=42=0,Reelbug Iceflake=21=0,Reelbug Iceshard=21=0		Peak	Peak_06
+fish	18.180	-5.252	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Greyrag=21=0		Greymoor	Room_CrowCourt_02
+fish	5.870	-12.752	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=1=1,Reelbug Rock=1=1,Reelbug Rock Glow=1=1		Dock	Room_Forge
+fish	15.221	3.992	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_01
+fish	15.084	0.603	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_02
+fish	16.491	0.422	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_03
+fish	12.060	-0.161	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04
+fish	12.839	0.755	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04b
+fish	15.563	-1.382	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_05
+fish	20.784	4.100	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_08
+fish	19.538	-0.801	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_09
+fish	20.651	5.017	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_10
+fish	16.393	2.336	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_11
+fish	19.117	6.199	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_12
+fish	18.486	2.995	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=62=0		Swamp	Shadow_13
+fish	14.295	4.883	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_15
+fish	16.789	4.811	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_16
+fish	16.606	6.157	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_18
+fish	21.924	5.171	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_19
+fish	13.739	1.416	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_20
+fish	16.832	0.988	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_21
+fish	12.707	2.445	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Goldsack=1=0		Swamp	Shadow_22
+fish	24.835	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=28=0,Reelbug Redwing=11=0		Swamp	Shadow_24
+fish	23.338	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=35=0,Reelbug Redwing=35=0		Swamp	Shadow_24
+fish	19.229	4.166	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Muckbaby=1=0		Swamp	Shadow_27
+fish	17.701	4.166	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_27
+fish	18.239	-0.285	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_28
+fish	23.172	-1.046	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=36=0,Reelbug Sea Slug=23=0,Reelbug Prawn Baby=23=0		Swamp	Shadow_Weavehome
+fish	21.548	-1.044	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=34=0,Reelbug Mosquito Larva=28=0,Reelbug Swamp Worm=17=0		Swamp	Shadow_Weavehome
+fish	-4.389	-6.661	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_01
+fish	-6.012	-6.551	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_02
+fish	-10.227	-6.462	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_04b
+fish	-8.573	-3.907	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_11
+fish	-4.052	-4.235	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_13
+fish	-7.808	-5.028	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_14
+fish	-7.750	-6.451	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_16
+fish	-5.017	-3.731	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_18
+fish	-10.109	-4.687	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_19
+fish	-6.102	-4.431	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_20
+fish	-4.520	-7.150	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=34=0,Reelbug Pondskater=34=0,Reelbug Scuttler=17=0		Shellwood	Shellwood_25
+fish	-6.423	-2.618	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_26
+fish	-9.726	4.141	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_03
+fish	-10.495	4.055	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_07
+fish	-8.966	3.848	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_12
+fish	23.593	-9.310	Reelbugs				Reelbug Sail	fish:Reelbug Sail=56=0,Reelbug Redwing=28=0		Wilds	Sprintmaster_Cave
+fish	-15.867	-13.344	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=32=0,Reelbug Moss=19=0,Reelbug Bone Worm Tiny=10=0		Tut	Tut_02
+fish	2.746	-0.548	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_13
+fish	3.900	0.272	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=1=1,Reelbug Cauldron Bug=1=1		Under	Under_18
+fish	4.284	-0.547	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19
+fish	4.509	-0.195	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19b
+fish	-14.962	-14.023	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_03
+fish	-5.705	-13.312	Reelbugs				Reelbug Rock	fish:Reelbug Rock=23=1,Reelbug Bone Worm=14=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock Glow=5=1		Weavehome	Weave_05b
+fish	-10.786	-13.794	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_07
+fish	-7.600	-13.316	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Weavehome	Weave_08
+fish	-11.831	-13.420	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=28=0,Reelbug Moss=17=0,Reelbug Scuttler=14=0,Reelbug Bone Worm Tiny=8=0		Weavehome	Weave_11
+fish	1.349	-2.540	Reelbugs				Reelbug Wispcroak	fish:Reelbug Wispcroak=43=0,Reelbug Scuttler=35=0,Reelbug Redleaf=9=0		Wisp	Wisp_02
+fish	7.527	-2.169	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Wisp	Wisp_07

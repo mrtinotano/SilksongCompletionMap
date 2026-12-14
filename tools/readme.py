@@ -490,6 +490,19 @@ T = {
  sup_h="支持",
  sup="地圖和模組免費且無廣告。如果它們幫你達成了 100%，想感謝這份工作，可以 [在 Ko-fi 請我喝杯咖啡]({kofi})。謝謝！"),
 }
+# Fishing (DLC): one more highlight, after the wishes
+FISH = {"EN": "**Fishing (Sea of Sorrow):** every spot where the Linecaster catches reelbugs, with the chance of each one and the lure it needs. In the mod they show once you have the Linecaster and hide once you have caught everything there.",
+        "ES": "**Pesca (Sea of Sorrow):** cada sitio donde el Lanzasedales captura bichos, con la probabilidad de cada uno y el señuelo que pide. En el mod salen cuando tienes el Lanzasedales y desaparecen cuando has capturado todo lo de ese sitio.",
+        "FR": "**Pêche (Sea of Sorrow) :** chaque endroit où la canne attrape des insectes, avec la probabilité de chacun et le leurre requis. Dans le mod, ils apparaissent une fois la canne obtenue et disparaissent quand tout y a été attrapé.",
+        "DE": "**Angeln (Sea of Sorrow):** jede Stelle, an der man mit der Angel Insekten fängt, mit der Chance für jedes und dem nötigen Köder. Im Mod erscheinen sie, sobald du die Angel hast, und verschwinden, wenn dort alles gefangen ist.",
+        "IT": "**Pesca (Sea of Sorrow):** ogni punto in cui la lenza cattura insetti, con la probabilità di ciascuno e l'esca richiesta. Nella mod compaiono quando hai la lenza e spariscono quando hai catturato tutto lì.",
+        "PT": "**Pesca (Sea of Sorrow):** cada ponto onde a linha captura insetos, com a chance de cada um e a isca necessária. No mod eles aparecem quando você tem a linha e somem quando você capturou tudo ali.",
+        "RU": "**Рыбалка (Sea of Sorrow):** все места, где удочкой ловятся жуки, с шансом каждого и нужной приманкой. В моде они появляются, когда у вас есть удочка, и исчезают, когда там всё поймано.",
+        "JA": "**釣り (Sea of Sorrow):** 釣り竿で虫が釣れる場所すべてと、それぞれの確率と必要なルアー。Modでは釣り竿を手に入れると表示され、その場所の虫をすべて釣ると消えます。",
+        "KO": "**낚시 (Sea of Sorrow):** 낚싯대로 벌레를 잡을 수 있는 모든 장소와 각 벌레의 확률, 필요한 미끼. 모드에서는 낚싯대를 얻으면 표시되고, 그곳의 벌레를 모두 잡으면 사라집니다.",
+        "ZH": "**钓鱼（Sea of Sorrow）：** 每个可以用钓竿钓到虫子的地点，以及每种虫子的概率和所需的鱼饵。在模组中，获得钓竿后显示，钓完该处所有虫子后消失。",
+        "ZH_TW": "**釣魚（Sea of Sorrow）：** 每個可以用釣竿釣到蟲子的地點，以及每種蟲子的機率和所需的魚餌。在模組中，獲得釣竿後顯示，釣完該處所有蟲子後消失。"}
+for l, b in FISH.items(): T[l]["bullets"].insert(4, b)
 
 REGEN = """```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography

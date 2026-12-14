@@ -49,6 +49,7 @@
 - **La carte et les icônes du jeu :** chaque salle dessinée comme dans le jeu, chaque objet avec son icône. Les positions sont lues dans les fichiers du jeu, pas copiées des wikis.
 - **Comment obtenir chacun :** boss, arène ou cage, capacités nécessaires, objets de l'acte 3 uniquement et autres conditions ; et un onglet Boutiques avec ce que vend chaque marchand et son prix.
 - **Tous les vœux (quêtes secondaires)** dans un onglet Vœux : qui les donne, acte et prérequis, où trouver ce qu'ils demandent et la récompense.
+- **Pêche (Sea of Sorrow) :** chaque endroit où la canne attrape des insectes, avec la probabilité de chacun et le leurre requis. Dans le mod, ils apparaissent une fois la canne obtenue et disparaissent quand tout y a été attrapé.
 - **Dans les 11 langues du jeu**, avec les noms officiels des objets, zones et personnages.
 - **Progression sauvegardée** dans le navigateur, avec export et import. Installable comme application ; fonctionne hors ligne.
 - **Mod en jeu (BepInEx 5) :** les mêmes icônes sur la carte de Silksong, les objets récupérés masqués automatiquement d'après votre sauvegarde, et **F9** liste ce qui manque dans votre zone.
@@ -94,7 +95,7 @@ Tout vient du jeu installé : les scripts de `tools/` (Python, UnityPy) régén�
 | Dossier | Contenu |
 |---|---|
 | `web/` | La carte interactive (HTML et JS, sans dépendances), installable comme application. |
-| `web/data/` | `items.json` (585 emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues). |
+| `web/data/` | `items.json` (750 emplacements), `rooms.json`, `map.json`, `shops.json` et `i18n/` (11 langues). |
 | `web/img/` | `map.webp` (la carte du jeu) et `icons/`. |
 | `mod/` | Le plugin BepInEx 5 : `powershell -File mod/build.ps1` le compile avec le `csc.exe` de .NET Framework (pas besoin de SDK). |
 | `tools/` | Les scripts qui lisent les fichiers du jeu ; `readme.py` écrit ces README. |

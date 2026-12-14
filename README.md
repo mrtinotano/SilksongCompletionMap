@@ -49,6 +49,7 @@
 - **The game's own map and icons:** each room drawn as in the game, each item with its in-game icon. Positions are read from the game files, not copied from wikis.
 - **How to get each one:** boss, arena or cage, required abilities, Act 3 only items and other conditions; and a Shops tab with what each vendor sells and the price.
 - **Every wish (side quest)** in a Wishes tab: who gives it, act and requirements, where to find what it asks for, and the reward.
+- **Fishing (Sea of Sorrow):** every spot where the Linecaster catches reelbugs, with the chance of each one and the lure it needs. In the mod they show once you have the Linecaster and hide once you have caught everything there.
 - **In the game's 11 languages**, with the official names of items, areas and characters.
 - **Progress saved** in your browser, with export and import. Installable as an app; works offline.
 - **In-game mod (BepInEx 5):** the same icons on Silksong's own map, collected items hidden on their own from your save, and **F9** lists what is still missing in your area.
@@ -94,7 +95,7 @@ Everything comes from the installed game: the scripts in `tools/` (Python, Unity
 | Folder | Contents |
 |---|---|
 | `web/` | The interactive map (HTML and JS, no dependencies), installable as an app. |
-| `web/data/` | `items.json` (585 places), `rooms.json`, `map.json`, `shops.json` and `i18n/` (11 languages). |
+| `web/data/` | `items.json` (750 places), `rooms.json`, `map.json`, `shops.json` and `i18n/` (11 languages). |
 | `web/img/` | `map.webp` (the game's map) and `icons/`. |
 | `mod/` | The BepInEx 5 plugin: `powershell -File mod/build.ps1` builds it with .NET Framework's `csc.exe` (no SDK needed). |
 | `tools/` | The scripts that read the game files; `readme.py` writes these READMEs. |

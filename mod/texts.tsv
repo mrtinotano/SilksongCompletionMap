@@ -4,6 +4,7 @@ ES	cbellway	Vía Campana
 ES	cbench	Bancos
 ES	ccraftmetal	Metal de fabricación
 ES	ccrest	Emblemas
+ES	cfish	Bichos capturables
 ES	cflea	Pulgas perdidas
 ES	cgate	Pasos que piden habilidad
 ES	ckey	Llaves
@@ -1230,6 +1231,336 @@ ES	n583	Llave del Apóstata
 ES	h583	
 ES	n584	Llave del Indolente
 ES	h584	
+ES	n585	Bichos capturables
+ES	h585	Bajo el hueso, en lagos de lava.
+ES	n586	Bichos capturables
+ES	h586	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n587	Bichos capturables
+ES	h587	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n588	Bichos capturables
+ES	h588	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n589	Bichos capturables
+ES	h589	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n590	Bichos capturables
+ES	h590	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n591	Bichos capturables
+ES	h591	Nadando en aguas poco profundas, las más puras y pálidas.
+ES	n592	Bichos capturables
+ES	h592	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n593	Bichos capturables
+ES	h593	En aguas que antaño fluían, ahora enfermas y estancadas.
+ES	n594	Bichos capturables
+ES	h594	Se oculta en el bosque enmarañado.
+ES	n595	Bichos capturables
+ES	h595	Antaño vivió en cavernas verdes, perdidas en el tiempo. ¿Podría seguir existiendo?
+ES	n596	Bichos capturables
+ES	h596	Nadan por el vasto mar oscuro.
+ES	n597	Bichos capturables
+ES	h597	Nadan por el vasto mar oscuro.
+ES	n598	Bichos capturables
+ES	h598	Nadan por el vasto mar oscuro.
+ES	n599	Bichos capturables
+ES	h599	Nadan por el vasto mar oscuro.
+ES	n600	Bichos capturables
+ES	h600	En aguas infestadas de gusanos y lodo.
+ES	n601	Bichos capturables
+ES	h601	Nadando en aguas poco profundas, las más puras y pálidas.
+ES	n602	Bichos capturables
+ES	h602	En aguas infestadas de gusanos y lodo.
+ES	n603	Bichos capturables
+ES	h603	En cuevas húmedas anegadas por la sal y las algas.
+ES	n604	Bichos capturables
+ES	h604	En cuevas húmedas anegadas por la sal y las algas.
+ES	n605	Bichos capturables
+ES	h605	En cuevas húmedas anegadas por la sal y las algas.
+ES	n606	Bichos capturables
+ES	h606	En cuevas húmedas anegadas por la sal y las algas.
+ES	n607	Bichos capturables
+ES	h607	En cuevas húmedas anegadas por la sal y las algas.
+ES	n608	Bichos capturables
+ES	h608	En cuevas húmedas anegadas por la sal y las algas.
+ES	n609	Bichos capturables
+ES	h609	En cuevas húmedas anegadas por la sal y las algas.
+ES	n610	Bichos capturables
+ES	h610	En cuevas húmedas anegadas por la sal y las algas.
+ES	n611	Bichos capturables
+ES	h611	En cuevas húmedas anegadas por la sal y las algas.
+ES	n612	Bichos capturables
+ES	h612	Esperan en la oscuridad, en las profundidades más hondas del mar.
+ES	n613	Bichos capturables
+ES	h613	En cuevas húmedas anegadas por la sal y las algas.
+ES	n614	Bichos capturables
+ES	h614	En cuevas húmedas anegadas por la sal y las algas.
+ES	n615	Bichos capturables
+ES	h615	En cuevas húmedas anegadas por la sal y las algas.
+ES	n616	Bichos capturables
+ES	h616	Nadan por el vasto mar oscuro.
+ES	n617	Bichos capturables
+ES	h617	Nadan por el vasto mar oscuro.
+ES	n618	Bichos capturables
+ES	h618	Nadan por el vasto mar oscuro.
+ES	n619	Bichos capturables
+ES	h619	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n620	Bichos capturables
+ES	h620	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n621	Bichos capturables
+ES	h621	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n622	Bichos capturables
+ES	h622	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n623	Bichos capturables
+ES	h623	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n624	Bichos capturables
+ES	h624	Nadan por el vasto mar oscuro.
+ES	n625	Bichos capturables
+ES	h625	Nadan por el vasto mar oscuro.
+ES	n626	Bichos capturables
+ES	h626	Nadan por el vasto mar oscuro.
+ES	n627	Bichos capturables
+ES	h627	Nadan por el vasto mar oscuro.
+ES	n628	Bichos capturables
+ES	h628	Nadan por el vasto mar oscuro.
+ES	n629	Bichos capturables
+ES	h629	Nadan por el vasto mar oscuro.
+ES	n630	Bichos capturables
+ES	h630	Nadan por el vasto mar oscuro.
+ES	n631	Bichos capturables
+ES	h631	Nadan por el vasto mar oscuro.
+ES	n632	Bichos capturables
+ES	h632	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n633	Bichos capturables
+ES	h633	Nadan por el vasto mar oscuro.
+ES	n634	Bichos capturables
+ES	h634	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n635	Bichos capturables
+ES	h635	Alrededor de la isla envuelta en tormentas. Su coraza ha sido invadida por una sustancia extraña.
+ES	n636	Bichos capturables
+ES	h636	Bajo el hueso, en lagos de lava.
+ES	n637	Bichos capturables
+ES	h637	Bajo el hueso, en lagos de lava.
+ES	n638	Bichos capturables
+ES	h638	Bajo el hueso, en lagos de lava.
+ES	n639	Bichos capturables
+ES	h639	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n640	Bichos capturables
+ES	h640	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n641	Bichos capturables
+ES	h641	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n642	Bichos capturables
+ES	h642	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n643	Bichos capturables
+ES	h643	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n644	Bichos capturables
+ES	h644	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n645	Bichos capturables
+ES	h645	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n646	Bichos capturables
+ES	h646	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n647	Bichos capturables
+ES	h647	En campos cubiertos de ceniza en la base de Telalejana.
+ES	n648	Bichos capturables
+ES	h648	Bajo el hueso, en lagos de lava.
+ES	n649	Bichos capturables
+ES	h649	Bajo el hueso, en lagos de lava.
+ES	n650	Bichos capturables
+ES	h650	Bajo el hueso, en lagos de lava.
+ES	n651	Bichos capturables
+ES	h651	Bajo el hueso, en lagos de lava.
+ES	n652	Bichos capturables
+ES	h652	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n653	Bichos capturables
+ES	h653	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n654	Bichos capturables
+ES	h654	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n655	Bichos capturables
+ES	h655	Bajo el hueso, en lagos de lava.
+ES	n656	Bichos capturables
+ES	h656	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n657	Bichos capturables
+ES	h657	Bajo el hueso, en lagos de lava.
+ES	n658	Bichos capturables
+ES	h658	Bajo el hueso, en lagos de lava.
+ES	n659	Bichos capturables
+ES	h659	Bajo el hueso, en lagos de lava.
+ES	n660	Bichos capturables
+ES	h660	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n661	Bichos capturables
+ES	h661	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n662	Bichos capturables
+ES	h662	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n663	Bichos capturables
+ES	h663	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n664	Bichos capturables
+ES	h664	Bajo el hueso, en lagos de lava.
+ES	n665	Bichos capturables
+ES	h665	Lanzado junto a las numerosas jaulas.
+ES	n666	Bichos capturables
+ES	h666	En aguas infestadas de gusanos y lodo.
+ES	n667	Bichos capturables
+ES	h667	En aguas infestadas de gusanos y lodo.
+ES	n668	Bichos capturables
+ES	h668	En aguas infestadas de gusanos y lodo.
+ES	n669	Bichos capturables
+ES	h669	En aguas infestadas de gusanos y lodo.
+ES	n670	Bichos capturables
+ES	h670	En aguas infestadas de gusanos y lodo.
+ES	n671	Bichos capturables
+ES	h671	Lanzado junto a las numerosas jaulas.
+ES	n672	Bichos capturables
+ES	h672	Lanzado junto a las numerosas jaulas.
+ES	n673	Bichos capturables
+ES	h673	En los páramos, en estanques oscuros y quietos.
+ES	n674	Bichos capturables
+ES	h674	En los páramos, en estanques oscuros y quietos.
+ES	n675	Bichos capturables
+ES	h675	En los páramos, en estanques oscuros y quietos.
+ES	n676	Bichos capturables
+ES	h676	En los páramos, en estanques oscuros y quietos.
+ES	n677	Bichos capturables
+ES	h677	En los páramos, en estanques oscuros y quietos.
+ES	n678	Bichos capturables
+ES	h678	En los páramos, en estanques oscuros y quietos.
+ES	n679	Bichos capturables
+ES	h679	En los páramos, en estanques oscuros y quietos.
+ES	n680	Bichos capturables
+ES	h680	En los páramos, en estanques oscuros y quietos.
+ES	n681	Bichos capturables
+ES	h681	En los páramos, en estanques oscuros y quietos.
+ES	n682	Bichos capturables
+ES	h682	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n683	Bichos capturables
+ES	h683	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n684	Bichos capturables
+ES	h684	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n685	Bichos capturables
+ES	h685	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n686	Bichos capturables
+ES	h686	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n687	Bichos capturables
+ES	h687	Sobre la gran ciudadela, en aguas de rápido curso.
+ES	n688	Bichos capturables
+ES	h688	Busca en el interior de la cumbre helada.
+ES	n689	Bichos capturables
+ES	h689	Busca en el interior de la cumbre helada.
+ES	n690	Bichos capturables
+ES	h690	Busca en el interior de la cumbre helada.
+ES	n691	Bichos capturables
+ES	h691	Busca en el interior de la cumbre helada.
+ES	n692	Bichos capturables
+ES	h692	Busca en el interior de la cumbre helada.
+ES	n693	Bichos capturables
+ES	h693	Busca en el interior de la cumbre helada.
+ES	n694	Bichos capturables
+ES	h694	En los páramos, en estanques oscuros y quietos.
+ES	n695	Bichos capturables
+ES	h695	Cerca de estructuras de acero, construidas para extraer piedra ardiente.
+ES	n696	Bichos capturables
+ES	h696	En aguas infestadas de gusanos y lodo.
+ES	n697	Bichos capturables
+ES	h697	En aguas infestadas de gusanos y lodo.
+ES	n698	Bichos capturables
+ES	h698	En aguas infestadas de gusanos y lodo.
+ES	n699	Bichos capturables
+ES	h699	En aguas infestadas de gusanos y lodo.
+ES	n700	Bichos capturables
+ES	h700	En aguas infestadas de gusanos y lodo.
+ES	n701	Bichos capturables
+ES	h701	En aguas infestadas de gusanos y lodo.
+ES	n702	Bichos capturables
+ES	h702	En aguas infestadas de gusanos y lodo.
+ES	n703	Bichos capturables
+ES	h703	En aguas infestadas de gusanos y lodo.
+ES	n704	Bichos capturables
+ES	h704	En aguas infestadas de gusanos y lodo.
+ES	n705	Bichos capturables
+ES	h705	En aguas infestadas de gusanos y lodo.
+ES	n706	Bichos capturables
+ES	h706	En aguas infestadas de gusanos y lodo.
+ES	n707	Bichos capturables
+ES	h707	En aguas infestadas de gusanos y lodo.
+ES	n708	Bichos capturables
+ES	h708	En aguas infestadas de gusanos y lodo.
+ES	n709	Bichos capturables
+ES	h709	En aguas infestadas de gusanos y lodo.
+ES	n710	Bichos capturables
+ES	h710	En aguas infestadas de gusanos y lodo.
+ES	n711	Bichos capturables
+ES	h711	En aguas infestadas de gusanos y lodo.
+ES	n712	Bichos capturables
+ES	h712	En aguas infestadas de gusanos y lodo.
+ES	n713	Bichos capturables
+ES	h713	En aguas infestadas de gusanos y lodo.
+ES	n714	Bichos capturables
+ES	h714	En aguas infestadas de gusanos y lodo.
+ES	n715	Bichos capturables
+ES	h715	Nadando en aguas poco profundas, las más puras y pálidas.
+ES	n716	Bichos capturables
+ES	h716	Nadando en aguas poco profundas, las más puras y pálidas.
+ES	n717	Bichos capturables
+ES	h717	En aguas infestadas de gusanos y lodo.
+ES	n718	Bichos capturables
+ES	h718	En aguas infestadas de gusanos y lodo.
+ES	n719	Bichos capturables
+ES	h719	En aguas infestadas de gusanos y lodo.
+ES	n720	Bichos capturables
+ES	h720	Junto al musgo, en un santuario de arañas.
+ES	n721	Bichos capturables
+ES	h721	Junto al musgo, en un santuario de arañas.
+ES	n722	Bichos capturables
+ES	h722	Se oculta en el bosque enmarañado.
+ES	n723	Bichos capturables
+ES	h723	Se oculta en el bosque enmarañado.
+ES	n724	Bichos capturables
+ES	h724	Se oculta en el bosque enmarañado.
+ES	n725	Bichos capturables
+ES	h725	Se oculta en el bosque enmarañado.
+ES	n726	Bichos capturables
+ES	h726	Se oculta en el bosque enmarañado.
+ES	n727	Bichos capturables
+ES	h727	Se oculta en el bosque enmarañado.
+ES	n728	Bichos capturables
+ES	h728	Se oculta en el bosque enmarañado.
+ES	n729	Bichos capturables
+ES	h729	Se oculta en el bosque enmarañado.
+ES	n730	Bichos capturables
+ES	h730	Se oculta en el bosque enmarañado.
+ES	n731	Bichos capturables
+ES	h731	Se oculta en el bosque enmarañado.
+ES	n732	Bichos capturables
+ES	h732	Se oculta en el bosque enmarañado.
+ES	n733	Bichos capturables
+ES	h733	Se oculta en el bosque enmarañado.
+ES	n734	Bichos capturables
+ES	h734	En la prisión fortaleza, donde la corteza se encuentra con la piedra.
+ES	n735	Bichos capturables
+ES	h735	En la prisión fortaleza, donde la corteza se encuentra con la piedra.
+ES	n736	Bichos capturables
+ES	h736	En la prisión fortaleza, donde la corteza se encuentra con la piedra.
+ES	n737	Bichos capturables
+ES	h737	A través de aguas centelleantes en los huesos de una bestia antigua.
+ES	n738	Bichos capturables
+ES	h738	En un musgo vibrante, lejos de estas aguas.
+ES	n739	Bichos capturables
+ES	h739	En pozas de fundición enterradas bajo la capital dorada.
+ES	n740	Bichos capturables
+ES	h740	En pozas de fundición enterradas bajo la capital dorada.
+ES	n741	Bichos capturables
+ES	h741	En pozas de fundición enterradas bajo la capital dorada.
+ES	n742	Bichos capturables
+ES	h742	En pozas de fundición enterradas bajo la capital dorada.
+ES	n743	Bichos capturables
+ES	h743	Junto al musgo, en un santuario de arañas.
+ES	n744	Bichos capturables
+ES	h744	Bajo el hueso, en lagos de lava.
+ES	n745	Bichos capturables
+ES	h745	Junto al musgo, en un santuario de arañas.
+ES	n746	Bichos capturables
+ES	h746	Bajo el hueso, en lagos de lava.
+ES	n747	Bichos capturables
+ES	h747	En un musgo vibrante, lejos de estas aguas.
+ES	n748	Bichos capturables
+ES	h748	Sobre las llanuras grises, en una arboleda de densa vegetación.
+ES	n749	Bichos capturables
+ES	h749	En aguas infestadas de gusanos y lodo.
 ES	q0	Las pulgas perdidas
 ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las pulgas están en la categoría «Pulgas» del mapa. · Recompensa: Brebaje pulgoso
 ES	q1	Aceite de maestro alfilero
@@ -1426,12 +1757,75 @@ ES	wishes	Deseos en curso ({n})
 ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
 ES	f10off	F10: mostrar también salas que aún no has descubierto (desactivado)
 ES	kofi	¿Te gusta este mod? Apóyame: ko-fi.com/adriamartin
+ES	lure1	Señuelo de lava
+ES	lure2	Señuelo de saviavida
+ES	rb:Reelbug Angel	Éngel
+ES	rb:Reelbug Blue Jelly	Gel plasmificado
+ES	rb:Reelbug Blue Prawn	Escuiblín plasmificado
+ES	rb:Reelbug Blue Tock	Acuatoc
+ES	rb:Reelbug Bone Basic	Medulamunda
+ES	rb:Reelbug Bone Urchin	Escurclín
+ES	rb:Reelbug Bone Worm	Roculto
+ES	rb:Reelbug Bone Worm Tiny	Chasquil
+ES	rb:Reelbug Cauldron Bug	Esmelgo
+ES	rb:Reelbug Chunky	Escuarbo
+ES	rb:Reelbug Cloverleaf	Hojaverde
+ES	rb:Reelbug Coralnut	Erizo costroso
+ES	rb:Reelbug Cucumber	Pepigón
+ES	rb:Reelbug Deep Fly	Velo de dama
+ES	rb:Reelbug Deep Jelly	Plasmela
+ES	rb:Reelbug Deep Worm	Plasmón
+ES	rb:Reelbug Dragonfly	Pendralín
+ES	rb:Reelbug Flit	Aletinín
+ES	rb:Reelbug Gold Spindle	Dorahuso
+ES	rb:Reelbug Goldsack	Doracón
+ES	rb:Reelbug Gourd	Gorrugo
+ES	rb:Reelbug Grand Iceflake	Mnemonodita
+ES	rb:Reelbug Grand Jelly	Gran gel marino
+ES	rb:Reelbug Greyrag	Trapero
+ES	rb:Reelbug Hermit Basic	Ermitaño de coraza
+ES	rb:Reelbug Hermit Pod	Ermitaño de vaina
+ES	rb:Reelbug Hermit Point	Ermitaño de cono
+ES	rb:Reelbug Iceflake	Mneminita
+ES	rb:Reelbug Iceshard	Okara-kara
+ES	rb:Reelbug Jelly	Gel marino
+ES	rb:Reelbug Kelp Jelly	Laoma
+ES	rb:Reelbug Kite	Mandara
+ES	rb:Reelbug Long Kite	Flúnido
+ES	rb:Reelbug Mosquito Larva	Escupitín pantanoso
+ES	rb:Reelbug Mosquito Spit Larva	Escupitín
+ES	rb:Reelbug Moss	Musgosojo
+ES	rb:Reelbug Muckbaby	Suciacuajín
+ES	rb:Reelbug Mucklip	Liposucio
+ES	rb:Reelbug Pondskater	Estanquillo
+ES	rb:Reelbug Prawn Baby	Escuiblín
+ES	rb:Reelbug Red Crab	Grendis rojo
+ES	rb:Reelbug Redleaf	Hojagris
+ES	rb:Reelbug Redwing	Alablanca
+ES	rb:Reelbug Rock	Chutón
+ES	rb:Reelbug Rock Glow	Chutón de gemas
+ES	rb:Reelbug Sail	Salornia
+ES	rb:Reelbug Scuttler	Corretón
+ES	rb:Reelbug Sea Crab	Criggle marino
+ES	rb:Reelbug Sea Slug	Babosio
+ES	rb:Reelbug Seahorse	Sorsha
+ES	rb:Reelbug Servitor	Servidor Lis
+ES	rb:Reelbug Shardswimmer	Esquirleta
+ES	rb:Reelbug Spindle	Husialeta
+ES	rb:Reelbug Stick Insect	Vastiguero nadador
+ES	rb:Reelbug Swamp Worm	Morgo
+ES	rb:Reelbug Tar Slug	Lavabosín
+ES	rb:Reelbug Urchin	Erizo salino
+ES	rb:Reelbug White Flit	Flur
+ES	rb:Reelbug Wispcroak	Uglig
+ES	rb:Reelbug Worm	Lidra
 EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
 EN	cbench	Benches
 EN	ccraftmetal	Craftmetal
 EN	ccrest	Crests
+EN	cfish	Reelbugs
 EN	cflea	Lost fleas
 EN	cgate	Ability gates
 EN	ckey	Keys
@@ -2658,6 +3052,336 @@ EN	n583	Key of Apostate
 EN	h583	
 EN	n584	Key of Indolent
 EN	h584	
+EN	n585	Reelbugs
+EN	h585	Beneath the bone, in lava lakes.
+EN	n586	Reelbugs
+EN	h586	Near steel structures, built to mine blazing stone.
+EN	n587	Reelbugs
+EN	h587	Within once flowing waters turned sick and stagnant.
+EN	n588	Reelbugs
+EN	h588	Within once flowing waters turned sick and stagnant.
+EN	n589	Reelbugs
+EN	h589	Within once flowing waters turned sick and stagnant.
+EN	n590	Reelbugs
+EN	h590	Within once flowing waters turned sick and stagnant.
+EN	n591	Reelbugs
+EN	h591	Swimming shallow in the purest, palest waters.
+EN	n592	Reelbugs
+EN	h592	Within once flowing waters turned sick and stagnant.
+EN	n593	Reelbugs
+EN	h593	Within once flowing waters turned sick and stagnant.
+EN	n594	Reelbugs
+EN	h594	It hides within the tangled wood.
+EN	n595	Reelbugs
+EN	h595	Once alive in green caves lost to time. Could it still exist?
+EN	n596	Reelbugs
+EN	h596	They swim the vast, dark sea.
+EN	n597	Reelbugs
+EN	h597	They swim the vast, dark sea.
+EN	n598	Reelbugs
+EN	h598	They swim the vast, dark sea.
+EN	n599	Reelbugs
+EN	h599	They swim the vast, dark sea.
+EN	n600	Reelbugs
+EN	h600	In waters choked by maggots and muck.
+EN	n601	Reelbugs
+EN	h601	Swimming shallow in the purest, palest waters.
+EN	n602	Reelbugs
+EN	h602	In waters choked by maggots and muck.
+EN	n603	Reelbugs
+EN	h603	In wet caves choked with salt and kelp.
+EN	n604	Reelbugs
+EN	h604	In wet caves choked with salt and kelp.
+EN	n605	Reelbugs
+EN	h605	In wet caves choked with salt and kelp.
+EN	n606	Reelbugs
+EN	h606	In wet caves choked with salt and kelp.
+EN	n607	Reelbugs
+EN	h607	In wet caves choked with salt and kelp.
+EN	n608	Reelbugs
+EN	h608	In wet caves choked with salt and kelp.
+EN	n609	Reelbugs
+EN	h609	In wet caves choked with salt and kelp.
+EN	n610	Reelbugs
+EN	h610	In wet caves choked with salt and kelp.
+EN	n611	Reelbugs
+EN	h611	In wet caves choked with salt and kelp.
+EN	n612	Reelbugs
+EN	h612	They wait in the dark at the sea’s deepest depth.
+EN	n613	Reelbugs
+EN	h613	In wet caves choked with salt and kelp.
+EN	n614	Reelbugs
+EN	h614	In wet caves choked with salt and kelp.
+EN	n615	Reelbugs
+EN	h615	In wet caves choked with salt and kelp.
+EN	n616	Reelbugs
+EN	h616	They swim the vast, dark sea.
+EN	n617	Reelbugs
+EN	h617	They swim the vast, dark sea.
+EN	n618	Reelbugs
+EN	h618	They swim the vast, dark sea.
+EN	n619	Reelbugs
+EN	h619	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n620	Reelbugs
+EN	h620	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n621	Reelbugs
+EN	h621	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n622	Reelbugs
+EN	h622	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n623	Reelbugs
+EN	h623	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n624	Reelbugs
+EN	h624	They swim the vast, dark sea.
+EN	n625	Reelbugs
+EN	h625	They swim the vast, dark sea.
+EN	n626	Reelbugs
+EN	h626	They swim the vast, dark sea.
+EN	n627	Reelbugs
+EN	h627	They swim the vast, dark sea.
+EN	n628	Reelbugs
+EN	h628	They swim the vast, dark sea.
+EN	n629	Reelbugs
+EN	h629	They swim the vast, dark sea.
+EN	n630	Reelbugs
+EN	h630	They swim the vast, dark sea.
+EN	n631	Reelbugs
+EN	h631	They swim the vast, dark sea.
+EN	n632	Reelbugs
+EN	h632	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n633	Reelbugs
+EN	h633	They swim the vast, dark sea.
+EN	n634	Reelbugs
+EN	h634	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n635	Reelbugs
+EN	h635	Around the island wreathed in storm. Their shell has been overtaken by a foreign substance.
+EN	n636	Reelbugs
+EN	h636	Beneath the bone, in lava lakes.
+EN	n637	Reelbugs
+EN	h637	Beneath the bone, in lava lakes.
+EN	n638	Reelbugs
+EN	h638	Beneath the bone, in lava lakes.
+EN	n639	Reelbugs
+EN	h639	Near steel structures, built to mine blazing stone.
+EN	n640	Reelbugs
+EN	h640	Across cindered fields at Pharloom’s base.
+EN	n641	Reelbugs
+EN	h641	Across cindered fields at Pharloom’s base.
+EN	n642	Reelbugs
+EN	h642	Across cindered fields at Pharloom’s base.
+EN	n643	Reelbugs
+EN	h643	Across cindered fields at Pharloom’s base.
+EN	n644	Reelbugs
+EN	h644	Across cindered fields at Pharloom’s base.
+EN	n645	Reelbugs
+EN	h645	Near steel structures, built to mine blazing stone.
+EN	n646	Reelbugs
+EN	h646	Across cindered fields at Pharloom’s base.
+EN	n647	Reelbugs
+EN	h647	Across cindered fields at Pharloom’s base.
+EN	n648	Reelbugs
+EN	h648	Beneath the bone, in lava lakes.
+EN	n649	Reelbugs
+EN	h649	Beneath the bone, in lava lakes.
+EN	n650	Reelbugs
+EN	h650	Beneath the bone, in lava lakes.
+EN	n651	Reelbugs
+EN	h651	Beneath the bone, in lava lakes.
+EN	n652	Reelbugs
+EN	h652	Near steel structures, built to mine blazing stone.
+EN	n653	Reelbugs
+EN	h653	Near steel structures, built to mine blazing stone.
+EN	n654	Reelbugs
+EN	h654	Near steel structures, built to mine blazing stone.
+EN	n655	Reelbugs
+EN	h655	Beneath the bone, in lava lakes.
+EN	n656	Reelbugs
+EN	h656	Near steel structures, built to mine blazing stone.
+EN	n657	Reelbugs
+EN	h657	Beneath the bone, in lava lakes.
+EN	n658	Reelbugs
+EN	h658	Beneath the bone, in lava lakes.
+EN	n659	Reelbugs
+EN	h659	Beneath the bone, in lava lakes.
+EN	n660	Reelbugs
+EN	h660	Near steel structures, built to mine blazing stone.
+EN	n661	Reelbugs
+EN	h661	Near steel structures, built to mine blazing stone.
+EN	n662	Reelbugs
+EN	h662	Near steel structures, built to mine blazing stone.
+EN	n663	Reelbugs
+EN	h663	Near steel structures, built to mine blazing stone.
+EN	n664	Reelbugs
+EN	h664	Beneath the bone, in lava lakes.
+EN	n665	Reelbugs
+EN	h665	Cast beside the many cages.
+EN	n666	Reelbugs
+EN	h666	In waters choked by maggots and muck.
+EN	n667	Reelbugs
+EN	h667	In waters choked by maggots and muck.
+EN	n668	Reelbugs
+EN	h668	In waters choked by maggots and muck.
+EN	n669	Reelbugs
+EN	h669	In waters choked by maggots and muck.
+EN	n670	Reelbugs
+EN	h670	In waters choked by maggots and muck.
+EN	n671	Reelbugs
+EN	h671	Cast beside the many cages.
+EN	n672	Reelbugs
+EN	h672	Cast beside the many cages.
+EN	n673	Reelbugs
+EN	h673	Upon the moors, in still, dark pools.
+EN	n674	Reelbugs
+EN	h674	Upon the moors, in still, dark pools.
+EN	n675	Reelbugs
+EN	h675	Upon the moors, in still, dark pools.
+EN	n676	Reelbugs
+EN	h676	Upon the moors, in still, dark pools.
+EN	n677	Reelbugs
+EN	h677	Upon the moors, in still, dark pools.
+EN	n678	Reelbugs
+EN	h678	Upon the moors, in still, dark pools.
+EN	n679	Reelbugs
+EN	h679	Upon the moors, in still, dark pools.
+EN	n680	Reelbugs
+EN	h680	Upon the moors, in still, dark pools.
+EN	n681	Reelbugs
+EN	h681	Upon the moors, in still, dark pools.
+EN	n682	Reelbugs
+EN	h682	Atop the grand citadel, in waters flowing fast.
+EN	n683	Reelbugs
+EN	h683	Atop the grand citadel, in waters flowing fast.
+EN	n684	Reelbugs
+EN	h684	Atop the grand citadel, in waters flowing fast.
+EN	n685	Reelbugs
+EN	h685	Atop the grand citadel, in waters flowing fast.
+EN	n686	Reelbugs
+EN	h686	Atop the grand citadel, in waters flowing fast.
+EN	n687	Reelbugs
+EN	h687	Atop the grand citadel, in waters flowing fast.
+EN	n688	Reelbugs
+EN	h688	Search inside the frosted peak.
+EN	n689	Reelbugs
+EN	h689	Search inside the frosted peak.
+EN	n690	Reelbugs
+EN	h690	Search inside the frosted peak.
+EN	n691	Reelbugs
+EN	h691	Search inside the frosted peak.
+EN	n692	Reelbugs
+EN	h692	Search inside the frosted peak.
+EN	n693	Reelbugs
+EN	h693	Search inside the frosted peak.
+EN	n694	Reelbugs
+EN	h694	Upon the moors, in still, dark pools.
+EN	n695	Reelbugs
+EN	h695	Near steel structures, built to mine blazing stone.
+EN	n696	Reelbugs
+EN	h696	In waters choked by maggots and muck.
+EN	n697	Reelbugs
+EN	h697	In waters choked by maggots and muck.
+EN	n698	Reelbugs
+EN	h698	In waters choked by maggots and muck.
+EN	n699	Reelbugs
+EN	h699	In waters choked by maggots and muck.
+EN	n700	Reelbugs
+EN	h700	In waters choked by maggots and muck.
+EN	n701	Reelbugs
+EN	h701	In waters choked by maggots and muck.
+EN	n702	Reelbugs
+EN	h702	In waters choked by maggots and muck.
+EN	n703	Reelbugs
+EN	h703	In waters choked by maggots and muck.
+EN	n704	Reelbugs
+EN	h704	In waters choked by maggots and muck.
+EN	n705	Reelbugs
+EN	h705	In waters choked by maggots and muck.
+EN	n706	Reelbugs
+EN	h706	In waters choked by maggots and muck.
+EN	n707	Reelbugs
+EN	h707	In waters choked by maggots and muck.
+EN	n708	Reelbugs
+EN	h708	In waters choked by maggots and muck.
+EN	n709	Reelbugs
+EN	h709	In waters choked by maggots and muck.
+EN	n710	Reelbugs
+EN	h710	In waters choked by maggots and muck.
+EN	n711	Reelbugs
+EN	h711	In waters choked by maggots and muck.
+EN	n712	Reelbugs
+EN	h712	In waters choked by maggots and muck.
+EN	n713	Reelbugs
+EN	h713	In waters choked by maggots and muck.
+EN	n714	Reelbugs
+EN	h714	In waters choked by maggots and muck.
+EN	n715	Reelbugs
+EN	h715	Swimming shallow in the purest, palest waters.
+EN	n716	Reelbugs
+EN	h716	Swimming shallow in the purest, palest waters.
+EN	n717	Reelbugs
+EN	h717	In waters choked by maggots and muck.
+EN	n718	Reelbugs
+EN	h718	In waters choked by maggots and muck.
+EN	n719	Reelbugs
+EN	h719	In waters choked by maggots and muck.
+EN	n720	Reelbugs
+EN	h720	Beside the moss, in a shrine of spiders.
+EN	n721	Reelbugs
+EN	h721	Beside the moss, in a shrine of spiders.
+EN	n722	Reelbugs
+EN	h722	It hides within the tangled wood.
+EN	n723	Reelbugs
+EN	h723	It hides within the tangled wood.
+EN	n724	Reelbugs
+EN	h724	It hides within the tangled wood.
+EN	n725	Reelbugs
+EN	h725	It hides within the tangled wood.
+EN	n726	Reelbugs
+EN	h726	It hides within the tangled wood.
+EN	n727	Reelbugs
+EN	h727	It hides within the tangled wood.
+EN	n728	Reelbugs
+EN	h728	It hides within the tangled wood.
+EN	n729	Reelbugs
+EN	h729	It hides within the tangled wood.
+EN	n730	Reelbugs
+EN	h730	It hides within the tangled wood.
+EN	n731	Reelbugs
+EN	h731	It hides within the tangled wood.
+EN	n732	Reelbugs
+EN	h732	It hides within the tangled wood.
+EN	n733	Reelbugs
+EN	h733	It hides within the tangled wood.
+EN	n734	Reelbugs
+EN	h734	In the fortress prison, where crust meets stone.
+EN	n735	Reelbugs
+EN	h735	In the fortress prison, where crust meets stone.
+EN	n736	Reelbugs
+EN	h736	In the fortress prison, where crust meets stone.
+EN	n737	Reelbugs
+EN	h737	Through sparkling waters in the bones of an ancient beast.
+EN	n738	Reelbugs
+EN	h738	In vibrant moss, far from these waters.
+EN	n739	Reelbugs
+EN	h739	In smelting pools buried below the gilded capital.
+EN	n740	Reelbugs
+EN	h740	In smelting pools buried below the gilded capital.
+EN	n741	Reelbugs
+EN	h741	In smelting pools buried below the gilded capital.
+EN	n742	Reelbugs
+EN	h742	In smelting pools buried below the gilded capital.
+EN	n743	Reelbugs
+EN	h743	Beside the moss, in a shrine of spiders.
+EN	n744	Reelbugs
+EN	h744	Beneath the bone, in lava lakes.
+EN	n745	Reelbugs
+EN	h745	Beside the moss, in a shrine of spiders.
+EN	n746	Reelbugs
+EN	h746	Beneath the bone, in lava lakes.
+EN	n747	Reelbugs
+EN	h747	In vibrant moss, far from these waters.
+EN	n748	Reelbugs
+EN	h748	Above the grey plains, in a grove grown thick.
+EN	n749	Reelbugs
+EN	h749	In waters choked by maggots and muck.
 EN	q0	The Lost Fleas
 EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas are in the map's “Fleas” category. · Reward: Flea Brew
 EN	q1	Pinmaster’s Oil
@@ -2854,12 +3578,75 @@ EN	wishes	Wishes in progress ({n})
 EN	f10on	F10: also showing rooms you have not discovered yet (on)
 EN	f10off	F10: also show rooms you have not discovered yet (off)
 EN	kofi	Do you like this mod? Support me: ko-fi.com/adriamartin
+EN	lure1	Lava Lure
+EN	lure2	Lifeblood Lure
+EN	rb:Reelbug Angel	Engel
+EN	rb:Reelbug Blue Jelly	Plasmified Gel
+EN	rb:Reelbug Blue Prawn	Plasmified Squibble
+EN	rb:Reelbug Blue Tock	Watertokk
+EN	rb:Reelbug Bone Basic	Marrowmunda
+EN	rb:Reelbug Bone Urchin	Skurklin
+EN	rb:Reelbug Bone Worm	Borne
+EN	rb:Reelbug Bone Worm Tiny	Chask
+EN	rb:Reelbug Cauldron Bug	Smelg
+EN	rb:Reelbug Chunky	Squarb
+EN	rb:Reelbug Cloverleaf	Greenleaf
+EN	rb:Reelbug Coralnut	Crust Urchin
+EN	rb:Reelbug Cucumber	Cuegong
+EN	rb:Reelbug Deep Fly	Lady’s Veil
+EN	rb:Reelbug Deep Jelly	Plasmella
+EN	rb:Reelbug Deep Worm	Plasmamor
+EN	rb:Reelbug Dragonfly	Pendralin
+EN	rb:Reelbug Flit	Flinnlin
+EN	rb:Reelbug Gold Spindle	Gildspindle
+EN	rb:Reelbug Goldsack	Golsac
+EN	rb:Reelbug Gourd	Gorrag
+EN	rb:Reelbug Grand Iceflake	Mnemonodite
+EN	rb:Reelbug Grand Jelly	Grand Sea Gel
+EN	rb:Reelbug Greyrag	Raggle
+EN	rb:Reelbug Hermit Basic	Shell Hermit
+EN	rb:Reelbug Hermit Pod	Pod Hermit
+EN	rb:Reelbug Hermit Point	Cone Hermit
+EN	rb:Reelbug Iceflake	Mneminite
+EN	rb:Reelbug Iceshard	Okara-kara
+EN	rb:Reelbug Jelly	Sea Gel
+EN	rb:Reelbug Kelp Jelly	Laoma
+EN	rb:Reelbug Kite	Mandara
+EN	rb:Reelbug Long Kite	Floonid
+EN	rb:Reelbug Mosquito Larva	Squittle
+EN	rb:Reelbug Mosquito Spit Larva	Spit Squittle
+EN	rb:Reelbug Moss	Mosspuggle
+EN	rb:Reelbug Muckbaby	Scradlug
+EN	rb:Reelbug Mucklip	Mucklip
+EN	rb:Reelbug Pondskater	Pondpollo
+EN	rb:Reelbug Prawn Baby	Squibble
+EN	rb:Reelbug Red Crab	Red Grendis
+EN	rb:Reelbug Redleaf	Greyleaf
+EN	rb:Reelbug Redwing	Whitewing
+EN	rb:Reelbug Rock	Chuttle
+EN	rb:Reelbug Rock Glow	Gem Chuttle
+EN	rb:Reelbug Sail	Salornia
+EN	rb:Reelbug Scuttler	Scutter
+EN	rb:Reelbug Sea Crab	Sea Criggle
+EN	rb:Reelbug Sea Slug	Slig
+EN	rb:Reelbug Seahorse	Sorsha
+EN	rb:Reelbug Servitor	Servitor Lis
+EN	rb:Reelbug Shardswimmer	Shardfin
+EN	rb:Reelbug Spindle	Spindlefin
+EN	rb:Reelbug Stick Insect	Splinterswim
+EN	rb:Reelbug Swamp Worm	Morg
+EN	rb:Reelbug Tar Slug	Lavaslig
+EN	rb:Reelbug Urchin	Salt Urchin
+EN	rb:Reelbug White Flit	Fleur
+EN	rb:Reelbug Wispcroak	Ooglig
+EN	rb:Reelbug Worm	Lydra
 FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
 FR	cbench	Bancs
 FR	ccraftmetal	Métal d'artisanat
 FR	ccrest	Emblèmes
+FR	cfish	Insectes Aquatiques
 FR	cflea	Puces perdues
 FR	cgate	Passages à capacité
 FR	ckey	Clés
@@ -4086,6 +4873,336 @@ FR	n583	Clé de l’Apostat
 FR	h583	
 FR	n584	Clé de l’Indolent
 FR	h584	
+FR	n585	Insectes Aquatiques
+FR	h585	Sous l’os, dans des lacs de lave.
+FR	n586	Insectes Aquatiques
+FR	h586	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n587	Insectes Aquatiques
+FR	h587	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n588	Insectes Aquatiques
+FR	h588	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n589	Insectes Aquatiques
+FR	h589	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n590	Insectes Aquatiques
+FR	h590	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n591	Insectes Aquatiques
+FR	h591	Nageant dans des eaux peu profondes, mais d’une pureté et d’une pâleur inégalées.
+FR	n592	Insectes Aquatiques
+FR	h592	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n593	Insectes Aquatiques
+FR	h593	Dans des eaux autrefois cristallines, désormais nauséabondes et stagnantes.
+FR	n594	Insectes Aquatiques
+FR	h594	Se dissimule au milieu des bois enchevêtrés.
+FR	n595	Insectes Aquatiques
+FR	h595	Ils vivaient autrefois dans des cavernes vertes oubliées par les âges. Existent-ils toujours ?
+FR	n596	Insectes Aquatiques
+FR	h596	Ils nagent dans les grandes eaux salées et sombres.
+FR	n597	Insectes Aquatiques
+FR	h597	Ils nagent dans les grandes eaux salées et sombres.
+FR	n598	Insectes Aquatiques
+FR	h598	Ils nagent dans les grandes eaux salées et sombres.
+FR	n599	Insectes Aquatiques
+FR	h599	Ils nagent dans les grandes eaux salées et sombres.
+FR	n600	Insectes Aquatiques
+FR	h600	Dans des eaux fétides où grouillent les vers.
+FR	n601	Insectes Aquatiques
+FR	h601	Nageant dans des eaux peu profondes, mais d’une pureté et d’une pâleur inégalées.
+FR	n602	Insectes Aquatiques
+FR	h602	Dans des eaux fétides où grouillent les vers.
+FR	n603	Insectes Aquatiques
+FR	h603	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n604	Insectes Aquatiques
+FR	h604	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n605	Insectes Aquatiques
+FR	h605	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n606	Insectes Aquatiques
+FR	h606	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n607	Insectes Aquatiques
+FR	h607	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n608	Insectes Aquatiques
+FR	h608	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n609	Insectes Aquatiques
+FR	h609	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n610	Insectes Aquatiques
+FR	h610	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n611	Insectes Aquatiques
+FR	h611	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n612	Insectes Aquatiques
+FR	h612	Ils attendent dans l’obscurité des profondeurs des fonds marins.
+FR	n613	Insectes Aquatiques
+FR	h613	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n614	Insectes Aquatiques
+FR	h614	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n615	Insectes Aquatiques
+FR	h615	Dans des cavernes humides, envahies par le sel et les algues.
+FR	n616	Insectes Aquatiques
+FR	h616	Ils nagent dans les grandes eaux salées et sombres.
+FR	n617	Insectes Aquatiques
+FR	h617	Ils nagent dans les grandes eaux salées et sombres.
+FR	n618	Insectes Aquatiques
+FR	h618	Ils nagent dans les grandes eaux salées et sombres.
+FR	n619	Insectes Aquatiques
+FR	h619	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n620	Insectes Aquatiques
+FR	h620	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n621	Insectes Aquatiques
+FR	h621	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n622	Insectes Aquatiques
+FR	h622	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n623	Insectes Aquatiques
+FR	h623	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n624	Insectes Aquatiques
+FR	h624	Ils nagent dans les grandes eaux salées et sombres.
+FR	n625	Insectes Aquatiques
+FR	h625	Ils nagent dans les grandes eaux salées et sombres.
+FR	n626	Insectes Aquatiques
+FR	h626	Ils nagent dans les grandes eaux salées et sombres.
+FR	n627	Insectes Aquatiques
+FR	h627	Ils nagent dans les grandes eaux salées et sombres.
+FR	n628	Insectes Aquatiques
+FR	h628	Ils nagent dans les grandes eaux salées et sombres.
+FR	n629	Insectes Aquatiques
+FR	h629	Ils nagent dans les grandes eaux salées et sombres.
+FR	n630	Insectes Aquatiques
+FR	h630	Ils nagent dans les grandes eaux salées et sombres.
+FR	n631	Insectes Aquatiques
+FR	h631	Ils nagent dans les grandes eaux salées et sombres.
+FR	n632	Insectes Aquatiques
+FR	h632	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n633	Insectes Aquatiques
+FR	h633	Ils nagent dans les grandes eaux salées et sombres.
+FR	n634	Insectes Aquatiques
+FR	h634	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n635	Insectes Aquatiques
+FR	h635	Autour de l’île prisonnière des tempêtes. Une substance étrangère s’est emparée de leur carapace.
+FR	n636	Insectes Aquatiques
+FR	h636	Sous l’os, dans des lacs de lave.
+FR	n637	Insectes Aquatiques
+FR	h637	Sous l’os, dans des lacs de lave.
+FR	n638	Insectes Aquatiques
+FR	h638	Sous l’os, dans des lacs de lave.
+FR	n639	Insectes Aquatiques
+FR	h639	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n640	Insectes Aquatiques
+FR	h640	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n641	Insectes Aquatiques
+FR	h641	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n642	Insectes Aquatiques
+FR	h642	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n643	Insectes Aquatiques
+FR	h643	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n644	Insectes Aquatiques
+FR	h644	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n645	Insectes Aquatiques
+FR	h645	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n646	Insectes Aquatiques
+FR	h646	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n647	Insectes Aquatiques
+FR	h647	Sur les étendues de cendres qui s’étendent tout en bas de Pharloom.
+FR	n648	Insectes Aquatiques
+FR	h648	Sous l’os, dans des lacs de lave.
+FR	n649	Insectes Aquatiques
+FR	h649	Sous l’os, dans des lacs de lave.
+FR	n650	Insectes Aquatiques
+FR	h650	Sous l’os, dans des lacs de lave.
+FR	n651	Insectes Aquatiques
+FR	h651	Sous l’os, dans des lacs de lave.
+FR	n652	Insectes Aquatiques
+FR	h652	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n653	Insectes Aquatiques
+FR	h653	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n654	Insectes Aquatiques
+FR	h654	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n655	Insectes Aquatiques
+FR	h655	Sous l’os, dans des lacs de lave.
+FR	n656	Insectes Aquatiques
+FR	h656	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n657	Insectes Aquatiques
+FR	h657	Sous l’os, dans des lacs de lave.
+FR	n658	Insectes Aquatiques
+FR	h658	Sous l’os, dans des lacs de lave.
+FR	n659	Insectes Aquatiques
+FR	h659	Sous l’os, dans des lacs de lave.
+FR	n660	Insectes Aquatiques
+FR	h660	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n661	Insectes Aquatiques
+FR	h661	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n662	Insectes Aquatiques
+FR	h662	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n663	Insectes Aquatiques
+FR	h663	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n664	Insectes Aquatiques
+FR	h664	Sous l’os, dans des lacs de lave.
+FR	n665	Insectes Aquatiques
+FR	h665	Abandonnés à côté de nombreuses cages.
+FR	n666	Insectes Aquatiques
+FR	h666	Dans des eaux fétides où grouillent les vers.
+FR	n667	Insectes Aquatiques
+FR	h667	Dans des eaux fétides où grouillent les vers.
+FR	n668	Insectes Aquatiques
+FR	h668	Dans des eaux fétides où grouillent les vers.
+FR	n669	Insectes Aquatiques
+FR	h669	Dans des eaux fétides où grouillent les vers.
+FR	n670	Insectes Aquatiques
+FR	h670	Dans des eaux fétides où grouillent les vers.
+FR	n671	Insectes Aquatiques
+FR	h671	Abandonnés à côté de nombreuses cages.
+FR	n672	Insectes Aquatiques
+FR	h672	Abandonnés à côté de nombreuses cages.
+FR	n673	Insectes Aquatiques
+FR	h673	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n674	Insectes Aquatiques
+FR	h674	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n675	Insectes Aquatiques
+FR	h675	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n676	Insectes Aquatiques
+FR	h676	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n677	Insectes Aquatiques
+FR	h677	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n678	Insectes Aquatiques
+FR	h678	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n679	Insectes Aquatiques
+FR	h679	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n680	Insectes Aquatiques
+FR	h680	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n681	Insectes Aquatiques
+FR	h681	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n682	Insectes Aquatiques
+FR	h682	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n683	Insectes Aquatiques
+FR	h683	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n684	Insectes Aquatiques
+FR	h684	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n685	Insectes Aquatiques
+FR	h685	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n686	Insectes Aquatiques
+FR	h686	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n687	Insectes Aquatiques
+FR	h687	Au sommet de la grande citadelle, dans des eaux aux courants rapides.
+FR	n688	Insectes Aquatiques
+FR	h688	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n689	Insectes Aquatiques
+FR	h689	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n690	Insectes Aquatiques
+FR	h690	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n691	Insectes Aquatiques
+FR	h691	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n692	Insectes Aquatiques
+FR	h692	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n693	Insectes Aquatiques
+FR	h693	Cherchez à l’intérieur du sommet couvert de givre.
+FR	n694	Insectes Aquatiques
+FR	h694	Sur les terres grises, dans des lacs sombres et immobiles.
+FR	n695	Insectes Aquatiques
+FR	h695	Près de structures d’acier destinées à l’extraction de roches brûlantes.
+FR	n696	Insectes Aquatiques
+FR	h696	Dans des eaux fétides où grouillent les vers.
+FR	n697	Insectes Aquatiques
+FR	h697	Dans des eaux fétides où grouillent les vers.
+FR	n698	Insectes Aquatiques
+FR	h698	Dans des eaux fétides où grouillent les vers.
+FR	n699	Insectes Aquatiques
+FR	h699	Dans des eaux fétides où grouillent les vers.
+FR	n700	Insectes Aquatiques
+FR	h700	Dans des eaux fétides où grouillent les vers.
+FR	n701	Insectes Aquatiques
+FR	h701	Dans des eaux fétides où grouillent les vers.
+FR	n702	Insectes Aquatiques
+FR	h702	Dans des eaux fétides où grouillent les vers.
+FR	n703	Insectes Aquatiques
+FR	h703	Dans des eaux fétides où grouillent les vers.
+FR	n704	Insectes Aquatiques
+FR	h704	Dans des eaux fétides où grouillent les vers.
+FR	n705	Insectes Aquatiques
+FR	h705	Dans des eaux fétides où grouillent les vers.
+FR	n706	Insectes Aquatiques
+FR	h706	Dans des eaux fétides où grouillent les vers.
+FR	n707	Insectes Aquatiques
+FR	h707	Dans des eaux fétides où grouillent les vers.
+FR	n708	Insectes Aquatiques
+FR	h708	Dans des eaux fétides où grouillent les vers.
+FR	n709	Insectes Aquatiques
+FR	h709	Dans des eaux fétides où grouillent les vers.
+FR	n710	Insectes Aquatiques
+FR	h710	Dans des eaux fétides où grouillent les vers.
+FR	n711	Insectes Aquatiques
+FR	h711	Dans des eaux fétides où grouillent les vers.
+FR	n712	Insectes Aquatiques
+FR	h712	Dans des eaux fétides où grouillent les vers.
+FR	n713	Insectes Aquatiques
+FR	h713	Dans des eaux fétides où grouillent les vers.
+FR	n714	Insectes Aquatiques
+FR	h714	Dans des eaux fétides où grouillent les vers.
+FR	n715	Insectes Aquatiques
+FR	h715	Nageant dans des eaux peu profondes, mais d’une pureté et d’une pâleur inégalées.
+FR	n716	Insectes Aquatiques
+FR	h716	Nageant dans des eaux peu profondes, mais d’une pureté et d’une pâleur inégalées.
+FR	n717	Insectes Aquatiques
+FR	h717	Dans des eaux fétides où grouillent les vers.
+FR	n718	Insectes Aquatiques
+FR	h718	Dans des eaux fétides où grouillent les vers.
+FR	n719	Insectes Aquatiques
+FR	h719	Dans des eaux fétides où grouillent les vers.
+FR	n720	Insectes Aquatiques
+FR	h720	Proche de la mousse verdoyante, dans un sanctuaire d’araignées.
+FR	n721	Insectes Aquatiques
+FR	h721	Proche de la mousse verdoyante, dans un sanctuaire d’araignées.
+FR	n722	Insectes Aquatiques
+FR	h722	Se dissimule au milieu des bois enchevêtrés.
+FR	n723	Insectes Aquatiques
+FR	h723	Se dissimule au milieu des bois enchevêtrés.
+FR	n724	Insectes Aquatiques
+FR	h724	Se dissimule au milieu des bois enchevêtrés.
+FR	n725	Insectes Aquatiques
+FR	h725	Se dissimule au milieu des bois enchevêtrés.
+FR	n726	Insectes Aquatiques
+FR	h726	Se dissimule au milieu des bois enchevêtrés.
+FR	n727	Insectes Aquatiques
+FR	h727	Se dissimule au milieu des bois enchevêtrés.
+FR	n728	Insectes Aquatiques
+FR	h728	Se dissimule au milieu des bois enchevêtrés.
+FR	n729	Insectes Aquatiques
+FR	h729	Se dissimule au milieu des bois enchevêtrés.
+FR	n730	Insectes Aquatiques
+FR	h730	Se dissimule au milieu des bois enchevêtrés.
+FR	n731	Insectes Aquatiques
+FR	h731	Se dissimule au milieu des bois enchevêtrés.
+FR	n732	Insectes Aquatiques
+FR	h732	Se dissimule au milieu des bois enchevêtrés.
+FR	n733	Insectes Aquatiques
+FR	h733	Se dissimule au milieu des bois enchevêtrés.
+FR	n734	Insectes Aquatiques
+FR	h734	Dans la prison-forteresse, là où le corail rejoint la pierre.
+FR	n735	Insectes Aquatiques
+FR	h735	Dans la prison-forteresse, là où le corail rejoint la pierre.
+FR	n736	Insectes Aquatiques
+FR	h736	Dans la prison-forteresse, là où le corail rejoint la pierre.
+FR	n737	Insectes Aquatiques
+FR	h737	Parmi les os d’une créature des âges anciens, dans des eaux étincelantes.
+FR	n738	Insectes Aquatiques
+FR	h738	Dans la mousse verdoyante, loin de ces eaux.
+FR	n739	Insectes Aquatiques
+FR	h739	Dans des lacs brûlants enfouis sous la capitale dorée.
+FR	n740	Insectes Aquatiques
+FR	h740	Dans des lacs brûlants enfouis sous la capitale dorée.
+FR	n741	Insectes Aquatiques
+FR	h741	Dans des lacs brûlants enfouis sous la capitale dorée.
+FR	n742	Insectes Aquatiques
+FR	h742	Dans des lacs brûlants enfouis sous la capitale dorée.
+FR	n743	Insectes Aquatiques
+FR	h743	Proche de la mousse verdoyante, dans un sanctuaire d’araignées.
+FR	n744	Insectes Aquatiques
+FR	h744	Sous l’os, dans des lacs de lave.
+FR	n745	Insectes Aquatiques
+FR	h745	Proche de la mousse verdoyante, dans un sanctuaire d’araignées.
+FR	n746	Insectes Aquatiques
+FR	h746	Sous l’os, dans des lacs de lave.
+FR	n747	Insectes Aquatiques
+FR	h747	Dans la mousse verdoyante, loin de ces eaux.
+FR	n748	Insectes Aquatiques
+FR	h748	Au-dessus des plaines grises, dans un bosquet touffu.
+FR	n749	Insectes Aquatiques
+FR	h749	Dans des eaux fétides où grouillent les vers.
 FR	q0	Les puces perdues
 FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. Les puces sont dans la catégorie « Puces » de la carte. · Récompense: Breuvage des puces
 FR	q1	Huile du maître aiguiseur
@@ -4282,12 +5399,75 @@ FR	wishes	Vœux en cours ({n})
 FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
 FR	f10off	F10 : afficher aussi les salles pas encore découvertes (désactivé)
 FR	kofi	Ce mod vous plaît ? Soutenez-moi : ko-fi.com/adriamartin
+FR	lure1	Appât de Lave
+FR	lure2	Appât de Sang-de-vie
+FR	rb:Reelbug Angel	Enge
+FR	rb:Reelbug Blue Jelly	Gel Plasmifié
+FR	rb:Reelbug Blue Prawn	Kilppin Plasmifié
+FR	rb:Reelbug Blue Tock	Tocquereau
+FR	rb:Reelbug Bone Basic	Ostérgeon
+FR	rb:Reelbug Bone Urchin	Skurlotte
+FR	rb:Reelbug Bone Worm	Bornieau
+FR	rb:Reelbug Bone Worm Tiny	Caracampe
+FR	rb:Reelbug Cauldron Bug	Smégolite
+FR	rb:Reelbug Chunky	Bargora
+FR	rb:Reelbug Cloverleaf	Foille Verte
+FR	rb:Reelbug Coralnut	Iréchon Corallien
+FR	rb:Reelbug Cucumber	Laulongue
+FR	rb:Reelbug Deep Fly	Méduselle
+FR	rb:Reelbug Deep Jelly	Plasmélla
+FR	rb:Reelbug Deep Worm	Plasmonure
+FR	rb:Reelbug Dragonfly	Pindradon
+FR	rb:Reelbug Flit	Lacurio
+FR	rb:Reelbug Gold Spindle	Dorécaille
+FR	rb:Reelbug Goldsack	Goldor
+FR	rb:Reelbug Gourd	Goguillion
+FR	rb:Reelbug Grand Iceflake	Mnémonodite
+FR	rb:Reelbug Grand Jelly	Grand Gel de l’Océan
+FR	rb:Reelbug Greyrag	Loquenille
+FR	rb:Reelbug Hermit Basic	Hermicoque
+FR	rb:Reelbug Hermit Pod	Hermipode
+FR	rb:Reelbug Hermit Point	Hermicône
+FR	rb:Reelbug Iceflake	Mnéminide
+FR	rb:Reelbug Iceshard	Okara-kara
+FR	rb:Reelbug Jelly	Gel de l’Océan
+FR	rb:Reelbug Kelp Jelly	Laoma
+FR	rb:Reelbug Kite	Mandara
+FR	rb:Reelbug Long Kite	Flounide
+FR	rb:Reelbug Mosquito Larva	Squibin
+FR	rb:Reelbug Mosquito Spit Larva	Squibin Cracheur
+FR	rb:Reelbug Moss	Barbeaumousse
+FR	rb:Reelbug Muckbaby	Férodon
+FR	rb:Reelbug Mucklip	Bouedine
+FR	rb:Reelbug Pondskater	Maréellan
+FR	rb:Reelbug Prawn Baby	Kilppin
+FR	rb:Reelbug Red Crab	Rougoît
+FR	rb:Reelbug Redleaf	Foille Grise
+FR	rb:Reelbug Redwing	Ailerelle
+FR	rb:Reelbug Rock	Scoronite
+FR	rb:Reelbug Rock Glow	Scoronite Gemmatum
+FR	rb:Reelbug Sail	Velonia
+FR	rb:Reelbug Scuttler	Farnidae
+FR	rb:Reelbug Sea Crab	Cypri de l’Océan
+FR	rb:Reelbug Sea Slug	Slogue
+FR	rb:Reelbug Seahorse	Sorsha
+FR	rb:Reelbug Servitor	Serviteur Lys
+FR	rb:Reelbug Shardswimmer	Éclarrion
+FR	rb:Reelbug Spindle	Spindélin
+FR	rb:Reelbug Stick Insect	Brindopode
+FR	rb:Reelbug Swamp Worm	Morga
+FR	rb:Reelbug Tar Slug	Lavadra
+FR	rb:Reelbug Urchin	Iréchon de Sel
+FR	rb:Reelbug White Flit	Fleur
+FR	rb:Reelbug Wispcroak	Oglo
+FR	rb:Reelbug Worm	Lydre
 DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
 DE	cbench	Bänke
 DE	ccraftmetal	Handwerksmetall
 DE	ccrest	Wappen
+DE	cfish	Angelkäfer
 DE	cflea	Verlorene Flöhe
 DE	cgate	Fähigkeitssperren
 DE	ckey	Schlüssel
@@ -5514,6 +6694,336 @@ DE	n583	Schlüssel des Abtrünnigen
 DE	h583	
 DE	n584	Schlüssel des Trägen
 DE	h584	
+DE	n585	Angelkäfer
+DE	h585	Unter den Knochen, in Seen aus Lava.
+DE	n586	Angelkäfer
+DE	h586	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n587	Angelkäfer
+DE	h587	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n588	Angelkäfer
+DE	h588	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n589	Angelkäfer
+DE	h589	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n590	Angelkäfer
+DE	h590	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n591	Angelkäfer
+DE	h591	Seicht schwimmen sie im reinsten, bleichsten Wasser.
+DE	n592	Angelkäfer
+DE	h592	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n593	Angelkäfer
+DE	h593	Dort, wo einst klares Wasser floss, nun abgestanden und verseucht.
+DE	n594	Angelkäfer
+DE	h594	Es versteckt sich im verworrenen Wald.
+DE	n595	Angelkäfer
+DE	h595	Einst lebten sie in grünenden Höhlen, nun an die Zeit verloren. Könnte es sie noch geben?
+DE	n596	Angelkäfer
+DE	h596	Sie schwimmen durch die weite, dunkle See.
+DE	n597	Angelkäfer
+DE	h597	Sie schwimmen durch die weite, dunkle See.
+DE	n598	Angelkäfer
+DE	h598	Sie schwimmen durch die weite, dunkle See.
+DE	n599	Angelkäfer
+DE	h599	Sie schwimmen durch die weite, dunkle See.
+DE	n600	Angelkäfer
+DE	h600	Wo Maden und Schlamm die Wasser verpesten.
+DE	n601	Angelkäfer
+DE	h601	Seicht schwimmen sie im reinsten, bleichsten Wasser.
+DE	n602	Angelkäfer
+DE	h602	Wo Maden und Schlamm die Wasser verpesten.
+DE	n603	Angelkäfer
+DE	h603	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n604	Angelkäfer
+DE	h604	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n605	Angelkäfer
+DE	h605	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n606	Angelkäfer
+DE	h606	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n607	Angelkäfer
+DE	h607	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n608	Angelkäfer
+DE	h608	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n609	Angelkäfer
+DE	h609	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n610	Angelkäfer
+DE	h610	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n611	Angelkäfer
+DE	h611	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n612	Angelkäfer
+DE	h612	Sie warten in der Finsternis, in der tiefsten Tiefe der See.
+DE	n613	Angelkäfer
+DE	h613	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n614	Angelkäfer
+DE	h614	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n615	Angelkäfer
+DE	h615	In feuchten Höhlen, die in Salz und Tang ersticken.
+DE	n616	Angelkäfer
+DE	h616	Sie schwimmen durch die weite, dunkle See.
+DE	n617	Angelkäfer
+DE	h617	Sie schwimmen durch die weite, dunkle See.
+DE	n618	Angelkäfer
+DE	h618	Sie schwimmen durch die weite, dunkle See.
+DE	n619	Angelkäfer
+DE	h619	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n620	Angelkäfer
+DE	h620	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n621	Angelkäfer
+DE	h621	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n622	Angelkäfer
+DE	h622	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n623	Angelkäfer
+DE	h623	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n624	Angelkäfer
+DE	h624	Sie schwimmen durch die weite, dunkle See.
+DE	n625	Angelkäfer
+DE	h625	Sie schwimmen durch die weite, dunkle See.
+DE	n626	Angelkäfer
+DE	h626	Sie schwimmen durch die weite, dunkle See.
+DE	n627	Angelkäfer
+DE	h627	Sie schwimmen durch die weite, dunkle See.
+DE	n628	Angelkäfer
+DE	h628	Sie schwimmen durch die weite, dunkle See.
+DE	n629	Angelkäfer
+DE	h629	Sie schwimmen durch die weite, dunkle See.
+DE	n630	Angelkäfer
+DE	h630	Sie schwimmen durch die weite, dunkle See.
+DE	n631	Angelkäfer
+DE	h631	Sie schwimmen durch die weite, dunkle See.
+DE	n632	Angelkäfer
+DE	h632	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n633	Angelkäfer
+DE	h633	Sie schwimmen durch die weite, dunkle See.
+DE	n634	Angelkäfer
+DE	h634	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n635	Angelkäfer
+DE	h635	Um die Insel, die sich in Sturm kleidet. Eine fremde Substanz hat sich in ihrem Panzer eingenistet.
+DE	n636	Angelkäfer
+DE	h636	Unter den Knochen, in Seen aus Lava.
+DE	n637	Angelkäfer
+DE	h637	Unter den Knochen, in Seen aus Lava.
+DE	n638	Angelkäfer
+DE	h638	Unter den Knochen, in Seen aus Lava.
+DE	n639	Angelkäfer
+DE	h639	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n640	Angelkäfer
+DE	h640	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n641	Angelkäfer
+DE	h641	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n642	Angelkäfer
+DE	h642	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n643	Angelkäfer
+DE	h643	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n644	Angelkäfer
+DE	h644	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n645	Angelkäfer
+DE	h645	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n646	Angelkäfer
+DE	h646	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n647	Angelkäfer
+DE	h647	Entlang verkohlter Felder, an Pharlooms Fundament.
+DE	n648	Angelkäfer
+DE	h648	Unter den Knochen, in Seen aus Lava.
+DE	n649	Angelkäfer
+DE	h649	Unter den Knochen, in Seen aus Lava.
+DE	n650	Angelkäfer
+DE	h650	Unter den Knochen, in Seen aus Lava.
+DE	n651	Angelkäfer
+DE	h651	Unter den Knochen, in Seen aus Lava.
+DE	n652	Angelkäfer
+DE	h652	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n653	Angelkäfer
+DE	h653	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n654	Angelkäfer
+DE	h654	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n655	Angelkäfer
+DE	h655	Unter den Knochen, in Seen aus Lava.
+DE	n656	Angelkäfer
+DE	h656	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n657	Angelkäfer
+DE	h657	Unter den Knochen, in Seen aus Lava.
+DE	n658	Angelkäfer
+DE	h658	Unter den Knochen, in Seen aus Lava.
+DE	n659	Angelkäfer
+DE	h659	Unter den Knochen, in Seen aus Lava.
+DE	n660	Angelkäfer
+DE	h660	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n661	Angelkäfer
+DE	h661	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n662	Angelkäfer
+DE	h662	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n663	Angelkäfer
+DE	h663	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n664	Angelkäfer
+DE	h664	Unter den Knochen, in Seen aus Lava.
+DE	n665	Angelkäfer
+DE	h665	Neben den vielen Käfigen fristen sie ihr Dasein.
+DE	n666	Angelkäfer
+DE	h666	Wo Maden und Schlamm die Wasser verpesten.
+DE	n667	Angelkäfer
+DE	h667	Wo Maden und Schlamm die Wasser verpesten.
+DE	n668	Angelkäfer
+DE	h668	Wo Maden und Schlamm die Wasser verpesten.
+DE	n669	Angelkäfer
+DE	h669	Wo Maden und Schlamm die Wasser verpesten.
+DE	n670	Angelkäfer
+DE	h670	Wo Maden und Schlamm die Wasser verpesten.
+DE	n671	Angelkäfer
+DE	h671	Neben den vielen Käfigen fristen sie ihr Dasein.
+DE	n672	Angelkäfer
+DE	h672	Neben den vielen Käfigen fristen sie ihr Dasein.
+DE	n673	Angelkäfer
+DE	h673	In den stillen, dunklen Wassern des Moors.
+DE	n674	Angelkäfer
+DE	h674	In den stillen, dunklen Wassern des Moors.
+DE	n675	Angelkäfer
+DE	h675	In den stillen, dunklen Wassern des Moors.
+DE	n676	Angelkäfer
+DE	h676	In den stillen, dunklen Wassern des Moors.
+DE	n677	Angelkäfer
+DE	h677	In den stillen, dunklen Wassern des Moors.
+DE	n678	Angelkäfer
+DE	h678	In den stillen, dunklen Wassern des Moors.
+DE	n679	Angelkäfer
+DE	h679	In den stillen, dunklen Wassern des Moors.
+DE	n680	Angelkäfer
+DE	h680	In den stillen, dunklen Wassern des Moors.
+DE	n681	Angelkäfer
+DE	h681	In den stillen, dunklen Wassern des Moors.
+DE	n682	Angelkäfer
+DE	h682	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n683	Angelkäfer
+DE	h683	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n684	Angelkäfer
+DE	h684	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n685	Angelkäfer
+DE	h685	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n686	Angelkäfer
+DE	h686	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n687	Angelkäfer
+DE	h687	Hoch oben in der großen Zitadelle, im schnellenden Wasser.
+DE	n688	Angelkäfer
+DE	h688	Suche im Inneren des frostverhangenen Gipfels.
+DE	n689	Angelkäfer
+DE	h689	Suche im Inneren des frostverhangenen Gipfels.
+DE	n690	Angelkäfer
+DE	h690	Suche im Inneren des frostverhangenen Gipfels.
+DE	n691	Angelkäfer
+DE	h691	Suche im Inneren des frostverhangenen Gipfels.
+DE	n692	Angelkäfer
+DE	h692	Suche im Inneren des frostverhangenen Gipfels.
+DE	n693	Angelkäfer
+DE	h693	Suche im Inneren des frostverhangenen Gipfels.
+DE	n694	Angelkäfer
+DE	h694	In den stillen, dunklen Wassern des Moors.
+DE	n695	Angelkäfer
+DE	h695	Nahe stählerner Bauten, wo glimmender Stein gefördert wird.
+DE	n696	Angelkäfer
+DE	h696	Wo Maden und Schlamm die Wasser verpesten.
+DE	n697	Angelkäfer
+DE	h697	Wo Maden und Schlamm die Wasser verpesten.
+DE	n698	Angelkäfer
+DE	h698	Wo Maden und Schlamm die Wasser verpesten.
+DE	n699	Angelkäfer
+DE	h699	Wo Maden und Schlamm die Wasser verpesten.
+DE	n700	Angelkäfer
+DE	h700	Wo Maden und Schlamm die Wasser verpesten.
+DE	n701	Angelkäfer
+DE	h701	Wo Maden und Schlamm die Wasser verpesten.
+DE	n702	Angelkäfer
+DE	h702	Wo Maden und Schlamm die Wasser verpesten.
+DE	n703	Angelkäfer
+DE	h703	Wo Maden und Schlamm die Wasser verpesten.
+DE	n704	Angelkäfer
+DE	h704	Wo Maden und Schlamm die Wasser verpesten.
+DE	n705	Angelkäfer
+DE	h705	Wo Maden und Schlamm die Wasser verpesten.
+DE	n706	Angelkäfer
+DE	h706	Wo Maden und Schlamm die Wasser verpesten.
+DE	n707	Angelkäfer
+DE	h707	Wo Maden und Schlamm die Wasser verpesten.
+DE	n708	Angelkäfer
+DE	h708	Wo Maden und Schlamm die Wasser verpesten.
+DE	n709	Angelkäfer
+DE	h709	Wo Maden und Schlamm die Wasser verpesten.
+DE	n710	Angelkäfer
+DE	h710	Wo Maden und Schlamm die Wasser verpesten.
+DE	n711	Angelkäfer
+DE	h711	Wo Maden und Schlamm die Wasser verpesten.
+DE	n712	Angelkäfer
+DE	h712	Wo Maden und Schlamm die Wasser verpesten.
+DE	n713	Angelkäfer
+DE	h713	Wo Maden und Schlamm die Wasser verpesten.
+DE	n714	Angelkäfer
+DE	h714	Wo Maden und Schlamm die Wasser verpesten.
+DE	n715	Angelkäfer
+DE	h715	Seicht schwimmen sie im reinsten, bleichsten Wasser.
+DE	n716	Angelkäfer
+DE	h716	Seicht schwimmen sie im reinsten, bleichsten Wasser.
+DE	n717	Angelkäfer
+DE	h717	Wo Maden und Schlamm die Wasser verpesten.
+DE	n718	Angelkäfer
+DE	h718	Wo Maden und Schlamm die Wasser verpesten.
+DE	n719	Angelkäfer
+DE	h719	Wo Maden und Schlamm die Wasser verpesten.
+DE	n720	Angelkäfer
+DE	h720	Nahe dem Moos, in einem Schrein der Spinnen.
+DE	n721	Angelkäfer
+DE	h721	Nahe dem Moos, in einem Schrein der Spinnen.
+DE	n722	Angelkäfer
+DE	h722	Es versteckt sich im verworrenen Wald.
+DE	n723	Angelkäfer
+DE	h723	Es versteckt sich im verworrenen Wald.
+DE	n724	Angelkäfer
+DE	h724	Es versteckt sich im verworrenen Wald.
+DE	n725	Angelkäfer
+DE	h725	Es versteckt sich im verworrenen Wald.
+DE	n726	Angelkäfer
+DE	h726	Es versteckt sich im verworrenen Wald.
+DE	n727	Angelkäfer
+DE	h727	Es versteckt sich im verworrenen Wald.
+DE	n728	Angelkäfer
+DE	h728	Es versteckt sich im verworrenen Wald.
+DE	n729	Angelkäfer
+DE	h729	Es versteckt sich im verworrenen Wald.
+DE	n730	Angelkäfer
+DE	h730	Es versteckt sich im verworrenen Wald.
+DE	n731	Angelkäfer
+DE	h731	Es versteckt sich im verworrenen Wald.
+DE	n732	Angelkäfer
+DE	h732	Es versteckt sich im verworrenen Wald.
+DE	n733	Angelkäfer
+DE	h733	Es versteckt sich im verworrenen Wald.
+DE	n734	Angelkäfer
+DE	h734	In der Kerkerfeste, wo Kruste auf Stein trifft.
+DE	n735	Angelkäfer
+DE	h735	In der Kerkerfeste, wo Kruste auf Stein trifft.
+DE	n736	Angelkäfer
+DE	h736	In der Kerkerfeste, wo Kruste auf Stein trifft.
+DE	n737	Angelkäfer
+DE	h737	Durch sprudelndes Wasser in den Gebeinen einer uralten Bestie.
+DE	n738	Angelkäfer
+DE	h738	Im lebhaften Grün, im Moos fern dieser Wasser.
+DE	n739	Angelkäfer
+DE	h739	In der Schmelze, tief unter der vergoldeten Hauptstadt begraben.
+DE	n740	Angelkäfer
+DE	h740	In der Schmelze, tief unter der vergoldeten Hauptstadt begraben.
+DE	n741	Angelkäfer
+DE	h741	In der Schmelze, tief unter der vergoldeten Hauptstadt begraben.
+DE	n742	Angelkäfer
+DE	h742	In der Schmelze, tief unter der vergoldeten Hauptstadt begraben.
+DE	n743	Angelkäfer
+DE	h743	Nahe dem Moos, in einem Schrein der Spinnen.
+DE	n744	Angelkäfer
+DE	h744	Unter den Knochen, in Seen aus Lava.
+DE	n745	Angelkäfer
+DE	h745	Nahe dem Moos, in einem Schrein der Spinnen.
+DE	n746	Angelkäfer
+DE	h746	Unter den Knochen, in Seen aus Lava.
+DE	n747	Angelkäfer
+DE	h747	Im lebhaften Grün, im Moos fern dieser Wasser.
+DE	n748	Angelkäfer
+DE	h748	Über den grauen Ebenen, im Dickicht verborgen.
+DE	n749	Angelkäfer
+DE	h749	Wo Maden und Schlamm die Wasser verpesten.
 DE	q0	Die verirrten Flöhe
 DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die Flöhe stehen in der Kartenkategorie „Flöhe“. · Belohnung: Flohgebräu
 DE	q1	Öl des Nadelmeisters
@@ -5710,12 +7220,75 @@ DE	wishes	Laufende Wünsche ({n})
 DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
 DE	f10off	F10: auch noch nicht entdeckte Räume zeigen (aus)
 DE	kofi	Gefällt dir dieser Mod? Unterstütze mich: ko-fi.com/adriamartin
+DE	lure1	Lava-Köder
+DE	lure2	Lebensblut-Köder
+DE	rb:Reelbug Angel	Kerimbu
+DE	rb:Reelbug Blue Jelly	Plasmifizierte Gelle
+DE	rb:Reelbug Blue Prawn	Plasmifizierter Quibbling
+DE	rb:Reelbug Blue Tock	Wassertokk
+DE	rb:Reelbug Bone Basic	Markomunda
+DE	rb:Reelbug Bone Urchin	Runkling
+DE	rb:Reelbug Bone Worm	Knurm
+DE	rb:Reelbug Bone Worm Tiny	Krask
+DE	rb:Reelbug Cauldron Bug	Schmilbe
+DE	rb:Reelbug Chunky	Quarbel
+DE	rb:Reelbug Cloverleaf	Grünblatt
+DE	rb:Reelbug Coralnut	Krustenrundling
+DE	rb:Reelbug Cucumber	Gurgong
+DE	rb:Reelbug Deep Fly	Damenschleier
+DE	rb:Reelbug Deep Jelly	Plasmella
+DE	rb:Reelbug Deep Worm	Plasmamor
+DE	rb:Reelbug Dragonfly	Pendralin
+DE	rb:Reelbug Flit	Flinnlin
+DE	rb:Reelbug Gold Spindle	Güldenspindel
+DE	rb:Reelbug Goldsack	Golsak
+DE	rb:Reelbug Gourd	Gorrag
+DE	rb:Reelbug Grand Iceflake	Mnemonodit
+DE	rb:Reelbug Grand Jelly	Große Meergelle
+DE	rb:Reelbug Greyrag	Lump
+DE	rb:Reelbug Hermit Basic	Muschel-Einsiedler
+DE	rb:Reelbug Hermit Pod	Kapsel-Einsiedler
+DE	rb:Reelbug Hermit Point	Kegel-Einsiedler
+DE	rb:Reelbug Iceflake	Mnemonit
+DE	rb:Reelbug Iceshard	Okara-kara
+DE	rb:Reelbug Jelly	Meergelle
+DE	rb:Reelbug Kelp Jelly	Laoma
+DE	rb:Reelbug Kite	Mandara
+DE	rb:Reelbug Long Kite	Fluonid
+DE	rb:Reelbug Mosquito Larva	Skittich
+DE	rb:Reelbug Mosquito Spit Larva	Spuckskittich
+DE	rb:Reelbug Moss	Moospoggel
+DE	rb:Reelbug Muckbaby	Nabberschleck
+DE	rb:Reelbug Mucklip	Mistlippe
+DE	rb:Reelbug Pondskater	Teichtappe
+DE	rb:Reelbug Prawn Baby	Quibbling
+DE	rb:Reelbug Red Crab	Roter Grendis
+DE	rb:Reelbug Redleaf	Graublatt
+DE	rb:Reelbug Redwing	Weißflügel
+DE	rb:Reelbug Rock	Grankel
+DE	rb:Reelbug Rock Glow	Funkelgrankel
+DE	rb:Reelbug Sail	Segornia
+DE	rb:Reelbug Scuttler	Wuselwirr
+DE	rb:Reelbug Sea Crab	Meereskriggel
+DE	rb:Reelbug Sea Slug	Snegg
+DE	rb:Reelbug Seahorse	Seferda
+DE	rb:Reelbug Servitor	Servitor Lis
+DE	rb:Reelbug Shardswimmer	Kantflosse
+DE	rb:Reelbug Spindle	Spindelflosser
+DE	rb:Reelbug Stick Insect	Splitterschwimmer
+DE	rb:Reelbug Swamp Worm	Morg
+DE	rb:Reelbug Tar Slug	Lavasnegg
+DE	rb:Reelbug Urchin	Salzrundling
+DE	rb:Reelbug White Flit	Fleur
+DE	rb:Reelbug Wispcroak	Oggelick
+DE	rb:Reelbug Worm	Lydra
 IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
 IT	cbench	Panchine
 IT	ccraftmetal	Metallo da forgia
 IT	ccrest	Stemmi
+IT	cfish	Adescati
 IT	cflea	Pulci smarrite
 IT	cgate	Passaggi con abilità
 IT	ckey	Chiavi
@@ -6942,6 +8515,336 @@ IT	n583	Chiave dell’Apostata
 IT	h583	
 IT	n584	Chiave dell’Indolente
 IT	h584	
+IT	n585	Adescati
+IT	h585	Al di sotto dell’osso, nei laghi di lava.
+IT	n586	Adescati
+IT	h586	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n587	Adescati
+IT	h587	In acque una volta correnti, ora malsane e stagnanti.
+IT	n588	Adescati
+IT	h588	In acque una volta correnti, ora malsane e stagnanti.
+IT	n589	Adescati
+IT	h589	In acque una volta correnti, ora malsane e stagnanti.
+IT	n590	Adescati
+IT	h590	In acque una volta correnti, ora malsane e stagnanti.
+IT	n591	Adescati
+IT	h591	Nuota in superficie nelle acque più pallide e pure.
+IT	n592	Adescati
+IT	h592	In acque una volta correnti, ora malsane e stagnanti.
+IT	n593	Adescati
+IT	h593	In acque una volta correnti, ora malsane e stagnanti.
+IT	n594	Adescati
+IT	h594	Si nasconde nel bosco aggrovigliato.
+IT	n595	Adescati
+IT	h595	Visse in passato in verdi caverne perdute nel tempo. Che esista tutt’oggi?
+IT	n596	Adescati
+IT	h596	Nuotano nel vasto mare oscuro.
+IT	n597	Adescati
+IT	h597	Nuotano nel vasto mare oscuro.
+IT	n598	Adescati
+IT	h598	Nuotano nel vasto mare oscuro.
+IT	n599	Adescati
+IT	h599	Nuotano nel vasto mare oscuro.
+IT	n600	Adescati
+IT	h600	Dentro acque ricolme di bachi e fango.
+IT	n601	Adescati
+IT	h601	Nuota in superficie nelle acque più pallide e pure.
+IT	n602	Adescati
+IT	h602	Dentro acque ricolme di bachi e fango.
+IT	n603	Adescati
+IT	h603	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n604	Adescati
+IT	h604	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n605	Adescati
+IT	h605	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n606	Adescati
+IT	h606	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n607	Adescati
+IT	h607	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n608	Adescati
+IT	h608	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n609	Adescati
+IT	h609	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n610	Adescati
+IT	h610	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n611	Adescati
+IT	h611	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n612	Adescati
+IT	h612	Attendono nel buio negli abissi più profondi del mare.
+IT	n613	Adescati
+IT	h613	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n614	Adescati
+IT	h614	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n615	Adescati
+IT	h615	Nelle caverne umide soffocate dal sale e dalle alghe.
+IT	n616	Adescati
+IT	h616	Nuotano nel vasto mare oscuro.
+IT	n617	Adescati
+IT	h617	Nuotano nel vasto mare oscuro.
+IT	n618	Adescati
+IT	h618	Nuotano nel vasto mare oscuro.
+IT	n619	Adescati
+IT	h619	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n620	Adescati
+IT	h620	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n621	Adescati
+IT	h621	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n622	Adescati
+IT	h622	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n623	Adescati
+IT	h623	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n624	Adescati
+IT	h624	Nuotano nel vasto mare oscuro.
+IT	n625	Adescati
+IT	h625	Nuotano nel vasto mare oscuro.
+IT	n626	Adescati
+IT	h626	Nuotano nel vasto mare oscuro.
+IT	n627	Adescati
+IT	h627	Nuotano nel vasto mare oscuro.
+IT	n628	Adescati
+IT	h628	Nuotano nel vasto mare oscuro.
+IT	n629	Adescati
+IT	h629	Nuotano nel vasto mare oscuro.
+IT	n630	Adescati
+IT	h630	Nuotano nel vasto mare oscuro.
+IT	n631	Adescati
+IT	h631	Nuotano nel vasto mare oscuro.
+IT	n632	Adescati
+IT	h632	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n633	Adescati
+IT	h633	Nuotano nel vasto mare oscuro.
+IT	n634	Adescati
+IT	h634	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n635	Adescati
+IT	h635	Attorno all’isola avvolta nella tempesta. Il loro carapace è stato colpito da una sostanza estranea.
+IT	n636	Adescati
+IT	h636	Al di sotto dell’osso, nei laghi di lava.
+IT	n637	Adescati
+IT	h637	Al di sotto dell’osso, nei laghi di lava.
+IT	n638	Adescati
+IT	h638	Al di sotto dell’osso, nei laghi di lava.
+IT	n639	Adescati
+IT	h639	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n640	Adescati
+IT	h640	Per i campi inceneriti alla base di Lungitela.
+IT	n641	Adescati
+IT	h641	Per i campi inceneriti alla base di Lungitela.
+IT	n642	Adescati
+IT	h642	Per i campi inceneriti alla base di Lungitela.
+IT	n643	Adescati
+IT	h643	Per i campi inceneriti alla base di Lungitela.
+IT	n644	Adescati
+IT	h644	Per i campi inceneriti alla base di Lungitela.
+IT	n645	Adescati
+IT	h645	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n646	Adescati
+IT	h646	Per i campi inceneriti alla base di Lungitela.
+IT	n647	Adescati
+IT	h647	Per i campi inceneriti alla base di Lungitela.
+IT	n648	Adescati
+IT	h648	Al di sotto dell’osso, nei laghi di lava.
+IT	n649	Adescati
+IT	h649	Al di sotto dell’osso, nei laghi di lava.
+IT	n650	Adescati
+IT	h650	Al di sotto dell’osso, nei laghi di lava.
+IT	n651	Adescati
+IT	h651	Al di sotto dell’osso, nei laghi di lava.
+IT	n652	Adescati
+IT	h652	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n653	Adescati
+IT	h653	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n654	Adescati
+IT	h654	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n655	Adescati
+IT	h655	Al di sotto dell’osso, nei laghi di lava.
+IT	n656	Adescati
+IT	h656	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n657	Adescati
+IT	h657	Al di sotto dell’osso, nei laghi di lava.
+IT	n658	Adescati
+IT	h658	Al di sotto dell’osso, nei laghi di lava.
+IT	n659	Adescati
+IT	h659	Al di sotto dell’osso, nei laghi di lava.
+IT	n660	Adescati
+IT	h660	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n661	Adescati
+IT	h661	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n662	Adescati
+IT	h662	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n663	Adescati
+IT	h663	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n664	Adescati
+IT	h664	Al di sotto dell’osso, nei laghi di lava.
+IT	n665	Adescati
+IT	h665	Giace tra le gabbie numerose.
+IT	n666	Adescati
+IT	h666	Dentro acque ricolme di bachi e fango.
+IT	n667	Adescati
+IT	h667	Dentro acque ricolme di bachi e fango.
+IT	n668	Adescati
+IT	h668	Dentro acque ricolme di bachi e fango.
+IT	n669	Adescati
+IT	h669	Dentro acque ricolme di bachi e fango.
+IT	n670	Adescati
+IT	h670	Dentro acque ricolme di bachi e fango.
+IT	n671	Adescati
+IT	h671	Giace tra le gabbie numerose.
+IT	n672	Adescati
+IT	h672	Giace tra le gabbie numerose.
+IT	n673	Adescati
+IT	h673	Sulle terre umide, in calme pozze oscure.
+IT	n674	Adescati
+IT	h674	Sulle terre umide, in calme pozze oscure.
+IT	n675	Adescati
+IT	h675	Sulle terre umide, in calme pozze oscure.
+IT	n676	Adescati
+IT	h676	Sulle terre umide, in calme pozze oscure.
+IT	n677	Adescati
+IT	h677	Sulle terre umide, in calme pozze oscure.
+IT	n678	Adescati
+IT	h678	Sulle terre umide, in calme pozze oscure.
+IT	n679	Adescati
+IT	h679	Sulle terre umide, in calme pozze oscure.
+IT	n680	Adescati
+IT	h680	Sulle terre umide, in calme pozze oscure.
+IT	n681	Adescati
+IT	h681	Sulle terre umide, in calme pozze oscure.
+IT	n682	Adescati
+IT	h682	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n683	Adescati
+IT	h683	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n684	Adescati
+IT	h684	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n685	Adescati
+IT	h685	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n686	Adescati
+IT	h686	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n687	Adescati
+IT	h687	Sopra la grande cittadella, in acque che scorrono veloci.
+IT	n688	Adescati
+IT	h688	Cerca dentro il picco ghiacciato.
+IT	n689	Adescati
+IT	h689	Cerca dentro il picco ghiacciato.
+IT	n690	Adescati
+IT	h690	Cerca dentro il picco ghiacciato.
+IT	n691	Adescati
+IT	h691	Cerca dentro il picco ghiacciato.
+IT	n692	Adescati
+IT	h692	Cerca dentro il picco ghiacciato.
+IT	n693	Adescati
+IT	h693	Cerca dentro il picco ghiacciato.
+IT	n694	Adescati
+IT	h694	Sulle terre umide, in calme pozze oscure.
+IT	n695	Adescati
+IT	h695	Presso strutture in acciaio costruite per estrarre roccia ardente.
+IT	n696	Adescati
+IT	h696	Dentro acque ricolme di bachi e fango.
+IT	n697	Adescati
+IT	h697	Dentro acque ricolme di bachi e fango.
+IT	n698	Adescati
+IT	h698	Dentro acque ricolme di bachi e fango.
+IT	n699	Adescati
+IT	h699	Dentro acque ricolme di bachi e fango.
+IT	n700	Adescati
+IT	h700	Dentro acque ricolme di bachi e fango.
+IT	n701	Adescati
+IT	h701	Dentro acque ricolme di bachi e fango.
+IT	n702	Adescati
+IT	h702	Dentro acque ricolme di bachi e fango.
+IT	n703	Adescati
+IT	h703	Dentro acque ricolme di bachi e fango.
+IT	n704	Adescati
+IT	h704	Dentro acque ricolme di bachi e fango.
+IT	n705	Adescati
+IT	h705	Dentro acque ricolme di bachi e fango.
+IT	n706	Adescati
+IT	h706	Dentro acque ricolme di bachi e fango.
+IT	n707	Adescati
+IT	h707	Dentro acque ricolme di bachi e fango.
+IT	n708	Adescati
+IT	h708	Dentro acque ricolme di bachi e fango.
+IT	n709	Adescati
+IT	h709	Dentro acque ricolme di bachi e fango.
+IT	n710	Adescati
+IT	h710	Dentro acque ricolme di bachi e fango.
+IT	n711	Adescati
+IT	h711	Dentro acque ricolme di bachi e fango.
+IT	n712	Adescati
+IT	h712	Dentro acque ricolme di bachi e fango.
+IT	n713	Adescati
+IT	h713	Dentro acque ricolme di bachi e fango.
+IT	n714	Adescati
+IT	h714	Dentro acque ricolme di bachi e fango.
+IT	n715	Adescati
+IT	h715	Nuota in superficie nelle acque più pallide e pure.
+IT	n716	Adescati
+IT	h716	Nuota in superficie nelle acque più pallide e pure.
+IT	n717	Adescati
+IT	h717	Dentro acque ricolme di bachi e fango.
+IT	n718	Adescati
+IT	h718	Dentro acque ricolme di bachi e fango.
+IT	n719	Adescati
+IT	h719	Dentro acque ricolme di bachi e fango.
+IT	n720	Adescati
+IT	h720	Accanto ai muschi, in un tempio di aracnidi.
+IT	n721	Adescati
+IT	h721	Accanto ai muschi, in un tempio di aracnidi.
+IT	n722	Adescati
+IT	h722	Si nasconde nel bosco aggrovigliato.
+IT	n723	Adescati
+IT	h723	Si nasconde nel bosco aggrovigliato.
+IT	n724	Adescati
+IT	h724	Si nasconde nel bosco aggrovigliato.
+IT	n725	Adescati
+IT	h725	Si nasconde nel bosco aggrovigliato.
+IT	n726	Adescati
+IT	h726	Si nasconde nel bosco aggrovigliato.
+IT	n727	Adescati
+IT	h727	Si nasconde nel bosco aggrovigliato.
+IT	n728	Adescati
+IT	h728	Si nasconde nel bosco aggrovigliato.
+IT	n729	Adescati
+IT	h729	Si nasconde nel bosco aggrovigliato.
+IT	n730	Adescati
+IT	h730	Si nasconde nel bosco aggrovigliato.
+IT	n731	Adescati
+IT	h731	Si nasconde nel bosco aggrovigliato.
+IT	n732	Adescati
+IT	h732	Si nasconde nel bosco aggrovigliato.
+IT	n733	Adescati
+IT	h733	Si nasconde nel bosco aggrovigliato.
+IT	n734	Adescati
+IT	h734	Nella prigione fortezza, dove il corallo incontra la pietra.
+IT	n735	Adescati
+IT	h735	Nella prigione fortezza, dove il corallo incontra la pietra.
+IT	n736	Adescati
+IT	h736	Nella prigione fortezza, dove il corallo incontra la pietra.
+IT	n737	Adescati
+IT	h737	In acque scintillanti nelle ossa di un’antica bestia.
+IT	n738	Adescati
+IT	h738	Nel vivido muschio, lontano da queste acque.
+IT	n739	Adescati
+IT	h739	Nelle piscine fondenti sotto la capitale dorata.
+IT	n740	Adescati
+IT	h740	Nelle piscine fondenti sotto la capitale dorata.
+IT	n741	Adescati
+IT	h741	Nelle piscine fondenti sotto la capitale dorata.
+IT	n742	Adescati
+IT	h742	Nelle piscine fondenti sotto la capitale dorata.
+IT	n743	Adescati
+IT	h743	Accanto ai muschi, in un tempio di aracnidi.
+IT	n744	Adescati
+IT	h744	Al di sotto dell’osso, nei laghi di lava.
+IT	n745	Adescati
+IT	h745	Accanto ai muschi, in un tempio di aracnidi.
+IT	n746	Adescati
+IT	h746	Al di sotto dell’osso, nei laghi di lava.
+IT	n747	Adescati
+IT	h747	Nel vivido muschio, lontano da queste acque.
+IT	n748	Adescati
+IT	h748	Al di sopra delle pianure grigie, in un fitto boschetto.
+IT	n749	Adescati
+IT	h749	Dentro acque ricolme di bachi e fango.
 IT	q0	Le pulci perdute
 IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka. Le pulci sono nella categoria «Pulci» della mappa. · Ricompensa: Infuso delle pulci
 IT	q1	L’olio del Mastro Spillaio
@@ -7138,12 +9041,75 @@ IT	wishes	Desideri in corso ({n})
 IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
 IT	f10off	F10: mostra anche le stanze non ancora scoperte (disattivo)
 IT	kofi	Ti piace questa mod? Sostienimi: ko-fi.com/adriamartin
+IT	lure1	Esca lavica
+IT	lure2	Esca di sangue vitale
+IT	rb:Reelbug Angel	Angelide
+IT	rb:Reelbug Blue Jelly	Gel Plasmificato
+IT	rb:Reelbug Blue Prawn	Neotacolo Plasmificato
+IT	rb:Reelbug Blue Tock	Picide d’Acqua
+IT	rb:Reelbug Bone Basic	Antromunda
+IT	rb:Reelbug Bone Urchin	Petrisco
+IT	rb:Reelbug Bone Worm	Tarlio
+IT	rb:Reelbug Bone Worm Tiny	Clacc
+IT	rb:Reelbug Cauldron Bug	Fusio
+IT	rb:Reelbug Chunky	Grambo
+IT	rb:Reelbug Cloverleaf	Fogliaverde
+IT	rb:Reelbug Coralnut	Ricciocorallo
+IT	rb:Reelbug Cucumber	Cetrigong
+IT	rb:Reelbug Deep Fly	Velo di Dama
+IT	rb:Reelbug Deep Jelly	Plasmella
+IT	rb:Reelbug Deep Worm	Plasmamor
+IT	rb:Reelbug Dragonfly	Pendrilia
+IT	rb:Reelbug Flit	Pinnivolo
+IT	rb:Reelbug Gold Spindle	Fusodoro
+IT	rb:Reelbug Goldsack	Saccadoro
+IT	rb:Reelbug Gourd	Curbite
+IT	rb:Reelbug Grand Iceflake	Mnemonodite
+IT	rb:Reelbug Grand Jelly	Gran Gel di Mare
+IT	rb:Reelbug Greyrag	Stralide
+IT	rb:Reelbug Hermit Basic	Carapace Eremita
+IT	rb:Reelbug Hermit Pod	Baccello Eremita
+IT	rb:Reelbug Hermit Point	Cono Eremita
+IT	rb:Reelbug Iceflake	Mneminite
+IT	rb:Reelbug Iceshard	Okara-kara
+IT	rb:Reelbug Jelly	Gel di Mare
+IT	rb:Reelbug Kelp Jelly	Laoma
+IT	rb:Reelbug Kite	Mandara
+IT	rb:Reelbug Long Kite	Fluinide
+IT	rb:Reelbug Mosquito Larva	Palunio
+IT	rb:Reelbug Mosquito Spit Larva	Sputafilio
+IT	rb:Reelbug Moss	Muschialigo
+IT	rb:Reelbug Muckbaby	Nenalarva
+IT	rb:Reelbug Mucklip	Fangaceo
+IT	rb:Reelbug Pondskater	Lacunio
+IT	rb:Reelbug Prawn Baby	Neotacolo
+IT	rb:Reelbug Red Crab	Brachio Rosso
+IT	rb:Reelbug Redleaf	Fogliagrigia
+IT	rb:Reelbug Redwing	Alabianca
+IT	rb:Reelbug Rock	Ciottolo
+IT	rb:Reelbug Rock Glow	Ciottolo Gemmato
+IT	rb:Reelbug Sail	Salornia
+IT	rb:Reelbug Scuttler	Brigo
+IT	rb:Reelbug Sea Crab	Granio Marino
+IT	rb:Reelbug Sea Slug	Lumica
+IT	rb:Reelbug Seahorse	Sorsha
+IT	rb:Reelbug Servitor	Servitore Lis
+IT	rb:Reelbug Shardswimmer	Fragmide
+IT	rb:Reelbug Spindle	Fusaride
+IT	rb:Reelbug Stick Insect	Scheggiacqueo
+IT	rb:Reelbug Swamp Worm	Morio
+IT	rb:Reelbug Tar Slug	Nenalava
+IT	rb:Reelbug Urchin	Ricciosale
+IT	rb:Reelbug White Flit	Fleur
+IT	rb:Reelbug Wispcroak	Melmana
+IT	rb:Reelbug Worm	Lidra
 PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
 PT	cbench	Bancos
 PT	ccraftmetal	Metal de criação
 PT	ccrest	Brasões
+PT	cfish	Insetos de Linha
 PT	cflea	Pulgas perdidas
 PT	cgate	Passagens com habilidade
 PT	ckey	Chaves
@@ -8370,6 +10336,336 @@ PT	n583	Chave de Apóstata
 PT	h583	
 PT	n584	Chave de Indolente
 PT	h584	
+PT	n585	Insetos de Linha
+PT	h585	Sob o osso, em lagos de lava.
+PT	n586	Insetos de Linha
+PT	h586	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n587	Insetos de Linha
+PT	h587	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n588	Insetos de Linha
+PT	h588	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n589	Insetos de Linha
+PT	h589	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n590	Insetos de Linha
+PT	h590	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n591	Insetos de Linha
+PT	h591	Nadando nas águas rasas mais puras e cristalinas.
+PT	n592	Insetos de Linha
+PT	h592	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n593	Insetos de Linha
+PT	h593	Em seu interior, águas outrora correntes, agora doentias e estagnadas.
+PT	n594	Insetos de Linha
+PT	h594	Esconde-se na floresta emaranhada.
+PT	n595	Insetos de Linha
+PT	h595	Antigamente vivendo em cavernas verdejantes perdidas no tempo. Poderia ainda existir?
+PT	n596	Insetos de Linha
+PT	h596	Nadam pelo grande e escuro mar.
+PT	n597	Insetos de Linha
+PT	h597	Nadam pelo grande e escuro mar.
+PT	n598	Insetos de Linha
+PT	h598	Nadam pelo grande e escuro mar.
+PT	n599	Insetos de Linha
+PT	h599	Nadam pelo grande e escuro mar.
+PT	n600	Insetos de Linha
+PT	h600	Em águas tomadas por larvas e gosma.
+PT	n601	Insetos de Linha
+PT	h601	Nadando nas águas rasas mais puras e cristalinas.
+PT	n602	Insetos de Linha
+PT	h602	Em águas tomadas por larvas e gosma.
+PT	n603	Insetos de Linha
+PT	h603	Em cavernas úmidas repletas de sal e algas.
+PT	n604	Insetos de Linha
+PT	h604	Em cavernas úmidas repletas de sal e algas.
+PT	n605	Insetos de Linha
+PT	h605	Em cavernas úmidas repletas de sal e algas.
+PT	n606	Insetos de Linha
+PT	h606	Em cavernas úmidas repletas de sal e algas.
+PT	n607	Insetos de Linha
+PT	h607	Em cavernas úmidas repletas de sal e algas.
+PT	n608	Insetos de Linha
+PT	h608	Em cavernas úmidas repletas de sal e algas.
+PT	n609	Insetos de Linha
+PT	h609	Em cavernas úmidas repletas de sal e algas.
+PT	n610	Insetos de Linha
+PT	h610	Em cavernas úmidas repletas de sal e algas.
+PT	n611	Insetos de Linha
+PT	h611	Em cavernas úmidas repletas de sal e algas.
+PT	n612	Insetos de Linha
+PT	h612	Aguardam na escuridão, nas profundezas mais profundas do mar.
+PT	n613	Insetos de Linha
+PT	h613	Em cavernas úmidas repletas de sal e algas.
+PT	n614	Insetos de Linha
+PT	h614	Em cavernas úmidas repletas de sal e algas.
+PT	n615	Insetos de Linha
+PT	h615	Em cavernas úmidas repletas de sal e algas.
+PT	n616	Insetos de Linha
+PT	h616	Nadam pelo grande e escuro mar.
+PT	n617	Insetos de Linha
+PT	h617	Nadam pelo grande e escuro mar.
+PT	n618	Insetos de Linha
+PT	h618	Nadam pelo grande e escuro mar.
+PT	n619	Insetos de Linha
+PT	h619	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n620	Insetos de Linha
+PT	h620	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n621	Insetos de Linha
+PT	h621	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n622	Insetos de Linha
+PT	h622	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n623	Insetos de Linha
+PT	h623	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n624	Insetos de Linha
+PT	h624	Nadam pelo grande e escuro mar.
+PT	n625	Insetos de Linha
+PT	h625	Nadam pelo grande e escuro mar.
+PT	n626	Insetos de Linha
+PT	h626	Nadam pelo grande e escuro mar.
+PT	n627	Insetos de Linha
+PT	h627	Nadam pelo grande e escuro mar.
+PT	n628	Insetos de Linha
+PT	h628	Nadam pelo grande e escuro mar.
+PT	n629	Insetos de Linha
+PT	h629	Nadam pelo grande e escuro mar.
+PT	n630	Insetos de Linha
+PT	h630	Nadam pelo grande e escuro mar.
+PT	n631	Insetos de Linha
+PT	h631	Nadam pelo grande e escuro mar.
+PT	n632	Insetos de Linha
+PT	h632	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n633	Insetos de Linha
+PT	h633	Nadam pelo grande e escuro mar.
+PT	n634	Insetos de Linha
+PT	h634	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n635	Insetos de Linha
+PT	h635	Ao redor da ilha castigada pela tempestade. Suas carapaças foram dominadas por uma substância estranha.
+PT	n636	Insetos de Linha
+PT	h636	Sob o osso, em lagos de lava.
+PT	n637	Insetos de Linha
+PT	h637	Sob o osso, em lagos de lava.
+PT	n638	Insetos de Linha
+PT	h638	Sob o osso, em lagos de lava.
+PT	n639	Insetos de Linha
+PT	h639	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n640	Insetos de Linha
+PT	h640	Por campos carbonizados na base de Fiarlongo.
+PT	n641	Insetos de Linha
+PT	h641	Por campos carbonizados na base de Fiarlongo.
+PT	n642	Insetos de Linha
+PT	h642	Por campos carbonizados na base de Fiarlongo.
+PT	n643	Insetos de Linha
+PT	h643	Por campos carbonizados na base de Fiarlongo.
+PT	n644	Insetos de Linha
+PT	h644	Por campos carbonizados na base de Fiarlongo.
+PT	n645	Insetos de Linha
+PT	h645	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n646	Insetos de Linha
+PT	h646	Por campos carbonizados na base de Fiarlongo.
+PT	n647	Insetos de Linha
+PT	h647	Por campos carbonizados na base de Fiarlongo.
+PT	n648	Insetos de Linha
+PT	h648	Sob o osso, em lagos de lava.
+PT	n649	Insetos de Linha
+PT	h649	Sob o osso, em lagos de lava.
+PT	n650	Insetos de Linha
+PT	h650	Sob o osso, em lagos de lava.
+PT	n651	Insetos de Linha
+PT	h651	Sob o osso, em lagos de lava.
+PT	n652	Insetos de Linha
+PT	h652	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n653	Insetos de Linha
+PT	h653	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n654	Insetos de Linha
+PT	h654	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n655	Insetos de Linha
+PT	h655	Sob o osso, em lagos de lava.
+PT	n656	Insetos de Linha
+PT	h656	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n657	Insetos de Linha
+PT	h657	Sob o osso, em lagos de lava.
+PT	n658	Insetos de Linha
+PT	h658	Sob o osso, em lagos de lava.
+PT	n659	Insetos de Linha
+PT	h659	Sob o osso, em lagos de lava.
+PT	n660	Insetos de Linha
+PT	h660	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n661	Insetos de Linha
+PT	h661	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n662	Insetos de Linha
+PT	h662	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n663	Insetos de Linha
+PT	h663	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n664	Insetos de Linha
+PT	h664	Sob o osso, em lagos de lava.
+PT	n665	Insetos de Linha
+PT	h665	Lance ao lado das muitas jaulas.
+PT	n666	Insetos de Linha
+PT	h666	Em águas tomadas por larvas e gosma.
+PT	n667	Insetos de Linha
+PT	h667	Em águas tomadas por larvas e gosma.
+PT	n668	Insetos de Linha
+PT	h668	Em águas tomadas por larvas e gosma.
+PT	n669	Insetos de Linha
+PT	h669	Em águas tomadas por larvas e gosma.
+PT	n670	Insetos de Linha
+PT	h670	Em águas tomadas por larvas e gosma.
+PT	n671	Insetos de Linha
+PT	h671	Lance ao lado das muitas jaulas.
+PT	n672	Insetos de Linha
+PT	h672	Lance ao lado das muitas jaulas.
+PT	n673	Insetos de Linha
+PT	h673	Sobre os pântanos, em poças imóveis e escuras.
+PT	n674	Insetos de Linha
+PT	h674	Sobre os pântanos, em poças imóveis e escuras.
+PT	n675	Insetos de Linha
+PT	h675	Sobre os pântanos, em poças imóveis e escuras.
+PT	n676	Insetos de Linha
+PT	h676	Sobre os pântanos, em poças imóveis e escuras.
+PT	n677	Insetos de Linha
+PT	h677	Sobre os pântanos, em poças imóveis e escuras.
+PT	n678	Insetos de Linha
+PT	h678	Sobre os pântanos, em poças imóveis e escuras.
+PT	n679	Insetos de Linha
+PT	h679	Sobre os pântanos, em poças imóveis e escuras.
+PT	n680	Insetos de Linha
+PT	h680	Sobre os pântanos, em poças imóveis e escuras.
+PT	n681	Insetos de Linha
+PT	h681	Sobre os pântanos, em poças imóveis e escuras.
+PT	n682	Insetos de Linha
+PT	h682	No alto da grande cidadela, em águas que correm velozes.
+PT	n683	Insetos de Linha
+PT	h683	No alto da grande cidadela, em águas que correm velozes.
+PT	n684	Insetos de Linha
+PT	h684	No alto da grande cidadela, em águas que correm velozes.
+PT	n685	Insetos de Linha
+PT	h685	No alto da grande cidadela, em águas que correm velozes.
+PT	n686	Insetos de Linha
+PT	h686	No alto da grande cidadela, em águas que correm velozes.
+PT	n687	Insetos de Linha
+PT	h687	No alto da grande cidadela, em águas que correm velozes.
+PT	n688	Insetos de Linha
+PT	h688	Busque dentro do pico congelado.
+PT	n689	Insetos de Linha
+PT	h689	Busque dentro do pico congelado.
+PT	n690	Insetos de Linha
+PT	h690	Busque dentro do pico congelado.
+PT	n691	Insetos de Linha
+PT	h691	Busque dentro do pico congelado.
+PT	n692	Insetos de Linha
+PT	h692	Busque dentro do pico congelado.
+PT	n693	Insetos de Linha
+PT	h693	Busque dentro do pico congelado.
+PT	n694	Insetos de Linha
+PT	h694	Sobre os pântanos, em poças imóveis e escuras.
+PT	n695	Insetos de Linha
+PT	h695	Perto de estruturas de aço, construídas para minerar a pedra ardente.
+PT	n696	Insetos de Linha
+PT	h696	Em águas tomadas por larvas e gosma.
+PT	n697	Insetos de Linha
+PT	h697	Em águas tomadas por larvas e gosma.
+PT	n698	Insetos de Linha
+PT	h698	Em águas tomadas por larvas e gosma.
+PT	n699	Insetos de Linha
+PT	h699	Em águas tomadas por larvas e gosma.
+PT	n700	Insetos de Linha
+PT	h700	Em águas tomadas por larvas e gosma.
+PT	n701	Insetos de Linha
+PT	h701	Em águas tomadas por larvas e gosma.
+PT	n702	Insetos de Linha
+PT	h702	Em águas tomadas por larvas e gosma.
+PT	n703	Insetos de Linha
+PT	h703	Em águas tomadas por larvas e gosma.
+PT	n704	Insetos de Linha
+PT	h704	Em águas tomadas por larvas e gosma.
+PT	n705	Insetos de Linha
+PT	h705	Em águas tomadas por larvas e gosma.
+PT	n706	Insetos de Linha
+PT	h706	Em águas tomadas por larvas e gosma.
+PT	n707	Insetos de Linha
+PT	h707	Em águas tomadas por larvas e gosma.
+PT	n708	Insetos de Linha
+PT	h708	Em águas tomadas por larvas e gosma.
+PT	n709	Insetos de Linha
+PT	h709	Em águas tomadas por larvas e gosma.
+PT	n710	Insetos de Linha
+PT	h710	Em águas tomadas por larvas e gosma.
+PT	n711	Insetos de Linha
+PT	h711	Em águas tomadas por larvas e gosma.
+PT	n712	Insetos de Linha
+PT	h712	Em águas tomadas por larvas e gosma.
+PT	n713	Insetos de Linha
+PT	h713	Em águas tomadas por larvas e gosma.
+PT	n714	Insetos de Linha
+PT	h714	Em águas tomadas por larvas e gosma.
+PT	n715	Insetos de Linha
+PT	h715	Nadando nas águas rasas mais puras e cristalinas.
+PT	n716	Insetos de Linha
+PT	h716	Nadando nas águas rasas mais puras e cristalinas.
+PT	n717	Insetos de Linha
+PT	h717	Em águas tomadas por larvas e gosma.
+PT	n718	Insetos de Linha
+PT	h718	Em águas tomadas por larvas e gosma.
+PT	n719	Insetos de Linha
+PT	h719	Em águas tomadas por larvas e gosma.
+PT	n720	Insetos de Linha
+PT	h720	Ao lado do musgo, em um santuário de aranhas.
+PT	n721	Insetos de Linha
+PT	h721	Ao lado do musgo, em um santuário de aranhas.
+PT	n722	Insetos de Linha
+PT	h722	Esconde-se na floresta emaranhada.
+PT	n723	Insetos de Linha
+PT	h723	Esconde-se na floresta emaranhada.
+PT	n724	Insetos de Linha
+PT	h724	Esconde-se na floresta emaranhada.
+PT	n725	Insetos de Linha
+PT	h725	Esconde-se na floresta emaranhada.
+PT	n726	Insetos de Linha
+PT	h726	Esconde-se na floresta emaranhada.
+PT	n727	Insetos de Linha
+PT	h727	Esconde-se na floresta emaranhada.
+PT	n728	Insetos de Linha
+PT	h728	Esconde-se na floresta emaranhada.
+PT	n729	Insetos de Linha
+PT	h729	Esconde-se na floresta emaranhada.
+PT	n730	Insetos de Linha
+PT	h730	Esconde-se na floresta emaranhada.
+PT	n731	Insetos de Linha
+PT	h731	Esconde-se na floresta emaranhada.
+PT	n732	Insetos de Linha
+PT	h732	Esconde-se na floresta emaranhada.
+PT	n733	Insetos de Linha
+PT	h733	Esconde-se na floresta emaranhada.
+PT	n734	Insetos de Linha
+PT	h734	Na prisão da fortaleza, onde a crosta encontra a pedra.
+PT	n735	Insetos de Linha
+PT	h735	Na prisão da fortaleza, onde a crosta encontra a pedra.
+PT	n736	Insetos de Linha
+PT	h736	Na prisão da fortaleza, onde a crosta encontra a pedra.
+PT	n737	Insetos de Linha
+PT	h737	Por entre águas cintilantes, nos ossos de uma besta ancestral.
+PT	n738	Insetos de Linha
+PT	h738	No musgo vibrante, longe destas águas.
+PT	n739	Insetos de Linha
+PT	h739	Em poças ardentes, enterradas abaixo da capital dourada.
+PT	n740	Insetos de Linha
+PT	h740	Em poças ardentes, enterradas abaixo da capital dourada.
+PT	n741	Insetos de Linha
+PT	h741	Em poças ardentes, enterradas abaixo da capital dourada.
+PT	n742	Insetos de Linha
+PT	h742	Em poças ardentes, enterradas abaixo da capital dourada.
+PT	n743	Insetos de Linha
+PT	h743	Ao lado do musgo, em um santuário de aranhas.
+PT	n744	Insetos de Linha
+PT	h744	Sob o osso, em lagos de lava.
+PT	n745	Insetos de Linha
+PT	h745	Ao lado do musgo, em um santuário de aranhas.
+PT	n746	Insetos de Linha
+PT	h746	Sob o osso, em lagos de lava.
+PT	n747	Insetos de Linha
+PT	h747	No musgo vibrante, longe destas águas.
+PT	n748	Insetos de Linha
+PT	h748	Acima das planícies cinzentas, em um arvoredo cerrado.
+PT	n749	Insetos de Linha
+PT	h749	Em águas tomadas por larvas e gosma.
 PT	q0	As Pulgas Perdidas
 PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As pulgas estão na categoria “Pulgas” do mapa. · Recompensa: Cerveja de Pulga
 PT	q1	Óleo do Mestre Alfineteiro
@@ -8566,12 +10862,75 @@ PT	wishes	Desejos em andamento ({n})
 PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
 PT	f10off	F10: mostrar também salas ainda não descobertas (desligado)
 PT	kofi	Gostou deste mod? Apoie-me: ko-fi.com/adriamartin
+PT	lure1	Isca de Lava
+PT	lure2	Isca de Sangue Vital
+PT	rb:Reelbug Angel	Anjim
+PT	rb:Reelbug Blue Jelly	Gel Plasmificado
+PT	rb:Reelbug Blue Prawn	Mínimo Plasmificado
+PT	rb:Reelbug Blue Tock	Aquatokk
+PT	rb:Reelbug Bone Basic	Meduloso
+PT	rb:Reelbug Bone Urchin	Globouriço
+PT	rb:Reelbug Bone Worm	Rochacro
+PT	rb:Reelbug Bone Worm Tiny	Esquelim
+PT	rb:Reelbug Cauldron Bug	Ferroso
+PT	rb:Reelbug Chunky	Gordevora
+PT	rb:Reelbug Cloverleaf	Folhaseca
+PT	rb:Reelbug Coralnut	Ouriço Crostal
+PT	rb:Reelbug Cucumber	Cuegongue
+PT	rb:Reelbug Deep Fly	Véu da Dama
+PT	rb:Reelbug Deep Jelly	Plasmela
+PT	rb:Reelbug Deep Worm	Plasmamor
+PT	rb:Reelbug Dragonfly	Pendralim
+PT	rb:Reelbug Flit	Flinnzin
+PT	rb:Reelbug Gold Spindle	Fusourado
+PT	rb:Reelbug Goldsack	Conchadouro
+PT	rb:Reelbug Gourd	Cegode
+PT	rb:Reelbug Grand Iceflake	Mnemonodita
+PT	rb:Reelbug Grand Jelly	Grande Gel do Mar
+PT	rb:Reelbug Greyrag	Trapin
+PT	rb:Reelbug Hermit Basic	Eremita Carapaça
+PT	rb:Reelbug Hermit Pod	Eremita Vagem
+PT	rb:Reelbug Hermit Point	Eremita Cone
+PT	rb:Reelbug Iceflake	Mneminita
+PT	rb:Reelbug Iceshard	Odara-dara
+PT	rb:Reelbug Jelly	Gel do Mar
+PT	rb:Reelbug Kelp Jelly	Laoma
+PT	rb:Reelbug Kite	Mantara
+PT	rb:Reelbug Long Kite	Chupa-casca
+PT	rb:Reelbug Mosquito Larva	Mosquitim-do-pântano
+PT	rb:Reelbug Mosquito Spit Larva	Mosquitim-cuspidor
+PT	rb:Reelbug Moss	Musgopugo
+PT	rb:Reelbug Muckbaby	Baracria
+PT	rb:Reelbug Mucklip	Bocagosma
+PT	rb:Reelbug Pondskater	Lagotim
+PT	rb:Reelbug Prawn Baby	Mínimo
+PT	rb:Reelbug Red Crab	Grendis Vermelho
+PT	rb:Reelbug Redleaf	Folhacinza
+PT	rb:Reelbug Redwing	Asalva
+PT	rb:Reelbug Rock	Cascudo
+PT	rb:Reelbug Rock Glow	Cascudo das Gemas
+PT	rb:Reelbug Sail	Salornia
+PT	rb:Reelbug Scuttler	Ligeirim
+PT	rb:Reelbug Sea Crab	Espreitim Marinho
+PT	rb:Reelbug Sea Slug	Sligue
+PT	rb:Reelbug Seahorse	Bailarina
+PT	rb:Reelbug Servitor	Servitor Lis
+PT	rb:Reelbug Shardswimmer	Caquinho
+PT	rb:Reelbug Spindle	Fusofino
+PT	rb:Reelbug Stick Insect	Quebra-galho
+PT	rb:Reelbug Swamp Worm	Morgo
+PT	rb:Reelbug Tar Slug	Lavanil
+PT	rb:Reelbug Urchin	Salriço
+PT	rb:Reelbug White Flit	Florim
+PT	rb:Reelbug Wispcroak	Saporrubro
+PT	rb:Reelbug Worm	Lidra
 RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
 RU	cbench	Скамейки
 RU	ccraftmetal	Ремесленный металл
 RU	ccrest	Гербы
+RU	cfish	Удильные жуки
 RU	cflea	Потерянные блохи
 RU	cgate	Проходы под умения
 RU	ckey	Ключи
@@ -9798,6 +12157,336 @@ RU	n583	Ключ «Отступник»
 RU	h583	
 RU	n584	Ключ «Лентяй»
 RU	h584	
+RU	n585	Удильные жуки
+RU	h585	Под костями, в лавовых озёрах.
+RU	n586	Удильные жуки
+RU	h586	У стальных построек для добычи пылающего камня.
+RU	n587	Удильные жуки
+RU	h587	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n588	Удильные жуки
+RU	h588	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n589	Удильные жуки
+RU	h589	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n590	Удильные жуки
+RU	h590	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n591	Удильные жуки
+RU	h591	Плавают у поверхности в самых чистых и светлых водах.
+RU	n592	Удильные жуки
+RU	h592	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n593	Удильные жуки
+RU	h593	В некогда проточных водах, ныне нездоровых и застойных.
+RU	n594	Удильные жуки
+RU	h594	Оно прячется в переплетённых зарослях леса.
+RU	n595	Удильные жуки
+RU	h595	Прежде оно обитало в зелёных пещерах, забытых временем. Быть может, живо оно и поныне?
+RU	n596	Удильные жуки
+RU	h596	Они плавают в огромном тёмном море.
+RU	n597	Удильные жуки
+RU	h597	Они плавают в огромном тёмном море.
+RU	n598	Удильные жуки
+RU	h598	Они плавают в огромном тёмном море.
+RU	n599	Удильные жуки
+RU	h599	Они плавают в огромном тёмном море.
+RU	n600	Удильные жуки
+RU	h600	В водах, полных личинок и грязи.
+RU	n601	Удильные жуки
+RU	h601	Плавают у поверхности в самых чистых и светлых водах.
+RU	n602	Удильные жуки
+RU	h602	В водах, полных личинок и грязи.
+RU	n603	Удильные жуки
+RU	h603	В сырых пещерах, полных соли и водорослей.
+RU	n604	Удильные жуки
+RU	h604	В сырых пещерах, полных соли и водорослей.
+RU	n605	Удильные жуки
+RU	h605	В сырых пещерах, полных соли и водорослей.
+RU	n606	Удильные жуки
+RU	h606	В сырых пещерах, полных соли и водорослей.
+RU	n607	Удильные жуки
+RU	h607	В сырых пещерах, полных соли и водорослей.
+RU	n608	Удильные жуки
+RU	h608	В сырых пещерах, полных соли и водорослей.
+RU	n609	Удильные жуки
+RU	h609	В сырых пещерах, полных соли и водорослей.
+RU	n610	Удильные жуки
+RU	h610	В сырых пещерах, полных соли и водорослей.
+RU	n611	Удильные жуки
+RU	h611	В сырых пещерах, полных соли и водорослей.
+RU	n612	Удильные жуки
+RU	h612	Они ждут во мраке бездонной морской пучины.
+RU	n613	Удильные жуки
+RU	h613	В сырых пещерах, полных соли и водорослей.
+RU	n614	Удильные жуки
+RU	h614	В сырых пещерах, полных соли и водорослей.
+RU	n615	Удильные жуки
+RU	h615	В сырых пещерах, полных соли и водорослей.
+RU	n616	Удильные жуки
+RU	h616	Они плавают в огромном тёмном море.
+RU	n617	Удильные жуки
+RU	h617	Они плавают в огромном тёмном море.
+RU	n618	Удильные жуки
+RU	h618	Они плавают в огромном тёмном море.
+RU	n619	Удильные жуки
+RU	h619	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n620	Удильные жуки
+RU	h620	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n621	Удильные жуки
+RU	h621	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n622	Удильные жуки
+RU	h622	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n623	Удильные жуки
+RU	h623	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n624	Удильные жуки
+RU	h624	Они плавают в огромном тёмном море.
+RU	n625	Удильные жуки
+RU	h625	Они плавают в огромном тёмном море.
+RU	n626	Удильные жуки
+RU	h626	Они плавают в огромном тёмном море.
+RU	n627	Удильные жуки
+RU	h627	Они плавают в огромном тёмном море.
+RU	n628	Удильные жуки
+RU	h628	Они плавают в огромном тёмном море.
+RU	n629	Удильные жуки
+RU	h629	Они плавают в огромном тёмном море.
+RU	n630	Удильные жуки
+RU	h630	Они плавают в огромном тёмном море.
+RU	n631	Удильные жуки
+RU	h631	Они плавают в огромном тёмном море.
+RU	n632	Удильные жуки
+RU	h632	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n633	Удильные жуки
+RU	h633	Они плавают в огромном тёмном море.
+RU	n634	Удильные жуки
+RU	h634	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n635	Удильные жуки
+RU	h635	Вокруг острова, объятого бурями. Их панцири под властью чужеродного вещества.
+RU	n636	Удильные жуки
+RU	h636	Под костями, в лавовых озёрах.
+RU	n637	Удильные жуки
+RU	h637	Под костями, в лавовых озёрах.
+RU	n638	Удильные жуки
+RU	h638	Под костями, в лавовых озёрах.
+RU	n639	Удильные жуки
+RU	h639	У стальных построек для добычи пылающего камня.
+RU	n640	Удильные жуки
+RU	h640	На выжженных полях в самом низу Фарлума.
+RU	n641	Удильные жуки
+RU	h641	На выжженных полях в самом низу Фарлума.
+RU	n642	Удильные жуки
+RU	h642	На выжженных полях в самом низу Фарлума.
+RU	n643	Удильные жуки
+RU	h643	На выжженных полях в самом низу Фарлума.
+RU	n644	Удильные жуки
+RU	h644	На выжженных полях в самом низу Фарлума.
+RU	n645	Удильные жуки
+RU	h645	У стальных построек для добычи пылающего камня.
+RU	n646	Удильные жуки
+RU	h646	На выжженных полях в самом низу Фарлума.
+RU	n647	Удильные жуки
+RU	h647	На выжженных полях в самом низу Фарлума.
+RU	n648	Удильные жуки
+RU	h648	Под костями, в лавовых озёрах.
+RU	n649	Удильные жуки
+RU	h649	Под костями, в лавовых озёрах.
+RU	n650	Удильные жуки
+RU	h650	Под костями, в лавовых озёрах.
+RU	n651	Удильные жуки
+RU	h651	Под костями, в лавовых озёрах.
+RU	n652	Удильные жуки
+RU	h652	У стальных построек для добычи пылающего камня.
+RU	n653	Удильные жуки
+RU	h653	У стальных построек для добычи пылающего камня.
+RU	n654	Удильные жуки
+RU	h654	У стальных построек для добычи пылающего камня.
+RU	n655	Удильные жуки
+RU	h655	Под костями, в лавовых озёрах.
+RU	n656	Удильные жуки
+RU	h656	У стальных построек для добычи пылающего камня.
+RU	n657	Удильные жуки
+RU	h657	Под костями, в лавовых озёрах.
+RU	n658	Удильные жуки
+RU	h658	Под костями, в лавовых озёрах.
+RU	n659	Удильные жуки
+RU	h659	Под костями, в лавовых озёрах.
+RU	n660	Удильные жуки
+RU	h660	У стальных построек для добычи пылающего камня.
+RU	n661	Удильные жуки
+RU	h661	У стальных построек для добычи пылающего камня.
+RU	n662	Удильные жуки
+RU	h662	У стальных построек для добычи пылающего камня.
+RU	n663	Удильные жуки
+RU	h663	У стальных построек для добычи пылающего камня.
+RU	n664	Удильные жуки
+RU	h664	Под костями, в лавовых озёрах.
+RU	n665	Удильные жуки
+RU	h665	Забросьте снасть подле многочисленных клеток.
+RU	n666	Удильные жуки
+RU	h666	В водах, полных личинок и грязи.
+RU	n667	Удильные жуки
+RU	h667	В водах, полных личинок и грязи.
+RU	n668	Удильные жуки
+RU	h668	В водах, полных личинок и грязи.
+RU	n669	Удильные жуки
+RU	h669	В водах, полных личинок и грязи.
+RU	n670	Удильные жуки
+RU	h670	В водах, полных личинок и грязи.
+RU	n671	Удильные жуки
+RU	h671	Забросьте снасть подле многочисленных клеток.
+RU	n672	Удильные жуки
+RU	h672	Забросьте снасть подле многочисленных клеток.
+RU	n673	Удильные жуки
+RU	h673	На пустошах, в тёмных стоячих водоёмах.
+RU	n674	Удильные жуки
+RU	h674	На пустошах, в тёмных стоячих водоёмах.
+RU	n675	Удильные жуки
+RU	h675	На пустошах, в тёмных стоячих водоёмах.
+RU	n676	Удильные жуки
+RU	h676	На пустошах, в тёмных стоячих водоёмах.
+RU	n677	Удильные жуки
+RU	h677	На пустошах, в тёмных стоячих водоёмах.
+RU	n678	Удильные жуки
+RU	h678	На пустошах, в тёмных стоячих водоёмах.
+RU	n679	Удильные жуки
+RU	h679	На пустошах, в тёмных стоячих водоёмах.
+RU	n680	Удильные жуки
+RU	h680	На пустошах, в тёмных стоячих водоёмах.
+RU	n681	Удильные жуки
+RU	h681	На пустошах, в тёмных стоячих водоёмах.
+RU	n682	Удильные жуки
+RU	h682	На вершине величественной цитадели, в быстрых водах.
+RU	n683	Удильные жуки
+RU	h683	На вершине величественной цитадели, в быстрых водах.
+RU	n684	Удильные жуки
+RU	h684	На вершине величественной цитадели, в быстрых водах.
+RU	n685	Удильные жуки
+RU	h685	На вершине величественной цитадели, в быстрых водах.
+RU	n686	Удильные жуки
+RU	h686	На вершине величественной цитадели, в быстрых водах.
+RU	n687	Удильные жуки
+RU	h687	На вершине величественной цитадели, в быстрых водах.
+RU	n688	Удильные жуки
+RU	h688	Поищите в недрах заиндевевшего пика.
+RU	n689	Удильные жуки
+RU	h689	Поищите в недрах заиндевевшего пика.
+RU	n690	Удильные жуки
+RU	h690	Поищите в недрах заиндевевшего пика.
+RU	n691	Удильные жуки
+RU	h691	Поищите в недрах заиндевевшего пика.
+RU	n692	Удильные жуки
+RU	h692	Поищите в недрах заиндевевшего пика.
+RU	n693	Удильные жуки
+RU	h693	Поищите в недрах заиндевевшего пика.
+RU	n694	Удильные жуки
+RU	h694	На пустошах, в тёмных стоячих водоёмах.
+RU	n695	Удильные жуки
+RU	h695	У стальных построек для добычи пылающего камня.
+RU	n696	Удильные жуки
+RU	h696	В водах, полных личинок и грязи.
+RU	n697	Удильные жуки
+RU	h697	В водах, полных личинок и грязи.
+RU	n698	Удильные жуки
+RU	h698	В водах, полных личинок и грязи.
+RU	n699	Удильные жуки
+RU	h699	В водах, полных личинок и грязи.
+RU	n700	Удильные жуки
+RU	h700	В водах, полных личинок и грязи.
+RU	n701	Удильные жуки
+RU	h701	В водах, полных личинок и грязи.
+RU	n702	Удильные жуки
+RU	h702	В водах, полных личинок и грязи.
+RU	n703	Удильные жуки
+RU	h703	В водах, полных личинок и грязи.
+RU	n704	Удильные жуки
+RU	h704	В водах, полных личинок и грязи.
+RU	n705	Удильные жуки
+RU	h705	В водах, полных личинок и грязи.
+RU	n706	Удильные жуки
+RU	h706	В водах, полных личинок и грязи.
+RU	n707	Удильные жуки
+RU	h707	В водах, полных личинок и грязи.
+RU	n708	Удильные жуки
+RU	h708	В водах, полных личинок и грязи.
+RU	n709	Удильные жуки
+RU	h709	В водах, полных личинок и грязи.
+RU	n710	Удильные жуки
+RU	h710	В водах, полных личинок и грязи.
+RU	n711	Удильные жуки
+RU	h711	В водах, полных личинок и грязи.
+RU	n712	Удильные жуки
+RU	h712	В водах, полных личинок и грязи.
+RU	n713	Удильные жуки
+RU	h713	В водах, полных личинок и грязи.
+RU	n714	Удильные жуки
+RU	h714	В водах, полных личинок и грязи.
+RU	n715	Удильные жуки
+RU	h715	Плавают у поверхности в самых чистых и светлых водах.
+RU	n716	Удильные жуки
+RU	h716	Плавают у поверхности в самых чистых и светлых водах.
+RU	n717	Удильные жуки
+RU	h717	В водах, полных личинок и грязи.
+RU	n718	Удильные жуки
+RU	h718	В водах, полных личинок и грязи.
+RU	n719	Удильные жуки
+RU	h719	В водах, полных личинок и грязи.
+RU	n720	Удильные жуки
+RU	h720	Подле мха, в святилище пауков.
+RU	n721	Удильные жуки
+RU	h721	Подле мха, в святилище пауков.
+RU	n722	Удильные жуки
+RU	h722	Оно прячется в переплетённых зарослях леса.
+RU	n723	Удильные жуки
+RU	h723	Оно прячется в переплетённых зарослях леса.
+RU	n724	Удильные жуки
+RU	h724	Оно прячется в переплетённых зарослях леса.
+RU	n725	Удильные жуки
+RU	h725	Оно прячется в переплетённых зарослях леса.
+RU	n726	Удильные жуки
+RU	h726	Оно прячется в переплетённых зарослях леса.
+RU	n727	Удильные жуки
+RU	h727	Оно прячется в переплетённых зарослях леса.
+RU	n728	Удильные жуки
+RU	h728	Оно прячется в переплетённых зарослях леса.
+RU	n729	Удильные жуки
+RU	h729	Оно прячется в переплетённых зарослях леса.
+RU	n730	Удильные жуки
+RU	h730	Оно прячется в переплетённых зарослях леса.
+RU	n731	Удильные жуки
+RU	h731	Оно прячется в переплетённых зарослях леса.
+RU	n732	Удильные жуки
+RU	h732	Оно прячется в переплетённых зарослях леса.
+RU	n733	Удильные жуки
+RU	h733	Оно прячется в переплетённых зарослях леса.
+RU	n734	Удильные жуки
+RU	h734	В крепостной тюрьме, где твёрдая корка смыкается с камнем.
+RU	n735	Удильные жуки
+RU	h735	В крепостной тюрьме, где твёрдая корка смыкается с камнем.
+RU	n736	Удильные жуки
+RU	h736	В крепостной тюрьме, где твёрдая корка смыкается с камнем.
+RU	n737	Удильные жуки
+RU	h737	В искрящихся водах среди костей древнего зверя.
+RU	n738	Удильные жуки
+RU	h738	Среди яркого мха, вдали от этих вод.
+RU	n739	Удильные жуки
+RU	h739	В плавильных бассейнах под позолоченной столицей.
+RU	n740	Удильные жуки
+RU	h740	В плавильных бассейнах под позолоченной столицей.
+RU	n741	Удильные жуки
+RU	h741	В плавильных бассейнах под позолоченной столицей.
+RU	n742	Удильные жуки
+RU	h742	В плавильных бассейнах под позолоченной столицей.
+RU	n743	Удильные жуки
+RU	h743	Подле мха, в святилище пауков.
+RU	n744	Удильные жуки
+RU	h744	Под костями, в лавовых озёрах.
+RU	n745	Удильные жуки
+RU	h745	Подле мха, в святилище пауков.
+RU	n746	Удильные жуки
+RU	h746	Под костями, в лавовых озёрах.
+RU	n747	Удильные жуки
+RU	h747	Среди яркого мха, вдали от этих вод.
+RU	n748	Удильные жуки
+RU	h748	Над серыми равнинами, в густо разросшейся роще.
+RU	n749	Удильные жуки
+RU	h749	В водах, полных личинок и грязи.
 RU	q0	Потерявшиеся блохи
 RU	qh0	Берётся у «Стена желаний» (Костяная Низина) или у персонажа «Мушка». Блохи — в категории карты «Блохи». · Награда: Блошиный отвар
 RU	q1	Масло булавника
@@ -9994,12 +12683,75 @@ RU	wishes	Желания в процессе ({n})
 RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
 RU	f10off	F10: показывать и ещё не открытые комнаты (выкл.)
 RU	kofi	Нравится мод? Поддержите меня: ko-fi.com/adriamartin
+RU	lure1	Лавовая приманка
+RU	lure2	Живокровная приманка
+RU	rb:Reelbug Angel	Энгел
+RU	rb:Reelbug Blue Jelly	Плазмостудень
+RU	rb:Reelbug Blue Prawn	Плазмокриль
+RU	rb:Reelbug Blue Tock	Акватокк
+RU	rb:Reelbug Bone Basic	Костемунда
+RU	rb:Reelbug Bone Urchin	Скурклин
+RU	rb:Reelbug Bone Worm	Борн
+RU	rb:Reelbug Bone Worm Tiny	Часк
+RU	rb:Reelbug Cauldron Bug	Сплавг
+RU	rb:Reelbug Chunky	Скварб
+RU	rb:Reelbug Cloverleaf	Зеленолист
+RU	rb:Reelbug Coralnut	Панцирный ёж
+RU	rb:Reelbug Cucumber	Кьюгонг
+RU	rb:Reelbug Deep Fly	Дамская вуаль
+RU	rb:Reelbug Deep Jelly	Плазмелия
+RU	rb:Reelbug Deep Worm	Плазмамор
+RU	rb:Reelbug Dragonfly	Пендралин
+RU	rb:Reelbug Flit	Флиннлин
+RU	rb:Reelbug Gold Spindle	Златоверетенница
+RU	rb:Reelbug Goldsack	Голсак
+RU	rb:Reelbug Gourd	Горраг
+RU	rb:Reelbug Grand Iceflake	Мнемонодит
+RU	rb:Reelbug Grand Jelly	Большой морской студень
+RU	rb:Reelbug Greyrag	Лоскутник
+RU	rb:Reelbug Hermit Basic	Ракушечный отшельник
+RU	rb:Reelbug Hermit Pod	Стручковый отшельник
+RU	rb:Reelbug Hermit Point	Конусный отшельник
+RU	rb:Reelbug Iceflake	Мнеминит
+RU	rb:Reelbug Iceshard	Окара-кара
+RU	rb:Reelbug Jelly	Морской студень
+RU	rb:Reelbug Kelp Jelly	Лаома
+RU	rb:Reelbug Kite	Мандара
+RU	rb:Reelbug Long Kite	Флунид
+RU	rb:Reelbug Mosquito Larva	Жалик
+RU	rb:Reelbug Mosquito Spit Larva	Жалик-плевун
+RU	rb:Reelbug Moss	Мохопаггл
+RU	rb:Reelbug Muckbaby	Шлёпоцап
+RU	rb:Reelbug Mucklip	Грязегуб
+RU	rb:Reelbug Pondskater	Прудополло
+RU	rb:Reelbug Prawn Baby	Криль
+RU	rb:Reelbug Red Crab	Красный грендис
+RU	rb:Reelbug Redleaf	Серолист
+RU	rb:Reelbug Redwing	Белокрыл
+RU	rb:Reelbug Rock	Чаттл
+RU	rb:Reelbug Rock Glow	Самоцветный чаттл
+RU	rb:Reelbug Sail	Салорния
+RU	rb:Reelbug Scuttler	Шмыгун
+RU	rb:Reelbug Sea Crab	Морской криггл
+RU	rb:Reelbug Sea Slug	Слиг
+RU	rb:Reelbug Seahorse	Сорша
+RU	rb:Reelbug Servitor	Служитель Лиз
+RU	rb:Reelbug Shardswimmer	Осколкопёр
+RU	rb:Reelbug Spindle	Веретенопёр
+RU	rb:Reelbug Stick Insect	Щепкоплав
+RU	rb:Reelbug Swamp Worm	Мург
+RU	rb:Reelbug Tar Slug	Лавослиг
+RU	rb:Reelbug Urchin	Соляной ёж
+RU	rb:Reelbug White Flit	Флёр
+RU	rb:Reelbug Wispcroak	Углиг
+RU	rb:Reelbug Worm	Лидра
 JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
 JA	cbench	ベンチ
 JA	ccraftmetal	クラフト用金属
 JA	ccrest	紋章
+JA	cfish	水生のムシ
 JA	cflea	迷子のノミ
 JA	cgate	能力が必要な場所
 JA	ckey	鍵
@@ -11226,6 +13978,336 @@ JA	n583	背教者の鍵
 JA	h583	
 JA	n584	怠惰者の鍵
 JA	h584	
+JA	n585	水生のムシ
+JA	h585	骨の下の、溶岩の湖に かれらはいる。
+JA	n586	水生のムシ
+JA	h586	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n587	水生のムシ
+JA	h587	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n588	水生のムシ
+JA	h588	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n589	水生のムシ
+JA	h589	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n590	水生のムシ
+JA	h590	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n591	水生のムシ
+JA	h591	純粋で蒼白なる水の浅瀬でかれらは泳ぐ。
+JA	n592	水生のムシ
+JA	h592	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n593	水生のムシ
+JA	h593	かつて流れた水が 濁り停滞した中で、 かれらは待つ。
+JA	n594	水生のムシ
+JA	h594	木が絡み合う森の中に それは隠れる。
+JA	n595	水生のムシ
+JA	h595	かつて栄えた緑の 洞穴は時に失われた。 今も存在するのか？
+JA	n596	水生のムシ
+JA	h596	かれらは広く、 暗い海を泳ぐ。
+JA	n597	水生のムシ
+JA	h597	かれらは広く、 暗い海を泳ぐ。
+JA	n598	水生のムシ
+JA	h598	かれらは広く、 暗い海を泳ぐ。
+JA	n599	水生のムシ
+JA	h599	かれらは広く、 暗い海を泳ぐ。
+JA	n600	水生のムシ
+JA	h600	ウジと泥におおわれた 水に、かれらはいる。
+JA	n601	水生のムシ
+JA	h601	純粋で蒼白なる水の浅瀬でかれらは泳ぐ。
+JA	n602	水生のムシ
+JA	h602	ウジと泥におおわれた 水に、かれらはいる。
+JA	n603	水生のムシ
+JA	h603	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n604	水生のムシ
+JA	h604	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n605	水生のムシ
+JA	h605	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n606	水生のムシ
+JA	h606	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n607	水生のムシ
+JA	h607	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n608	水生のムシ
+JA	h608	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n609	水生のムシ
+JA	h609	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n610	水生のムシ
+JA	h610	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n611	水生のムシ
+JA	h611	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n612	水生のムシ
+JA	h612	海の最も深き暗闇で、 かれらは待つ。
+JA	n613	水生のムシ
+JA	h613	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n614	水生のムシ
+JA	h614	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n615	水生のムシ
+JA	h615	塩と海藻におおわれた 湿った洞穴の中に、 かれらはいる。
+JA	n616	水生のムシ
+JA	h616	かれらは広く、 暗い海を泳ぐ。
+JA	n617	水生のムシ
+JA	h617	かれらは広く、 暗い海を泳ぐ。
+JA	n618	水生のムシ
+JA	h618	かれらは広く、 暗い海を泳ぐ。
+JA	n619	水生のムシ
+JA	h619	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n620	水生のムシ
+JA	h620	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n621	水生のムシ
+JA	h621	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n622	水生のムシ
+JA	h622	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n623	水生のムシ
+JA	h623	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n624	水生のムシ
+JA	h624	かれらは広く、 暗い海を泳ぐ。
+JA	n625	水生のムシ
+JA	h625	かれらは広く、 暗い海を泳ぐ。
+JA	n626	水生のムシ
+JA	h626	かれらは広く、 暗い海を泳ぐ。
+JA	n627	水生のムシ
+JA	h627	かれらは広く、 暗い海を泳ぐ。
+JA	n628	水生のムシ
+JA	h628	かれらは広く、 暗い海を泳ぐ。
+JA	n629	水生のムシ
+JA	h629	かれらは広く、 暗い海を泳ぐ。
+JA	n630	水生のムシ
+JA	h630	かれらは広く、 暗い海を泳ぐ。
+JA	n631	水生のムシ
+JA	h631	かれらは広く、 暗い海を泳ぐ。
+JA	n632	水生のムシ
+JA	h632	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n633	水生のムシ
+JA	h633	かれらは広く、 暗い海を泳ぐ。
+JA	n634	水生のムシ
+JA	h634	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n635	水生のムシ
+JA	h635	嵐に包まれた島の周り。 異質な物質によって 殻が奪われた場所に かれらはいる。
+JA	n636	水生のムシ
+JA	h636	骨の下の、溶岩の湖に かれらはいる。
+JA	n637	水生のムシ
+JA	h637	骨の下の、溶岩の湖に かれらはいる。
+JA	n638	水生のムシ
+JA	h638	骨の下の、溶岩の湖に かれらはいる。
+JA	n639	水生のムシ
+JA	h639	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n640	水生のムシ
+JA	h640	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n641	水生のムシ
+JA	h641	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n642	水生のムシ
+JA	h642	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n643	水生のムシ
+JA	h643	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n644	水生のムシ
+JA	h644	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n645	水生のムシ
+JA	h645	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n646	水生のムシ
+JA	h646	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n647	水生のムシ
+JA	h647	ファールームの低地の 遠くを望む地に、 かれらはいる。
+JA	n648	水生のムシ
+JA	h648	骨の下の、溶岩の湖に かれらはいる。
+JA	n649	水生のムシ
+JA	h649	骨の下の、溶岩の湖に かれらはいる。
+JA	n650	水生のムシ
+JA	h650	骨の下の、溶岩の湖に かれらはいる。
+JA	n651	水生のムシ
+JA	h651	骨の下の、溶岩の湖に かれらはいる。
+JA	n652	水生のムシ
+JA	h652	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n653	水生のムシ
+JA	h653	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n654	水生のムシ
+JA	h654	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n655	水生のムシ
+JA	h655	骨の下の、溶岩の湖に かれらはいる。
+JA	n656	水生のムシ
+JA	h656	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n657	水生のムシ
+JA	h657	骨の下の、溶岩の湖に かれらはいる。
+JA	n658	水生のムシ
+JA	h658	骨の下の、溶岩の湖に かれらはいる。
+JA	n659	水生のムシ
+JA	h659	骨の下の、溶岩の湖に かれらはいる。
+JA	n660	水生のムシ
+JA	h660	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n661	水生のムシ
+JA	h661	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n662	水生のムシ
+JA	h662	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n663	水生のムシ
+JA	h663	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n664	水生のムシ
+JA	h664	骨の下の、溶岩の湖に かれらはいる。
+JA	n665	水生のムシ
+JA	h665	多くの檻が置かれる横に かれらはいる。
+JA	n666	水生のムシ
+JA	h666	ウジと泥におおわれた 水に、かれらはいる。
+JA	n667	水生のムシ
+JA	h667	ウジと泥におおわれた 水に、かれらはいる。
+JA	n668	水生のムシ
+JA	h668	ウジと泥におおわれた 水に、かれらはいる。
+JA	n669	水生のムシ
+JA	h669	ウジと泥におおわれた 水に、かれらはいる。
+JA	n670	水生のムシ
+JA	h670	ウジと泥におおわれた 水に、かれらはいる。
+JA	n671	水生のムシ
+JA	h671	多くの檻が置かれる横に かれらはいる。
+JA	n672	水生のムシ
+JA	h672	多くの檻が置かれる横に かれらはいる。
+JA	n673	水生のムシ
+JA	h673	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n674	水生のムシ
+JA	h674	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n675	水生のムシ
+JA	h675	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n676	水生のムシ
+JA	h676	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n677	水生のムシ
+JA	h677	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n678	水生のムシ
+JA	h678	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n679	水生のムシ
+JA	h679	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n680	水生のムシ
+JA	h680	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n681	水生のムシ
+JA	h681	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n682	水生のムシ
+JA	h682	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n683	水生のムシ
+JA	h683	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n684	水生のムシ
+JA	h684	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n685	水生のムシ
+JA	h685	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n686	水生のムシ
+JA	h686	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n687	水生のムシ
+JA	h687	シタデルの上部、 水が速く流れる場所に かれらはいる。
+JA	n688	水生のムシ
+JA	h688	凍りついた頂の中に かれらはいる。
+JA	n689	水生のムシ
+JA	h689	凍りついた頂の中に かれらはいる。
+JA	n690	水生のムシ
+JA	h690	凍りついた頂の中に かれらはいる。
+JA	n691	水生のムシ
+JA	h691	凍りついた頂の中に かれらはいる。
+JA	n692	水生のムシ
+JA	h692	凍りついた頂の中に かれらはいる。
+JA	n693	水生のムシ
+JA	h693	凍りついた頂の中に かれらはいる。
+JA	n694	水生のムシ
+JA	h694	丘陵の上、 静止した暗い水たまりに かれらはいる。
+JA	n695	水生のムシ
+JA	h695	燃え盛る石を 採掘するための、 鉄の建造物の近くに かれらはいる。
+JA	n696	水生のムシ
+JA	h696	ウジと泥におおわれた 水に、かれらはいる。
+JA	n697	水生のムシ
+JA	h697	ウジと泥におおわれた 水に、かれらはいる。
+JA	n698	水生のムシ
+JA	h698	ウジと泥におおわれた 水に、かれらはいる。
+JA	n699	水生のムシ
+JA	h699	ウジと泥におおわれた 水に、かれらはいる。
+JA	n700	水生のムシ
+JA	h700	ウジと泥におおわれた 水に、かれらはいる。
+JA	n701	水生のムシ
+JA	h701	ウジと泥におおわれた 水に、かれらはいる。
+JA	n702	水生のムシ
+JA	h702	ウジと泥におおわれた 水に、かれらはいる。
+JA	n703	水生のムシ
+JA	h703	ウジと泥におおわれた 水に、かれらはいる。
+JA	n704	水生のムシ
+JA	h704	ウジと泥におおわれた 水に、かれらはいる。
+JA	n705	水生のムシ
+JA	h705	ウジと泥におおわれた 水に、かれらはいる。
+JA	n706	水生のムシ
+JA	h706	ウジと泥におおわれた 水に、かれらはいる。
+JA	n707	水生のムシ
+JA	h707	ウジと泥におおわれた 水に、かれらはいる。
+JA	n708	水生のムシ
+JA	h708	ウジと泥におおわれた 水に、かれらはいる。
+JA	n709	水生のムシ
+JA	h709	ウジと泥におおわれた 水に、かれらはいる。
+JA	n710	水生のムシ
+JA	h710	ウジと泥におおわれた 水に、かれらはいる。
+JA	n711	水生のムシ
+JA	h711	ウジと泥におおわれた 水に、かれらはいる。
+JA	n712	水生のムシ
+JA	h712	ウジと泥におおわれた 水に、かれらはいる。
+JA	n713	水生のムシ
+JA	h713	ウジと泥におおわれた 水に、かれらはいる。
+JA	n714	水生のムシ
+JA	h714	ウジと泥におおわれた 水に、かれらはいる。
+JA	n715	水生のムシ
+JA	h715	純粋で蒼白なる水の浅瀬でかれらは泳ぐ。
+JA	n716	水生のムシ
+JA	h716	純粋で蒼白なる水の浅瀬でかれらは泳ぐ。
+JA	n717	水生のムシ
+JA	h717	ウジと泥におおわれた 水に、かれらはいる。
+JA	n718	水生のムシ
+JA	h718	ウジと泥におおわれた 水に、かれらはいる。
+JA	n719	水生のムシ
+JA	h719	ウジと泥におおわれた 水に、かれらはいる。
+JA	n720	水生のムシ
+JA	h720	苔の横、クモの社に かれらはいる。
+JA	n721	水生のムシ
+JA	h721	苔の横、クモの社に かれらはいる。
+JA	n722	水生のムシ
+JA	h722	木が絡み合う森の中に それは隠れる。
+JA	n723	水生のムシ
+JA	h723	木が絡み合う森の中に それは隠れる。
+JA	n724	水生のムシ
+JA	h724	木が絡み合う森の中に それは隠れる。
+JA	n725	水生のムシ
+JA	h725	木が絡み合う森の中に それは隠れる。
+JA	n726	水生のムシ
+JA	h726	木が絡み合う森の中に それは隠れる。
+JA	n727	水生のムシ
+JA	h727	木が絡み合う森の中に それは隠れる。
+JA	n728	水生のムシ
+JA	h728	木が絡み合う森の中に それは隠れる。
+JA	n729	水生のムシ
+JA	h729	木が絡み合う森の中に それは隠れる。
+JA	n730	水生のムシ
+JA	h730	木が絡み合う森の中に それは隠れる。
+JA	n731	水生のムシ
+JA	h731	木が絡み合う森の中に それは隠れる。
+JA	n732	水生のムシ
+JA	h732	木が絡み合う森の中に それは隠れる。
+JA	n733	水生のムシ
+JA	h733	木が絡み合う森の中に それは隠れる。
+JA	n734	水生のムシ
+JA	h734	砦のような牢獄の、 石と珊瑚が交わる場所に かれらはいる。
+JA	n735	水生のムシ
+JA	h735	砦のような牢獄の、 石と珊瑚が交わる場所に かれらはいる。
+JA	n736	水生のムシ
+JA	h736	砦のような牢獄の、 石と珊瑚が交わる場所に かれらはいる。
+JA	n737	水生のムシ
+JA	h737	古代の獣の骨の中の、 きらめく水を かれらは泳ぐ。
+JA	n738	水生のムシ
+JA	h738	この海からはるか遠く、 苔に輝く地に かれらはいる。
+JA	n739	水生のムシ
+JA	h739	輝くシタデルの下に 埋もれた、 溶解する水たまりに かれらはいる。
+JA	n740	水生のムシ
+JA	h740	輝くシタデルの下に 埋もれた、 溶解する水たまりに かれらはいる。
+JA	n741	水生のムシ
+JA	h741	輝くシタデルの下に 埋もれた、 溶解する水たまりに かれらはいる。
+JA	n742	水生のムシ
+JA	h742	輝くシタデルの下に 埋もれた、 溶解する水たまりに かれらはいる。
+JA	n743	水生のムシ
+JA	h743	苔の横、クモの社に かれらはいる。
+JA	n744	水生のムシ
+JA	h744	骨の下の、溶岩の湖に かれらはいる。
+JA	n745	水生のムシ
+JA	h745	苔の横、クモの社に かれらはいる。
+JA	n746	水生のムシ
+JA	h746	骨の下の、溶岩の湖に かれらはいる。
+JA	n747	水生のムシ
+JA	h747	この海からはるか遠く、 苔に輝く地に かれらはいる。
+JA	n748	水生のムシ
+JA	h748	灰色の地の上、 深い茂みの中に かれらはいる。
+JA	n749	水生のムシ
+JA	h749	ウジと泥におおわれた 水に、かれらはいる。
 JA	q0	迷子のノミたち
 JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて受ける。ノミはマップの「ノミ」カテゴリにある。 · 報酬: ノミ酒
 JA	q1	ピン鍛冶の油
@@ -11422,12 +14504,75 @@ JA	wishes	進行中の願い（{n}）
 JA	f10on	F10：未発見の部屋も表示中（オン）
 JA	f10off	F10：未発見の部屋も表示（オフ）
 JA	kofi	このModが気に入りましたか？応援はこちら：ko-fi.com/adriamartin
+JA	lure1	溶岩のルアー
+JA	lure2	生命の血のルアー
+JA	rb:Reelbug Angel	エンゲル
+JA	rb:Reelbug Blue Jelly	プラスミジェル
+JA	rb:Reelbug Blue Prawn	プラスミスクイブ
+JA	rb:Reelbug Blue Tock	ミズトック
+JA	rb:Reelbug Bone Basic	マロウムンダ
+JA	rb:Reelbug Bone Urchin	スカークリン
+JA	rb:Reelbug Bone Worm	ボウン
+JA	rb:Reelbug Bone Worm Tiny	チャスク
+JA	rb:Reelbug Cauldron Bug	スメルグ
+JA	rb:Reelbug Chunky	スクァーブ
+JA	rb:Reelbug Cloverleaf	オチバムシ
+JA	rb:Reelbug Coralnut	サンゴウニ
+JA	rb:Reelbug Cucumber	キューゴン
+JA	rb:Reelbug Deep Fly	ヴェールムシ
+JA	rb:Reelbug Deep Jelly	プラスメーラ
+JA	rb:Reelbug Deep Worm	プラスマモル
+JA	rb:Reelbug Dragonfly	ペンドラリン
+JA	rb:Reelbug Flit	フリンリン
+JA	rb:Reelbug Gold Spindle	グリドスピンドル
+JA	rb:Reelbug Goldsack	ゴルサック
+JA	rb:Reelbug Gourd	ゴルラグ
+JA	rb:Reelbug Grand Iceflake	ニモノダイト
+JA	rb:Reelbug Grand Jelly	オオウミジェル
+JA	rb:Reelbug Greyrag	ボロヌノムシ
+JA	rb:Reelbug Hermit Basic	殻の隠者
+JA	rb:Reelbug Hermit Pod	さやの隠者
+JA	rb:Reelbug Hermit Point	円錐の隠者
+JA	rb:Reelbug Iceflake	ニミナイト
+JA	rb:Reelbug Iceshard	オカラカラ
+JA	rb:Reelbug Jelly	ウミジェル
+JA	rb:Reelbug Kelp Jelly	ラオマ
+JA	rb:Reelbug Kite	マンダラ
+JA	rb:Reelbug Long Kite	フルーニド
+JA	rb:Reelbug Mosquito Larva	スクイットル
+JA	rb:Reelbug Mosquito Spit Larva	ハキスクイットル
+JA	rb:Reelbug Moss	コケパグル
+JA	rb:Reelbug Muckbaby	スクラドラグ
+JA	rb:Reelbug Mucklip	ドロクチ
+JA	rb:Reelbug Pondskater	イケポロ
+JA	rb:Reelbug Prawn Baby	スクイブル
+JA	rb:Reelbug Red Crab	アカグレンディス
+JA	rb:Reelbug Redleaf	ハイイロハッパ
+JA	rb:Reelbug Redwing	シロバネ
+JA	rb:Reelbug Rock	チャトル
+JA	rb:Reelbug Rock Glow	ホウセキチャトル
+JA	rb:Reelbug Sail	サローニア
+JA	rb:Reelbug Scuttler	スキャッター
+JA	rb:Reelbug Sea Crab	クリグル
+JA	rb:Reelbug Sea Slug	スリグ
+JA	rb:Reelbug Seahorse	ソーシャ
+JA	rb:Reelbug Servitor	従事者リズ
+JA	rb:Reelbug Shardswimmer	シャードフィン
+JA	rb:Reelbug Spindle	スピンドルフィン
+JA	rb:Reelbug Stick Insect	ミズエダモドキ
+JA	rb:Reelbug Swamp Worm	モルグ
+JA	rb:Reelbug Tar Slug	ヨウガンスリグ
+JA	rb:Reelbug Urchin	シオウニ
+JA	rb:Reelbug White Flit	フリュアー
+JA	rb:Reelbug Wispcroak	ウーグリグ
+JA	rb:Reelbug Worm	ライドラ
 KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
 KO	cbench	벤치
 KO	ccraftmetal	제작용 금속
 KO	ccrest	문장
+KO	cfish	얼레벌레
 KO	cflea	잃어버린 벼룩
 KO	cgate	능력이 필요한 곳
 KO	ckey	열쇠
@@ -12654,6 +15799,336 @@ KO	n583	변절의 열쇠
 KO	h583	
 KO	n584	나태의 열쇠
 KO	h584	
+KO	n585	얼레벌레
+KO	h585	뼈 아래, 용암 호수 내부.
+KO	n586	얼레벌레
+KO	h586	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n587	얼레벌레
+KO	h587	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n588	얼레벌레
+KO	h588	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n589	얼레벌레
+KO	h589	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n590	얼레벌레
+KO	h590	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n591	얼레벌레
+KO	h591	가장 깨끗하고 옅은 물속 얕은 곳에서 수영하십시오.
+KO	n592	얼레벌레
+KO	h592	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n593	얼레벌레
+KO	h593	한때는 흘렀지만 썩어 고여버린 물속.
+KO	n594	얼레벌레
+KO	h594	뒤엉킨 숲속에 숨어 있습니다.
+KO	n595	얼레벌레
+KO	h595	한때 오래전 잊힌 푸르른 동굴에서 서식했습니다. 과연 지금도 존재할까요?
+KO	n596	얼레벌레
+KO	h596	광활한 암흑의 바다를 헤엄칩니다.
+KO	n597	얼레벌레
+KO	h597	광활한 암흑의 바다를 헤엄칩니다.
+KO	n598	얼레벌레
+KO	h598	광활한 암흑의 바다를 헤엄칩니다.
+KO	n599	얼레벌레
+KO	h599	광활한 암흑의 바다를 헤엄칩니다.
+KO	n600	얼레벌레
+KO	h600	구더기와 진흙으로 채워진 물속.
+KO	n601	얼레벌레
+KO	h601	가장 깨끗하고 옅은 물속 얕은 곳에서 수영하십시오.
+KO	n602	얼레벌레
+KO	h602	구더기와 진흙으로 채워진 물속.
+KO	n603	얼레벌레
+KO	h603	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n604	얼레벌레
+KO	h604	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n605	얼레벌레
+KO	h605	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n606	얼레벌레
+KO	h606	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n607	얼레벌레
+KO	h607	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n608	얼레벌레
+KO	h608	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n609	얼레벌레
+KO	h609	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n610	얼레벌레
+KO	h610	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n611	얼레벌레
+KO	h611	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n612	얼레벌레
+KO	h612	바다 가장 깊은 곳에 자리한 어둠 속에서 기다립니다.
+KO	n613	얼레벌레
+KO	h613	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n614	얼레벌레
+KO	h614	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n615	얼레벌레
+KO	h615	소금과 해초로 뒤덮인 축축한 동굴 내부.
+KO	n616	얼레벌레
+KO	h616	광활한 암흑의 바다를 헤엄칩니다.
+KO	n617	얼레벌레
+KO	h617	광활한 암흑의 바다를 헤엄칩니다.
+KO	n618	얼레벌레
+KO	h618	광활한 암흑의 바다를 헤엄칩니다.
+KO	n619	얼레벌레
+KO	h619	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n620	얼레벌레
+KO	h620	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n621	얼레벌레
+KO	h621	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n622	얼레벌레
+KO	h622	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n623	얼레벌레
+KO	h623	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n624	얼레벌레
+KO	h624	광활한 암흑의 바다를 헤엄칩니다.
+KO	n625	얼레벌레
+KO	h625	광활한 암흑의 바다를 헤엄칩니다.
+KO	n626	얼레벌레
+KO	h626	광활한 암흑의 바다를 헤엄칩니다.
+KO	n627	얼레벌레
+KO	h627	광활한 암흑의 바다를 헤엄칩니다.
+KO	n628	얼레벌레
+KO	h628	광활한 암흑의 바다를 헤엄칩니다.
+KO	n629	얼레벌레
+KO	h629	광활한 암흑의 바다를 헤엄칩니다.
+KO	n630	얼레벌레
+KO	h630	광활한 암흑의 바다를 헤엄칩니다.
+KO	n631	얼레벌레
+KO	h631	광활한 암흑의 바다를 헤엄칩니다.
+KO	n632	얼레벌레
+KO	h632	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n633	얼레벌레
+KO	h633	광활한 암흑의 바다를 헤엄칩니다.
+KO	n634	얼레벌레
+KO	h634	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n635	얼레벌레
+KO	h635	폭풍에 휩싸인 섬 주변에 존재합니다. 껍질이 외래의 물질에 잠식되었습니다.
+KO	n636	얼레벌레
+KO	h636	뼈 아래, 용암 호수 내부.
+KO	n637	얼레벌레
+KO	h637	뼈 아래, 용암 호수 내부.
+KO	n638	얼레벌레
+KO	h638	뼈 아래, 용암 호수 내부.
+KO	n639	얼레벌레
+KO	h639	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n640	얼레벌레
+KO	h640	팔룸 아래의 잿더미 들판 전체.
+KO	n641	얼레벌레
+KO	h641	팔룸 아래의 잿더미 들판 전체.
+KO	n642	얼레벌레
+KO	h642	팔룸 아래의 잿더미 들판 전체.
+KO	n643	얼레벌레
+KO	h643	팔룸 아래의 잿더미 들판 전체.
+KO	n644	얼레벌레
+KO	h644	팔룸 아래의 잿더미 들판 전체.
+KO	n645	얼레벌레
+KO	h645	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n646	얼레벌레
+KO	h646	팔룸 아래의 잿더미 들판 전체.
+KO	n647	얼레벌레
+KO	h647	팔룸 아래의 잿더미 들판 전체.
+KO	n648	얼레벌레
+KO	h648	뼈 아래, 용암 호수 내부.
+KO	n649	얼레벌레
+KO	h649	뼈 아래, 용암 호수 내부.
+KO	n650	얼레벌레
+KO	h650	뼈 아래, 용암 호수 내부.
+KO	n651	얼레벌레
+KO	h651	뼈 아래, 용암 호수 내부.
+KO	n652	얼레벌레
+KO	h652	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n653	얼레벌레
+KO	h653	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n654	얼레벌레
+KO	h654	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n655	얼레벌레
+KO	h655	뼈 아래, 용암 호수 내부.
+KO	n656	얼레벌레
+KO	h656	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n657	얼레벌레
+KO	h657	뼈 아래, 용암 호수 내부.
+KO	n658	얼레벌레
+KO	h658	뼈 아래, 용암 호수 내부.
+KO	n659	얼레벌레
+KO	h659	뼈 아래, 용암 호수 내부.
+KO	n660	얼레벌레
+KO	h660	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n661	얼레벌레
+KO	h661	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n662	얼레벌레
+KO	h662	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n663	얼레벌레
+KO	h663	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n664	얼레벌레
+KO	h664	뼈 아래, 용암 호수 내부.
+KO	n665	얼레벌레
+KO	h665	수많은 우리가 위치한 곳 옆에 낚싯줄을 던지십시오.
+KO	n666	얼레벌레
+KO	h666	구더기와 진흙으로 채워진 물속.
+KO	n667	얼레벌레
+KO	h667	구더기와 진흙으로 채워진 물속.
+KO	n668	얼레벌레
+KO	h668	구더기와 진흙으로 채워진 물속.
+KO	n669	얼레벌레
+KO	h669	구더기와 진흙으로 채워진 물속.
+KO	n670	얼레벌레
+KO	h670	구더기와 진흙으로 채워진 물속.
+KO	n671	얼레벌레
+KO	h671	수많은 우리가 위치한 곳 옆에 낚싯줄을 던지십시오.
+KO	n672	얼레벌레
+KO	h672	수많은 우리가 위치한 곳 옆에 낚싯줄을 던지십시오.
+KO	n673	얼레벌레
+KO	h673	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n674	얼레벌레
+KO	h674	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n675	얼레벌레
+KO	h675	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n676	얼레벌레
+KO	h676	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n677	얼레벌레
+KO	h677	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n678	얼레벌레
+KO	h678	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n679	얼레벌레
+KO	h679	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n680	얼레벌레
+KO	h680	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n681	얼레벌레
+KO	h681	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n682	얼레벌레
+KO	h682	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n683	얼레벌레
+KO	h683	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n684	얼레벌레
+KO	h684	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n685	얼레벌레
+KO	h685	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n686	얼레벌레
+KO	h686	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n687	얼레벌레
+KO	h687	웅장한 성채 꼭대기, 급류가 흐르는 곳.
+KO	n688	얼레벌레
+KO	h688	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n689	얼레벌레
+KO	h689	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n690	얼레벌레
+KO	h690	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n691	얼레벌레
+KO	h691	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n692	얼레벌레
+KO	h692	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n693	얼레벌레
+KO	h693	서리 덮인 봉우리 내부를 조사하십시오.
+KO	n694	얼레벌레
+KO	h694	황야 위, 고요하고 어두운 웅덩이 내부.
+KO	n695	얼레벌레
+KO	h695	타오르는 돌을 채굴하는 강철 구조물 근처.
+KO	n696	얼레벌레
+KO	h696	구더기와 진흙으로 채워진 물속.
+KO	n697	얼레벌레
+KO	h697	구더기와 진흙으로 채워진 물속.
+KO	n698	얼레벌레
+KO	h698	구더기와 진흙으로 채워진 물속.
+KO	n699	얼레벌레
+KO	h699	구더기와 진흙으로 채워진 물속.
+KO	n700	얼레벌레
+KO	h700	구더기와 진흙으로 채워진 물속.
+KO	n701	얼레벌레
+KO	h701	구더기와 진흙으로 채워진 물속.
+KO	n702	얼레벌레
+KO	h702	구더기와 진흙으로 채워진 물속.
+KO	n703	얼레벌레
+KO	h703	구더기와 진흙으로 채워진 물속.
+KO	n704	얼레벌레
+KO	h704	구더기와 진흙으로 채워진 물속.
+KO	n705	얼레벌레
+KO	h705	구더기와 진흙으로 채워진 물속.
+KO	n706	얼레벌레
+KO	h706	구더기와 진흙으로 채워진 물속.
+KO	n707	얼레벌레
+KO	h707	구더기와 진흙으로 채워진 물속.
+KO	n708	얼레벌레
+KO	h708	구더기와 진흙으로 채워진 물속.
+KO	n709	얼레벌레
+KO	h709	구더기와 진흙으로 채워진 물속.
+KO	n710	얼레벌레
+KO	h710	구더기와 진흙으로 채워진 물속.
+KO	n711	얼레벌레
+KO	h711	구더기와 진흙으로 채워진 물속.
+KO	n712	얼레벌레
+KO	h712	구더기와 진흙으로 채워진 물속.
+KO	n713	얼레벌레
+KO	h713	구더기와 진흙으로 채워진 물속.
+KO	n714	얼레벌레
+KO	h714	구더기와 진흙으로 채워진 물속.
+KO	n715	얼레벌레
+KO	h715	가장 깨끗하고 옅은 물속 얕은 곳에서 수영하십시오.
+KO	n716	얼레벌레
+KO	h716	가장 깨끗하고 옅은 물속 얕은 곳에서 수영하십시오.
+KO	n717	얼레벌레
+KO	h717	구더기와 진흙으로 채워진 물속.
+KO	n718	얼레벌레
+KO	h718	구더기와 진흙으로 채워진 물속.
+KO	n719	얼레벌레
+KO	h719	구더기와 진흙으로 채워진 물속.
+KO	n720	얼레벌레
+KO	h720	이끼 옆, 거미들의 성소 내부.
+KO	n721	얼레벌레
+KO	h721	이끼 옆, 거미들의 성소 내부.
+KO	n722	얼레벌레
+KO	h722	뒤엉킨 숲속에 숨어 있습니다.
+KO	n723	얼레벌레
+KO	h723	뒤엉킨 숲속에 숨어 있습니다.
+KO	n724	얼레벌레
+KO	h724	뒤엉킨 숲속에 숨어 있습니다.
+KO	n725	얼레벌레
+KO	h725	뒤엉킨 숲속에 숨어 있습니다.
+KO	n726	얼레벌레
+KO	h726	뒤엉킨 숲속에 숨어 있습니다.
+KO	n727	얼레벌레
+KO	h727	뒤엉킨 숲속에 숨어 있습니다.
+KO	n728	얼레벌레
+KO	h728	뒤엉킨 숲속에 숨어 있습니다.
+KO	n729	얼레벌레
+KO	h729	뒤엉킨 숲속에 숨어 있습니다.
+KO	n730	얼레벌레
+KO	h730	뒤엉킨 숲속에 숨어 있습니다.
+KO	n731	얼레벌레
+KO	h731	뒤엉킨 숲속에 숨어 있습니다.
+KO	n732	얼레벌레
+KO	h732	뒤엉킨 숲속에 숨어 있습니다.
+KO	n733	얼레벌레
+KO	h733	뒤엉킨 숲속에 숨어 있습니다.
+KO	n734	얼레벌레
+KO	h734	산호와 돌이 만나는, 요새 감옥 내부.
+KO	n735	얼레벌레
+KO	h735	산호와 돌이 만나는, 요새 감옥 내부.
+KO	n736	얼레벌레
+KO	h736	산호와 돌이 만나는, 요새 감옥 내부.
+KO	n737	얼레벌레
+KO	h737	고대 야수의 뼛속 반짝이는 물길 사이.
+KO	n738	얼레벌레
+KO	h738	이 바다에서 멀리 떨어진 곳의 선명한 이끼 내부.
+KO	n739	얼레벌레
+KO	h739	금빛 수도 아래 묻혀 있는 제련 웅덩이 안.
+KO	n740	얼레벌레
+KO	h740	금빛 수도 아래 묻혀 있는 제련 웅덩이 안.
+KO	n741	얼레벌레
+KO	h741	금빛 수도 아래 묻혀 있는 제련 웅덩이 안.
+KO	n742	얼레벌레
+KO	h742	금빛 수도 아래 묻혀 있는 제련 웅덩이 안.
+KO	n743	얼레벌레
+KO	h743	이끼 옆, 거미들의 성소 내부.
+KO	n744	얼레벌레
+KO	h744	뼈 아래, 용암 호수 내부.
+KO	n745	얼레벌레
+KO	h745	이끼 옆, 거미들의 성소 내부.
+KO	n746	얼레벌레
+KO	h746	뼈 아래, 용암 호수 내부.
+KO	n747	얼레벌레
+KO	h747	이 바다에서 멀리 떨어진 곳의 선명한 이끼 내부.
+KO	n748	얼레벌레
+KO	h748	회색 평원 위, 수풀이 빽빽하게 자란 숲속.
+KO	n749	얼레벌레
+KO	h749	구더기와 진흙으로 채워진 물속.
 KO	q0	길 잃은 벼룩들
 KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸어 받는다. 벼룩은 지도의 「벼룩」 분류에 있다. · 보상: 벼룩주
 KO	q1	핀 장인의 기름
@@ -12850,12 +16325,75 @@ KO	wishes	진행 중인 소원 ({n})
 KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
 KO	f10off	F10: 아직 발견하지 않은 방도 표시 (꺼짐)
 KO	kofi	이 모드가 마음에 드시나요? 후원하기: ko-fi.com/adriamartin
+KO	lure1	용암 미끼
+KO	lure2	생명혈 미끼
+KO	rb:Reelbug Angel	천사고기
+KO	rb:Reelbug Blue Jelly	플라스미움 젤
+KO	rb:Reelbug Blue Prawn	플라스미움 새끼 스퀴브
+KO	rb:Reelbug Blue Tock	물똑구리
+KO	rb:Reelbug Bone Basic	골수충
+KO	rb:Reelbug Bone Urchin	해골 성게
+KO	rb:Reelbug Bone Worm	굳셈벌레
+KO	rb:Reelbug Bone Worm Tiny	골충
+KO	rb:Reelbug Cauldron Bug	용해벌레
+KO	rb:Reelbug Chunky	스쿼브
+KO	rb:Reelbug Cloverleaf	초록잎
+KO	rb:Reelbug Coralnut	산호 성게
+KO	rb:Reelbug Cucumber	해삼공
+KO	rb:Reelbug Deep Fly	여인의 면사포
+KO	rb:Reelbug Deep Jelly	플라스멜라
+KO	rb:Reelbug Deep Worm	플라스마모르
+KO	rb:Reelbug Dragonfly	새끼 펜드라
+KO	rb:Reelbug Flit	플린린
+KO	rb:Reelbug Gold Spindle	황금가락
+KO	rb:Reelbug Goldsack	금자루
+KO	rb:Reelbug Gourd	고라그
+KO	rb:Reelbug Grand Iceflake	므네모노다이트
+KO	rb:Reelbug Grand Jelly	거대 바다 젤
+KO	rb:Reelbug Greyrag	회색누더기
+KO	rb:Reelbug Hermit Basic	껍질 은둔벌레
+KO	rb:Reelbug Hermit Pod	꼬투리 은둔벌레
+KO	rb:Reelbug Hermit Point	고깔 은둔벌레
+KO	rb:Reelbug Iceflake	므네미나이트
+KO	rb:Reelbug Iceshard	오카라-카라
+KO	rb:Reelbug Jelly	바다 젤
+KO	rb:Reelbug Kelp Jelly	해초파리
+KO	rb:Reelbug Kite	가오리벌레
+KO	rb:Reelbug Long Kite	긴꼬리벌레
+KO	rb:Reelbug Mosquito Larva	새끼 늪지 모기
+KO	rb:Reelbug Mosquito Spit Larva	새끼 타액 모기
+KO	rb:Reelbug Moss	이끼뭉치
+KO	rb:Reelbug Muckbaby	진흙바퀴 유충
+KO	rb:Reelbug Mucklip	진흙주둥이
+KO	rb:Reelbug Pondskater	새끼 연못 소금쟁이
+KO	rb:Reelbug Prawn Baby	새끼 스퀴브
+KO	rb:Reelbug Red Crab	붉은 가면게
+KO	rb:Reelbug Redleaf	회색잎
+KO	rb:Reelbug Redwing	흰날개
+KO	rb:Reelbug Rock	광물벌레
+KO	rb:Reelbug Rock Glow	보석 광물벌레
+KO	rb:Reelbug Sail	미끌벌레
+KO	rb:Reelbug Scuttler	종종걸음충
+KO	rb:Reelbug Sea Crab	바다 딱딱이
+KO	rb:Reelbug Sea Slug	바다민달팽이
+KO	rb:Reelbug Seahorse	빛해마
+KO	rb:Reelbug Servitor	시종 리스
+KO	rb:Reelbug Shardswimmer	파편지느러미
+KO	rb:Reelbug Spindle	가락지느러미
+KO	rb:Reelbug Stick Insect	가지유영충
+KO	rb:Reelbug Swamp Worm	늪벌레
+KO	rb:Reelbug Tar Slug	새끼 용암달팽이
+KO	rb:Reelbug Urchin	소금 성게
+KO	rb:Reelbug White Flit	흰꽃날개
+KO	rb:Reelbug Wispcroak	독개굴충
+KO	rb:Reelbug Worm	벌레드라
 ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
 ZH	cbench	长椅
 ZH	ccraftmetal	工艺金属
 ZH	ccrest	纹章
+ZH	cfish	水生虫
 ZH	cflea	走失的跳蚤
 ZH	cgate	需要能力的通路
 ZH	ckey	钥匙
@@ -14082,6 +17620,336 @@ ZH	n583	叛教之钥
 ZH	h583	
 ZH	n584	怠惰之钥
 ZH	h584	
+ZH	n585	水生虫
+ZH	h585	在骸骨之下的熔岩湖中。
+ZH	n586	水生虫
+ZH	h586	在开采炽热岩石的钢铁设施附近。
+ZH	n587	水生虫
+ZH	h587	在昔日流动、如今污浊停滞的水域中。
+ZH	n588	水生虫
+ZH	h588	在昔日流动、如今污浊停滞的水域中。
+ZH	n589	水生虫
+ZH	h589	在昔日流动、如今污浊停滞的水域中。
+ZH	n590	水生虫
+ZH	h590	在昔日流动、如今污浊停滞的水域中。
+ZH	n591	水生虫
+ZH	h591	在最纯净、最苍白的浅水中游弋。
+ZH	n592	水生虫
+ZH	h592	在昔日流动、如今污浊停滞的水域中。
+ZH	n593	水生虫
+ZH	h593	在昔日流动、如今污浊停滞的水域中。
+ZH	n594	水生虫
+ZH	h594	它藏在枝蔓交错的树林中。
+ZH	n595	水生虫
+ZH	h595	曾栖息于被时光遗忘的翠绿洞窟。如今是否依然存在？
+ZH	n596	水生虫
+ZH	h596	它们游弋于辽阔幽暗的大海。
+ZH	n597	水生虫
+ZH	h597	它们游弋于辽阔幽暗的大海。
+ZH	n598	水生虫
+ZH	h598	它们游弋于辽阔幽暗的大海。
+ZH	n599	水生虫
+ZH	h599	它们游弋于辽阔幽暗的大海。
+ZH	n600	水生虫
+ZH	h600	在满是蛆虫与污泥的水域中。
+ZH	n601	水生虫
+ZH	h601	在最纯净、最苍白的浅水中游弋。
+ZH	n602	水生虫
+ZH	h602	在满是蛆虫与污泥的水域中。
+ZH	n603	水生虫
+ZH	h603	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n604	水生虫
+ZH	h604	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n605	水生虫
+ZH	h605	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n606	水生虫
+ZH	h606	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n607	水生虫
+ZH	h607	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n608	水生虫
+ZH	h608	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n609	水生虫
+ZH	h609	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n610	水生虫
+ZH	h610	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n611	水生虫
+ZH	h611	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n612	水生虫
+ZH	h612	它们在海洋最深处的黑暗中等待。
+ZH	n613	水生虫
+ZH	h613	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n614	水生虫
+ZH	h614	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n615	水生虫
+ZH	h615	在盐层堆积、海带丛生的潮湿洞窟中。
+ZH	n616	水生虫
+ZH	h616	它们游弋于辽阔幽暗的大海。
+ZH	n617	水生虫
+ZH	h617	它们游弋于辽阔幽暗的大海。
+ZH	n618	水生虫
+ZH	h618	它们游弋于辽阔幽暗的大海。
+ZH	n619	水生虫
+ZH	h619	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n620	水生虫
+ZH	h620	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n621	水生虫
+ZH	h621	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n622	水生虫
+ZH	h622	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n623	水生虫
+ZH	h623	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n624	水生虫
+ZH	h624	它们游弋于辽阔幽暗的大海。
+ZH	n625	水生虫
+ZH	h625	它们游弋于辽阔幽暗的大海。
+ZH	n626	水生虫
+ZH	h626	它们游弋于辽阔幽暗的大海。
+ZH	n627	水生虫
+ZH	h627	它们游弋于辽阔幽暗的大海。
+ZH	n628	水生虫
+ZH	h628	它们游弋于辽阔幽暗的大海。
+ZH	n629	水生虫
+ZH	h629	它们游弋于辽阔幽暗的大海。
+ZH	n630	水生虫
+ZH	h630	它们游弋于辽阔幽暗的大海。
+ZH	n631	水生虫
+ZH	h631	它们游弋于辽阔幽暗的大海。
+ZH	n632	水生虫
+ZH	h632	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n633	水生虫
+ZH	h633	它们游弋于辽阔幽暗的大海。
+ZH	n634	水生虫
+ZH	h634	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n635	水生虫
+ZH	h635	在风暴笼罩的岛屿四周。 它们的躯壳已经被某种外来的物质占据。
+ZH	n636	水生虫
+ZH	h636	在骸骨之下的熔岩湖中。
+ZH	n637	水生虫
+ZH	h637	在骸骨之下的熔岩湖中。
+ZH	n638	水生虫
+ZH	h638	在骸骨之下的熔岩湖中。
+ZH	n639	水生虫
+ZH	h639	在开采炽热岩石的钢铁设施附近。
+ZH	n640	水生虫
+ZH	h640	在纺络底部、灰烬覆盖的原野上。
+ZH	n641	水生虫
+ZH	h641	在纺络底部、灰烬覆盖的原野上。
+ZH	n642	水生虫
+ZH	h642	在纺络底部、灰烬覆盖的原野上。
+ZH	n643	水生虫
+ZH	h643	在纺络底部、灰烬覆盖的原野上。
+ZH	n644	水生虫
+ZH	h644	在纺络底部、灰烬覆盖的原野上。
+ZH	n645	水生虫
+ZH	h645	在开采炽热岩石的钢铁设施附近。
+ZH	n646	水生虫
+ZH	h646	在纺络底部、灰烬覆盖的原野上。
+ZH	n647	水生虫
+ZH	h647	在纺络底部、灰烬覆盖的原野上。
+ZH	n648	水生虫
+ZH	h648	在骸骨之下的熔岩湖中。
+ZH	n649	水生虫
+ZH	h649	在骸骨之下的熔岩湖中。
+ZH	n650	水生虫
+ZH	h650	在骸骨之下的熔岩湖中。
+ZH	n651	水生虫
+ZH	h651	在骸骨之下的熔岩湖中。
+ZH	n652	水生虫
+ZH	h652	在开采炽热岩石的钢铁设施附近。
+ZH	n653	水生虫
+ZH	h653	在开采炽热岩石的钢铁设施附近。
+ZH	n654	水生虫
+ZH	h654	在开采炽热岩石的钢铁设施附近。
+ZH	n655	水生虫
+ZH	h655	在骸骨之下的熔岩湖中。
+ZH	n656	水生虫
+ZH	h656	在开采炽热岩石的钢铁设施附近。
+ZH	n657	水生虫
+ZH	h657	在骸骨之下的熔岩湖中。
+ZH	n658	水生虫
+ZH	h658	在骸骨之下的熔岩湖中。
+ZH	n659	水生虫
+ZH	h659	在骸骨之下的熔岩湖中。
+ZH	n660	水生虫
+ZH	h660	在开采炽热岩石的钢铁设施附近。
+ZH	n661	水生虫
+ZH	h661	在开采炽热岩石的钢铁设施附近。
+ZH	n662	水生虫
+ZH	h662	在开采炽热岩石的钢铁设施附近。
+ZH	n663	水生虫
+ZH	h663	在开采炽热岩石的钢铁设施附近。
+ZH	n664	水生虫
+ZH	h664	在骸骨之下的熔岩湖中。
+ZH	n665	水生虫
+ZH	h665	在众多牢笼旁抛下钓饵。
+ZH	n666	水生虫
+ZH	h666	在满是蛆虫与污泥的水域中。
+ZH	n667	水生虫
+ZH	h667	在满是蛆虫与污泥的水域中。
+ZH	n668	水生虫
+ZH	h668	在满是蛆虫与污泥的水域中。
+ZH	n669	水生虫
+ZH	h669	在满是蛆虫与污泥的水域中。
+ZH	n670	水生虫
+ZH	h670	在满是蛆虫与污泥的水域中。
+ZH	n671	水生虫
+ZH	h671	在众多牢笼旁抛下钓饵。
+ZH	n672	水生虫
+ZH	h672	在众多牢笼旁抛下钓饵。
+ZH	n673	水生虫
+ZH	h673	在荒沼幽暗的静水潭中。
+ZH	n674	水生虫
+ZH	h674	在荒沼幽暗的静水潭中。
+ZH	n675	水生虫
+ZH	h675	在荒沼幽暗的静水潭中。
+ZH	n676	水生虫
+ZH	h676	在荒沼幽暗的静水潭中。
+ZH	n677	水生虫
+ZH	h677	在荒沼幽暗的静水潭中。
+ZH	n678	水生虫
+ZH	h678	在荒沼幽暗的静水潭中。
+ZH	n679	水生虫
+ZH	h679	在荒沼幽暗的静水潭中。
+ZH	n680	水生虫
+ZH	h680	在荒沼幽暗的静水潭中。
+ZH	n681	水生虫
+ZH	h681	在荒沼幽暗的静水潭中。
+ZH	n682	水生虫
+ZH	h682	在宏伟圣堡顶端的急流中。
+ZH	n683	水生虫
+ZH	h683	在宏伟圣堡顶端的急流中。
+ZH	n684	水生虫
+ZH	h684	在宏伟圣堡顶端的急流中。
+ZH	n685	水生虫
+ZH	h685	在宏伟圣堡顶端的急流中。
+ZH	n686	水生虫
+ZH	h686	在宏伟圣堡顶端的急流中。
+ZH	n687	水生虫
+ZH	h687	在宏伟圣堡顶端的急流中。
+ZH	n688	水生虫
+ZH	h688	到覆着冰霜的山峰内部寻找。
+ZH	n689	水生虫
+ZH	h689	到覆着冰霜的山峰内部寻找。
+ZH	n690	水生虫
+ZH	h690	到覆着冰霜的山峰内部寻找。
+ZH	n691	水生虫
+ZH	h691	到覆着冰霜的山峰内部寻找。
+ZH	n692	水生虫
+ZH	h692	到覆着冰霜的山峰内部寻找。
+ZH	n693	水生虫
+ZH	h693	到覆着冰霜的山峰内部寻找。
+ZH	n694	水生虫
+ZH	h694	在荒沼幽暗的静水潭中。
+ZH	n695	水生虫
+ZH	h695	在开采炽热岩石的钢铁设施附近。
+ZH	n696	水生虫
+ZH	h696	在满是蛆虫与污泥的水域中。
+ZH	n697	水生虫
+ZH	h697	在满是蛆虫与污泥的水域中。
+ZH	n698	水生虫
+ZH	h698	在满是蛆虫与污泥的水域中。
+ZH	n699	水生虫
+ZH	h699	在满是蛆虫与污泥的水域中。
+ZH	n700	水生虫
+ZH	h700	在满是蛆虫与污泥的水域中。
+ZH	n701	水生虫
+ZH	h701	在满是蛆虫与污泥的水域中。
+ZH	n702	水生虫
+ZH	h702	在满是蛆虫与污泥的水域中。
+ZH	n703	水生虫
+ZH	h703	在满是蛆虫与污泥的水域中。
+ZH	n704	水生虫
+ZH	h704	在满是蛆虫与污泥的水域中。
+ZH	n705	水生虫
+ZH	h705	在满是蛆虫与污泥的水域中。
+ZH	n706	水生虫
+ZH	h706	在满是蛆虫与污泥的水域中。
+ZH	n707	水生虫
+ZH	h707	在满是蛆虫与污泥的水域中。
+ZH	n708	水生虫
+ZH	h708	在满是蛆虫与污泥的水域中。
+ZH	n709	水生虫
+ZH	h709	在满是蛆虫与污泥的水域中。
+ZH	n710	水生虫
+ZH	h710	在满是蛆虫与污泥的水域中。
+ZH	n711	水生虫
+ZH	h711	在满是蛆虫与污泥的水域中。
+ZH	n712	水生虫
+ZH	h712	在满是蛆虫与污泥的水域中。
+ZH	n713	水生虫
+ZH	h713	在满是蛆虫与污泥的水域中。
+ZH	n714	水生虫
+ZH	h714	在满是蛆虫与污泥的水域中。
+ZH	n715	水生虫
+ZH	h715	在最纯净、最苍白的浅水中游弋。
+ZH	n716	水生虫
+ZH	h716	在最纯净、最苍白的浅水中游弋。
+ZH	n717	水生虫
+ZH	h717	在满是蛆虫与污泥的水域中。
+ZH	n718	水生虫
+ZH	h718	在满是蛆虫与污泥的水域中。
+ZH	n719	水生虫
+ZH	h719	在满是蛆虫与污泥的水域中。
+ZH	n720	水生虫
+ZH	h720	在苔藓旁的蜘蛛神殿中。
+ZH	n721	水生虫
+ZH	h721	在苔藓旁的蜘蛛神殿中。
+ZH	n722	水生虫
+ZH	h722	它藏在枝蔓交错的树林中。
+ZH	n723	水生虫
+ZH	h723	它藏在枝蔓交错的树林中。
+ZH	n724	水生虫
+ZH	h724	它藏在枝蔓交错的树林中。
+ZH	n725	水生虫
+ZH	h725	它藏在枝蔓交错的树林中。
+ZH	n726	水生虫
+ZH	h726	它藏在枝蔓交错的树林中。
+ZH	n727	水生虫
+ZH	h727	它藏在枝蔓交错的树林中。
+ZH	n728	水生虫
+ZH	h728	它藏在枝蔓交错的树林中。
+ZH	n729	水生虫
+ZH	h729	它藏在枝蔓交错的树林中。
+ZH	n730	水生虫
+ZH	h730	它藏在枝蔓交错的树林中。
+ZH	n731	水生虫
+ZH	h731	它藏在枝蔓交错的树林中。
+ZH	n732	水生虫
+ZH	h732	它藏在枝蔓交错的树林中。
+ZH	n733	水生虫
+ZH	h733	它藏在枝蔓交错的树林中。
+ZH	n734	水生虫
+ZH	h734	在堡垒牢房中，甲壳与岩石相接之处。
+ZH	n735	水生虫
+ZH	h735	在堡垒牢房中，甲壳与岩石相接之处。
+ZH	n736	水生虫
+ZH	h736	在堡垒牢房中，甲壳与岩石相接之处。
+ZH	n737	水生虫
+ZH	h737	在古老巨兽的骸骨间，穿行于波光粼粼的水中。
+ZH	n738	水生虫
+ZH	h738	在远离这片海域、生机盎然的苔藓中。
+ZH	n739	水生虫
+ZH	h739	在深埋于镀金都城之下的熔炼池中。
+ZH	n740	水生虫
+ZH	h740	在深埋于镀金都城之下的熔炼池中。
+ZH	n741	水生虫
+ZH	h741	在深埋于镀金都城之下的熔炼池中。
+ZH	n742	水生虫
+ZH	h742	在深埋于镀金都城之下的熔炼池中。
+ZH	n743	水生虫
+ZH	h743	在苔藓旁的蜘蛛神殿中。
+ZH	n744	水生虫
+ZH	h744	在骸骨之下的熔岩湖中。
+ZH	n745	水生虫
+ZH	h745	在苔藓旁的蜘蛛神殿中。
+ZH	n746	水生虫
+ZH	h746	在骸骨之下的熔岩湖中。
+ZH	n747	水生虫
+ZH	h747	在远离这片海域、生机盎然的苔藓中。
+ZH	n748	水生虫
+ZH	h748	在灰色平原上方的茂密树林中。
+ZH	n749	水生虫
+ZH	h749	在满是蛆虫与污泥的水域中。
 ZH	q0	迷途跳蚤
 ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在地图的「跳蚤」分类中。 · 奖励: 跳蚤秘酿
 ZH	q1	针匠秘油
@@ -14278,12 +18146,75 @@ ZH	wishes	进行中的愿望（{n}）
 ZH	f10on	F10：同时显示尚未发现的房间（开）
 ZH	f10off	F10：同时显示尚未发现的房间（关）
 ZH	kofi	喜欢这个模组吗？支持我：ko-fi.com/adriamartin
+ZH	lure1	熔岩饵
+ZH	lure2	蓝血饵
+ZH	rb:Reelbug Angel	天使鳍
+ZH	rb:Reelbug Blue Jelly	生质异化的凝胶
+ZH	rb:Reelbug Blue Prawn	生质异化的斯奎布幼虫
+ZH	rb:Reelbug Blue Tock	水啄虫
+ZH	rb:Reelbug Bone Basic	髓丘虫
+ZH	rb:Reelbug Bone Urchin	斯库克林
+ZH	rb:Reelbug Bone Worm	博恩
+ZH	rb:Reelbug Bone Worm Tiny	恰斯克
+ZH	rb:Reelbug Cauldron Bug	斯梅格
+ZH	rb:Reelbug Chunky	斯奎霸
+ZH	rb:Reelbug Cloverleaf	绿叶虫
+ZH	rb:Reelbug Coralnut	硬壳海胆
+ZH	rb:Reelbug Cucumber	丘贡
+ZH	rb:Reelbug Deep Fly	贵妇纱虫
+ZH	rb:Reelbug Deep Jelly	生质埃拉
+ZH	rb:Reelbug Deep Worm	生质虫
+ZH	rb:Reelbug Dragonfly	潘德拉幼虫
+ZH	rb:Reelbug Flit	飞鳞
+ZH	rb:Reelbug Gold Spindle	镀金纺鳍
+ZH	rb:Reelbug Goldsack	金囊虫
+ZH	rb:Reelbug Gourd	戈拉格
+ZH	rb:Reelbug Grand Iceflake	巨型涅米奈特
+ZH	rb:Reelbug Grand Jelly	巨型海凝胶
+ZH	rb:Reelbug Greyrag	破布虫
+ZH	rb:Reelbug Hermit Basic	壳隐士
+ZH	rb:Reelbug Hermit Pod	荚隐士
+ZH	rb:Reelbug Hermit Point	锥隐士
+ZH	rb:Reelbug Iceflake	涅米奈特
+ZH	rb:Reelbug Iceshard	奥卡拉卡拉
+ZH	rb:Reelbug Jelly	海凝胶
+ZH	rb:Reelbug Kelp Jelly	劳玛
+ZH	rb:Reelbug Kite	曼达拉
+ZH	rb:Reelbug Long Kite	芙露虫
+ZH	rb:Reelbug Mosquito Larva	沼栖飞蚋幼虫
+ZH	rb:Reelbug Mosquito Spit Larva	酸涎飞蚋幼虫
+ZH	rb:Reelbug Moss	苔蒲虫
+ZH	rb:Reelbug Muckbaby	沼蛆幼虫
+ZH	rb:Reelbug Mucklip	泥唇虫
+ZH	rb:Reelbug Pondskater	滑水者幼虫
+ZH	rb:Reelbug Prawn Baby	斯奎布幼虫
+ZH	rb:Reelbug Red Crab	绯红格伦迪斯
+ZH	rb:Reelbug Redleaf	灰叶虫
+ZH	rb:Reelbug Redwing	白翼虫
+ZH	rb:Reelbug Rock	熔甲虫
+ZH	rb:Reelbug Rock Glow	宝甲虫
+ZH	rb:Reelbug Sail	萨罗尼亚
+ZH	rb:Reelbug Scuttler	疾走虫
+ZH	rb:Reelbug Sea Crab	海洋克里格
+ZH	rb:Reelbug Sea Slug	黏液虫
+ZH	rb:Reelbug Seahorse	索莎
+ZH	rb:Reelbug Servitor	仆从利斯
+ZH	rb:Reelbug Shardswimmer	碎甲鳍
+ZH	rb:Reelbug Spindle	纺鳍
+ZH	rb:Reelbug Stick Insect	水生碎裂者
+ZH	rb:Reelbug Swamp Worm	莫格
+ZH	rb:Reelbug Tar Slug	熔岩蛞蝓幼虫
+ZH	rb:Reelbug Urchin	盐海胆
+ZH	rb:Reelbug White Flit	芙蕾
+ZH	rb:Reelbug Wispcroak	乌格利
+ZH	rb:Reelbug Worm	莉德拉
 ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
 ZH_TW	cbench	長椅
 ZH_TW	ccraftmetal	工藝金屬
 ZH_TW	ccrest	紋章
+ZH_TW	cfish	水生蟲
 ZH_TW	cflea	走失的跳蚤
 ZH_TW	cgate	需要能力的通路
 ZH_TW	ckey	鑰匙
@@ -15510,6 +19441,336 @@ ZH_TW	n583	叛教之鑰
 ZH_TW	h583	
 ZH_TW	n584	怠惰之鑰
 ZH_TW	h584	
+ZH_TW	n585	水生蟲
+ZH_TW	h585	在骸骨之下的熔岩湖中。
+ZH_TW	n586	水生蟲
+ZH_TW	h586	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n587	水生蟲
+ZH_TW	h587	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n588	水生蟲
+ZH_TW	h588	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n589	水生蟲
+ZH_TW	h589	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n590	水生蟲
+ZH_TW	h590	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n591	水生蟲
+ZH_TW	h591	在最純淨、最蒼白的淺水中悠游。
+ZH_TW	n592	水生蟲
+ZH_TW	h592	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n593	水生蟲
+ZH_TW	h593	在昔日流動、如今污濁停滯的水域中。
+ZH_TW	n594	水生蟲
+ZH_TW	h594	它藏在枝蔓交錯的樹林中。
+ZH_TW	n595	水生蟲
+ZH_TW	h595	曾棲息於被時光遺忘的翠綠洞窟。如今是否依然存在？
+ZH_TW	n596	水生蟲
+ZH_TW	h596	它們游弋於遼闊幽暗的大海。
+ZH_TW	n597	水生蟲
+ZH_TW	h597	它們游弋於遼闊幽暗的大海。
+ZH_TW	n598	水生蟲
+ZH_TW	h598	它們游弋於遼闊幽暗的大海。
+ZH_TW	n599	水生蟲
+ZH_TW	h599	它們游弋於遼闊幽暗的大海。
+ZH_TW	n600	水生蟲
+ZH_TW	h600	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n601	水生蟲
+ZH_TW	h601	在最純淨、最蒼白的淺水中悠游。
+ZH_TW	n602	水生蟲
+ZH_TW	h602	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n603	水生蟲
+ZH_TW	h603	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n604	水生蟲
+ZH_TW	h604	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n605	水生蟲
+ZH_TW	h605	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n606	水生蟲
+ZH_TW	h606	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n607	水生蟲
+ZH_TW	h607	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n608	水生蟲
+ZH_TW	h608	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n609	水生蟲
+ZH_TW	h609	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n610	水生蟲
+ZH_TW	h610	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n611	水生蟲
+ZH_TW	h611	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n612	水生蟲
+ZH_TW	h612	它們在海洋最深處的黑暗中等待。
+ZH_TW	n613	水生蟲
+ZH_TW	h613	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n614	水生蟲
+ZH_TW	h614	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n615	水生蟲
+ZH_TW	h615	在鹽層堆積、海帶叢生的潮濕洞窟中。
+ZH_TW	n616	水生蟲
+ZH_TW	h616	它們游弋於遼闊幽暗的大海。
+ZH_TW	n617	水生蟲
+ZH_TW	h617	它們游弋於遼闊幽暗的大海。
+ZH_TW	n618	水生蟲
+ZH_TW	h618	它們游弋於遼闊幽暗的大海。
+ZH_TW	n619	水生蟲
+ZH_TW	h619	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n620	水生蟲
+ZH_TW	h620	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n621	水生蟲
+ZH_TW	h621	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n622	水生蟲
+ZH_TW	h622	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n623	水生蟲
+ZH_TW	h623	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n624	水生蟲
+ZH_TW	h624	它們游弋於遼闊幽暗的大海。
+ZH_TW	n625	水生蟲
+ZH_TW	h625	它們游弋於遼闊幽暗的大海。
+ZH_TW	n626	水生蟲
+ZH_TW	h626	它們游弋於遼闊幽暗的大海。
+ZH_TW	n627	水生蟲
+ZH_TW	h627	它們游弋於遼闊幽暗的大海。
+ZH_TW	n628	水生蟲
+ZH_TW	h628	它們游弋於遼闊幽暗的大海。
+ZH_TW	n629	水生蟲
+ZH_TW	h629	它們游弋於遼闊幽暗的大海。
+ZH_TW	n630	水生蟲
+ZH_TW	h630	它們游弋於遼闊幽暗的大海。
+ZH_TW	n631	水生蟲
+ZH_TW	h631	它們游弋於遼闊幽暗的大海。
+ZH_TW	n632	水生蟲
+ZH_TW	h632	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n633	水生蟲
+ZH_TW	h633	它們游弋於遼闊幽暗的大海。
+ZH_TW	n634	水生蟲
+ZH_TW	h634	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n635	水生蟲
+ZH_TW	h635	在風暴籠罩的島嶼四周。 它們的軀殼已經被某種外來的物質佔據。
+ZH_TW	n636	水生蟲
+ZH_TW	h636	在骸骨之下的熔岩湖中。
+ZH_TW	n637	水生蟲
+ZH_TW	h637	在骸骨之下的熔岩湖中。
+ZH_TW	n638	水生蟲
+ZH_TW	h638	在骸骨之下的熔岩湖中。
+ZH_TW	n639	水生蟲
+ZH_TW	h639	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n640	水生蟲
+ZH_TW	h640	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n641	水生蟲
+ZH_TW	h641	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n642	水生蟲
+ZH_TW	h642	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n643	水生蟲
+ZH_TW	h643	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n644	水生蟲
+ZH_TW	h644	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n645	水生蟲
+ZH_TW	h645	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n646	水生蟲
+ZH_TW	h646	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n647	水生蟲
+ZH_TW	h647	在紡絡底部、灰燼覆蓋的原野上。
+ZH_TW	n648	水生蟲
+ZH_TW	h648	在骸骨之下的熔岩湖中。
+ZH_TW	n649	水生蟲
+ZH_TW	h649	在骸骨之下的熔岩湖中。
+ZH_TW	n650	水生蟲
+ZH_TW	h650	在骸骨之下的熔岩湖中。
+ZH_TW	n651	水生蟲
+ZH_TW	h651	在骸骨之下的熔岩湖中。
+ZH_TW	n652	水生蟲
+ZH_TW	h652	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n653	水生蟲
+ZH_TW	h653	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n654	水生蟲
+ZH_TW	h654	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n655	水生蟲
+ZH_TW	h655	在骸骨之下的熔岩湖中。
+ZH_TW	n656	水生蟲
+ZH_TW	h656	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n657	水生蟲
+ZH_TW	h657	在骸骨之下的熔岩湖中。
+ZH_TW	n658	水生蟲
+ZH_TW	h658	在骸骨之下的熔岩湖中。
+ZH_TW	n659	水生蟲
+ZH_TW	h659	在骸骨之下的熔岩湖中。
+ZH_TW	n660	水生蟲
+ZH_TW	h660	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n661	水生蟲
+ZH_TW	h661	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n662	水生蟲
+ZH_TW	h662	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n663	水生蟲
+ZH_TW	h663	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n664	水生蟲
+ZH_TW	h664	在骸骨之下的熔岩湖中。
+ZH_TW	n665	水生蟲
+ZH_TW	h665	在眾多牢籠旁拋下釣餌。
+ZH_TW	n666	水生蟲
+ZH_TW	h666	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n667	水生蟲
+ZH_TW	h667	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n668	水生蟲
+ZH_TW	h668	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n669	水生蟲
+ZH_TW	h669	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n670	水生蟲
+ZH_TW	h670	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n671	水生蟲
+ZH_TW	h671	在眾多牢籠旁拋下釣餌。
+ZH_TW	n672	水生蟲
+ZH_TW	h672	在眾多牢籠旁拋下釣餌。
+ZH_TW	n673	水生蟲
+ZH_TW	h673	在荒沼幽暗的靜水潭中。
+ZH_TW	n674	水生蟲
+ZH_TW	h674	在荒沼幽暗的靜水潭中。
+ZH_TW	n675	水生蟲
+ZH_TW	h675	在荒沼幽暗的靜水潭中。
+ZH_TW	n676	水生蟲
+ZH_TW	h676	在荒沼幽暗的靜水潭中。
+ZH_TW	n677	水生蟲
+ZH_TW	h677	在荒沼幽暗的靜水潭中。
+ZH_TW	n678	水生蟲
+ZH_TW	h678	在荒沼幽暗的靜水潭中。
+ZH_TW	n679	水生蟲
+ZH_TW	h679	在荒沼幽暗的靜水潭中。
+ZH_TW	n680	水生蟲
+ZH_TW	h680	在荒沼幽暗的靜水潭中。
+ZH_TW	n681	水生蟲
+ZH_TW	h681	在荒沼幽暗的靜水潭中。
+ZH_TW	n682	水生蟲
+ZH_TW	h682	在宏偉聖堡頂端的急流中。
+ZH_TW	n683	水生蟲
+ZH_TW	h683	在宏偉聖堡頂端的急流中。
+ZH_TW	n684	水生蟲
+ZH_TW	h684	在宏偉聖堡頂端的急流中。
+ZH_TW	n685	水生蟲
+ZH_TW	h685	在宏偉聖堡頂端的急流中。
+ZH_TW	n686	水生蟲
+ZH_TW	h686	在宏偉聖堡頂端的急流中。
+ZH_TW	n687	水生蟲
+ZH_TW	h687	在宏偉聖堡頂端的急流中。
+ZH_TW	n688	水生蟲
+ZH_TW	h688	到覆著冰霜的山峰內部尋找。
+ZH_TW	n689	水生蟲
+ZH_TW	h689	到覆著冰霜的山峰內部尋找。
+ZH_TW	n690	水生蟲
+ZH_TW	h690	到覆著冰霜的山峰內部尋找。
+ZH_TW	n691	水生蟲
+ZH_TW	h691	到覆著冰霜的山峰內部尋找。
+ZH_TW	n692	水生蟲
+ZH_TW	h692	到覆著冰霜的山峰內部尋找。
+ZH_TW	n693	水生蟲
+ZH_TW	h693	到覆著冰霜的山峰內部尋找。
+ZH_TW	n694	水生蟲
+ZH_TW	h694	在荒沼幽暗的靜水潭中。
+ZH_TW	n695	水生蟲
+ZH_TW	h695	在開採熾熱岩石的鋼鐵設施附近。
+ZH_TW	n696	水生蟲
+ZH_TW	h696	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n697	水生蟲
+ZH_TW	h697	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n698	水生蟲
+ZH_TW	h698	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n699	水生蟲
+ZH_TW	h699	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n700	水生蟲
+ZH_TW	h700	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n701	水生蟲
+ZH_TW	h701	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n702	水生蟲
+ZH_TW	h702	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n703	水生蟲
+ZH_TW	h703	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n704	水生蟲
+ZH_TW	h704	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n705	水生蟲
+ZH_TW	h705	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n706	水生蟲
+ZH_TW	h706	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n707	水生蟲
+ZH_TW	h707	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n708	水生蟲
+ZH_TW	h708	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n709	水生蟲
+ZH_TW	h709	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n710	水生蟲
+ZH_TW	h710	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n711	水生蟲
+ZH_TW	h711	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n712	水生蟲
+ZH_TW	h712	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n713	水生蟲
+ZH_TW	h713	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n714	水生蟲
+ZH_TW	h714	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n715	水生蟲
+ZH_TW	h715	在最純淨、最蒼白的淺水中悠游。
+ZH_TW	n716	水生蟲
+ZH_TW	h716	在最純淨、最蒼白的淺水中悠游。
+ZH_TW	n717	水生蟲
+ZH_TW	h717	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n718	水生蟲
+ZH_TW	h718	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n719	水生蟲
+ZH_TW	h719	在滿是蛆蟲與污泥的水域中。
+ZH_TW	n720	水生蟲
+ZH_TW	h720	在苔蘚旁的蜘蛛神殿中。
+ZH_TW	n721	水生蟲
+ZH_TW	h721	在苔蘚旁的蜘蛛神殿中。
+ZH_TW	n722	水生蟲
+ZH_TW	h722	它藏在枝蔓交錯的樹林中。
+ZH_TW	n723	水生蟲
+ZH_TW	h723	它藏在枝蔓交錯的樹林中。
+ZH_TW	n724	水生蟲
+ZH_TW	h724	它藏在枝蔓交錯的樹林中。
+ZH_TW	n725	水生蟲
+ZH_TW	h725	它藏在枝蔓交錯的樹林中。
+ZH_TW	n726	水生蟲
+ZH_TW	h726	它藏在枝蔓交錯的樹林中。
+ZH_TW	n727	水生蟲
+ZH_TW	h727	它藏在枝蔓交錯的樹林中。
+ZH_TW	n728	水生蟲
+ZH_TW	h728	它藏在枝蔓交錯的樹林中。
+ZH_TW	n729	水生蟲
+ZH_TW	h729	它藏在枝蔓交錯的樹林中。
+ZH_TW	n730	水生蟲
+ZH_TW	h730	它藏在枝蔓交錯的樹林中。
+ZH_TW	n731	水生蟲
+ZH_TW	h731	它藏在枝蔓交錯的樹林中。
+ZH_TW	n732	水生蟲
+ZH_TW	h732	它藏在枝蔓交錯的樹林中。
+ZH_TW	n733	水生蟲
+ZH_TW	h733	它藏在枝蔓交錯的樹林中。
+ZH_TW	n734	水生蟲
+ZH_TW	h734	在堡壘牢房中，甲殼與岩石相接之處。
+ZH_TW	n735	水生蟲
+ZH_TW	h735	在堡壘牢房中，甲殼與岩石相接之處。
+ZH_TW	n736	水生蟲
+ZH_TW	h736	在堡壘牢房中，甲殼與岩石相接之處。
+ZH_TW	n737	水生蟲
+ZH_TW	h737	在古老巨獸的骸骨間，穿行於波光粼粼的水中。
+ZH_TW	n738	水生蟲
+ZH_TW	h738	在遠離這片海域、生機盎然的苔蘚中。
+ZH_TW	n739	水生蟲
+ZH_TW	h739	在深埋於鍍金都城之下的熔煉池中。
+ZH_TW	n740	水生蟲
+ZH_TW	h740	在深埋於鍍金都城之下的熔煉池中。
+ZH_TW	n741	水生蟲
+ZH_TW	h741	在深埋於鍍金都城之下的熔煉池中。
+ZH_TW	n742	水生蟲
+ZH_TW	h742	在深埋於鍍金都城之下的熔煉池中。
+ZH_TW	n743	水生蟲
+ZH_TW	h743	在苔蘚旁的蜘蛛神殿中。
+ZH_TW	n744	水生蟲
+ZH_TW	h744	在骸骨之下的熔岩湖中。
+ZH_TW	n745	水生蟲
+ZH_TW	h745	在苔蘚旁的蜘蛛神殿中。
+ZH_TW	n746	水生蟲
+ZH_TW	h746	在骸骨之下的熔岩湖中。
+ZH_TW	n747	水生蟲
+ZH_TW	h747	在遠離這片海域、生機盎然的苔蘚中。
+ZH_TW	n748	水生蟲
+ZH_TW	h748	在灰色平原上方的茂密樹林中。
+ZH_TW	n749	水生蟲
+ZH_TW	h749	在滿是蛆蟲與污泥的水域中。
 ZH_TW	q0	迷途跳蚤
 ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤在地圖的「跳蚤」分類中。 · 獎勵: 跳蚤祕釀
 ZH_TW	q1	針匠祕油
@@ -15706,6 +19967,68 @@ ZH_TW	wishes	進行中的願望（{n}）
 ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）
 ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 ZH_TW	kofi	喜歡這個模組嗎？支持我：ko-fi.com/adriamartin
+ZH_TW	lure1	熔岩餌
+ZH_TW	lure2	藍血餌
+ZH_TW	rb:Reelbug Angel	天使鰭
+ZH_TW	rb:Reelbug Blue Jelly	原質異化的凝膠
+ZH_TW	rb:Reelbug Blue Prawn	原質異化的斯奎布幼蟲
+ZH_TW	rb:Reelbug Blue Tock	水啄蟲
+ZH_TW	rb:Reelbug Bone Basic	髓丘蟲
+ZH_TW	rb:Reelbug Bone Urchin	斯庫克林
+ZH_TW	rb:Reelbug Bone Worm	博恩
+ZH_TW	rb:Reelbug Bone Worm Tiny	恰斯克
+ZH_TW	rb:Reelbug Cauldron Bug	斯梅格
+ZH_TW	rb:Reelbug Chunky	斯奎霸
+ZH_TW	rb:Reelbug Cloverleaf	綠葉蟲
+ZH_TW	rb:Reelbug Coralnut	硬殼海膽
+ZH_TW	rb:Reelbug Cucumber	丘貢
+ZH_TW	rb:Reelbug Deep Fly	貴婦紗蟲
+ZH_TW	rb:Reelbug Deep Jelly	原質埃拉
+ZH_TW	rb:Reelbug Deep Worm	原質蟲
+ZH_TW	rb:Reelbug Dragonfly	潘德拉幼蟲
+ZH_TW	rb:Reelbug Flit	飛鱗
+ZH_TW	rb:Reelbug Gold Spindle	鍍金紡鰭
+ZH_TW	rb:Reelbug Goldsack	金囊蟲
+ZH_TW	rb:Reelbug Gourd	戈拉格
+ZH_TW	rb:Reelbug Grand Iceflake	巨型涅米奈特
+ZH_TW	rb:Reelbug Grand Jelly	巨型海凝膠
+ZH_TW	rb:Reelbug Greyrag	破布蟲
+ZH_TW	rb:Reelbug Hermit Basic	殼隱士
+ZH_TW	rb:Reelbug Hermit Pod	莢隱士
+ZH_TW	rb:Reelbug Hermit Point	錐隱士
+ZH_TW	rb:Reelbug Iceflake	涅米奈特
+ZH_TW	rb:Reelbug Iceshard	奧卡拉卡拉
+ZH_TW	rb:Reelbug Jelly	海凝膠
+ZH_TW	rb:Reelbug Kelp Jelly	勞瑪
+ZH_TW	rb:Reelbug Kite	曼達拉
+ZH_TW	rb:Reelbug Long Kite	芙露蟲
+ZH_TW	rb:Reelbug Mosquito Larva	沼澤斯奎特幼蟲
+ZH_TW	rb:Reelbug Mosquito Spit Larva	酸涎斯奎特幼蟲
+ZH_TW	rb:Reelbug Moss	苔蒲蟲
+ZH_TW	rb:Reelbug Muckbaby	沼蛆幼蟲
+ZH_TW	rb:Reelbug Mucklip	泥唇蟲
+ZH_TW	rb:Reelbug Pondskater	滑水者幼蟲
+ZH_TW	rb:Reelbug Prawn Baby	斯奎布幼蟲
+ZH_TW	rb:Reelbug Red Crab	緋紅格倫迪斯
+ZH_TW	rb:Reelbug Redleaf	灰葉蟲
+ZH_TW	rb:Reelbug Redwing	白翼蟲
+ZH_TW	rb:Reelbug Rock	熔甲蟲
+ZH_TW	rb:Reelbug Rock Glow	寶甲蟲
+ZH_TW	rb:Reelbug Sail	薩羅尼亞
+ZH_TW	rb:Reelbug Scuttler	疾走蟲
+ZH_TW	rb:Reelbug Sea Crab	海洋克里格
+ZH_TW	rb:Reelbug Sea Slug	黏液蟲
+ZH_TW	rb:Reelbug Seahorse	索莎
+ZH_TW	rb:Reelbug Servitor	僕從利斯
+ZH_TW	rb:Reelbug Shardswimmer	碎甲鰭
+ZH_TW	rb:Reelbug Spindle	紡鰭
+ZH_TW	rb:Reelbug Stick Insect	水生碎裂者
+ZH_TW	rb:Reelbug Swamp Worm	莫格
+ZH_TW	rb:Reelbug Tar Slug	熔岩蛞蝓幼蟲
+ZH_TW	rb:Reelbug Urchin	鹽海膽
+ZH_TW	rb:Reelbug White Flit	芙蕾
+ZH_TW	rb:Reelbug Wispcroak	烏格利
+ZH_TW	rb:Reelbug Worm	莉德拉
 *	i0	Memento Surface
 *	i1	Ancient Egg Abyss Middle
 *	i2	Ability Super Jump
@@ -16272,6 +20595,171 @@ ZH_TW	kofi	喜歡這個模組嗎？支持我：ko-fi.com/adriamartin
 *	i582	Slab Key B
 *	i583	Slab Key C
 *	i584	Slab Key A
+*	i585	Reelbug Bone Basic
+*	i586	Reelbug Tar Slug
+*	i587	Reelbug Mosquito Spit Larva
+*	i588	Reelbug Mosquito Spit Larva
+*	i589	Reelbug Mosquito Spit Larva
+*	i590	Reelbug Mosquito Spit Larva
+*	i591	Reelbug White Flit
+*	i592	Reelbug Mosquito Spit Larva
+*	i593	Reelbug Mosquito Spit Larva
+*	i594	Reelbug Pondskater
+*	i595	Reelbug Cloverleaf
+*	i596	Reelbug Sea Slug
+*	i597	Reelbug Sea Slug
+*	i598	Reelbug Sea Slug
+*	i599	Reelbug Sea Slug
+*	i600	Reelbug Mosquito Larva
+*	i601	Reelbug Redwing
+*	i602	Reelbug Muckbaby
+*	i603	Reelbug Seahorse
+*	i604	Reelbug Seahorse
+*	i605	Reelbug Seahorse
+*	i606	Reelbug Seahorse
+*	i607	Reelbug Seahorse
+*	i608	Reelbug Seahorse
+*	i609	Reelbug Seahorse
+*	i610	Reelbug Seahorse
+*	i611	Reelbug Seahorse
+*	i612	Reelbug Deep Fly
+*	i613	Reelbug Seahorse
+*	i614	Reelbug Seahorse
+*	i615	Reelbug Seahorse
+*	i616	Reelbug Prawn Baby
+*	i617	Reelbug Prawn Baby
+*	i618	Reelbug Prawn Baby
+*	i619	Reelbug Blue Prawn
+*	i620	Reelbug Blue Tock
+*	i621	Reelbug Blue Prawn
+*	i622	Reelbug Blue Prawn
+*	i623	Reelbug Blue Prawn
+*	i624	Reelbug Urchin
+*	i625	Reelbug Spindle
+*	i626	Reelbug Sea Slug
+*	i627	Reelbug Hermit Basic
+*	i628	Reelbug Hermit Point
+*	i629	Reelbug Hermit Basic
+*	i630	Reelbug Spindle
+*	i631	Reelbug Flit
+*	i632	Reelbug Blue Prawn
+*	i633	Reelbug Flit
+*	i634	Reelbug Blue Prawn
+*	i635	Reelbug Blue Prawn
+*	i636	Reelbug Bone Basic
+*	i637	Reelbug Bone Worm
+*	i638	Reelbug Bone Basic
+*	i639	Reelbug Tar Slug
+*	i640	Reelbug Bone Urchin
+*	i641	Reelbug Bone Urchin
+*	i642	Reelbug Bone Urchin
+*	i643	Reelbug Bone Urchin
+*	i644	Reelbug Bone Urchin
+*	i645	Reelbug Tar Slug
+*	i646	Reelbug Bone Urchin
+*	i647	Reelbug Bone Urchin
+*	i648	Reelbug Bone Worm Tiny
+*	i649	Reelbug Bone Basic
+*	i650	Reelbug Bone Worm Tiny
+*	i651	Reelbug Bone Worm Tiny
+*	i652	Reelbug Tar Slug
+*	i653	Reelbug Tar Slug
+*	i654	Reelbug Tar Slug
+*	i655	Reelbug Bone Basic
+*	i656	Reelbug Tar Slug
+*	i657	Reelbug Bone Basic
+*	i658	Reelbug Bone Basic
+*	i659	Reelbug Bone Basic
+*	i660	Reelbug Tar Slug
+*	i661	Reelbug Tar Slug
+*	i662	Reelbug Tar Slug
+*	i663	Reelbug Tar Slug
+*	i664	Reelbug Bone Worm
+*	i665	Reelbug Mucklip
+*	i666	Reelbug Swamp Worm
+*	i667	Reelbug Swamp Worm
+*	i668	Reelbug Swamp Worm
+*	i669	Reelbug Mosquito Larva
+*	i670	Reelbug Swamp Worm
+*	i671	Reelbug Mucklip
+*	i672	Reelbug Mucklip
+*	i673	Reelbug Redleaf
+*	i674	Reelbug Greyrag
+*	i675	Reelbug Redleaf
+*	i676	Reelbug Redleaf
+*	i677	Reelbug Redleaf
+*	i678	Reelbug Chunky
+*	i679	Reelbug Redleaf
+*	i680	Reelbug Greyrag
+*	i681	Reelbug Redleaf
+*	i682	Reelbug Gold Spindle
+*	i683	Reelbug Gold Spindle
+*	i684	Reelbug Gold Spindle
+*	i685	Reelbug Gold Spindle
+*	i686	Reelbug Gold Spindle
+*	i687	Reelbug Gold Spindle
+*	i688	Reelbug Iceshard
+*	i689	Reelbug Iceshard
+*	i690	Reelbug Iceshard
+*	i691	Reelbug Iceflake
+*	i692	Reelbug Iceshard
+*	i693	Reelbug Grand Iceflake
+*	i694	Reelbug Chunky
+*	i695	Reelbug Tar Slug
+*	i696	Reelbug Mosquito Larva
+*	i697	Reelbug Mosquito Larva
+*	i698	Reelbug Mosquito Larva
+*	i699	Reelbug Mosquito Larva
+*	i700	Reelbug Mosquito Larva
+*	i701	Reelbug Mosquito Larva
+*	i702	Reelbug Muckbaby
+*	i703	Reelbug Mosquito Larva
+*	i704	Reelbug Mosquito Larva
+*	i705	Reelbug Muckbaby
+*	i706	Reelbug Mosquito Larva
+*	i707	Reelbug Muckbaby
+*	i708	Reelbug Mosquito Larva
+*	i709	Reelbug Mosquito Larva
+*	i710	Reelbug Mosquito Larva
+*	i711	Reelbug Mosquito Larva
+*	i712	Reelbug Mosquito Larva
+*	i713	Reelbug Mosquito Larva
+*	i714	Reelbug Mosquito Larva
+*	i715	Reelbug Long Kite
+*	i716	Reelbug Long Kite
+*	i717	Reelbug Mosquito Larva
+*	i718	Reelbug Muckbaby
+*	i719	Reelbug Mosquito Larva
+*	i720	Reelbug Servitor
+*	i721	Reelbug Servitor
+*	i722	Reelbug Pondskater
+*	i723	Reelbug Pondskater
+*	i724	Reelbug Pondskater
+*	i725	Reelbug Stick Insect
+*	i726	Reelbug Stick Insect
+*	i727	Reelbug Stick Insect
+*	i728	Reelbug Pondskater
+*	i729	Reelbug Stick Insect
+*	i730	Reelbug Stick Insect
+*	i731	Reelbug Stick Insect
+*	i732	Reelbug Stick Insect
+*	i733	Reelbug Stick Insect
+*	i734	Reelbug Coralnut
+*	i735	Reelbug Coralnut
+*	i736	Reelbug Coralnut
+*	i737	Reelbug Sail
+*	i738	Reelbug Dragonfly
+*	i739	Reelbug Shardswimmer
+*	i740	Reelbug Shardswimmer
+*	i741	Reelbug Shardswimmer
+*	i742	Reelbug Shardswimmer
+*	i743	Reelbug Servitor
+*	i744	Reelbug Rock
+*	i745	Reelbug Servitor
+*	i746	Reelbug Bone Basic
+*	i747	Reelbug Dragonfly
+*	i748	Reelbug Wispcroak
+*	i749	Reelbug Swamp Worm
 *	sh0	Under|tool||WebShot Architect,WebShot Forge,WebShot Weaver|ArchitectMentionedWebShot
 *	sh1	Under|tool||Scuttlebrace|
 *	sh2	Under|tool||Brolly Spike|hasBrolly

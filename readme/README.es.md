@@ -49,6 +49,7 @@
 - **El mapa y los iconos del propio juego:** cada sala dibujada como en el juego y cada objeto con su icono. Las posiciones salen de los archivos del juego, no de wikis.
 - **Cómo conseguir cada uno:** jefe, arena o jaula, habilidades necesarias, objetos solo del Acto 3 y otras condiciones; y una pestaña de Tiendas con lo que vende cada vendedor y su precio.
 - **Todos los deseos (misiones secundarias)** en una pestaña de Deseos: quién los da, acto y requisitos, dónde está lo que piden y la recompensa.
+- **Pesca (Sea of Sorrow):** cada sitio donde el Lanzasedales captura bichos, con la probabilidad de cada uno y el señuelo que pide. En el mod salen cuando tienes el Lanzasedales y desaparecen cuando has capturado todo lo de ese sitio.
 - **En los 11 idiomas del juego**, con los nombres oficiales de objetos, zonas y personajes.
 - **Progreso guardado** en el navegador, con exportar e importar. Instalable como app; funciona sin conexión.
 - **Mod para el juego (BepInEx 5):** los mismos iconos en el mapa de Silksong, lo recogido se oculta solo leyendo tu partida, y **F9** lista lo que te falta en tu zona.
@@ -94,7 +95,7 @@ Todo sale del juego instalado: los scripts de `tools/` (Python, UnityPy) regener
 | Carpeta | Contenido |
 |---|---|
 | `web/` | El mapa interactivo (HTML y JS, sin dependencias), instalable como app. |
-| `web/data/` | `items.json` (585 ubicaciones), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas). |
+| `web/data/` | `items.json` (750 ubicaciones), `rooms.json`, `map.json`, `shops.json` e `i18n/` (11 idiomas). |
 | `web/img/` | `map.webp` (el mapa del juego) e `icons/`. |
 | `mod/` | El plugin de BepInEx 5: `powershell -File mod/build.ps1` lo compila con el `csc.exe` de .NET Framework (no necesita SDK). |
 | `tools/` | Los scripts que leen los archivos del juego; `readme.py` escribe estos README. |
