@@ -1,4 +1,4 @@
-// Silksong 107% Map + Sea of Sorrow DLC — BepInEx 5 plugin.
+// Silksong 107% In-Game Map — BepInEx 5 plugin.
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
 // F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
 // F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
@@ -14,7 +14,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% Map + Sea of Sorrow DLC", "2.0.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.1")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -482,7 +482,11 @@ public class Silksong100Map : BaseUnityPlugin
     bool Owned(string name)
     {
         SavedItem s;
-        return savedItems != null && savedItems.TryGetValue(name, out s) && ItemOwned(s);
+        if (savedItems != null && savedItems.TryGetValue(name, out s)) return ItemOwned(s);
+        // not loaded when the list was built (reelbugs load on demand): read its save data by name
+        PlayerData pd = PlayerData.instance;
+        if (pd == null) return false;
+        try { return pd.Collectables.GetData(name).Amount > 0 || pd.ReelbugsDeposited.GetData(name).IsDeposited; } catch { return false; }
     }
 
     static bool ItemOwned(SavedItem s)

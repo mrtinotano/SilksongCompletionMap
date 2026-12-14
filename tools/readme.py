@@ -537,10 +537,10 @@ def page(lang):
     folders = ["web/", "web/data/", "web/img/", "mod/", "tools/"]
     out = f'''<!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="{r}web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
+  <img src="{r}web/icon.svg" width="96" height="96" alt="Silksong 107% In-Game Map">
 </p>
 
-<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% In-Game Map</h1>
 
 <p align="center">
   <b>{t["tag"]}</b><br>

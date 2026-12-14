@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% In-Game Map">
 </p>
 
-<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% In-Game Map</h1>
 
 <p align="center">
   <b>Hollow Knight: Silksong のインタラクティブマップ、100%攻略ガイド、ゲーム内MOD。</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><img src="../web/img/og.png" width="860" alt="Silksong 107% マップ + DLC 哀しみの海 — 収集物インタラクティブガイド"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><img src="../web/img/og.png" width="860" alt="Silksong 107% マップ — 収集物インタラクティブガイド"></a>
 </p>
 
 ## 特長

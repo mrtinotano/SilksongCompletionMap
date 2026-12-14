@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% In-Game Map">
 </p>
 
-<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% In-Game Map</h1>
 
 <p align="center">
   <b>空洞骑士：丝之歌 互动地图、100% 完成指南与游戏内模组。</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=zh"><img src="../web/img/og.png" width="860" alt="丝之歌 107% 地图 + DLC 悲恸之海 — 收集品互动指南"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=zh"><img src="../web/img/og.png" width="860" alt="丝之歌 107% 地图 — 收集品互动指南"></a>
 </p>
 
 ## 主要功能

@@ -13,7 +13,7 @@ if (-not (Test-Path $bep)) {
 $refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","UnityEngine.ImageConversionModule","TeamCherry.SharedUtils","TeamCherry.Localization","Assembly-CSharp" | % { "/r:$m\$_.dll" }
 & $csc /nologo /noconfig /nostdlib /optimize /target:library /out:"$out\Silksong100Map.dll" @refs "/r:$bep" "/r:$Game\BepInEx\core\0Harmony.dll" "$PSScriptRoot\Silksong100Map.cs"
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
-Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv","$PSScriptRoot\texts.tsv","$PSScriptRoot\graph.tsv" $out
+Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv","$PSScriptRoot\texts.tsv","$PSScriptRoot\graph.tsv","$PSScriptRoot\README.txt" $out
 # the web's icons, for markers whose item has no sprite in the game
 New-Item -ItemType Directory -Force "$out\icons" | Out-Null
 Copy-Item "$PSScriptRoot\..\web\img\icons\*.png" "$out\icons" -Force

@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% In-Game Map">
 </p>
 
-<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% In-Game Map</h1>
 
 <p align="center">
   <b>Mapa interativo de Hollow Knight: Silksong, guia de 100% e mod para o jogo.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=pt"><img src="../web/img/og.png" width="860" alt="Mapa Silksong 107% + DLC Mar da Mágoa — Guia interativo de colecionáveis"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=pt"><img src="../web/img/og.png" width="860" alt="Mapa Silksong 107% — Guia interativo de colecionáveis"></a>
 </p>
 
 ## Destaques
