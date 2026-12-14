@@ -11,7 +11,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.2")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.3")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -378,6 +378,9 @@ public class Silksong100Map : BaseUnityPlugin
     void OnGUI()
     {
         if (!showList) return;
+        if (style == null) style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
+        style.fontSize = Mathf.Max(14, Screen.height / 50);
+        string kofi = "<size=" + (style.fontSize * 4 / 5) + "><i><color=#d3d1c7>" + T("kofi", "Do you like this mod? Support me: ko-fi.com/adriamartin") + "</color></i></size>";
         // Zone of the current scene: its map room, or the room of a shorter prefix (Bone_05_boss -> Bone_05).
         string scene = GameManager.instance != null ? GameManager.instance.sceneName.ToLowerInvariant() : "", area = null;
         while (area == null && scene.Length > 0)
@@ -387,7 +390,6 @@ public class Silksong100Map : BaseUnityPlugin
             scene = cut > 0 ? scene.Substring(0, cut) : "";
         }
         if (area == null) area = "?";
-        if (style == null) style = new GUIStyle(GUI.skin.label) { richText = true, wordWrap = true };
         // opaque dark panel (the default box is see-through). The game unloads unused assets on scene changes,
         // which also frees a texture only a GUIStyle points to: keep it from unloading and rebuild it if it is gone.
         if (panel == null || panel.normal.background == null)
@@ -397,7 +399,6 @@ public class Silksong100Map : BaseUnityPlugin
             panel = new GUIStyle(GUI.skin.box) { padding = new RectOffset(14, 14, 12, 12) };
             panel.normal.background = tex;
         }
-        style.fontSize = Mathf.Max(14, Screen.height / 50);
         var pending = new List<Item>();
         foreach (Item it in items)
             // ability gates ("gate") are map hints, not something you lack for 100%
@@ -424,6 +425,7 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (Wish w in active)
             GUILayout.Label("<b>" + T("q" + w.n, w.steps[w.steps.Length - 1]) + "</b>\n    " + T("qh" + w.n, ""), style);
         GUILayout.EndScrollView();
+        GUILayout.Label(kofi, style);
         GUILayout.EndArea();
     }
 

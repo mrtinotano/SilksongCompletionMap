@@ -1425,6 +1425,7 @@ ES	shop	En tienda ({n})
 ES	wishes	Deseos en curso ({n})
 ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
 ES	f10off	F10: mostrar también salas que aún no has descubierto (desactivado)
+ES	kofi	¿Te gusta este mod? Apóyame: ko-fi.com/adriamartin
 EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
@@ -2852,6 +2853,7 @@ EN	shop	In shops ({n})
 EN	wishes	Wishes in progress ({n})
 EN	f10on	F10: also showing rooms you have not discovered yet (on)
 EN	f10off	F10: also show rooms you have not discovered yet (off)
+EN	kofi	Do you like this mod? Support me: ko-fi.com/adriamartin
 FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
@@ -4279,6 +4281,7 @@ FR	shop	En boutique ({n})
 FR	wishes	Vœux en cours ({n})
 FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
 FR	f10off	F10 : afficher aussi les salles pas encore découvertes (désactivé)
+FR	kofi	Ce mod vous plaît ? Soutenez-moi : ko-fi.com/adriamartin
 DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
@@ -5706,6 +5709,7 @@ DE	shop	Im Laden ({n})
 DE	wishes	Laufende Wünsche ({n})
 DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
 DE	f10off	F10: auch noch nicht entdeckte Räume zeigen (aus)
+DE	kofi	Gefällt dir dieser Mod? Unterstütze mich: ko-fi.com/adriamartin
 IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
@@ -7133,6 +7137,7 @@ IT	shop	Nei negozi ({n})
 IT	wishes	Desideri in corso ({n})
 IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
 IT	f10off	F10: mostra anche le stanze non ancora scoperte (disattivo)
+IT	kofi	Ti piace questa mod? Sostienimi: ko-fi.com/adriamartin
 PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
@@ -8560,6 +8565,7 @@ PT	shop	Nas lojas ({n})
 PT	wishes	Desejos em andamento ({n})
 PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
 PT	f10off	F10: mostrar também salas ainda não descobertas (desligado)
+PT	kofi	Gostou deste mod? Apoie-me: ko-fi.com/adriamartin
 RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
@@ -9987,6 +9993,7 @@ RU	shop	В лавках ({n})
 RU	wishes	Желания в процессе ({n})
 RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
 RU	f10off	F10: показывать и ещё не открытые комнаты (выкл.)
+RU	kofi	Нравится мод? Поддержите меня: ko-fi.com/adriamartin
 JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
@@ -11414,6 +11421,7 @@ JA	shop	ショップ ({n})
 JA	wishes	進行中の願い（{n}）
 JA	f10on	F10：未発見の部屋も表示中（オン）
 JA	f10off	F10：未発見の部屋も表示（オフ）
+JA	kofi	このModが気に入りましたか？応援はこちら：ko-fi.com/adriamartin
 KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
@@ -12841,6 +12849,7 @@ KO	shop	상점 ({n})
 KO	wishes	진행 중인 소원 ({n})
 KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
 KO	f10off	F10: 아직 발견하지 않은 방도 표시 (꺼짐)
+KO	kofi	이 모드가 마음에 드시나요? 후원하기: ko-fi.com/adriamartin
 ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
@@ -14268,6 +14277,7 @@ ZH	shop	商店 ({n})
 ZH	wishes	进行中的愿望（{n}）
 ZH	f10on	F10：同时显示尚未发现的房间（开）
 ZH	f10off	F10：同时显示尚未发现的房间（关）
+ZH	kofi	喜欢这个模组吗？支持我：ko-fi.com/adriamartin
 ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
@@ -15695,6 +15705,7 @@ ZH_TW	shop	商店 ({n})
 ZH_TW	wishes	進行中的願望（{n}）
 ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）
 ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
+ZH_TW	kofi	喜歡這個模組嗎？支持我：ko-fi.com/adriamartin
 *	i0	Memento Surface
 *	i1	Ancient Egg Abyss Middle
 *	i2	Ability Super Jump
