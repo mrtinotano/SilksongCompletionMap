@@ -503,11 +503,24 @@ FISH = {"EN": "**Fishing (Sea of Sorrow):** every spot where the Linecaster catc
         "ZH": "**钓鱼（Sea of Sorrow）：** 每个可以用钓竿钓到虫子的地点，以及每种虫子的概率和所需的鱼饵。在模组中，获得钓竿后显示，钓完该处所有虫子后消失。",
         "ZH_TW": "**釣魚（Sea of Sorrow）：** 每個可以用釣竿釣到蟲子的地點，以及每種蟲子的機率和所需的魚餌。在模組中，獲得釣竿後顯示，釣完該處所有蟲子後消失。"}
 for l, b in FISH.items(): T[l]["bullets"].insert(4, b)
+# F11 (only what counts for the completion %): appended to each language's key list
+F11 = {"EN": "- **F11**: show only what counts for the game's completion % (107% with Sea of Sorrow) or is needed to get it (fleas, craftmetal, keys...). Without it, the F9 panel tags the rest. A dotted line on the map leads you to the nearest of those you can already get.",
+       "ES": "- **F11**: muestra solo lo que cuenta para el porcentaje del juego (107% con Sea of Sorrow) o hace falta para conseguirlo (pulgas, metal, llaves...). Sin él, el panel F9 marca el resto. Una línea de puntos en el mapa te lleva al más cercano que ya puedes conseguir.",
+       "FR": "- **F11** : n'affiche que ce qui compte pour le pourcentage du jeu (107 % avec Sea of Sorrow) ou sert à l'obtenir (puces, métal, clés...). Sinon, le panneau F9 signale le reste. Une ligne pointillée sur la carte vous mène au plus proche que vous pouvez déjà obtenir.",
+       "DE": "- **F11**: zeigt nur, was für den Spielfortschritt in % zählt (107 % mit Sea of Sorrow) oder dafür nötig ist (Flöhe, Metall, Schlüssel...). Ohne F11 markiert das F9-Fenster den Rest. Eine gepunktete Linie auf der Karte führt dich zum nächsten, das du schon bekommen kannst.",
+       "IT": "- **F11**: mostra solo ciò che conta per la percentuale del gioco (107% con Sea of Sorrow) o serve per ottenerlo (pulci, metallo, chiavi...). Altrimenti il pannello F9 segnala il resto. Una linea tratteggiata sulla mappa ti porta al più vicino che puoi già ottenere.",
+       "PT": "- **F11**: mostra só o que conta para a porcentagem do jogo (107% com Sea of Sorrow) ou é necessário para obtê-lo (pulgas, metal, chaves...). Sem ele, o painel F9 marca o resto. Uma linha pontilhada no mapa leva você ao mais próximo que já pode obter.",
+       "RU": "- **F11**: показывать только то, что идёт в процент прохождения (107% с Sea of Sorrow) или нужно, чтобы это получить (блохи, металл, ключи...). Без него панель F9 помечает остальное. Пунктир на карте ведёт к ближайшему из них, который уже можно получить.",
+       "JA": "- **F11**: ゲームの達成率に含まれるもの（Sea of Sorrow込みで107%）と、その入手に必要なもの（ノミ、金属、鍵など）だけを表示します。オフのときは、F9パネルが残りに印を付けます。 マップ上の点線が、今すでに取れる最寄りのものへ案内します。",
+       "KO": "- **F11**: 게임 달성률에 포함되는 것(Sea of Sorrow 포함 107%)과 그것을 얻는 데 필요한 것(벼룩, 금속, 열쇠 등)만 표시합니다. 끄면 F9 패널이 나머지를 표시합니다. 지도의 점선이 지금 얻을 수 있는 가장 가까운 것으로 안내합니다.",
+       "ZH": "- **F11**：只显示计入游戏完成度的内容（含 Sea of Sorrow 为 107%）以及获得它们所需的东西（跳蚤、金属、钥匙等）。关闭时，F9 面板会标出其余内容。 地图上的虚线会带你前往目前已能获得的最近一个。",
+       "ZH_TW": "- **F11**：只顯示計入遊戲完成度的內容（含 Sea of Sorrow 為 107%）以及獲得它們所需的東西（跳蚤、金屬、鑰匙等）。關閉時，F9 面板會標出其餘內容。 地圖上的虛線會帶你前往目前已能獲得的最近一個。"}
+for l, k in F11.items(): T[l]["keys"] += "\n" + k
 
 REGEN = """```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```"""
@@ -524,10 +537,10 @@ def page(lang):
     folders = ["web/", "web/data/", "web/img/", "mod/", "tools/"]
     out = f'''<!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="{r}web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="{r}web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>{t["tag"]}</b><br>

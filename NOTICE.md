@@ -1,6 +1,6 @@
 # Third-party content
 
-The MIT license in `LICENSE` covers the code of Silksong 100% Map only (the web page, the mod and the scripts in
+The MIT license in `LICENSE` covers the code of Silksong 107% Map only (the web page, the mod and the scripts in
 `tools/`). Not covered:
 
 - The map art (`web/img/map.webp`, `web/img/og.png`), the item icons (`web/img/icons/`) and the game's own names and

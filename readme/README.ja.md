@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Hollow Knight: Silksong のインタラクティブマップ、100%攻略ガイド、ゲーム内MOD。</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><img src="../web/img/og.png" width="860" alt="Silksong 100% マップ + DLC 哀しみの海 — 収集物インタラクティブガイド"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ja"><img src="../web/img/og.png" width="860" alt="Silksong 107% マップ + DLC 哀しみの海 — 収集物インタラクティブガイド"></a>
 </p>
 
 ## 特長
@@ -73,6 +73,7 @@
 - **F8**: 表示中のマーカーの診断を`Player.log`に書き出します。不具合の報告にのみ使います。
 - **F9**: 今いるエリアでまだ足りないものと入手方法のパネルを開きます。もう一度押すと閉じます。 その下には進行中の願いがヒントと報酬つきで表示され、必要なアイテムも進行中は地図に表示されます。
 - **F10**: まだ発見していない部屋の未入手も表示します（通常は部屋が地図に載ると表示されます）。入手済みのものは表示されません。ゲームを起動するたびにオフに戻ります。
+- **F11**: ゲームの達成率に含まれるもの（Sea of Sorrow込みで107%）と、その入手に必要なもの（ノミ、金属、鍵など）だけを表示します。オフのときは、F9パネルが残りに印を付けます。 マップ上の点線が、今すでに取れる最寄りのものへ案内します。
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

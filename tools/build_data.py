@@ -287,6 +287,31 @@ seen = {}
 for i in out:
     n = seen[i["id"]] = seen.get(i["id"], 0) + 1
     if n > 1: i["id"] += f"#{n}"
+# Counts for the game's completion % (107% with Sea of Sorrow; hollowknight.wiki "Completion (Silksong)"): tools, silk skills,
+# abilities (not the two cloaks), crests (not the Hunter crest upgrades), mask shards, spool fragments, silk hearts, needle upgrades
+# (pale oil), Sylphsong, Loddie's Tool Pouch. Not: fleas, lockets, relics, mementos, maps, craftmetal, keys, fishing, wish objectives.
+def counts(i):
+    c = i["cat"]
+    if c == "ability": return i["pd"] not in ("hasBrolly", "hasDoubleJump")
+    if c == "crest": return i["icon"] != "Hunter_v3"
+    if c == "melody": return i["pd"] == "HasBoundCrestUpgrader"
+    if c == "misc": return i["icon"] == "Tool Pouch Pickup"
+    return c in ("mask", "spool", "tool", "silkheart", "paleoil")
+
+
+# Not in the % but needed for something that is (hollowknight.wiki): all fleas -> the Flea Caravan's Pale Oil (last needle upgrade);
+# craftmetal -> tools; keys -> doors with items behind; both cloaks -> getting around; Elegy of the Deep -> memories (Everbloom...);
+# the Architect, Conductor and Librarian melodies -> the Cradle (Act 3). Kept by F11 and tagged with why.
+def need(i):
+    if i["cat"] in ("gate", "lock"): return None  # map hints, not items
+    if i["cat"] in ("flea", "craftmetal", "key"): return i["cat"]
+    if i["pd"] in ("hasBrolly", "hasDoubleJump"): return "move"
+    if i["pd"] == "hasNeedolinMemoryPowerup": return "elegy"
+    if i["pd"] in ("HasMelodyArchitect", "HasMelodyConductor", "HasMelodyLibrarian"): return "cradle"
+    return None
+
+
+for i in out: i["pct"] = counts(i); i["need"] = None if i["pct"] else need(i)
 json.dump(out, open(os.path.join(OUT, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # Mod data: positions local to the Game_Map_Hornet root (its prefab position is subtracted).
@@ -295,7 +320,33 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"]]) + "\n")
+                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"], "1" if i["pct"] else "need:" + i["need"] if i["need"] else "", ",".join(i["req"]), i["scene"].lower()]) + "\n")
+# Room graph for the F11 guide (transitions.py): "s" scene -> map position of scene point (0,0) and units per scene unit,
+# "e" exit from a scene to another, with the exit's map position.
+TR = json.load(open(os.path.join(RAW, "transitions.json")))
+with open(os.path.join(HERE, "..", "mod", "graph.tsv"), "w", encoding="utf-8", newline="\n") as f:
+    xf = {}
+    for scene in sorted(set(TR) | {e["to"].lower() for v in TR.values() for e in v}):
+        base = scene
+        while not room_for(base)[0] and "_" in base: base = base.rsplit("_", 1)[0]
+        room, b = room_for(base); sz = (scenes.get(scene) or {}).get("size")
+        if not room or not sz or not sz[0] or not sz[1]: continue
+        xf[scene] = (b[0] - RX, b[1] - RY, b[2] / sz[0], b[3] / sz[1])
+        f.write(f"s\t{scene}\t{xf[scene][0]:.3f}\t{xf[scene][1]:.3f}\t{xf[scene][2]:.5f}\t{xf[scene][3]:.5f}\n")
+    for scene, exits in sorted(TR.items()):
+        if scene not in xf: continue
+        x0, y0, sx, sy = xf[scene]
+        for e in exits:
+            if e["to"].lower() != scene: f.write(f'e\t{scene}\t{e["to"].lower()}\t{x0 + e["pos"][0] * sx:.3f}\t{y0 + e["pos"][1] * sy:.3f}\n')
+    # scene changes made by scripts (boats, lifts, the Sinner's Road maze, memories: special_links.py), both ways, from the room's centre
+    SL = json.load(open(os.path.join(RAW, "special_links.json"))) if os.path.exists(os.path.join(RAW, "special_links.json")) else {}
+    have = {(a, e["to"].lower()) for a, v in TR.items() for e in v}
+    for a, tos in sorted(SL.items()):
+        for b in {t.lower() for t in tos} - {a}:
+            for u, w in ((a, b), (b, a)):
+                if (u, w) in have or u not in xf or w not in xf: continue
+                have.add((u, w)); x0, y0, sx, sy = xf[u]; sz = scenes[u]["size"]
+                f.write(f"e\t{u}\t{w}\t{x0 + sz[0] / 2 * sx:.3f}\t{y0 + sz[1] / 2 * sy:.3f}\n")
 with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone folder, for the F9 panel
     for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{r["area"]}\n')
 import collections

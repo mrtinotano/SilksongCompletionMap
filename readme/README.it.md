@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Mappa interattiva di Hollow Knight: Silksong, guida al 100% e mod per il gioco.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=it"><img src="../web/img/og.png" width="860" alt="Mappa Silksong 100% + DLC Mar degli Afflitti — Guida interattiva ai collezionabili"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=it"><img src="../web/img/og.png" width="860" alt="Mappa Silksong 107% + DLC Mar degli Afflitti — Guida interattiva ai collezionabili"></a>
 </p>
 
 ## In evidenza
@@ -73,6 +73,7 @@ Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle s
 - **F8**: scrive in `Player.log` una diagnostica con i segnalini visibili. Serve solo per segnalare un bug.
 - **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo. Sotto, i desideri in corso, con un consiglio e la ricompensa; gli oggetti richiesti appaiono anche sulla mappa finché sono in corso.
 - **F10**: mostra anche ciò che manca nelle stanze non ancora scoperte (di solito un oggetto appare quando la sua stanza è sulla tua mappa). Ciò che hai già non appare mai. Si disattiva a ogni avvio del gioco.
+- **F11**: mostra solo ciò che conta per la percentuale del gioco (107% con Sea of Sorrow) o serve per ottenerlo (pulci, metallo, chiavi...). Altrimenti il pannello F9 segnala il resto. Una linea tratteggiata sulla mappa ti porta al più vicino che puoi già ottenere.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@ Rigenerare i dati:
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

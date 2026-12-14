@@ -1,7 +1,9 @@
-// Silksong 100% Map + Sea of Sorrow DLC — BepInEx 5 plugin.
+// Silksong 107% Map + Sea of Sorrow DLC — BepInEx 5 plugin.
 // Draws every 100% collectible you still lack on the in-game map, with the item's own icon, once its room is on your map.
 // F6: show / hide markers. F7: extras (benches, rosaries...). F8: log diagnostics. F9: pending list for your area and wishes in progress, with hints.
 // F10: also show what you lack in rooms not on your map yet. Objectives of wishes in progress show on the map too.
+// F11: only what counts for the game's completion % (107% with Sea of Sorrow); the F9 panel tags what does not count.
+// With F11 on, a dotted line on the map leads from where you are to the nearest pending item you can already reach.
 // Fishing spots show once you have the Linecaster, until you have caught every reelbug they give.
 // The keys can be changed in BepInEx/config/mrtinotano.silksong100map.cfg.
 using System.Collections.Generic;
@@ -12,13 +14,17 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.7.0")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% Map + Sea of Sorrow DLC", "2.0.0")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
     {
         public string cat, name, keyScene, keyId, pd, icon, check, hint, area, id, room;
         public int idx;
+        public bool counts;  // counts for the game's completion %
+        public string need;
+        public string[] req;  // raw conditions: abilities ("hasX", "room:hasX"), "blackThreadWorld" (Act 3), "!x" = before x
+        public string scene;  // lower case  // does not count, but is needed for something that does: shown and untagged like what counts
         public Vector2 pos;
         public string[][] fish;  // fishing spot: reelbug item, % chance, lure needed (1 lava, 2 lifeblood, 0 none)
         public GameObject marker;
@@ -48,9 +54,9 @@ public class Silksong100Map : BaseUnityPlugin
     Dictionary<string, SavedItem> savedItems;
     GameMap map;
     GameObject root;
-    bool show = true, showExtra, showList, showUnmapped;
+    bool show = true, showExtra, showList, showUnmapped, only107;
     // buyable 100% items: zones, category, save bool set on purchase, tools to check when there is none
-    class Buy { public int n; public string pd; public string[] areas, tools, need; }
+    class Buy { public int n; public string pd, cat; public string[] areas, tools, need; }
     readonly List<Buy> buys = new List<Buy>();
     readonly List<Wish> wishes = new List<Wish>(), active = new List<Wish>();
     readonly HashSet<int> wishItems = new HashSet<int>(), activeItems = new HashSet<int>();
@@ -61,7 +67,7 @@ public class Silksong100Map : BaseUnityPlugin
     float percent = -1;  // the game's own completion %, as on the save file screen
     Vector2 scroll;
 
-    KeyCode kShow, kExtra, kDiag, kList, kUnmapped;
+    KeyCode kShow, kExtra, kDiag, kList, kUnmapped, kOnly107;
 
     void Awake()
     {
@@ -70,6 +76,7 @@ public class Silksong100Map : BaseUnityPlugin
         kDiag = Config.Bind("Keys", "Diagnostics", KeyCode.F8, "Write a diagnostic to Player.log").Value;
         kList = Config.Bind("Keys", "PendingList", KeyCode.F9, "Open / close the panel with what you lack").Value;
         kUnmapped = Config.Bind("Keys", "ShowUnmapped", KeyCode.F10, "Also show what you lack in rooms not on your map yet").Value;
+        kOnly107 = Config.Bind("Keys", "Only107", KeyCode.F11, "Show only what counts for the game's completion %").Value;
         // The save slots show the completion % only once Farsight is built in Bellhart (SaveStats.UnlockedCompletionRate):
         // show it always (the mod recounts it while you play, so the saved value is current).
         try
@@ -85,7 +92,8 @@ public class Silksong100Map : BaseUnityPlugin
             if (p.Length < 10) continue;
             items.Add(new Item {
                 cat = p[0], name = p[3], keyScene = p[4], keyId = p[5], pd = p[6], icon = p[7], check = p[8], hint = p[9],
-                area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", id = items.Count.ToString(), idx = items.Count,
+                area = p.Length > 10 ? p[10] : "", room = p.Length > 11 ? p[11] : "", counts = p.Length > 12 && p[12] == "1", need = p.Length > 12 && p[12].StartsWith("need:") ? p[12].Substring(5) : null,
+                req = p.Length > 13 && p[13].Length > 0 ? p[13].Split(',') : new string[0], scene = p.Length > 14 ? p[14] : "", id = items.Count.ToString(), idx = items.Count,
                 pos = new Vector2(float.Parse(p[1], CultureInfo.InvariantCulture), float.Parse(p[2], CultureInfo.InvariantCulture)),
                 fish = p[8].StartsWith("fish:") ? System.Array.ConvertAll(p[8].Substring(5).Split(','), f => f.Split('=')) : null
             });
@@ -113,8 +121,22 @@ public class Silksong100Map : BaseUnityPlugin
         for (int n = 0; texts.TryGetValue("*\tsh" + n, out st); n++)
         {
             string[] p = st.Split('|');
-            buys.Add(new Buy { n = n, areas = p[0].Split(','), pd = p[2], tools = p[3].Split(','), need = p.Length > 4 && p[4].Length > 0 ? p[4].Split(',') : new string[0] });
+            buys.Add(new Buy { n = n, areas = p[0].Split(','), cat = p[1], pd = p[2], tools = p[3].Split(','), need = p.Length > 4 && p[4].Length > 0 ? p[4].Split(',') : new string[0] });
         }
+        string gpath = Path.Combine(Path.GetDirectoryName(path), "graph.tsv");
+        if (File.Exists(gpath))
+            foreach (string line in File.ReadAllLines(gpath))
+            {
+                string[] p = line.Split('\t');
+                if (p[0] == "s" && p.Length == 6)
+                    sceneXf[p[1]] = new[] { F(p[2]), F(p[3]), F(p[4]), F(p[5]) };
+                else if (p[0] == "e" && p.Length == 5)
+                {
+                    List<Exit> l;
+                    if (!exits.TryGetValue(p[1], out l)) exits[p[1]] = l = new List<Exit>();
+                    l.Add(new Exit { to = p[2], pos = new Vector2(F(p[3]), F(p[4])) });
+                }
+            }
         Debug.Log("[Silksong100Map] loaded " + items.Count + " markers, " + wishes.Count + " wishes, " + texts.Count + " texts");
     }
 
@@ -132,6 +154,7 @@ public class Silksong100Map : BaseUnityPlugin
                 + (Input.GetKeyDown(KeyCode.PageDown) ? page : 0) - (Input.GetKeyDown(KeyCode.PageUp) ? page : 0));
         }
         if (Input.GetKeyDown(kUnmapped)) { showUnmapped = !showUnmapped; nextRefresh = 0; }
+        if (Input.GetKeyDown(kOnly107)) { only107 = !only107; nextRefresh = 0; }
 
         // The map is spawned lazily by the inventory; look for it at most twice a second.
         if (map == null && Time.unscaledTime > nextSearch)
@@ -140,7 +163,7 @@ public class Silksong100Map : BaseUnityPlugin
             map = FindAnyObjectByType<GameMap>(FindObjectsInactive.Include);
             root = null;
         }
-        if (map != null && root == null) Build();
+        if (map != null && root == null) { Build(); routeKey = null; route = null; }
         // zooming the map out and in hides the map's children, ours too: keep the markers as F6 left them,
         // and once a zoom ends switch them off and on (what pressing F6 twice did) so they draw again
         if (root != null)
@@ -155,6 +178,9 @@ public class Silksong100Map : BaseUnityPlugin
         {
             nextRefresh = Time.unscaledTime + 1f;
             LoadWishes();
+            if (savedItems == null && only107) LoadSavedItems();
+            if (mapped == null && only107) LoadMapped();
+            UpdateRoute();
             if (PlayerData.instance != null)  // also keeps the % the game saves up to date
                 try { PlayerData.instance.CountGameCompletion(); percent = PlayerData.instance.completionPercentage; } catch { }
             if (root != null && map.gameObject.activeInHierarchy)
@@ -166,10 +192,119 @@ public class Silksong100Map : BaseUnityPlugin
         }
     }
 
+    // ---- F11 guide: breadth-first search over the room exits from the current scene to the nearest pending item that counts
+    // (or is needed for what counts) and whose ability / act conditions you meet; drawn as dots from you, door by door.
+    // ponytail: rooms counted as hops, not walking distance; no Bellway / Ventrica shortcuts. Add weights if routes look odd.
+    class Exit { public string to; public Vector2 pos; }
+    readonly Dictionary<string, float[]> sceneXf = new Dictionary<string, float[]>();  // scene -> map x0, y0, scale x, scale y
+    readonly Dictionary<string, List<Exit>> exits = new Dictionary<string, List<Exit>>();
+    GameObject route; string routeKey; Item target; int targetHops; Sprite routeDot, routeRing;
+    static float F(string s) { return float.Parse(s, CultureInfo.InvariantCulture); }
+
+    bool CanReach(Item it)
+    {
+        foreach (string r in it.req)
+        {
+            string c = r.StartsWith("room:") ? r.Substring(5) : r;
+            if (c == "!blackThreadWorld") { if (PdBool("blackThreadWorld")) return false; }
+            else if ((c.StartsWith("has") || c == "blackThreadWorld") && !PdBool(c)) return false;
+        }
+        return true;
+    }
+
+    string CurrentScene() { return GameManager.instance != null ? GameManager.instance.sceneName.ToLowerInvariant() : ""; }
+
+    void UpdateRoute()
+    {
+        target = null;
+        string start = CurrentScene();
+        if (!only107 || !sceneXf.ContainsKey(start)) { DrawRoute(null, null); return; }
+        var want = new Dictionary<string, List<Item>>();
+        foreach (Item it in items)
+            if ((it.counts || it.need != null) && it.cat != "gate" && it.cat != "lock" && !Collected(it) && CanReach(it))  // also rooms not on your map yet: the ring marks the spot
+            {
+                List<Item> l;
+                if (!want.TryGetValue(it.scene, out l)) want[it.scene] = l = new List<Item>();
+                l.Add(it);
+            }
+        var prev = new Dictionary<string, string> { { start, null } };
+        var queue = new Queue<string>(); queue.Enqueue(start);
+        string found = null;
+        while (queue.Count > 0 && found == null)
+        {
+            string sc = queue.Dequeue();
+            if (want.ContainsKey(sc)) { found = sc; break; }
+            List<Exit> l;
+            if (exits.TryGetValue(sc, out l))
+                foreach (Exit e in l)
+                    if (!prev.ContainsKey(e.to) && sceneXf.ContainsKey(e.to)) { prev[e.to] = sc; queue.Enqueue(e.to); }
+        }
+        if (found == null) { DrawRoute(null, null); return; }
+        var path = new List<string>();
+        for (string sc = found; sc != null; sc = prev[sc]) path.Insert(0, sc);
+        // the hero's spot on the map
+        float[] x = sceneXf[start];
+        Vector3 h = HeroController.instance != null ? HeroController.instance.transform.position : Vector3.zero;
+        var pts = new List<Vector2> { new Vector2(x[0] + h.x * x[2], x[1] + h.y * x[3]) };
+        for (int i = 0; i + 1 < path.Count; i++)
+        {
+            pts.Add(Door(path[i], path[i + 1], pts[pts.Count - 1]));
+            pts.Add(Door(path[i + 1], path[i], pts[pts.Count - 1]));  // the way in on the other side
+        }
+        target = want[found][0];
+        foreach (Item it in want[found]) if ((it.pos - pts[pts.Count - 1]).sqrMagnitude < (target.pos - pts[pts.Count - 1]).sqrMagnitude) target = it;
+        targetHops = path.Count - 1;
+        pts.Add(target.pos);
+        DrawRoute(target.idx + "|" + string.Join(">", path.ToArray()), pts);
+    }
+
+    // the exit of scene a that leads to b nearest to the last point (b's side: the exit back to a)
+    Vector2 Door(string a, string b, Vector2 near)
+    {
+        Vector2 best = near; float d = float.MaxValue;
+        List<Exit> l;
+        if (exits.TryGetValue(a, out l))
+            foreach (Exit e in l)
+                if (e.to == b && (e.pos - near).sqrMagnitude < d) { d = (e.pos - near).sqrMagnitude; best = e.pos; }
+        return best;
+    }
+
+    void DrawRoute(string key, List<Vector2> pts)
+    {
+        if (key == routeKey && (route != null) == (key != null)) return;
+        routeKey = key;
+        if (route != null) Destroy(route);
+        route = null;
+        if (key == null || map == null || root == null) return;
+        SpriteRenderer roomSr = map.GetComponentInChildren<SpriteRenderer>(true);
+        route = new GameObject("Silksong100Map Route");
+        route.layer = map.gameObject.layer;
+        route.transform.SetParent(root.transform, false);
+        if (routeDot == null) { routeDot = MakeDot(); routeRing = MakeRing(); }
+        Sprite dot = routeDot;
+        Color c = new Color(1f, 0.92f, 0.45f, 0.95f);
+        for (int i = 0; i + 1 < pts.Count; i++)
+        {
+            float len = Vector2.Distance(pts[i], pts[i + 1]);
+            for (float t = 0; t < len; t += 0.22f)
+            {
+                GameObject d = Sprite(route.transform, "dot", dot, c, roomSr, 99);
+                Vector2 p = Vector2.Lerp(pts[i], pts[i + 1], t / len);
+                d.transform.localPosition = new Vector3(p.x, p.y, -0.4f);
+                d.transform.localScale = Vector3.one * 0.12f;
+            }
+        }
+        GameObject ring = Sprite(route.transform, "target", routeRing, c, roomSr, 102);
+        ring.transform.localPosition = new Vector3(pts[pts.Count - 1].x, pts[pts.Count - 1].y, -0.6f);
+        ring.transform.localScale = Vector3.one * DotSize * 2.6f;
+    }
+
     // On the map only while you lack it and its room is on your map (F10: any room).
     bool Pending(Item it)
     {
         if (it.fish != null && !Owned("Linecaster")) return false;
+        // gates, locks, what is needed for the % and the objectives of wishes in progress (many give what counts): kept
+        if (only107 && !it.counts && it.need == null && it.cat != "gate" && it.cat != "lock" && !activeItems.Contains(it.idx)) return false;
         return !Collected(it) && (showUnmapped || string.IsNullOrEmpty(it.room) || mapped == null || mapped.Contains(it.room));
     }
 
@@ -177,7 +312,7 @@ public class Silksong100Map : BaseUnityPlugin
     bool Visible(Item it)
     {
         if (it.cat == "misc" && wishItems.Contains(it.idx)) return Pending(it) && activeItems.Contains(it.idx);  // a wish's objective: only while it is accepted
-        return Pending(it) && (showExtra || !Extra.Contains(it.cat) || activeItems.Contains(it.idx));
+        return Pending(it) && (showExtra || !Extra.Contains(it.cat) || it.counts || activeItems.Contains(it.idx));
     }
 
     // Wishes in progress: a step accepted, the last step never completed.
@@ -228,7 +363,7 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (Item it in items)
         {
             it.marker = null;
-            if (!showExtra && Extra.Contains(it.cat) && !wishItems.Contains(it.idx)) continue;
+            if (!showExtra && Extra.Contains(it.cat) && !it.counts && !wishItems.Contains(it.idx)) continue;
             Color c;
             Color col = Colors.TryGetValue(it.cat, out c) ? c : Color.gray;
             // ability gates look like a hint, not a pickup: a dashed ring with a small icon of the ability inside
@@ -308,6 +443,15 @@ public class Silksong100Map : BaseUnityPlugin
             return true;
         }
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
+        // Loddie's Tool Pouch saves no flag of its own: won his first pin challenge, or more pouches than the shops and Nuu's wish gave
+        if (it.cat == "misc" && it.icon == "Tool Pouch Pickup")
+        {
+            PlayerData pd = PlayerData.instance;
+            if (pd == null) return false;
+            int others = (pd.GetBool("PurchasedBelltownToolPouch") ? 1 : 0) + (pd.GetBool("PurchasedPilgrimsRestToolPouch") ? 1 : 0);
+            try { if (pd.QuestCompletionData.GetData("Journal").IsCompleted) others++; } catch { }
+            return pd.GetInt("pinGalleriesCompleted") > 0 || pd.GetInt("ToolPouchUpgrades") > others;
+        }
         if (!string.IsNullOrEmpty(it.keyId))
         {
             PersistentItemData<bool> data;
@@ -419,14 +563,16 @@ public class Silksong100Map : BaseUnityPlugin
         var pending = new List<Item>();
         foreach (Item it in items)
             // ability gates ("gate") are map hints, not something you lack for 100%
-            if ((!Extra.Contains(it.cat) || activeItems.Contains(it.idx)) && it.cat != "gate" && it.cat != "lock" && it.area == area && Pending(it)) pending.Add(it);
+            if ((!Extra.Contains(it.cat) || it.counts || activeItems.Contains(it.idx)) && it.cat != "gate" && it.cat != "lock" && it.area == area && Pending(it)) pending.Add(it);
 
         var shop = new List<Buy>();
-        foreach (Buy b in buys) if (System.Array.IndexOf(b.areas, area) >= 0 && !Bought(b)) shop.Add(b);
+        foreach (Buy b in buys) if (System.Array.IndexOf(b.areas, area) >= 0 && !Bought(b) && (!only107 || Counts(b) || b.cat == "craftmetal")) shop.Add(b);
 
         GUILayout.BeginArea(new Rect(20, 20, Screen.width * 0.4f, Screen.height * 0.7f), panel);
         GUILayout.Label("<b>" + T("pending", "{x} ({n})").Replace("{x}", T("z" + area, area)).Replace("{n}", pending.Count.ToString()) + "</b>\n<size=" + (style.fontSize * 4 / 5) + "><i>" +
-                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")).Replace("F10", kUnmapped.ToString()) + " · PgUp / PgDn</i></size>" +
+                        (showUnmapped ? T("f10on", "F10: on") : T("f10off", "F10: off")).Replace("F10", kUnmapped.ToString()) + "\n" +
+                        (only107 ? T("only107on", "F11: on") : T("only107off", "F11: off")).Replace("F11", kOnly107.ToString()) + " · PgUp / PgDn</i></size>" +
+                        (only107 && target != null ? "\n<b>" + T("next", "Next: {x} ({n})").Replace("{x}", T("n" + target.id, target.name) + " · " + T("z" + target.area, target.area)).Replace("{n}", targetHops.ToString()) + "</b>" : "") +
                         (percent >= 0 ? "\n<b>" + T("progress", "{p}").Replace("{p}", Mathf.FloorToInt(percent) + "%") + "</b>" : ""), style);
         scroll = GUILayout.BeginScrollView(scroll);
         foreach (Item it in pending)
@@ -439,11 +585,11 @@ public class Silksong100Map : BaseUnityPlugin
                     if (!Owned(f[0])) left.Add(T("rb:" + f[0], f[0]) + " (" + f[1] + "%" + (f[2] != "0" ? ", " + T("lure" + f[2], "") : "") + ")");
                 hint = string.Join(", ", left.ToArray()) + (hint.Length > 0 ? "\n    <i>" + hint + "</i>" : "");
             }
-            GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) +
+            GUILayout.Label("<b>" + T("c" + it.cat, it.cat) + "</b> · " + T("n" + it.id, it.name) + (it.counts || it.need != null ? "" : NoPct()) +
                             (hint.Length > 0 ? "\n    " + hint : ""), style);
         }
         if (shop.Count > 0) GUILayout.Label("\n<b>" + T("shop", "In shops ({n})").Replace("{n}", shop.Count.ToString()) + "</b>", style);
-        foreach (Buy b in shop) GUILayout.Label(T("s" + b.n, "") + (InShop(b) ? "" : " — <i>" + T("sn" + b.n, "") + "</i>"), style);
+        foreach (Buy b in shop) GUILayout.Label(T("s" + b.n, "") + (Counts(b) || b.cat == "craftmetal" ? "" : NoPct()) + (InShop(b) ? "" : " — <i>" + T("sn" + b.n, "") + "</i>"), style);
         if (active.Count > 0) GUILayout.Label("\n<b>" + T("wishes", "Wishes ({n})").Replace("{n}", active.Count.ToString()) + "</b>", style);
         foreach (Wish w in active)
             GUILayout.Label("<b>" + T("q" + w.n, w.steps[w.steps.Length - 1]) + "</b>\n    " + T("qh" + w.n, ""), style);
@@ -451,6 +597,10 @@ public class Silksong100Map : BaseUnityPlugin
         GUILayout.Label(kofi, style);
         GUILayout.EndArea();
     }
+
+    // shop items for the %: mask shards, spool fragments, tools, crafting kit and tool pouch upgrades (not lockets, craftmetal, relics)
+    static bool Counts(Buy b) { return b.cat == "mask" || b.cat == "spool" || b.cat == "tool" || b.cat == "kit" || b.cat == "pouch"; }
+    string NoPct() { return " <size=" + (style.fontSize * 4 / 5) + "><i><color=#9a9a9a>(" + T("no107", "does not count for the %") + ")</color></i></size>"; }
 
     // Logs where the map, a known room, a marker and the cameras are.
     void Diag()

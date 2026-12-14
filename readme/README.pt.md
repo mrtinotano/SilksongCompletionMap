@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Mapa interativo de Hollow Knight: Silksong, guia de 100% e mod para o jogo.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=pt"><img src="../web/img/og.png" width="860" alt="Mapa Silksong 100% + DLC Mar da Mágoa — Guia interativo de colecionáveis"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=pt"><img src="../web/img/og.png" width="860" alt="Mapa Silksong 107% + DLC Mar da Mágoa — Guia interativo de colecionáveis"></a>
 </p>
 
 ## Destaques
@@ -73,6 +73,7 @@ O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pu
 - **F8**: grava em `Player.log` um diagnóstico com os marcadores visíveis. Só serve para relatar um bug.
 - **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar. Abaixo, os desejos em andamento, com uma dica e a recompensa; os itens que eles pedem também aparecem no mapa enquanto estão em andamento.
 - **F10**: mostra também o que falta em salas ainda não descobertas (normalmente um item aparece quando a sala dele já está no seu mapa). O que você já tem nunca aparece. Desliga toda vez que você abre o jogo.
+- **F11**: mostra só o que conta para a porcentagem do jogo (107% com Sea of Sorrow) ou é necessário para obtê-lo (pulgas, metal, chaves...). Sem ele, o painel F9 marca o resto. Uma linha pontilhada no mapa leva você ao mais próximo que já pode obter.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@ Regenerar os dados:
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

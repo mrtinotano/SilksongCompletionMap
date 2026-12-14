@@ -162,7 +162,7 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         # s<i> = name · vendor · cost of buyable 100% item i (same order as the "*\tsh<i>" rows below)
         rows += [(f"s{n}", f"{d['names'].get(e['nk']) or e['item']} · {d['vendors'][e['vendor']]} · {e['cost']} {T['cat.rosary'] if lang == 'DE' else T['cat.rosary'].lower()}") for n, e in enumerate(buy)]
         rows += [(f"sn{n}", " · ".join(cond(c) for c in e["need"])) for n, e in enumerate(buy) if e["need"]]  # shown while not yet in the shop
-        rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"]), ("kofi", T["mod.kofi"]), ("lure1", T["lure.1"]), ("lure2", T["lure.2"])]
+        rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"]), ("kofi", T["mod.kofi"]), ("no107", T["mod.no107"]), ("only107on", T["mod.only107on"]), ("only107off", T["mod.only107off"]), ("next", T["mod.next"]), ("lure1", T["lure.1"]), ("lure2", T["lure.2"])]
         rows += [("rb:" + n, d["names"][k]) for n, k in sorted({(f["item"], f["nk"]) for i in items for f in i.get("fish", [])})]  # reelbug names, for the F9 panel
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game

@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Интерактивная карта Hollow Knight: Silksong, гайд на 100% и мод для игры.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ru"><img src="../web/img/og.png" width="860" alt="Карта Silksong 100% + DLC Море скорби — интерактивный гайд по предметам"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ru"><img src="../web/img/og.png" width="860" alt="Карта Silksong 107% + DLC Море скорби — интерактивный гайд по предметам"></a>
 </p>
 
 ## Возможности
@@ -73,6 +73,7 @@
 - **F8**: записать в `Player.log` диагностику с видимыми метками. Нужно только для сообщения об ошибке.
 - **F9**: открыть панель с тем, чего не хватает в текущей локации, и как это получить. Повторное нажатие закрывает её. Ниже — желания в процессе, с подсказкой и наградой; нужные для них предметы, пока желание активно, видны и на карте.
 - **F10**: показать также то, чего не хватает в ещё не открытых комнатах (обычно предмет появляется, когда его комната есть на карте). То, что у вас уже есть, не показывается никогда. Выключается при каждом запуске игры.
+- **F11**: показывать только то, что идёт в процент прохождения (107% с Sea of Sorrow) или нужно, чтобы это получить (блохи, металл, ключи...). Без него панель F9 помечает остальное. Пунктир на карте ведёт к ближайшему из них, который уже можно получить.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

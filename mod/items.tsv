@@ -1,750 +1,750 @@
-memento	5.563	16.541	Memento Surface	Abandoned_town	Collectable Item Pickup		Memento Surface	item		Surface	Abandoned_Town
-relic	0.868	-19.227	Ancient Egg Abyss Middle	Abyss_04	Collectable Item Pickup		Ancient Egg Abyss Middle	item		Abyss	Abyss_04
-ability	6.187	-20.435	Santuario: Silk Soar (supersalto)			hasSuperJump		item		Abyss	Abyss_08
-misc	7.324	-19.126	Farsight	Abyss_08	Collectable Item Pickup		Farsight			Abyss	Abyss_08
-bench	2.075	-16.642	Banco						En esta sala se usa Silk Soar (supersalto)	Abyss	Abyss_09
-bench	1.789	-20.529	Banco							Abyss	Abyss_12
-map	1.744	-20.208	Abyss Map			HasAbyssMap	Abyss Map	item		Abyss	Abyss_12
-flea	1.242	-8.734	Pulga perdida			SavedFlea_Ant_03			Está en una jaula: rómpela	Ant	Ant_03
-rosary	2.701	-8.854	Rosary Set Medium	Ant_04_left	Collectable Item Pickup		Rosary_Set_Medium		Cuelga de un hilo: golpéalo para que caiga	Ant	Ant_04_left
-mapper	4.642	-9.016	Shakra (mapas)	Ant_04_mid	Battle Scene				Supera la arena de combate	Ant	Ant_04_mid
-rosary	6.857	-8.997	Alijo de rosarios							Ant	Ant_05b
-misc	7.371	-5.737	Vintage Nectar	Ant_08	Collectable Item Pickup		Vintage Nectar		Supera la arena de combate	Greymoor	Ant_08
-bench	7.027	-8.345	Banco							Ant	Ant_17
-crest	9.780	-9.166	Emblema de la Bestia				Warrior	item	En esta sala se usa Clawline (garfio)	Ant	Ant_19
-mapper	9.146	-9.282	Shakra (mapas)	Ant_20	Mapper Sit NPC					Ant	Ant_20
-locket	10.194	-9.197	Crest Socket Unlocker	Ant_20	Collectable Item Pickup		Crest Socket Unlocker		Está en una jaula: rómpela	Ant	Ant_20
-tool	6.498	-7.476	Curve Claws	Ant_21	Collectable Item Pickup		Curve Claws	item	Cuelga de un hilo: golpéalo para que caiga · Condición: ant merchant killed	Ant	Ant_21
-tool	5.472	-7.906	Fractured Mask	Ant_Merchant	Collectable Item Pickup		Fractured Mask	item		Ant	Ant_Merchant
-memento	19.083	-7.709	Hunter Heart	Ant_Queen	Collectable Item Pickup		Hunter Heart	item		Wilds	Ant_Queen
-rosary	15.468	8.785	Rosary Set Frayed	Aqueduct_01	Collectable Item Pickup		Rosary_Set_Frayed			Aqueduct	Aqueduct_01
-key	12.909	7.574	Slab Key C	Aueduct_04	Collectable Item Pickup Slab Key		Slab Key C		Está en una jaula: rómpela	Aqueduct	Aqueduct_04
-craftmetal	25.761	7.408	Tool Metal	Aqueduct_05	Collectable Item Pickup - Tool Metal		Tool Metal			Aqueduct	Aqueduct_05
-tool	19.181	7.996	Maggot Charm	Aqueduct_06	Collectable Item Pickup		Maggot Charm	item		Aqueduct	Aqueduct_06
-map	15.453	8.318	Aqueduct Map			HasAqueductMap	Aqueduct Map	item		Aqueduct	Aqueduct_07
-bench	5.361	8.608	Banco							Arborium	Arborium_04
-locket	5.269	9.545	Crest Socket Unlocker	Arborium_05	Collectable Item Pickup		Crest Socket Unlocker			Arborium	Arborium_05
-misc	6.801	10.539	Materium	Arborium_07	Collectable Item Pickup Materium		Materium			Arborium	Arborium_07
-tool	7.605	10.530	Lightning Rod	Arborium_07	Collectable Item Pickup Battle		Lightning Rod	item	Supera la arena de combate	Arborium	Arborium_07
-flea	5.688	11.306	Pulga gigante			uncagedGiantFlea			Está en una jaula: rómpela	Arborium	Arborium_08
-spool	3.887	8.945	Fragmento de carrete	Arborium_09	Silk Spool		Silk Spool			Arborium	Arborium_09
-misc	8.079	9.099	Cog Heart Pieces	Arborium_10	Collectable Item Pickup		Cog Heart Pieces			Arborium	Arborium_10
-shards	11.179	8.690	Shard Pouch	Arborium_11	Collectable Item Pickup		Shard Pouch			Arborium	Arborium_11
-relic	-13.121	-8.652	Seal Chit Aspid 01	Aspid_01	Collectable Item Pickup (2)		Seal Chit Aspid_01	item		Bonetown	Aspid_01
-bench	23.503	0.508	Banco							Pharloom_Bay	Bay_01
-bench	24.457	0.479	Banco							Pharloom_Bay	Bay_01
-misc	24.884	2.231	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (4)		Bay Gull Egg			Pharloom_Bay	Bay_02
-misc	25.428	3.133	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (1)		Bay Gull Egg			Pharloom_Bay	Bay_02
-misc	23.896	4.337	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg		Bay Gull Egg			Pharloom_Bay	Bay_02
-misc	26.496	4.948	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (3)		Bay Gull Egg			Pharloom_Bay	Bay_02
-misc	25.750	4.266	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (2)		Bay Gull Egg			Pharloom_Bay	Bay_02
-misc	26.420	4.958	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (5)		Bay Gull Egg			Pharloom_Bay	Bay_02
-rosary	24.047	2.779	Rosary Set Medium	Bay_02	Collectable Item Pickup		Rosary_Set_Medium			Pharloom_Bay	Bay_02
-misc	22.927	4.311	Fishing Hook	Bay_06	Collectable Item Pickup		Fishing Hook			Pharloom_Bay	Bay_06
-rosary	35.179	-0.367	Rosary Set Huge Pearl	Bay_Cave_05	Collectable Item Pickup		Rosary_Set_Huge_Pearl			Kelp_Forest	Bay_Cave_05
-bench	40.311	-2.595	Banco							Kelp_Forest	Bay_Cave_07
-relic	39.330	-2.119	Psalm Cylinder Bay Kelp Caves	Bay_Cave_07	Collectable Item Pickup Snag	collectedBayKelpPsalmCylinder	Psalm Cylinder Bay Kelp Caves	item		Kelp_Forest	Bay_Cave_07
-map	27.800	-2.432	Bay Kelp Cave Map			HasBayKelpForestMap	Bay Kelp Cave Map	item	Supera la arena de combate	Kelp_Forest	Bay_Cave_08
-tool	36.392	-5.572	Deep Pearl	Bay_Cave_10	Pickup Return		Deep Pearl	item	Aparece al derrotar al jefe de la sala	Kelp_Forest	Bay_Cave_10
-bench	42.678	-0.824	Banco							Kelp_Forest	Bay_Cave_11
-misc	44.266	-0.148	Bay Wayfinder Stone	Bay_Cave_11	Collectable Item Pickup Return		Bay Wayfinder Stone		Tras derrotar a kelp pirate crew	Kelp_Forest	Bay_Cave_11
-bench	34.491	-2.095	Banco							Kelp_Forest	Bay_Cave_Sub
-bench	32.074	0.534	Banco							Bay_Fort	Bay_Fort_01
-relic	36.393	1.289	Bone Record Bay Fort	Bay_Fort_07	Collectable Item Pickup		Bone Record Bay Fort	item	En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_07
-crest	35.108	5.700	Emblema del Navegante	Bay_Fort_08	One Way Wall		Seafarer	item		Bay_Fort	Bay_Fort_08
-shards	37.901	3.611	Shard Pouch	Bay_Fort_10	Collectable Item Pickup		Shard Pouch		En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_10
-tool	36.811	2.397	Dustpilo	Bay_Fort_11	Collectable Item Pickup		Dustpilo	item		Bay_Fort	Bay_Fort_11
-map	34.905	2.335	Bay Fort Map			HasBayFortMap	Bay Fort Map	item		Bay_Fort	Bay_Fort_11
-bench	33.924	4.188	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_12
-bench	36.258	3.916	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_14
-locket	36.346	0.544	Crest Socket Unlocker	Bay_Fort_Sub	BayFortMemoryLocket		Crest Socket Unlocker			Bay_Fort	Bay_Fort_Sub
-bench	22.613	0.587	Banco							Pharloom_Bay	Bay_House
-rosary	33.629	0.894	Rosary Set Small	Bay_Island	Collectable Item Pickup		Rosary_Set_Small			BlueIsland	Bay_Island
-bench	32.517	0.513	Banco							BlueIsland	Bay_Island
-bench	34.984	-1.767	Banco							BlueIsland	Bay_Island_Basement
-misc	34.652	0.532	Fishing Hook	Bay_Island_Clam	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Clam
-bench	32.425	0.528	Banco							Undersea	Bay_Island_Clam
-key	34.635	2.566	Bay Island Lab Key	Bay_Island_Lab	Collectable Item Pickup		Bay Island Lab Key			BlueIsland	Bay_Island_Lab
-map	34.589	2.748	Blue Island Map			HasBlueIslandMap	Blue Island Map	item		BlueIsland	Bay_Island_Lab
-misc	32.416	2.743	Giant Gull Remains	Bay_Island_Pillars	Collectable Item Pickup		Giant Gull Remains		Tras derrotar a bay gull	Undersea	Bay_Island_Pillars
-bench	32.114	0.491	Banco							Undersea	Bay_Island_Pillars
-bench	32.175	0.518	Banco							Undersea	Bay_Island_Tavern
-bench	32.835	0.516	Banco							Undersea	Bay_Island_Tavern_Interior
-misc	33.096	0.516	Fishing Hook	Bay_Island_Test	Collectable Item Pickup Fishing Hook		Fishing Hook			Undersea	Bay_Island_Test
-shards	36.569	0.774	Shard Pouch	Bay_Island_Test	Collectable Item Pickup		Shard Pouch		Cuelga de un hilo: golpéalo para que caiga	Undersea	Bay_Island_Test
-key	39.590	0.501	Fort Cell Key	Bay_Island_Test	Collectable Item Pickup Brig Key		Fort Cell Key			Undersea	Bay_Island_Test
-bench	32.305	0.471	Banco							Undersea	Bay_Island_Test
-misc	32.966	1.274	Fishing Hook	Bay_Island_Twins	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Twins
-bench	32.104	0.509	Banco							Undersea	Bay_Island_Twins
-rosary	33.190	2.485	Rosary Set Large	Bay_Mansion	Collectable Item Pickup		Rosary_Set_Large			Undersea	Bay_Mansion
-bench	32.098	0.529	Banco							Undersea	Bay_Mansion
-relic	34.201	-0.184	Seal Chit Bay Mansion Basement	Bay_Mansion_Basement	Collectable Item Pickup		Seal Chit Bay Mansion Basement	item		Undersea	Bay_Mansion_Basement
-tool	33.319	1.133	Linecaster				Linecaster	item		Undersea	Bay_Mansion_Interior
-memento	33.228	1.264	Reelbug Memento				Reelbug Memento	item	Recompensa de un evento o personaje	Undersea	Bay_Mansion_Interior
-bench	33.318	1.546	Banco							Undersea	Bay_Mansion_Interior_top
-misc	34.099	1.843	Mansion Locket	Bay_Mansion_Interior_top	Collectable Item Pickup (1)		Mansion Locket			Undersea	Bay_Mansion_Interior_top
-bench	34.803	0.361	Banco							Undersea	Bay_Raft
-bench	38.067	2.237	Banco							Galleon	Bay_Ship_01
-map	35.961	2.175	BayGalleonMap			HasBayGalleonMap	BayGalleonMap	item		Galleon	Bay_Ship_01
-bench	36.714	1.719	Banco							Galleon	Bay_Ship_09
-bench	-7.137	-9.257	Banco							Bone	Bellshrine
-bench	13.701	-4.796	Banco							Greymoor	Bellshrine_02
-bench	-10.903	-4.591	Banco							Shellwood	Bellshrine_03
-bench	6.577	-11.640	Banco							Dock	Bellshrine_05
-bench	-9.062	2.283	Banco							Coral_Caves	Bellshrine_Coral
-key	-9.041	2.303	Simple Key	Bellshrine_Coral	Collectable Item Pickup		Simple Key			Coral_Caves	Bellshrine_Coral
-bench	8.772	7.673	Banco							Song	Bellshrine_Enclave
-bench	-1.219	-6.545	Banco							Belltown	Belltown
-mapper	-0.650	-6.254	Shakra (mapas)							Belltown	Belltown
-locket	-1.387	-5.539	Crest Socket Unlocker	Belltown	Collectable Item Pickup		Crest Socket Unlocker			Belltown	Belltown
-rosary	-0.911	-4.158	Alijo de rosarios							Belltown	Belltown_04
-flea	-2.139	-3.447	Pulga perdida			SavedFlea_Belltown_04				Belltown	Belltown_04
-tool	-1.796	-2.220	Wisp Lantern	Belltown_08	Lantern Item		Wisp Lantern	item	Aparece al derrotar al jefe de la sala	Wisp	Belltown_08
-melody	-1.474	-6.158	Llamada bestial			UnlockedFastTravelTeleport		item	Derrota a la criatura que ataca la Vía Campana al viajar · Solo en el Acto 3	Belltown	Belltown_basement
-rosary	-1.644	-9.311	Alijo de rosarios							Belltown	Belltown_basement_03
-rosary	-1.638	-7.525	Alijo de rosarios							Belltown	Belltown_basement_03
-tool	-2.834	-6.122	Harpoon	Belltown_Room_shellwood	Collectable Item Pickup		Harpoon	item		Shellwood	Belltown_Room_shellwood
-bench	-1.402	-6.044	Banco							Belltown	Belltown_Room_Spare
-bench	-1.219	-5.325	Banco						Aparece al derrotar al jefe de la sala	Belltown	Belltown_Shrine
-ability	-1.088	-5.224	Needolin			hasNeedolin		item	Aparece al derrotar al jefe de la sala	Belltown	Belltown_Shrine
-bellway	13.719	-11.125	Estación de Vía Campana	Bellway_03	bell_toll_machine					Wilds	Bellway_03
-bench	13.722	-11.232	Banco							Wilds	Bellway_03
-bellway	-14.257	-0.439	Estación de Vía Campana	Bellway_08	bell_toll_machine					Blasted_Steps	Bellway_08
-bench	-14.253	-0.548	Banco							Blasted_Steps	Bellway_08
-bellway	16.947	9.013	Estación de Vía Campana	Bellway_Aqueduct	bell_toll_machine					Aqueduct	Bellway_Aqueduct
-bench	16.951	8.906	Banco							Aqueduct	Bellway_Aqueduct
-bench	6.702	4.030	Banco							Song	Bellway_City
-locket	6.700	4.228	Crest Socket Unlocker	Bellway_City	Collectable Item Pickup		Crest Socket Unlocker			Song	Bellway_City
-bellway	-20.763	6.182	Estación de Vía Campana	Bellway_Peak	bell_toll_machine					Peak	Bellway_Peak
-bench	-20.759	6.084	Banco							Peak	Bellway_Peak
-tool	-18.914	5.737	Revenge Crystal	Bellway_Peak_02	Collectable Item Pickup		Revenge Crystal	item		Peak	Bellway_Peak_02
-bellway	12.876	0.038	Estación de Vía Campana	Bellway_Shadow	bell_toll_machine					Swamp	Bellway_Shadow
-bench	12.881	-0.077	Banco							Swamp	Bellway_Shadow
-rosary	-10.792	-9.992	Alijo de rosarios							Bonetown	Bone_01b
-bellway	-7.715	-11.195	Estación de Vía Campana	Bone_01c	bell_toll_machine					Bone	Bone_01c
-bench	-7.711	-11.304	Banco							Bone	Bone_01c
-bench	-10.554	-9.554	Banco							Bone	Bone_04
-mapper	-9.798	-9.608	Shakra (mapas)							Bone	Bone_04
-silkheart	-9.285	-9.255	Corazón de seda			defeatedBellBeast	Silk Heart			Bone	Bone_05
-flea	-6.491	-8.146	Pulga perdida			SavedFlea_Bone_06			Atrapada entre ramas: córtalas	Bone	Bone_06
-craftmetal	-3.089	-9.650	Tool Metal	Bone_07	Collectable Item Pickup - Tool Metal		Tool Metal			Bone	Bone_07
-bench	-5.840	-10.504	Banco							Bone	Bone_10
-rosary	-6.093	-10.059	Alijo de rosarios							Bone	Bone_10
-rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_Set_Frayed			Bone	Bone_10
-spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown	Bone_11b
-bench	-1.924	-10.549	Banco							Bone	Bone_12
-tool	-1.551	-10.148	Straight Pin	Bone_12	Collectable Item Pickup Pin		Straight Pin	item		Bone	Bone_12
-misc	-1.850	-10.520	Tool Pouch	Bone_12	Ladybug Craft Pickup		Tool Pouch Pickup			Bone	Bone_12
-misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Condición: skull king defeated	Bone	Bone_15
-tool	-7.166	-10.160	Bone Necklace	Bone_17	Collectable Item Pickup		Bone Necklace	item		Bone	Bone_17
-locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate	Bone	Bone_18
-mapper	3.191	-11.697	Shakra (mapas)							Dock	Bone_East_01
-rosary	6.261	-9.689	Rosary Set Frayed	Bone_East_04b	Collectable Item Pickup		Rosary_Set_Frayed			Dock	Bone_East_04b
-ability	4.637	-10.318	Santuario: Swift Step (carrera)			hasDash		item		Dock	Bone_East_05
-flea	3.474	-9.909	Pulga perdida			SavedFlea_Bone_East_05			Dentro de un barril: rómpelo	Dock	Bone_East_05
-tool	12.424	-10.837	Weighted Anklet	Bone_East_07	Collectable Item Pickup		Weighted Anklet	item	Condición: mort kept weighted anklet	Wilds	Bone_East_07
-flea	15.767	-9.439	Pulga perdida			SavedFlea_Bone_East_10_Church			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Wilds	Bone_East_10_Church
-bench	13.579	-9.736	Banco							Wilds	Bone_East_10_Room
-spool	4.214	-13.068	Fragmento de carrete	Bone_East_13	Silk Spool		Silk Spool			Dock	Bone_East_13
-relic	17.698	-12.300	Bone Record Bone East 14	Bone_East_14	Collectable Item Pickup (1)		Bone Record Bone_East_14	item		Wilds	Bone_East_14
-rosary	17.221	-12.850	Rosary Set Small	Bone_East_14	Collectable Item Pickup		Rosary_Set_Small			Wilds	Bone_East_14
-bellway	8.050	-10.188	Estación de Vía Campana	Bone_East_15	bell_toll_machine					Wilds	Bone_East_15
-bench	8.054	-10.289	Banco							Wilds	Bone_East_15
-flea	11.651	-10.696	Pulga perdida			SavedFlea_Bone_East_17b			Está en una jaula: rómpela	Wilds	Bone_East_17b
-bench	20.826	-9.115	Banco						En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b
-misc	19.705	-10.140	Ant Trapper Item	Bone_East_18b	Collectable Item Pickup		Ant Trapper Item		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b
-mask	14.465	-11.699	Fragmento de máscara	Bone_East_20	Heart Piece		Heart Piece			Wilds	Bone_East_20
-mapper	13.208	-11.822	Shakra (mapas)	Bone_East_21	Mapper Sit NPC					Wilds	Bone_East_21
-tool	13.655	-10.509	Curve Claws Upgraded	Bone_East_22	Collectable Item Pickup		Curve Claws Upgraded	item	Condición: mottled child new tool	Wilds	Bone_East_22
-rosary	16.984	-7.347	Rosary Set Huge White	Bone_East_24	Collectable Item Pickup		Rosary_Set_Huge_White		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_24
-locket	20.561	-7.771	Crest Socket Unlocker	Bone_East_25	Collectable Item Pickup		Crest Socket Unlocker			Wilds	Bone_East_25
-bench	20.229	-7.377	Banco						En esta sala se usa Clawline (garfio)	Wilds	Bone_East_26
-bench	17.612	-7.164	Banco							Wilds	Bone_East_27
-mask	20.270	-10.252	Fragmento de máscara	Bone_East_LavaChallenge	Heart Piece (1)		Heart Piece			Wilds	Bone_East_LavaChallenge
-bench	16.032	-12.372	Banco							Wilds	Bone_East_Umbrella
-ability	16.156	-12.344	Capa (planear)			hasBrolly		item		Wilds	Bone_East_Umbrella
-bench	22.523	-12.790	Banco							Wilds	Bone_East_Weavehome
-relic	22.730	-13.285	Weaver Record Sprint Challenge	Bone_East_Weavehome	Collectable Item Pickup		Weaver Record Sprint_Challenge	item		Wilds	Bone_East_Weavehome
-tool	23.971	-12.827	Sprintmaster	Bone_East_Weavehome	Collectable Item Pickup		Sprintmaster	item	Recompensa de un evento o personaje	Wilds	Bone_East_Weavehome
-bench	-12.306	-11.343	Banco							Bonetown	Bonetown
-rosary	-13.831	-10.249	Alijo de rosarios							Bonetown	Bonetown
-mapper	-11.245	-11.018	Shakra (mapas)							Bonetown	Bonetown
-relic	-14.205	-10.378	Weaver Totem Bonetown upper room	Bonetown	Collectable Item Pickup		Weaver Totem Bonetown_upper_room	item		Bonetown	Bonetown
-crest	-18.724	-11.726	Emblema del Errante				Wanderer	item		Bonetown	Chapel_Wanderer
-memento	20.783	-5.058	Clover Heart	Clover_01	Collectable Item Pickup		Clover Heart	item		Clover	Clover_01
-bench	23.900	-4.859	Banco							Clover	Clover_20
-map	23.998	-4.865	Clover Map	Clover_20	Collectable Item Pickup	HasCloverMap	Clover Map	item		Clover	Clover_20
-spool	4.682	5.332	Fragmento de carrete	Cog_07	Silk Spool		Silk Spool			Cog	Cog_07
-misc	3.280	5.107	Pristine Core	Cog_07	Collectable Item Pickup		Pristine Core		Supera la arena de combate	Cog	Cog_07
-melody	2.602	11.924	Melodía de la Arquitecta			HasMelodyArchitect		item		Cog	Cog_09
-shards	1.284	7.490	Shard Pouch	Cog_10	Collectable Item Pickup		Shard Pouch			Cog	Cog_10
-bench	2.288	7.491	Banco							Cog	Cog_Bench
-map	2.322	7.842	Cog Map			HasCogMap	Cog Map	item		Cog	Cog_Bench
-bellway	-14.762	-3.777	Estación de Vía Campana	Coral_02	bell_toll_machine					Blasted_Steps	Coral_02
-locket	-14.653	-3.209	Crest Socket Unlocker	Coral_02	Collectable Item Pickup (1)		Crest Socket Unlocker			Blasted_Steps	Coral_02
-bench	-14.758	-3.887	Banco							Blasted_Steps	Coral_02
-rosary	-13.320	-3.874	Rosary Set Frayed	Coral_03	Collectable Item Pickup		Rosary_Set_Frayed			Blasted_Steps	Coral_03
-mapper	-11.918	-2.918	Shakra (mapas)							Blasted_Steps	Coral_12
-mask	-18.272	-2.761	Fragmento de máscara	Coral_19b	Heart Piece		Heart Piece			Blasted_Steps	Coral_19b
-locket	-19.447	0.922	Crest Socket Unlocker	Coral_23	Collectable Item Pickup		Crest Socket Unlocker			Coral_Caves	Coral_23
-flea	-14.559	2.314	Pulga perdida			SavedFlea_Coral_24				Coral_Caves	Coral_24
-tool	-15.025	4.023	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Tras derrotar a zap core enemy	Coral_Caves	Coral_29
-craftmetal	-11.758	-0.649	Tool Metal	Coral_32	Collectable Item Pickup - Tool Metal		Tool Metal			Blasted_Steps	Coral_32
-tool	-18.243	-0.869	Magnetite Dice	Coral_33	Collectable Item Pickup		Magnetite Dice	item		Blasted_Steps	Coral_33
-flea	-15.541	1.323	Pulga perdida			SavedFlea_Coral_35			Pulga dormida: despiértala	Blasted_Steps	Coral_35
-shards	-14.826	0.551	Great Shard	Coral_36	Shell Shard Collectable Item Pickup Instant		Great Shard			Blasted_Steps	Coral_36
-memento	-20.525	1.315	Grey Memento				Grey Memento	item		Coral_Caves	Coral_39
-mapper	-16.357	1.901	Shakra (mapas)	Coral_40	Mapper Sit NPC					Coral_Caves	Coral_40
-misc	-18.028	2.706	Coral Ingredient	Coral_41	Collectable Item Pickup		Coral Ingredient			Coral_Caves	Coral_41
-memento	-15.805	-0.863	Memento Garmond				Memento Garmond	item		Blasted_Steps	Coral_43
-bench	-9.845	0.612	Banco						Tras derrotar a last judge	Blasted_Steps	Coral_Judge_Arena
-bench	-19.055	3.777	Banco							Coral_Caves	Coral_Tower_01
-tool	-19.809	3.757	Conch Drill	Coral_Tower_01	Collectable Item Pickup Stand		Conch Drill	item		Coral_Caves	Coral_Tower_01
-memento	-19.781	3.741	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item		Coral_Caves	Coral_Tower_01
-ability	2.796	15.927	Pale Nails			hasSilkBossNeedle	Silk Boss Needle	item		Cradle	Cradle_03_Destroyed
-mapper	-15.998	-7.918	Shakra (mapas)							Crawl	Crawl_01
-tool	-15.622	-7.477	Dead Mans Purse	Crawl_01	Collectable Item Pickup - Satchel		Dead Mans Purse|Shell Satchel	item		Crawl	Crawl_01
-mask	-16.626	-9.693	Fragmento de máscara	Crawl_02	Heart Piece		Heart Piece			Crawl	Crawl_02
-rosary	-16.957	-7.382	Rosary Set Frayed	Crawl_02	Collectable Item Pickup		Rosary_Set_Frayed			Crawl	Crawl_02
-ability	-23.310	-8.753	Santuario: Sharpdart			hasSilkCharge	Silk Charge	item		Crawl	Crawl_05
-bench	-18.414	-7.635	Banco							Crawl	Crawl_08
-locket	-18.682	-10.291	Crest Socket Unlocker	Crawl_09	Collectable Item Pickup		Crest Socket Unlocker			Crawl	Crawl_09
-bellway	2.640	-10.253	Estación de Vía Campana	Dock_01	bell_toll_machine					Dock	Dock_01
-bench	2.644	-10.357	Banco							Dock	Dock_01
-shards	6.495	-13.826	Shard Pouch	Dock_02	Collectable Item Pickup		Shard Pouch			Dock	Dock_02
-tool	8.331	-12.244	Flintstone	Dock_02b	Collectable Item Pickup		Flintstone	item		Dock	Dock_02b
-craftmetal	9.530	-12.529	Tool Metal	Dock_03	Collectable Item Pickup		Tool Metal		Dentro de un cofre · En esta sala se usa Clawline (garfio)	Dock	Dock_03
-tool	11.985	-12.086	Bell Bind	Dock_03b	Collectable Item Pickup		Bell Bind	item		Wilds	Dock_03b
-spool	11.604	-13.066	Fragmento de carrete	Dock_03c	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Dock	Dock_03c
-flea	11.051	-12.789	Pulga perdida			SavedFlea_Dock_03d			Pulga dormida: despiértala	Dock	Dock_03d
-bench	2.152	-14.234	Banco							Dock	Dock_06_Church
-mask	1.358	-11.099	Fragmento de máscara	Dock_08	Heart Piece		Heart Piece			Dock	Dock_08
-bench	3.760	-14.097	Banco							Dock	Dock_10
-shards	6.196	-15.749	Great Shard	Dock_11	Collectable Item Pickup		Great Shard			Dock	Dock_11
-locket	3.819	-15.467	Crest Socket Unlocker	Dock_13	Collectable Item Pickup		Crest Socket Unlocker			Dock	Dock_13
-flea	1.450	-11.764	Pulga perdida			SavedFlea_Dock_16			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Dock	Dock_16
-rosary	9.243	-3.490	Rosary Set Frayed	Dust_01	Collectable Item Pickup		Rosary_Set_Frayed			Dust	Dust_01
-key	14.150	0.139	Simple Key	Dust_06	Collectable Item SimpleKey	CollectedDustCageKey	Simple Key		No: collected dust cage key	Dust	Dust_06
-shards	14.572	-1.177	Shard Pouch	Dust_06	Collectable Item Pickup		Shard Pouch			Dust	Dust_06
-flea	8.356	0.372	Pulga perdida			SavedFlea_Dust_09			Atrapada entre ramas: córtalas	Swamp	Dust_09
-bellway	9.931	-2.137	Estación de Vía Campana	Dust_10	bell_toll_machine					Dust	Dust_10
-mapper	9.777	-2.241	Shakra (mapas)	Dust_10	Mapper Sit NPC					Dust	Dust_10
-bench	9.935	-2.238	Banco							Dust	Dust_10
-bench	16.416	-2.778	Banco							Dust	Dust_11
-flea	15.021	-1.855	Pulga perdida			SavedFlea_Dust_12			Pulga dormida: despiértala	Dust	Dust_12
-tool	13.281	-3.968	Barbed Wire	Dust_Barb	Collectable Item Pickup		Barbed Wire	item		Dust	Dust_Barb
-misc	13.666	-2.262	Pickled Roach Egg	Dust_Chef	Return Pickup	gotPickledRoachEgg	Pickled Roach Egg		Supera la arena de combate	Dust	Dust_Chef
-bench	7.559	-1.177	Banco							Dust Maze	Dust_Maze_09_entrance
-tool	12.521	-1.920	Tack	Dust_Shack	Collectable Item Dustpilo		Tack	item		Dust	Dust_Shack
-bench	14.508	-5.335	Banco							Greymoor	Greymoor_02
-mapper	14.599	-5.317	Shakra (mapas)	Greymoor_02	Mapper Sit NPC					Greymoor	Greymoor_02
-spool	13.993	-3.138	Fragmento de carrete	Greymoor_02	Silk Spool		Silk Spool			Greymoor	Greymoor_02
-shards	4.877	-4.596	Shard Pouch	Greymoor_05	Collectable Item Pickup		Shard Pouch			Greymoor	Greymoor_05
-flea	3.639	-3.921	Pulga perdida			SavedFlea_Greymoor_06			Pulga dormida: despiértala	Greymoor	Greymoor_06
-rosary	2.428	-5.847	Alijo de rosarios							Greymoor	Greymoor_07
-mapper	1.821	-6.898	Shakra (mapas)							Greymoor	Greymoor_08
-shards	9.347	-4.458	Shard Pouch	Greymoor_12	Collectable Item Pickup		Shard Pouch			Greymoor	Greymoor_12
-rosary	16.110	-5.127	Rosary Set Frayed	Greymoor_15	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Greymoor_15
-flea	17.984	-4.614	Pulga perdida			SavedFlea_Greymoor_15b			Dentro de un barril: rómpelo	Greymoor	Greymoor_15b
-tool	18.071	-3.847	Tri Pin	Greymoor_15b	Collectable Item Pickup (1)		Tri Pin	item		Greymoor	Greymoor_15b
-rosary	16.562	-4.913	Rosary Set Frayed	Greymoor_15b	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Greymoor_15b
-locket	5.367	-6.097	Crest Socket Unlocker	Greymoor_16	Collectable Item Pickup		Crest Socket Unlocker			Greymoor	Greymoor_16
-crest	1.613	-4.777	Emblema del Segador				Reaper	item		Greymoor	Greymoor_20c
-relic	10.648	-5.462	Bone Record Greymoor flooded corridor	Greymoor_21	Collectable Item Pickup		Bone Record Greymoor_flooded_corridor	item		Greymoor	Greymoor_21
-ability	17.318	-2.541	Santuario: Thread Storm			hasThreadSphere	Thread Sphere	item		Greymoor	Greymoor_22
-bench	7.630	-5.067	Banco							Greymoor	Halfway_01
-locket	7.010	-5.016	Crest Socket Unlocker	Halfway_01	Collectable Item Pickup		Crest Socket Unlocker			Greymoor	Halfway_01
-bench	-3.989	7.936	Banco						En esta sala se usa Clawline (garfio)	Song	Hang_01
-spool	-1.332	12.461	Fragmento de carrete	Hang_03_top	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Hang	Hang_03_top
-rosary	-0.044	8.781	Rosary Set Huge White	Hang_06_bank	Collectable Item Pickup		Rosary_Set_Huge_White		Dentro de un cofre	Hang	Hang_06_bank
-tool	-0.581	8.462	Rosary Cannon	Hang_06_bank	Rosary Cannon Pickup		Rosary Cannon	item		Hang	Hang_06_bank
-bench	1.217	8.473	Banco							Hang	Hang_06b
-tool	-0.282	10.378	Cogfly				Cogwork Flier	item		Hang	Hang_09
-relic	0.134	9.486	Psalm Cylinder Hang	Hang_10	Collectable Item Pickup		Psalm Cylinder Hang	item		Hang	Hang_10
-relic	-2.481	8.595	Weaver Record Conductor	Hang_12	Collectable Item Pickup		Weaver Record Conductor	item		Hang	Hang_12
-melody	-2.539	8.653	Melodía del Director			HasMelodyConductor		item		Hang	Hang_12
-rosary	-0.127	8.992	Rosary Set Frayed	Hang_16	Collectable Item Pickup		Rosary_Set_Frayed			Hang	Hang_16
-tool	1.580	8.954	Reserve Bind	Hang_17b	Collectable Item Pickup		Reserve Bind	item	Tras derrotar a song chevalier boss	Hang	Hang_17b
-flea	8.447	6.914	Pulga perdida			SavedFlea_Library_01			Está en una jaula: rómpela	Library	Library_01
-rosary	6.896	7.721	Rosary Set Large	Library_02	Collectable Item Pickup		Rosary_Set_Large		Supera la arena de combate	Library	Library_02
-paleoil	5.727	6.413	Pale Oil	Library_03	Collectable Item Pickup		Pale_Oil			Library	Library_03
-rosary	9.519	5.189	Alijo de rosarios							Library	Library_04
-mask	10.046	5.829	Fragmento de máscara	Library_05	Heart Piece		Heart Piece			Library	Library_05
-rosary	11.180	5.652	Alijo de rosarios							Library	Library_06
-rosary	12.342	6.264	Alijo de rosarios						En esta sala se usa Clawline (garfio)	Library	Library_07
-bench	10.215	6.387	Banco							Library	Library_08
-locket	11.532	6.520	Crest Socket Unlocker	Library_08	Collectable Item Pickup		Crest Socket Unlocker			Library	Library_08
-relic	11.338	6.471	Psalm Cylinder Librarian	Library_08	Collectable Item Pickup Librarian		Psalm Cylinder Librarian	item		Library	Library_08
-melody	10.272	6.194	Melodía de la Guardiana			HasMelodyLibrarian		item		Library	Library_08
-flea	11.839	8.468	Pulga perdida			SavedFlea_Library_09			Pulga dormida: despiértala · En esta sala se usa Clawline (garfio)	Library	Library_09
-rosary	9.944	7.416	Rosary Set Large	Library_09	Collectable Item Pickup (1)		Rosary_Set_Large		En esta sala se usa Clawline (garfio)	Library	Library_09
-relic	10.136	7.014	Psalm Cylinder Library Roof	Library_09	Collectable Item Pickup		Psalm Cylinder Library Roof	item	En esta sala se usa Clawline (garfio)	Library	Library_09
-bench	11.421	4.035	Banco							Library	Library_10
-relic	10.014	4.022	Librarian Melody Cylinder	Library_10	Collectable Item Pickup - Melody		Librarian Melody Cylinder	item		Library	Library_10
-spool	5.964	-0.321	Fragmento de carrete	Library_11b	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Under	Library_11b
-shards	10.192	1.681	Shard Pouch	Library_12	Collectable Item Pickup		Shard Pouch			Under	Library_12
-tool	6.725	4.787	Dazzle Bind Upgraded	Library_13	Re-Entry Pickup Upgrade		Dazzle Bind Upgraded	item	Aparece al derrotar al jefe de la sala	Library	Library_13
-misc	7.847	5.188	Trobbio Quill Red	Library_13b	Collectable Item Pickup - Quill Red		Trobbio Quill Red			Library	Library_13b
-misc	8.343	4.564	Cog Heart Pieces	Library_16	Collectable Item Pickup		Cog Heart Pieces			Library	Library_16
-ability	-11.391	-8.374	Santuario: Silkspear			hasNeedleThrow	Silk Spear	item		Bonetown	Mosstown_02
-rosary	-12.330	-8.600	Rosary Set Frayed	Mosstown_02	Collectable Item Pickup		Rosary_Set_Frayed			Bonetown	Mosstown_02
-bench	-9.859	-8.755	Banco							Bonetown	Mosstown_02c
-bench	-8.527	-7.976	Banco							Shellwood	Mosstown_03
-bench	9.615	-1.234	Banco	Organ_01	Organ Webbed Bench					Swamp	Organ_01
-ability	10.031	-0.013	Cross Stitch (puntada cruzada)			hasParry	Parry	item	Aparece al derrotar al jefe de la sala	Swamp	Organ_01
-spool	-11.828	6.854	Fragmento de carrete	Peak_01	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Peak	Peak_01
-bench	-13.843	4.803	Banco							Peak	Peak_02
-mapper	-13.924	4.832	Shakra (mapas)							Peak	Peak_02
-mask	-21.656	6.511	Fragmento de máscara	Peak_04c	Heart Piece		Heart Piece			Peak	Peak_04c
-mask	-14.563	10.653	Fragmento de máscara	Peak_06	Heart Piece		Heart Piece			Peak	Peak_06
-bench	-12.995	8.737	Banco						En esta sala se usa Clawline (garfio)	Peak	Peak_07
-ability	-12.437	13.067	Faydown Cloak (doble salto)			hasDoubleJump		item		Peak	Peak_08b
-bench	-12.595	12.334	Banco							Peak	Peak_12
-memento	17.687	-6.088	Crowman Memento	Room_CrowCourt_02	Collectable Item Pickup	PickedUpCrowMemento	Crowman Memento	item	Supera la arena de combate	Greymoor	Room_CrowCourt_02
-misc	17.434	-5.691	Crawbell	Room_CrowCourt_02	Collectable Item Pickup Crawbell		Crawbell			Greymoor	Room_CrowCourt_02
-bench	7.455	-14.969	Banco							Dock	Room_Diving_Bell
-bench	7.441	-17.894	Banco	Room_Diving_Bell_Abyss	Wake Up Scene					Abyss	Room_Diving_Bell_Abyss
-bench	7.441	-17.894	Banco							Abyss	Room_Diving_Bell_Abyss_Fixed
-bench	4.518	-12.292	Banco							Dock	Room_Forge
-shards	3.632	-12.200	Shard Pouch	Room_Forge	Collectable Item Pickup		Shard Pouch			Dock	Room_Forge
-bench	14.002	7.078	Banco							Aqueduct	Room_Huntress
-bench	-19.633	-1.789	Banco							Blasted_Steps	Room_Pinstress
-ability	-19.494	-1.778	Needle Strike (golpe de aguja)			hasChargeSlash		item		Blasted_Steps	Room_Pinstress
-rosary	15.355	2.957	Rosary Set Frayed	Shadow_02	Collectable Item Pickup		Rosary_Set_Frayed			Swamp	Shadow_02
-bench	20.046	4.188	Banco							Swamp	Shadow_08
-flea	19.024	5.625	Pulga perdida			SavedFlea_Shadow_10			Atrapada entre ramas: córtalas	Swamp	Shadow_10
-tool	16.337	3.718	Quick Sling	Shadow_11	Collectable Item Pickup (1)		Quick Sling	item		Swamp	Shadow_11
-mask	21.318	3.661	Fragmento de máscara	Shadow_13	Heart Piece		Heart Piece			Swamp	Shadow_13
-bench	14.169	5.597	Banco	Shadow_15	Fake Bench Collapser				Tras una pared o suelo rompible	Swamp	Shadow_15
-bench	16.703	6.219	Banco							Swamp	Shadow_18
-misc	12.105	2.104	Wood Witch Item	Shadow_20	Collectable Item Pickup (1)		Wood Witch Item			Swamp	Shadow_20
-locket	10.641	1.699	Crest Socket Unlocker	Shadow_20	Collectable Item Pickup		Crest Socket Unlocker			Swamp	Shadow_20
-mapper	16.358	1.572	Shakra (mapas)	Shadow_23	Mapper Sit NPC					Swamp	Shadow_23
-mapper	24.785	6.411	Shakra (mapas)							Swamp	Shadow_24
-locket	19.507	4.289	Crest Socket Unlocker	Shadow_27	Sack Corpse Pickup		Crest Socket Unlocker		Cuelga de un hilo: golpéalo para que caiga	Swamp	Shadow_27
-flea	17.794	0.076	Pulga perdida			SavedFlea_Shadow_28				Swamp	Shadow_28
-misc	16.465	6.257	Snare Soul Swamp Bug	Shadow_Bilehaven_Room	Collectable Item Pickup (1)		Snare Soul Swamp Bug			Swamp	Shadow_Bilehaven_Room
-misc	21.739	-0.707	Broken SilkShot	Shadow_Weavehome	Collectable Item Pickup		Broken SilkShot			Swamp	Shadow_Weavehome
-mapper	-3.450	-6.562	Shakra (mapas)							Shellwood	Shellwood_01
-rosary	-4.555	-6.304	Rosary Set Frayed	Shellwood_01	Collectable Item Pickup		Rosary_Set_Frayed			Shellwood	Shellwood_01
-bellway	-4.986	-4.936	Estación de Vía Campana	Shellwood_01b	bell_toll_machine					Shellwood	Shellwood_01b
-rosary	-4.816	-4.460	Rosary Set Small	Shellwood_01b	Collectable Item Pickup		Rosary_Set_Small			Shellwood	Shellwood_01b
-bench	-4.982	-5.036	Banco							Shellwood	Shellwood_01b
-flea	-8.331	-5.710	Pulga perdida			SavedFlea_Shellwood_03			Atrapada entre ramas: córtalas	Shellwood	Shellwood_03
-bellway	-12.663	-6.209	Estación de Vía Campana	Shellwood_08c	bell_toll_machine					Shellwood	Shellwood_08c
-bench	-12.660	-6.306	Banco							Shellwood	Shellwood_08c
-ability	-7.441	-3.471	Santuario: Cling Grip (agarre a paredes)			hasWalljump		item		Shellwood	Shellwood_10
-memento	-11.678	-0.374	Flower Heart	Shellwood_11b	Collectable Item Pickup		Flower Heart	item		Song_Gate	Shellwood_11b
-shards	-3.262	-3.147	Shard Pouch	Shellwood_13	Collectable Item Pickup		Shard Pouch			Shellwood	Shellwood_13
-mask	-6.047	-4.829	Fragmento de máscara	Shellwood_14	Heart Piece		Heart Piece			Shellwood	Shellwood_14
-mapper	-7.324	-6.316	Shakra (mapas)							Shellwood	Shellwood_16
-rosary	-6.814	-6.903	Rosary Set Small	Shellwood_25	Collectable Item Pickup (1)		Rosary_Set_Small			Shellwood	Shellwood_25
-relic	-3.568	-6.889	Weaver Totem Witch	Shellwood_25	Collectable Item Pickup		Weaver Totem Witch	item		Shellwood	Shellwood_25
-rosary	-8.526	6.191	Rosary Set Frayed	Slab_02	Collectable Item Pickup		Rosary_Set_Frayed		Está en una jaula: rómpela	Slab	Slab_02
-shards	-11.394	6.106	Shard Pouch	Slab_04	Collectable Item Pickup		Shard Pouch		Está en una jaula: rómpela	Slab	Slab_04
-bench	-10.095	4.810	Banco							Slab	Slab_06
-flea	-10.220	5.122	Pulga perdida			SavedFlea_Slab_06			Pulga dormida: despiértala	Slab	Slab_06
-ability	-8.223	4.335	Rune Rage (furia rúnica)			hasSilkBomb	Silk Bomb	item		Slab	Slab_10b
-relic	-7.755	4.108	Weaver Totem Slab Bottom	Slab_12	Collectable Item Pickup		Weaver Totem Slab_Bottom	item		Slab	Slab_12
-key	-11.354	7.024	Slab Key A	Slab_14	Collectable Item Pickup (1)		Slab Key A			Slab	Slab_14
-bench	-11.284	8.758	Banco							Slab	Slab_16
-bench	-10.490	8.168	Banco							Slab	Slab_16
-key	-11.153	8.252	Slab Key B	Slab_16	Collectable Item Pickup		Slab Key B			Slab	Slab_16
-misc	-10.629	8.115	Broodmother Remains			broodMotherEyeCollected	Broodmother Remains		No: tiny brood mother appeared	Slab	Slab_16b
-mask	-9.115	9.048	Fragmento de máscara	Slab_17	Heart Piece		Heart Piece		Está en una jaula: rómpela	Slab	Slab_17
-rosary	-9.132	7.672	Rosary Set Frayed	Slab_18	Collectable Item Pickup		Rosary_Set_Frayed			Slab	Slab_18
-map	-7.969	7.108	Slab Map			HasSlabMap	Slab Map	item		Slab	Slab_20
-bench	-8.812	7.016	Banco							Slab	Slab_20
-rosary	-11.139	9.684	Rosary Set Frayed	Slab_22	Collectable Item Pickup		Rosary_Set_Frayed			Slab	Slab_22
-locket	-8.879	6.102	Crest Socket Unlocker	Slab_Cell_Quiet	Collectable Item Pickup		Crest Socket Unlocker			Slab	Slab_Cell_Quiet
-bench	-5.420	4.111	Banco							Song	Song_01b
-rosary	-3.752	5.711	Rosary Set Large	Song_04	Collectable Item Pickup		Rosary_Set_Large			Song	Song_04
-rosary	-1.483	4.892	Rosary Set Medium	Song_07	Collectable Item Pickup		Rosary_Set_Medium			Song	Song_07
-mask	0.254	7.298	Fragmento de máscara	Song_09	Heart Piece		Heart Piece			Song	Song_09
-rosary	0.219	6.720	Rosary Set Medium	Song_09	Collectable Item Pickup		Rosary_Set_Medium			Song	Song_09
-bench	-2.903	5.413	Banco							Song	Song_10
-flea	-0.541	7.835	Pulga perdida			SavedFlea_Song_11			Pulga dormida: despiértala	Song	Song_11
-flea	-1.797	6.644	Pulga perdida			SavedFlea_Song_14			Está en una jaula: rómpela	Song	Song_14
-bench	0.687	5.840	Banco							Song	Song_18
-spool	-7.057	2.164	Fragmento de carrete	Song_19_entrance	Silk Spool		Silk Spool			Song_Gate	Song_19_entrance
-misc	-3.722	6.892	Cog Heart Pieces	Song_26	Collectable Item Pickup		Cog Heart Pieces			Song	Song_26
-bench	8.205	7.749	Banco							Song	Song_Enclave
-key	9.238	7.742	Ward Key	Song_Enclave	Collectable Item Pickup	collectedWardKey	Ward Key			Song	Song_Enclave
-silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart			Cradle	Song_Tower_01
-bench	22.172	-9.201	Banco							Wilds	Sprintmaster_Cave
-bench	4.785	13.112	Banco							Cradle	Tube_Hub
-map	3.507	12.962	Cradle Map	Tube_Hub	Collectable Item Pickup	HasCradleMap	Cradle Map	item		Cradle	Tube_Hub
-rosary	-13.351	-13.182	Rosary Set Frayed	Tut_01	Collectable Item Pickup		Rosary_Set_Frayed			Tut	Tut_01
-bench	-14.611	-11.944	Banco							Tut	Tut_03
-bench	-15.859	-11.850	Banco							Tut	Tut_04
-crest	-15.866	-11.842	Emblema del Chamán				Spell	item		Tut	Tut_04
-melody	-15.856	-11.834	Elegía de lo profundo			hasNeedolinMemoryPowerup		item		Tut	Tut_04
-bench	-5.016	-1.200	Banco							Under	Under_01b
-shards	-3.363	-0.263	Shard Pouch	Under_03	Collectable Item Pickup		Shard Pouch			Under	Under_03
-bench	-3.228	2.696	Banco							Song	Under_07b
-rosary	-2.598	2.108	Rosary Set Frayed	Under_07c	Collectable Item Pickup		Rosary_Set_Frayed			Under	Under_07c
-relic	-1.309	1.846	Psalm Cylinder Ward	Under_08	Collectable Item Pickup (1)		Psalm Cylinder Ward	item		Under	Under_08
-locket	-1.419	1.301	Crest Socket Unlocker	Under_08	Collectable Item Pickup		Crest Socket Unlocker			Under	Under_08
-bench	-1.034	1.305	Banco							Under	Under_08
-spool	1.041	-0.075	Fragmento de carrete	Under_10	Silk Spool		Silk Spool			Under	Under_10
-rosary	1.223	0.575	Rosary Set Frayed	Under_12	Collectable Item Pickup		Rosary_Set_Frayed			Under	Under_12
-tool	-2.879	-2.091	Screw Attack	Under_14	Collectable Item Pickup		Screw Attack	item		Under	Under_14
-relic	-4.684	-0.101	Bone Record Understore Map Room	Under_16	Collectable Item Pickup		Bone Record Understore_Map_Room	item		Under	Under_16
-map	-4.779	0.240	Understore Map			HasCitadelUnderstoreMap	Understore Map	item		Under	Under_16
-bench	3.440	1.202	Banco						En esta sala se usa Clawline (garfio)	Under	Under_17
-misc	4.101	1.372	Pristine Core	Under_17	Collectable Item Pickup		Pristine Core		En esta sala se usa Clawline (garfio)	Under	Under_17
-ability	3.254	0.353	Santuario: Clawline (garfio)			hasHarpoonDash		item		Under	Under_18
-shards	3.384	0.702	Shard Pouch	Under_18	Collectable Item Pickup (1)		Shard Pouch		En esta sala se usa Clawline (garfio)	Under	Under_18
-craftmetal	2.967	-0.136	Tool Metal	Under_19b	Collectable Item Pickup - Tool Metal		Tool Metal			Under	Under_19b
-crest	3.116	1.549	Emblema del Arquitecto				Toolmaster	item		Under	Under_20
-flea	0.836	-0.404	Pulga perdida			SavedFlea_Under_21			Dentro de un barril: rómpelo	Under	Under_21
-flea	-2.194	-0.623	Pulga perdida			SavedFlea_Under_23			Dentro de un barril: rómpelo	Under	Under_23
-bench	1.400	4.228	Banco							Ward	Ward_01
-spool	0.895	2.718	Fragmento de carrete	Ward_01	Silk Spool		Silk Spool			Ward	Ward_01
-silkheart	-1.228	2.217	Corazón de seda			wardBossDefeated	Silk Heart			Ward	Ward_02
-relic	-1.227	3.448	Seal Chit Ward Corpse	Ward_02b	Collectable Item Pickup		Seal Chit Ward Corpse	item		Ward	Ward_02b
-tool	3.297	3.236	Quickbind	Ward_03	Collectable Item Pickup		Quickbind	item		Ward	Ward_03
-relic	3.922	3.887	Seal Chit Silk Siphon	Ward_05	Collectable Item Pickup		Seal Chit Silk Siphon	item		Ward	Ward_05
-key	3.719	3.614	Ward Boss Key	Ward_07	Collectable Item Pickup		Ward Boss Key		En esta sala se usa Clawline (garfio)	Ward	Ward_07
-tool	-15.450	-13.620	White Ring	Weave_03	Collectable Item Pickup		White Ring	item	Aparece al derrotar al jefe de la sala	Weavehome	Weave_03
-mask	-6.732	-12.817	Fragmento de máscara	Weave_05b	Heart Piece		Heart Piece			Weavehome	Weave_05b
-bench	-10.565	-13.706	Banco							Weavehome	Weave_07
-relic	-8.155	-12.504	Weaver Record Weave 08	Weave_08	Collectable Item Pickup		Weaver Record Weave_08	item		Weavehome	Weave_08
-crest	-8.583	-13.970	Mejora del Emblema del Cazador	Weave_10	crest_shrine_break_tube		Hunter_v3	item		Weavehome	Weave_10
-melody	-8.372	-13.970	Canto de las sílfides			HasBoundCrestUpgrader		item		Weavehome	Weave_10
-spool	-11.840	-13.232	Fragmento de carrete	Weave_11	Silk Spool		Silk Spool			Weavehome	Weave_11
-map	-9.107	-12.453	Weavehome Map			HasWeavehomeMap	Weavehome Map	item		Weavehome	Weave_12
-tool	-10.091	-12.869	Silk Snare	Weave_14	Collectable Item Pickup (1)		Silk Snare	item		Weavehome	Weave_14
-rosary	1.219	-2.122	Rosary Set Medium	Wisp_02	Collectable Item Pickup		Rosary_Set_Medium			Wisp	Wisp_02
-rosary	1.045	-3.832	Rosary Set Frayed	Wisp_03	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Wisp_03
-crest	0.820	-4.390	Emblema de la Bruja				Witch	item	Recompensa de un evento o personaje	Greymoor	Wisp_03
-bench	4.124	-2.561	Banco							Wisp	Wisp_04
-craftmetal	1.807	-1.116	Tool Metal	Wisp_05	Collectable Item Pickup - Tool Metal		Tool Metal			Wisp	Wisp_05
-tool	1.027	-3.535	Pimpillo				Pimpilo	item		Greymoor	Wisp_06
-mask	7.475	-1.818	Fragmento de máscara	Wisp_07	Heart Piece		Heart Piece			Wisp	Wisp_07
-relic	4.594	-0.869	Bone Record Wisp Top	Wisp_08	Collectable Item Pickup		Bone Record Wisp Top	item		Wisp	Wisp_08
-gate	2.682	16.934	Capa (planear)			hasBrolly			Requiere Capa (planear)	Surface	Abandoned_Town
-gate	4.683	-19.086	Needolin			hasNeedolin		visited:Abyss_08	Requiere Needolin	Abyss	Abyss_05
-gate	1.719	-20.204	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12
-gate	10.791	-7.890	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_09
-gate	10.875	-8.858	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_19
-gate	23.097	7.963	Needolin			hasNeedolin			Requiere Needolin	Aqueduct	Aqueduct_05
-gate	30.647	0.880	Capa (planear)			hasBrolly			Requiere Capa (planear)	Bay_Fort	Bay_Fort_12
-gate	30.647	0.880	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_12
-gate	34.950	3.341	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_05
-gate	29.700	2.961	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_06
-gate	39.543	0.970	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_07
-gate	35.641	1.775	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_09
-gate	40.042	3.109	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_10
-gate	35.650	4.592	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_13
-gate	36.081	4.016	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_14
-gate	34.805	1.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_01
-gate	33.266	1.188	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_02
-gate	32.361	1.257	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_03
-gate	34.395	1.072	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_04
-gate	35.145	1.155	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_05
-gate	34.488	1.187	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_06
-gate	34.488	1.187	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Galleon	Bay_Ship_06
-gate	32.763	1.043	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_07
-gate	32.593	0.853	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_08
-gate	36.790	1.830	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_09
-gate	16.180	-12.144	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09
-gate	22.013	-12.773	Needolin			hasNeedolin		visited:Bone_East_Weavehome	Requiere Needolin	Wilds	Bone_East_14b
-gate	19.560	-12.343	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_14b
-gate	20.675	-9.542	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_18b
-gate	15.046	-7.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_24
-gate	19.035	-8.278	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_26
-gate	2.719	9.988	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_08
-gate	2.694	8.295	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_Dancers
-gate	-15.956	-3.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_02
-gate	-13.464	-2.176	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_03
-gate	-15.466	-2.017	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11
-gate	-17.161	-2.031	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11b
-gate	-12.239	-2.446	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_12
-gate	-18.533	-3.581	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_19b
-gate	-18.313	0.931	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_23
-gate	-13.645	1.990	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_24
-gate	-20.687	0.058	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_25
-gate	-11.888	2.040	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_26
-gate	-17.311	3.590	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_27
-gate	-19.882	4.230	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_28
-gate	-11.589	0.139	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_32
-gate	-18.084	-1.300	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_33
-gate	-19.859	-1.505	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_34
-gate	-19.859	-1.505	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_34
-gate	-20.598	1.756	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_39
-gate	-13.646	3.065	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_44
-gate	-19.895	-8.837	Needolin			hasNeedolin		visited:Crawl_05	Requiere Needolin	Crawl	Crawl_03
-gate	10.797	-12.850	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03
-gate	10.771	-13.309	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03c
-gate	17.502	-3.396	Needolin			hasNeedolin			Requiere Needolin	Greymoor	Greymoor_15b
-gate	-3.790	8.684	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Hang_01
-gate	-2.498	9.601	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_02
-gate	-1.328	10.122	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03
-gate	-1.328	11.264	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03_top
-gate	0.715	10.785	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_08
-gate	-0.283	11.047	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_13
-gate	12.342	5.401	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_07
-gate	11.052	7.691	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_09
-gate	6.510	0.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Library_11b
-gate	-11.426	-8.704	Needolin			hasNeedolin			Requiere Needolin	Bonetown	Mosstown_02
-gate	-12.403	6.146	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_01
-gate	-12.403	6.146	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_01
-gate	-19.720	6.489	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_04
-gate	-19.821	8.323	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05
-gate	-19.821	8.323	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05
-gate	-19.398	9.760	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05d
-gate	-12.180	9.971	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_07
-gate	-12.180	9.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_07
-gate	-16.542	11.374	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08
-gate	-12.513	12.819	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_08b
-gate	-14.305	12.458	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08b
-gate	20.443	-0.685	Needolin			hasNeedolin		visited:Shadow_Weavehome	Requiere Needolin	Swamp	Shadow_09
-gate	-7.473	-4.481	Needolin			hasNeedolin			Requiere Needolin	Shellwood	Shellwood_10
-gate	-11.653	-12.484	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Tut	Tut_01b
-gate	4.213	1.383	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_17
-gate	4.146	0.548	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_18
-gate	4.608	3.662	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ward	Ward_07
-gate	-10.034	-12.437	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Weavehome	Weave_02
-gate	-9.144	-12.450	Needolin			hasNeedolin		visited:Weave_02	Requiere Needolin	Weavehome	Weave_12
-gate	-7.121	-9.143	Needolin			bellShrineBoneForest	Ability Needolin		Requiere Needolin	Bone	Bellshrine
-gate	13.717	-4.674	Needolin			bellShrineGreymoor	Ability Needolin		Requiere Needolin	Greymoor	Bellshrine_02
-gate	-10.887	-4.476	Needolin			bellShrineShellwood	Ability Needolin		Requiere Needolin	Shellwood	Bellshrine_03
-gate	6.593	-11.525	Needolin			bellShrineWilds	Ability Needolin		Requiere Needolin	Dock	Bellshrine_05
-gate	-1.305	-5.207	Needolin			bellShrineBellhart	Ability Needolin		Requiere Needolin	Belltown	Belltown_Shrine
-gate	8.656	7.794	Needolin			bellShrineEnclave	Ability Needolin		Requiere Needolin	Song	Bellshrine_Enclave
-gate	14.749	-11.308	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Wilds	Bellway_03
-gate	7.404	-9.920	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Dock	Bone_East_04
-gate	-1.056	-10.986	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_09
-gate	-2.749	-11.210	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_16
-gate	7.660	-7.978	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_14
-gate	9.113	-8.453	Silk Soar (supersalto)			hasSuperJump			Requiere Silk Soar (supersalto)	Ant	Ant_05c
-gate	-6.158	-8.389	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_18
-gate	-15.893	-0.013	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Blasted_Steps	Coral_42
-gate	-10.554	-13.359	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Weavehome	Weave_11
-gate	13.422	-3.350	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Dust	Dust_03
-gate	1.666	6.907	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Cog	Cog_05
-misc	-9.443	-10.065	Rock Roller Item	Bone_01	Rock Roller	rockRollerDefeated_bone01	Rock Roller Item			Bone	Bone_01
-misc	-7.967	-9.480	Rock Roller Item	Bone_04	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_04
-misc	-6.768	-7.871	Rock Roller Item	Bone_06	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_06
-misc	-2.759	-9.332	Rock Roller Item	Bone_07	Rock Roller	rockRollerDefeated_bone07	Rock Roller Item			Bone	Bone_07
-misc	-3.830	-5.304	Shell Flower	Shellwood_01	Nectar Pickup		Shell Flower			Shellwood	Shellwood_01
-misc	-5.446	-5.340	Shell Flower	Shellwood_02	Nectar Pickup		Shell Flower			Shellwood	Shellwood_02
-misc	-7.917	-4.245	Shell Flower	Shellwood_10	Nectar Pickup		Shell Flower			Shellwood	Shellwood_10
-misc	-4.439	-4.849	Shell Flower	Shellwood_15	Nectar Pickup		Shell Flower			Shellwood	Shellwood_15
-misc	-6.191	-3.962	Shell Flower	Shellwood_20	Nectar Pickup		Shell Flower			Shellwood	Shellwood_20
-misc	-6.408	-2.818	Shell Flower	Shellwood_26	Nectar Pickup		Shell Flower			Shellwood	Shellwood_26
-misc	6.314	8.742	Mossberry	Arborium_04	moss_berry_fruit		Mossberry			Arborium	Arborium_04
-misc	-12.606	-11.950	Mossberry	Tut_01b	moss_berry_fruit		Mossberry			Tut	Tut_01b
-misc	-14.226	-12.627	Mossberry	Tut_02	moss_berry_fruit		Mossberry			Tut	Tut_02
-misc	-13.009	-13.590	Mossberry	Weave_03	moss_berry_fruit		Mossberry			Weavehome	Weave_03
-misc	-9.831	-8.881	Mossberry				Mossberry			Bonetown	Bone_05b
-misc	-17.720	-10.963	Mossberry				Mossberry			Bonetown	Bonegrave
-misc	-11.526	-10.607	Mossberry				Mossberry			Bonetown	Bonetown
-misc	14.219	-12.618	Beastfly Remains	Bone_East_08_boss_beastfly	Collectable Item Pickup		Beastfly Remains			Wilds	Bone_East_08
-misc	-15.292	-11.318	Snare Soul Churchkeeper				Snare Soul Churchkeeper			Bonetown	Bonetown
-misc	-2.768	-7.712	Snare Soul Bell Hermit				Snare Soul Bell Hermit			Belltown	Belltown_basement_03
-misc	-13.683	-7.884	Save Courier Short				Save Courier Short			Bonetown	Aspid_01
-misc	11.564	-1.803	Save Courier Tall				Save Courier Tall			Dust	Dust_04
-misc	-0.903	4.906	Save City Merchant				Save City Merchant			Song	Song_07
-misc	9.891	8.714	Save City Merchant Bridge				Save City Merchant Bridge			Arborium	Arborium_11
-misc	3.472	3.120	Save Sherma				Save Sherma			Ward	Ward_09
-misc	-12.523	10.249	Pinstress Battle				Pinstress Battle			Peak	Peak_07
-misc	-15.138	-11.714	Mr Mushroom				Mr Mushroom			Tut	Tut_03
-misc	3.396	-3.065	Mr Mushroom				Mr Mushroom			Greymoor	Greymoor_06
-misc	-11.253	-11.023	Mr Mushroom				Mr Mushroom			Bonetown	Bonetown
-misc	21.073	-12.605	Mr Mushroom				Mr Mushroom			Wilds	Bone_East_14b
-misc	-12.348	13.031	Mr Mushroom				Mr Mushroom			Peak	Peak_08b
-misc	-8.604	4.506	Mr Mushroom				Mr Mushroom			Slab	Slab_10c
-misc	2.761	20.540	Mr Mushroom				Mr Mushroom			Surface	Cradle_Destroyed_Challenge_01
-misc	6.726	4.829	Tormented Trobbio				Tormented Trobbio			Library	Library_13
-misc	-18.008	-1.761	Garmond Black Threaded				Garmond Black Threaded			Blasted_Steps	Coral_33
-misc	16.277	-2.598	Destroy Thread Cores				Destroy Thread Cores			Dust	Dust_11
-misc	22.038	-9.189	Sprintmaster Race				Sprintmaster Race			Wilds	Sprintmaster_Cave
-misc	24.785	6.410	Shakra Final Quest				Shakra Final Quest			Swamp	Shadow_24
-misc	1.603	8.975	Song Knight				Song Knight			Hang	Hang_17b
-lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown
-lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02
-lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12
-lock	10.847	-3.195	Simple Key			UnlockedDustCage	Simple Key			Dust	Dust_02
-lock	-0.188	8.719	Simple Key	Hang_06	bank_door		Simple Key			Hang	Hang_06
-lock	5.759	-12.581	Simple Key	Room_Forge	dock_sealed_gate	openedSongGateDocks	Simple Key			Dock	Room_Forge
-lock	3.265	1.594	Architect Key	Under_17	Architect Shrine Door		Architect Key			Under	Under_17
-lock	0.904	4.235	Ward Key	Ward_01	under_lift_large		Ward Key			Ward	Ward_01
-lock	-1.382	2.926	Ward Boss Key	Ward_02	lock_machine		Ward Boss Key			Ward	Ward_02
-lock	-9.428	4.926	Slab Key B	Slab_03	Slab Lock (4)		Slab Key B			Slab	Slab_03
-lock	-9.432	8.150	Slab Key C	Slab_03	Slab Lock (1)		Slab Key C			Slab	Slab_03
-lock	-9.273	5.629	Slab Key B	Slab_03	Slab Lock (3)		Slab Key B			Slab	Slab_03
-lock	-9.550	6.619	Slab Key B	Slab_03	Slab Lock		Slab Key B			Slab	Slab_03
-lock	-9.902	5.451	Slab Key C	Slab_03	Slab Lock (2)		Slab Key C			Slab	Slab_03
-lock	-9.967	5.411	Slab Key C	Slab_05	Slab Lock (2)		Slab Key C			Slab	Slab_05
-lock	-10.181	6.983	Slab Key A	Slab_14	Slab Lock R		Slab Key A			Slab	Slab_14
-lock	-10.211	7.459	Slab Key A	Slab_15	Slab Lock (1)		Slab Key A			Slab	Slab_15
-lock	-10.188	8.198	Slab Key B	Slab_16	Slab Lock (2)		Slab Key B			Slab	Slab_16
-lock	-8.143	8.191	Slab Key C	Slab_21	Slab Lock		Slab Key C			Slab	Slab_21
-lock	-8.675	6.596	Slab Key A	Slab_23	Slab Lock L		Slab Key A			Slab	Slab_23
-fish	6.614	-17.222	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Abyss	Abyss_03
-fish	2.858	-7.005	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Abyss	Abyss_09
-fish	14.232	8.564	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_01
-fish	18.406	7.222	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_03
-fish	13.640	7.125	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_04
-fish	20.792	7.219	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_05
-fish	24.627	7.205	Reelbugs				Reelbug White Flit	fish:Reelbug White Flit=45=0,Reelbug Redwing=23=0,Reelbug Long Kite=23=0		Aqueduct	Aqueduct_05
-fish	19.086	7.915	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_06
-fish	16.494	7.862	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_08
-fish	5.570	9.509	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=35=0,Reelbug Stick Insect=22=0,Reelbug Scuttler=17=0		Arborium	Arborium_05
-fish	4.417	9.692	Reelbugs				Reelbug Cloverleaf	fish:Reelbug Cloverleaf=48=0,Reelbug Dragonfly=24=0		Arborium	Arborium_09
-fish	21.820	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_01
-fish	26.711	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=32=0,Reelbug Prawn Baby=32=0,Reelbug Sea Crab=16=0		Pharloom_Bay	Bay_01
-fish	21.884	0.621	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_03
-fish	19.198	1.469	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_04
-fish	16.958	1.430	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Pharloom_Bay	Bay_04
-fish	26.920	6.485	Reelbugs				Reelbug Redwing	fish:Reelbug Redwing=40=0,Reelbug Long Kite=32=0,Reelbug White Flit=20=0		Aqueduct	Bay_05
-fish	22.943	3.194	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Pharloom_Bay	Bay_06
-fish	32.125	0.858	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=22=0,Reelbug Worm=22=0,Reelbug Sea Slug=22=0,Reelbug Blue Jelly=11=2,Reelbug Deep Worm=7=2,Reelbug Kelp Jelly=4=0		Kelp_Forest	Bay_Cave_01
-fish	33.360	0.847	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_01
-fish	39.603	-1.272	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_02
-fish	32.058	-2.481	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_03
-fish	36.817	-2.106	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_04
-fish	35.030	-0.974	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_05
-fish	33.364	-2.451	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_06
-fish	40.103	-3.308	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_07
-fish	28.908	-2.507	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_08
-fish	36.157	-5.649	Reelbugs				Reelbug Deep Fly	fish:Reelbug Deep Fly=36=0,Reelbug Grand Jelly=23=0,Reelbug Deep Worm=14=2		Kelp_Forest	Bay_Cave_10
-fish	42.482	-0.421	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_11
-fish	37.946	-4.121	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_12
-fish	33.979	-2.236	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_Sub
-fish	29.872	0.482	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_01
-fish	33.707	0.600	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=40=0,Reelbug Sea Slug=20=0		Bay_Fort	Bay_Fort_02
-fish	38.076	0.474	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_07
-fish	33.899	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=28=2,Reelbug Deep Jelly=24=2,Reelbug Blue Tock=14=2		BlueIsland	Bay_Island
-fish	39.578	0.465	Reelbugs				Reelbug Blue Tock	fish:Reelbug Blue Tock=36=2,Reelbug Blue Prawn=18=2,Reelbug Deep Jelly=11=2		BlueIsland	Bay_Island
-fish	29.145	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=33=2,Reelbug Blue Tock=20=2,Reelbug Deep Jelly=13=2		BlueIsland	Bay_Island
-fish	34.588	-3.763	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement
-fish	29.220	-3.823	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement_03
-fish	31.131	0.481	Reelbugs				Reelbug Urchin	fish:Reelbug Urchin=32=0,Reelbug Sea Crab=32=0,Reelbug Red Crab=16=0		Undersea	Bay_Island_Clam
-fish	33.968	0.452	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=25=0,Reelbug Cucumber=25=0,Reelbug Red Crab=25=0		Undersea	Bay_Island_Pillars
-fish	31.472	0.466	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=30=0,Reelbug Urchin=30=0,Reelbug Spindle=15=0		Undersea	Bay_Island_Tavern
-fish	35.406	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=30=0,Reelbug Hermit Point=30=0,Reelbug Hermit Pod=19=0		Undersea	Bay_Island_Test
-fish	44.734	0.426	Reelbugs				Reelbug Hermit Point	fish:Reelbug Hermit Point=48=0,Reelbug Hermit Pod=24=0,Reelbug Hermit Basic=19=0		Undersea	Bay_Island_Test
-fish	28.241	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=53=0,Reelbug Hermit Point=21=0,Reelbug Hermit Pod=16=0		Undersea	Bay_Island_Test
-fish	33.247	0.455	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=28=0,Reelbug Sea Slug=22=0,Reelbug Prawn Baby=22=0		Undersea	Bay_Island_Twins
-fish	29.911	0.468	Reelbugs				Reelbug Flit	fish:Reelbug Flit=28=0,Reelbug Cucumber=28=0,Reelbug Prawn Baby=28=0,Reelbug Blue Prawn=4=2		Undersea	Bay_Mansion
-fish	32.713	-0.260	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=50=2		Undersea	Bay_Mansion_Basement
-fish	26.373	-5.412	Reelbugs				Reelbug Flit	fish:Reelbug Flit=100=0		Bay_Fort	Bay_Fort_12
-fish	32.935	0.313	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=36=2,Reelbug Flit=21=0		Undersea	Bay_Raft
-fish	26.373	-2.289	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=29=2,Reelbug Red Crab=29=0,Reelbug Flit=6=0		Bay_Fort	Bay_Fort_12
-fish	-5.753	-11.459	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_02
-fish	-0.608	-11.516	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Bone	Bone_09
-fish	-3.208	-11.417	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_16
-fish	3.473	-11.790	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_01
-fish	9.332	-11.762	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02
-fish	9.414	-11.770	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02b
-fish	12.772	-12.617	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_07
-fish	14.202	-12.673	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_08
-fish	16.245	-12.943	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_09
-fish	5.051	-11.738	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_12
-fish	19.339	-12.892	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14
-fish	17.792	-12.886	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14b
-fish	22.115	-12.886	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=1,Reelbug Bone Urchin=1=1,Reelbug Rock=1=1,Reelbug Shardswimmer=1=1		Wilds	Bone_East_14b
-fish	20.361	-14.823	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Wilds	Bone_East_LavaChallenge
-fish	-17.574	-11.649	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=0,Reelbug Moss=1=0,Reelbug Dragonfly=1=0		Bonetown	Bonegrave
-fish	-16.912	-9.762	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=30=0,Reelbug Moss=22=0,Reelbug Dragonfly=11=0		Crawl	Crawl_02
-fish	7.814	-13.859	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02
-fish	8.931	-13.913	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02b
-fish	10.991	-13.899	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_03c
-fish	10.936	-13.789	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_03d
-fish	3.249	-14.297	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_04
-fish	4.122	-11.318	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_05
-fish	2.052	-11.397	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_08
-fish	5.394	-13.979	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_09
-fish	5.241	-15.845	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_11
-fish	7.742	-15.035	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_12
-fish	3.994	-15.493	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_13
-fish	4.560	-14.975	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_15
-fish	1.373	-12.099	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Dock	Dock_16
-fish	10.741	-3.563	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_02
-fish	11.471	-2.652	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_04
-fish	9.401	-1.391	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_05
-fish	14.308	-2.559	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_06
-fish	8.591	0.290	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Dust_09
-fish	10.265	-2.405	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_10
-fish	15.128	-2.653	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_11
-fish	12.980	-4.020	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_Barb
-fish	6.888	-5.120	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_03
-fish	2.873	-6.668	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_08
-fish	10.047	-4.645	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_12
-fish	10.285	-5.104	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_13
-fish	15.694	-5.433	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_15
-fish	17.288	-5.392	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Redleaf=21=0,Reelbug Greyrag=21=0		Greymoor	Greymoor_15b
-fish	4.229	-6.851	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Scuttler=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_16
-fish	10.144	-5.504	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_21
-fish	8.870	-3.980	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_24
-fish	-2.234	9.562	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_02
-fish	-1.307	9.305	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_03
-fish	0.043	10.237	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_09
-fish	-0.572	9.991	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=1=0,Reelbug Angel=1=0		Hang	Hang_09
-fish	-0.443	9.324	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_10
-fish	0.114	10.831	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_13
-fish	-14.759	4.731	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=45=0,Reelbug Iceflake=9=0		Peak	Peak_02
-fish	-18.726	6.324	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_04
-fish	-17.518	7.162	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05c
-fish	-15.281	8.432	Reelbugs				Reelbug Iceflake	fish:Reelbug Iceflake=39=0,Reelbug Iceshard=12=0,Reelbug Grand Iceflake=10=0		Peak	Peak_05e
-fish	-15.983	7.847	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05e
-fish	-14.540	6.953	Reelbugs				Reelbug Grand Iceflake	fish:Reelbug Grand Iceflake=42=0,Reelbug Iceflake=21=0,Reelbug Iceshard=21=0		Peak	Peak_06
-fish	18.180	-5.252	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Greyrag=21=0		Greymoor	Room_CrowCourt_02
-fish	5.870	-12.752	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=1=1,Reelbug Rock=1=1,Reelbug Rock Glow=1=1		Dock	Room_Forge
-fish	15.221	3.992	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_01
-fish	15.084	0.603	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_02
-fish	16.491	0.422	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_03
-fish	12.060	-0.161	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04
-fish	12.839	0.755	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04b
-fish	15.563	-1.382	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_05
-fish	20.784	4.100	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_08
-fish	19.538	-0.801	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_09
-fish	20.651	5.017	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_10
-fish	16.393	2.336	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_11
-fish	19.117	6.199	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_12
-fish	18.486	2.995	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=62=0		Swamp	Shadow_13
-fish	14.295	4.883	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_15
-fish	16.789	4.811	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_16
-fish	16.606	6.157	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_18
-fish	21.924	5.171	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_19
-fish	13.739	1.416	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_20
-fish	16.832	0.988	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_21
-fish	12.707	2.445	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Goldsack=1=0		Swamp	Shadow_22
-fish	24.835	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=28=0,Reelbug Redwing=11=0		Swamp	Shadow_24
-fish	23.338	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=35=0,Reelbug Redwing=35=0		Swamp	Shadow_24
-fish	19.229	4.166	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Muckbaby=1=0		Swamp	Shadow_27
-fish	17.701	4.166	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_27
-fish	18.239	-0.285	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_28
-fish	23.172	-1.046	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=36=0,Reelbug Sea Slug=23=0,Reelbug Prawn Baby=23=0		Swamp	Shadow_Weavehome
-fish	21.548	-1.044	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=34=0,Reelbug Mosquito Larva=28=0,Reelbug Swamp Worm=17=0		Swamp	Shadow_Weavehome
-fish	-4.389	-6.661	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_01
-fish	-6.012	-6.551	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_02
-fish	-10.227	-6.462	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_04b
-fish	-8.573	-3.907	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_11
-fish	-4.052	-4.235	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_13
-fish	-7.808	-5.028	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_14
-fish	-7.750	-6.451	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_16
-fish	-5.017	-3.731	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_18
-fish	-10.109	-4.687	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_19
-fish	-6.102	-4.431	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_20
-fish	-4.520	-7.150	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=34=0,Reelbug Pondskater=34=0,Reelbug Scuttler=17=0		Shellwood	Shellwood_25
-fish	-6.423	-2.618	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_26
-fish	-9.726	4.141	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_03
-fish	-10.495	4.055	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_07
-fish	-8.966	3.848	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_12
-fish	23.593	-9.310	Reelbugs				Reelbug Sail	fish:Reelbug Sail=56=0,Reelbug Redwing=28=0		Wilds	Sprintmaster_Cave
-fish	-15.867	-13.344	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=32=0,Reelbug Moss=19=0,Reelbug Bone Worm Tiny=10=0		Tut	Tut_02
-fish	2.746	-0.548	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_13
-fish	3.900	0.272	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=1=1,Reelbug Cauldron Bug=1=1		Under	Under_18
-fish	4.284	-0.547	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19
-fish	4.509	-0.195	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19b
-fish	-14.962	-14.023	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_03
-fish	-5.705	-13.312	Reelbugs				Reelbug Rock	fish:Reelbug Rock=23=1,Reelbug Bone Worm=14=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock Glow=5=1		Weavehome	Weave_05b
-fish	-10.786	-13.794	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_07
-fish	-7.600	-13.316	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Weavehome	Weave_08
-fish	-11.831	-13.420	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=28=0,Reelbug Moss=17=0,Reelbug Scuttler=14=0,Reelbug Bone Worm Tiny=8=0		Weavehome	Weave_11
-fish	1.349	-2.540	Reelbugs				Reelbug Wispcroak	fish:Reelbug Wispcroak=43=0,Reelbug Scuttler=35=0,Reelbug Redleaf=9=0		Wisp	Wisp_02
-fish	7.527	-2.169	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Wisp	Wisp_07
+memento	5.563	16.541	Memento Surface	Abandoned_town	Collectable Item Pickup		Memento Surface	item		Surface	Abandoned_Town			abandoned_town
+relic	0.868	-19.227	Ancient Egg Abyss Middle	Abyss_04	Collectable Item Pickup		Ancient Egg Abyss Middle	item		Abyss	Abyss_04			abyss_04
+ability	6.187	-20.435	Santuario: Silk Soar (supersalto)			hasSuperJump		item		Abyss	Abyss_08	1		abyss_08
+misc	7.324	-19.126	Farsight	Abyss_08	Collectable Item Pickup		Farsight			Abyss	Abyss_08			abyss_08
+bench	2.075	-16.642	Banco						En esta sala se usa Silk Soar (supersalto)	Abyss	Abyss_09		room:hasSuperJump	abyss_09
+bench	1.789	-20.529	Banco							Abyss	Abyss_12			abyss_12
+map	1.744	-20.208	Abyss Map			HasAbyssMap	Abyss Map	item		Abyss	Abyss_12			abyss_12
+flea	1.242	-8.734	Pulga perdida			SavedFlea_Ant_03			Está en una jaula: rómpela	Ant	Ant_03	need:flea		ant_03
+rosary	2.701	-8.854	Rosary Set Medium	Ant_04_left	Collectable Item Pickup		Rosary_Set_Medium		Cuelga de un hilo: golpéalo para que caiga	Ant	Ant_04_left			ant_04_left
+mapper	4.642	-9.016	Shakra (mapas)	Ant_04_mid	Battle Scene				Supera la arena de combate	Ant	Ant_04_mid			ant_04_mid
+rosary	6.857	-8.997	Alijo de rosarios							Ant	Ant_05b			ant_05b
+misc	7.371	-5.737	Vintage Nectar	Ant_08	Collectable Item Pickup		Vintage Nectar		Supera la arena de combate	Greymoor	Ant_08			ant_08
+bench	7.027	-8.345	Banco							Ant	Ant_17			ant_17
+crest	9.780	-9.166	Emblema de la Bestia				Warrior	item	En esta sala se usa Clawline (garfio)	Ant	Ant_19	1	room:hasHarpoonDash	ant_19
+mapper	9.146	-9.282	Shakra (mapas)	Ant_20	Mapper Sit NPC					Ant	Ant_20			ant_20
+locket	10.194	-9.197	Crest Socket Unlocker	Ant_20	Collectable Item Pickup		Crest Socket Unlocker		Está en una jaula: rómpela	Ant	Ant_20			ant_20
+tool	6.498	-7.476	Curve Claws	Ant_21	Collectable Item Pickup		Curve Claws	item	Cuelga de un hilo: golpéalo para que caiga · Condición: ant merchant killed	Ant	Ant_21	1	antMerchantKilled	ant_21
+tool	5.472	-7.906	Fractured Mask	Ant_Merchant	Collectable Item Pickup		Fractured Mask	item		Ant	Ant_Merchant	1		ant_merchant
+memento	19.083	-7.709	Hunter Heart	Ant_Queen	Collectable Item Pickup		Hunter Heart	item		Wilds	Ant_Queen			ant_queen
+rosary	15.468	8.785	Rosary Set Frayed	Aqueduct_01	Collectable Item Pickup		Rosary_Set_Frayed			Aqueduct	Aqueduct_01			aqueduct_01
+key	12.909	7.574	Slab Key C	Aueduct_04	Collectable Item Pickup Slab Key		Slab Key C		Está en una jaula: rómpela	Aqueduct	Aqueduct_04	need:key		aqueduct_04
+craftmetal	25.761	7.408	Tool Metal	Aqueduct_05	Collectable Item Pickup - Tool Metal		Tool Metal			Aqueduct	Aqueduct_05	need:craftmetal		aqueduct_05
+tool	19.181	7.996	Maggot Charm	Aqueduct_06	Collectable Item Pickup		Maggot Charm	item		Aqueduct	Aqueduct_06	1		aqueduct_06
+map	15.453	8.318	Aqueduct Map			HasAqueductMap	Aqueduct Map	item		Aqueduct	Aqueduct_07			aqueduct_07
+bench	5.361	8.608	Banco							Arborium	Arborium_04			arborium_04
+locket	5.269	9.545	Crest Socket Unlocker	Arborium_05	Collectable Item Pickup		Crest Socket Unlocker			Arborium	Arborium_05			arborium_05
+misc	6.801	10.539	Materium	Arborium_07	Collectable Item Pickup Materium		Materium			Arborium	Arborium_07			arborium_07
+tool	7.605	10.530	Lightning Rod	Arborium_07	Collectable Item Pickup Battle		Lightning Rod	item	Supera la arena de combate	Arborium	Arborium_07	1		arborium_07
+flea	5.688	11.306	Pulga gigante			uncagedGiantFlea			Está en una jaula: rómpela	Arborium	Arborium_08	need:flea		arborium_08
+spool	3.887	8.945	Fragmento de carrete	Arborium_09	Silk Spool		Silk Spool			Arborium	Arborium_09	1		arborium_09
+misc	8.079	9.099	Cog Heart Pieces	Arborium_10	Collectable Item Pickup		Cog Heart Pieces			Arborium	Arborium_10			arborium_10
+shards	11.179	8.690	Shard Pouch	Arborium_11	Collectable Item Pickup		Shard Pouch			Arborium	Arborium_11			arborium_11
+relic	-13.121	-8.652	Seal Chit Aspid 01	Aspid_01	Collectable Item Pickup (2)		Seal Chit Aspid_01	item		Bonetown	Aspid_01			aspid_01
+bench	23.503	0.508	Banco							Pharloom_Bay	Bay_01			bay_01
+bench	24.457	0.479	Banco							Pharloom_Bay	Bay_01			bay_01
+misc	24.884	2.231	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (4)		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+misc	25.428	3.133	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (1)		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+misc	23.896	4.337	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+misc	26.496	4.948	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (3)		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+misc	25.750	4.266	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (2)		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+misc	26.420	4.958	Bay Gull Egg	Bay_02	Collectable Item Pickup Egg (5)		Bay Gull Egg			Pharloom_Bay	Bay_02			bay_02
+rosary	24.047	2.779	Rosary Set Medium	Bay_02	Collectable Item Pickup		Rosary_Set_Medium			Pharloom_Bay	Bay_02			bay_02
+misc	22.927	4.311	Fishing Hook	Bay_06	Collectable Item Pickup		Fishing Hook			Pharloom_Bay	Bay_06			bay_06
+rosary	35.179	-0.367	Rosary Set Huge Pearl	Bay_Cave_05	Collectable Item Pickup		Rosary_Set_Huge_Pearl			Kelp_Forest	Bay_Cave_05			bay_cave_05
+bench	40.311	-2.595	Banco							Kelp_Forest	Bay_Cave_07			bay_cave_07
+relic	39.330	-2.119	Psalm Cylinder Bay Kelp Caves	Bay_Cave_07	Collectable Item Pickup Snag	collectedBayKelpPsalmCylinder	Psalm Cylinder Bay Kelp Caves	item		Kelp_Forest	Bay_Cave_07			bay_cave_07
+map	27.800	-2.432	Bay Kelp Cave Map			HasBayKelpForestMap	Bay Kelp Cave Map	item	Supera la arena de combate	Kelp_Forest	Bay_Cave_08			bay_cave_08
+tool	36.392	-5.572	Deep Pearl	Bay_Cave_10	Pickup Return		Deep Pearl	item	Aparece al derrotar al jefe de la sala	Kelp_Forest	Bay_Cave_10	1		bay_cave_10
+bench	42.678	-0.824	Banco							Kelp_Forest	Bay_Cave_11			bay_cave_11
+misc	44.266	-0.148	Bay Wayfinder Stone	Bay_Cave_11	Collectable Item Pickup Return		Bay Wayfinder Stone		Tras derrotar a kelp pirate crew	Kelp_Forest	Bay_Cave_11		defeatedKelpPirateCrew	bay_cave_11
+bench	34.491	-2.095	Banco							Kelp_Forest	Bay_Cave_Sub			bay_cave_sub
+bench	32.074	0.534	Banco							Bay_Fort	Bay_Fort_01			bay_fort_01
+relic	36.393	1.289	Bone Record Bay Fort	Bay_Fort_07	Collectable Item Pickup		Bone Record Bay Fort	item	En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_07		room:hasHarpoonDash	bay_fort_07
+crest	35.108	5.700	Emblema del Navegante	Bay_Fort_08	One Way Wall		Seafarer	item		Bay_Fort	Bay_Fort_08	1		bay_fort_08
+shards	37.901	3.611	Shard Pouch	Bay_Fort_10	Collectable Item Pickup		Shard Pouch		En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_10		room:hasHarpoonDash	bay_fort_10
+tool	36.811	2.397	Dustpilo	Bay_Fort_11	Collectable Item Pickup		Dustpilo	item		Bay_Fort	Bay_Fort_11	1		bay_fort_11
+map	34.905	2.335	Bay Fort Map			HasBayFortMap	Bay Fort Map	item		Bay_Fort	Bay_Fort_11			bay_fort_11
+bench	33.924	4.188	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_12		room:hasHarpoonDash	bay_fort_12
+bench	36.258	3.916	Banco						En esta sala se usa Clawline (garfio)	Bay_Fort	Bay_Fort_14		room:hasHarpoonDash	bay_fort_14
+locket	36.346	0.544	Crest Socket Unlocker	Bay_Fort_Sub	BayFortMemoryLocket		Crest Socket Unlocker			Bay_Fort	Bay_Fort_Sub			bay_fort_sub
+bench	22.613	0.587	Banco							Pharloom_Bay	Bay_House			bay_house
+rosary	33.629	0.894	Rosary Set Small	Bay_Island	Collectable Item Pickup		Rosary_Set_Small			BlueIsland	Bay_Island			bay_island
+bench	32.517	0.513	Banco							BlueIsland	Bay_Island			bay_island
+bench	34.984	-1.767	Banco							BlueIsland	Bay_Island_Basement			bay_island_basement
+misc	34.652	0.532	Fishing Hook	Bay_Island_Clam	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Clam			bay_island_clam
+bench	32.425	0.528	Banco							Undersea	Bay_Island_Clam			bay_island_clam
+key	34.635	2.566	Bay Island Lab Key	Bay_Island_Lab	Collectable Item Pickup		Bay Island Lab Key			BlueIsland	Bay_Island_Lab	need:key		bay_island_lab
+map	34.589	2.748	Blue Island Map			HasBlueIslandMap	Blue Island Map	item		BlueIsland	Bay_Island_Lab			bay_island_lab
+misc	32.416	2.743	Giant Gull Remains	Bay_Island_Pillars	Collectable Item Pickup		Giant Gull Remains		Tras derrotar a bay gull	Undersea	Bay_Island_Pillars		defeatedBayGull	bay_island_pillars
+bench	32.114	0.491	Banco							Undersea	Bay_Island_Pillars			bay_island_pillars
+bench	32.175	0.518	Banco							Undersea	Bay_Island_Tavern			bay_island_tavern
+bench	32.835	0.516	Banco							Undersea	Bay_Island_Tavern_Interior			bay_island_tavern_interior
+misc	33.096	0.516	Fishing Hook	Bay_Island_Test	Collectable Item Pickup Fishing Hook		Fishing Hook			Undersea	Bay_Island_Test			bay_island_test
+shards	36.569	0.774	Shard Pouch	Bay_Island_Test	Collectable Item Pickup		Shard Pouch		Cuelga de un hilo: golpéalo para que caiga	Undersea	Bay_Island_Test			bay_island_test
+key	39.590	0.501	Fort Cell Key	Bay_Island_Test	Collectable Item Pickup Brig Key		Fort Cell Key			Undersea	Bay_Island_Test	need:key		bay_island_test
+bench	32.305	0.471	Banco							Undersea	Bay_Island_Test			bay_island_test
+misc	32.966	1.274	Fishing Hook	Bay_Island_Twins	Collectable Item Pickup		Fishing Hook			Undersea	Bay_Island_Twins			bay_island_twins
+bench	32.104	0.509	Banco							Undersea	Bay_Island_Twins			bay_island_twins
+rosary	33.190	2.485	Rosary Set Large	Bay_Mansion	Collectable Item Pickup		Rosary_Set_Large			Undersea	Bay_Mansion			bay_mansion
+bench	32.098	0.529	Banco							Undersea	Bay_Mansion			bay_mansion
+relic	34.201	-0.184	Seal Chit Bay Mansion Basement	Bay_Mansion_Basement	Collectable Item Pickup		Seal Chit Bay Mansion Basement	item		Undersea	Bay_Mansion_Basement			bay_mansion_basement
+tool	33.319	1.133	Linecaster				Linecaster	item		Undersea	Bay_Mansion_Interior	1		bay_mansion_interior
+memento	33.228	1.264	Reelbug Memento				Reelbug Memento	item	Recompensa de un evento o personaje	Undersea	Bay_Mansion_Interior			bay_mansion_interior
+bench	33.318	1.546	Banco							Undersea	Bay_Mansion_Interior_top			bay_mansion_interior_top
+misc	34.099	1.843	Mansion Locket	Bay_Mansion_Interior_top	Collectable Item Pickup (1)		Mansion Locket			Undersea	Bay_Mansion_Interior_top			bay_mansion_interior_top
+bench	34.803	0.361	Banco							Undersea	Bay_Raft			bay_raft
+bench	38.067	2.237	Banco							Galleon	Bay_Ship_01			bay_ship_01
+map	35.961	2.175	BayGalleonMap			HasBayGalleonMap	BayGalleonMap	item		Galleon	Bay_Ship_01			bay_ship_01
+bench	36.714	1.719	Banco							Galleon	Bay_Ship_09			bay_ship_09
+bench	-7.137	-9.257	Banco							Bone	Bellshrine			bellshrine
+bench	13.701	-4.796	Banco							Greymoor	Bellshrine_02			bellshrine_02
+bench	-10.903	-4.591	Banco							Shellwood	Bellshrine_03			bellshrine_03
+bench	6.577	-11.640	Banco							Dock	Bellshrine_05			bellshrine_05
+bench	-9.062	2.283	Banco							Coral_Caves	Bellshrine_Coral			bellshrine_coral
+key	-9.041	2.303	Simple Key	Bellshrine_Coral	Collectable Item Pickup		Simple Key			Coral_Caves	Bellshrine_Coral	need:key		bellshrine_coral
+bench	8.772	7.673	Banco							Song	Bellshrine_Enclave			bellshrine_enclave
+bench	-1.219	-6.545	Banco							Belltown	Belltown			belltown
+mapper	-0.650	-6.254	Shakra (mapas)							Belltown	Belltown			belltown
+locket	-1.387	-5.539	Crest Socket Unlocker	Belltown	Collectable Item Pickup		Crest Socket Unlocker			Belltown	Belltown			belltown
+rosary	-0.911	-4.158	Alijo de rosarios							Belltown	Belltown_04			belltown_04
+flea	-2.139	-3.447	Pulga perdida			SavedFlea_Belltown_04				Belltown	Belltown_04	need:flea		belltown_04
+tool	-1.796	-2.220	Wisp Lantern	Belltown_08	Lantern Item		Wisp Lantern	item	Aparece al derrotar al jefe de la sala	Wisp	Belltown_08	1		belltown_08
+melody	-1.474	-6.158	Llamada bestial			UnlockedFastTravelTeleport		item	Derrota a la criatura que ataca la Vía Campana al viajar · Solo en el Acto 3	Belltown	Belltown_basement		blackThreadWorld	belltown_basement
+rosary	-1.644	-9.311	Alijo de rosarios							Belltown	Belltown_basement_03			belltown_basement_03
+rosary	-1.638	-7.525	Alijo de rosarios							Belltown	Belltown_basement_03			belltown_basement_03
+tool	-2.834	-6.122	Harpoon	Belltown_Room_shellwood	Collectable Item Pickup		Harpoon	item		Shellwood	Belltown_Room_shellwood	1		belltown_room_shellwood
+bench	-1.402	-6.044	Banco							Belltown	Belltown_Room_Spare			belltown_room_spare
+bench	-1.219	-5.325	Banco						Aparece al derrotar al jefe de la sala	Belltown	Belltown_Shrine			belltown_shrine
+ability	-1.088	-5.224	Needolin			hasNeedolin		item	Aparece al derrotar al jefe de la sala	Belltown	Belltown_Shrine	1		belltown_shrine
+bellway	13.719	-11.125	Estación de Vía Campana	Bellway_03	bell_toll_machine					Wilds	Bellway_03			bellway_03
+bench	13.722	-11.232	Banco							Wilds	Bellway_03			bellway_03
+bellway	-14.257	-0.439	Estación de Vía Campana	Bellway_08	bell_toll_machine					Blasted_Steps	Bellway_08			bellway_08
+bench	-14.253	-0.548	Banco							Blasted_Steps	Bellway_08			bellway_08
+bellway	16.947	9.013	Estación de Vía Campana	Bellway_Aqueduct	bell_toll_machine					Aqueduct	Bellway_Aqueduct			bellway_aqueduct
+bench	16.951	8.906	Banco							Aqueduct	Bellway_Aqueduct			bellway_aqueduct
+bench	6.702	4.030	Banco							Song	Bellway_City			bellway_city
+locket	6.700	4.228	Crest Socket Unlocker	Bellway_City	Collectable Item Pickup		Crest Socket Unlocker			Song	Bellway_City			bellway_city
+bellway	-20.763	6.182	Estación de Vía Campana	Bellway_Peak	bell_toll_machine					Peak	Bellway_Peak			bellway_peak
+bench	-20.759	6.084	Banco							Peak	Bellway_Peak			bellway_peak
+tool	-18.914	5.737	Revenge Crystal	Bellway_Peak_02	Collectable Item Pickup		Revenge Crystal	item		Peak	Bellway_Peak_02	1		bellway_peak_02
+bellway	12.876	0.038	Estación de Vía Campana	Bellway_Shadow	bell_toll_machine					Swamp	Bellway_Shadow			bellway_shadow
+bench	12.881	-0.077	Banco							Swamp	Bellway_Shadow			bellway_shadow
+rosary	-10.792	-9.992	Alijo de rosarios							Bonetown	Bone_01b			bone_01b
+bellway	-7.715	-11.195	Estación de Vía Campana	Bone_01c	bell_toll_machine					Bone	Bone_01c			bone_01c
+bench	-7.711	-11.304	Banco							Bone	Bone_01c			bone_01c
+bench	-10.554	-9.554	Banco							Bone	Bone_04			bone_04
+mapper	-9.798	-9.608	Shakra (mapas)							Bone	Bone_04			bone_04
+silkheart	-9.285	-9.255	Corazón de seda			defeatedBellBeast	Silk Heart			Bone	Bone_05	1		bone_05
+flea	-6.491	-8.146	Pulga perdida			SavedFlea_Bone_06			Atrapada entre ramas: córtalas	Bone	Bone_06	need:flea		bone_06
+craftmetal	-3.089	-9.650	Tool Metal	Bone_07	Collectable Item Pickup - Tool Metal		Tool Metal			Bone	Bone_07	need:craftmetal		bone_07
+bench	-5.840	-10.504	Banco							Bone	Bone_10			bone_10
+rosary	-6.093	-10.059	Alijo de rosarios							Bone	Bone_10			bone_10
+rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_Set_Frayed			Bone	Bone_10			bone_10
+spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown	Bone_11b	1		bone_11b
+bench	-1.924	-10.549	Banco							Bone	Bone_12			bone_12
+tool	-1.551	-10.148	Straight Pin	Bone_12	Collectable Item Pickup Pin		Straight Pin	item		Bone	Bone_12	1		bone_12
+misc	-1.850	-10.520	Tool Pouch	Bone_12	Ladybug Craft Pickup		Tool Pouch Pickup			Bone	Bone_12	1		bone_12
+misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Condición: skull king defeated	Bone	Bone_15		skullKingDefeated	bone_15
+tool	-7.166	-10.160	Bone Necklace	Bone_17	Collectable Item Pickup		Bone Necklace	item		Bone	Bone_17	1		bone_17
+locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate	Bone	Bone_18			bone_18
+mapper	3.191	-11.697	Shakra (mapas)							Dock	Bone_East_01			bone_east_01
+rosary	6.261	-9.689	Rosary Set Frayed	Bone_East_04b	Collectable Item Pickup		Rosary_Set_Frayed			Dock	Bone_East_04b			bone_east_04b
+ability	4.637	-10.318	Santuario: Swift Step (carrera)			hasDash		item		Dock	Bone_East_05	1		bone_east_05
+flea	3.474	-9.909	Pulga perdida			SavedFlea_Bone_East_05			Dentro de un barril: rómpelo	Dock	Bone_East_05	need:flea		bone_east_05
+tool	12.424	-10.837	Weighted Anklet	Bone_East_07	Collectable Item Pickup		Weighted Anklet	item	Condición: mort kept weighted anklet	Wilds	Bone_East_07	1	mortKeptWeightedAnklet	bone_east_07
+flea	15.767	-9.439	Pulga perdida			SavedFlea_Bone_East_10_Church			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Wilds	Bone_East_10_Church	need:flea		bone_east_10_church
+bench	13.579	-9.736	Banco							Wilds	Bone_East_10_Room			bone_east_10_room
+spool	4.214	-13.068	Fragmento de carrete	Bone_East_13	Silk Spool		Silk Spool			Dock	Bone_East_13	1		bone_east_13
+relic	17.698	-12.300	Bone Record Bone East 14	Bone_East_14	Collectable Item Pickup (1)		Bone Record Bone_East_14	item		Wilds	Bone_East_14			bone_east_14
+rosary	17.221	-12.850	Rosary Set Small	Bone_East_14	Collectable Item Pickup		Rosary_Set_Small			Wilds	Bone_East_14			bone_east_14
+bellway	8.050	-10.188	Estación de Vía Campana	Bone_East_15	bell_toll_machine					Wilds	Bone_East_15			bone_east_15
+bench	8.054	-10.289	Banco							Wilds	Bone_East_15			bone_east_15
+flea	11.651	-10.696	Pulga perdida			SavedFlea_Bone_East_17b			Está en una jaula: rómpela	Wilds	Bone_East_17b	need:flea		bone_east_17b
+bench	20.826	-9.115	Banco						En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b		room:hasHarpoonDash	bone_east_18b
+misc	19.705	-10.140	Ant Trapper Item	Bone_East_18b	Collectable Item Pickup		Ant Trapper Item		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b		room:hasHarpoonDash	bone_east_18b
+mask	14.465	-11.699	Fragmento de máscara	Bone_East_20	Heart Piece		Heart Piece			Wilds	Bone_East_20	1		bone_east_20
+mapper	13.208	-11.822	Shakra (mapas)	Bone_East_21	Mapper Sit NPC					Wilds	Bone_East_21			bone_east_21
+tool	13.655	-10.509	Curve Claws Upgraded	Bone_East_22	Collectable Item Pickup		Curve Claws Upgraded	item	Condición: mottled child new tool	Wilds	Bone_East_22	1	MottledChildNewTool	bone_east_22
+rosary	16.984	-7.347	Rosary Set Huge White	Bone_East_24	Collectable Item Pickup		Rosary_Set_Huge_White		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_24		room:hasHarpoonDash	bone_east_24
+locket	20.561	-7.771	Crest Socket Unlocker	Bone_East_25	Collectable Item Pickup		Crest Socket Unlocker			Wilds	Bone_East_25			bone_east_25
+bench	20.229	-7.377	Banco						En esta sala se usa Clawline (garfio)	Wilds	Bone_East_26		room:hasHarpoonDash	bone_east_26
+bench	17.612	-7.164	Banco							Wilds	Bone_East_27			bone_east_27
+mask	20.270	-10.252	Fragmento de máscara	Bone_East_LavaChallenge	Heart Piece (1)		Heart Piece			Wilds	Bone_East_LavaChallenge	1		bone_east_lavachallenge
+bench	16.032	-12.372	Banco							Wilds	Bone_East_Umbrella			bone_east_umbrella
+ability	16.156	-12.344	Capa (planear)			hasBrolly		item		Wilds	Bone_East_Umbrella	need:move		bone_east_umbrella
+bench	22.523	-12.790	Banco							Wilds	Bone_East_Weavehome			bone_east_weavehome
+relic	22.730	-13.285	Weaver Record Sprint Challenge	Bone_East_Weavehome	Collectable Item Pickup		Weaver Record Sprint_Challenge	item		Wilds	Bone_East_Weavehome			bone_east_weavehome
+tool	23.971	-12.827	Sprintmaster	Bone_East_Weavehome	Collectable Item Pickup		Sprintmaster	item	Recompensa de un evento o personaje	Wilds	Bone_East_Weavehome	1		bone_east_weavehome
+bench	-12.306	-11.343	Banco							Bonetown	Bonetown			bonetown
+rosary	-13.831	-10.249	Alijo de rosarios							Bonetown	Bonetown			bonetown
+mapper	-11.245	-11.018	Shakra (mapas)							Bonetown	Bonetown			bonetown
+relic	-14.205	-10.378	Weaver Totem Bonetown upper room	Bonetown	Collectable Item Pickup		Weaver Totem Bonetown_upper_room	item		Bonetown	Bonetown			bonetown
+crest	-18.724	-11.726	Emblema del Errante				Wanderer	item		Bonetown	Chapel_Wanderer	1		chapel_wanderer
+memento	20.783	-5.058	Clover Heart	Clover_01	Collectable Item Pickup		Clover Heart	item		Clover	Clover_01			clover_01
+bench	23.900	-4.859	Banco							Clover	Clover_20			clover_20
+map	23.998	-4.865	Clover Map	Clover_20	Collectable Item Pickup	HasCloverMap	Clover Map	item		Clover	Clover_20			clover_20
+spool	4.682	5.332	Fragmento de carrete	Cog_07	Silk Spool		Silk Spool			Cog	Cog_07	1		cog_07
+misc	3.280	5.107	Pristine Core	Cog_07	Collectable Item Pickup		Pristine Core		Supera la arena de combate	Cog	Cog_07			cog_07
+melody	2.602	11.924	Melodía de la Arquitecta			HasMelodyArchitect		item		Cog	Cog_09	need:cradle		cog_09
+shards	1.284	7.490	Shard Pouch	Cog_10	Collectable Item Pickup		Shard Pouch			Cog	Cog_10			cog_10
+bench	2.288	7.491	Banco							Cog	Cog_Bench			cog_bench
+map	2.322	7.842	Cog Map			HasCogMap	Cog Map	item		Cog	Cog_Bench			cog_bench
+bellway	-14.762	-3.777	Estación de Vía Campana	Coral_02	bell_toll_machine					Blasted_Steps	Coral_02			coral_02
+locket	-14.653	-3.209	Crest Socket Unlocker	Coral_02	Collectable Item Pickup (1)		Crest Socket Unlocker			Blasted_Steps	Coral_02			coral_02
+bench	-14.758	-3.887	Banco							Blasted_Steps	Coral_02			coral_02
+rosary	-13.320	-3.874	Rosary Set Frayed	Coral_03	Collectable Item Pickup		Rosary_Set_Frayed			Blasted_Steps	Coral_03			coral_03
+mapper	-11.918	-2.918	Shakra (mapas)							Blasted_Steps	Coral_12			coral_12
+mask	-18.272	-2.761	Fragmento de máscara	Coral_19b	Heart Piece		Heart Piece			Blasted_Steps	Coral_19b	1		coral_19b
+locket	-19.447	0.922	Crest Socket Unlocker	Coral_23	Collectable Item Pickup		Crest Socket Unlocker			Coral_Caves	Coral_23			coral_23
+flea	-14.559	2.314	Pulga perdida			SavedFlea_Coral_24				Coral_Caves	Coral_24	need:flea		coral_24
+tool	-15.025	4.023	Zap Imbuement	Coral_29	Collectable Item Pickup		Zap Imbuement	item	Tras derrotar a zap core enemy	Coral_Caves	Coral_29	1	defeatedZapCoreEnemy	coral_29
+craftmetal	-11.758	-0.649	Tool Metal	Coral_32	Collectable Item Pickup - Tool Metal		Tool Metal			Blasted_Steps	Coral_32	need:craftmetal		coral_32
+tool	-18.243	-0.869	Magnetite Dice	Coral_33	Collectable Item Pickup		Magnetite Dice	item		Blasted_Steps	Coral_33	1		coral_33
+flea	-15.541	1.323	Pulga perdida			SavedFlea_Coral_35			Pulga dormida: despiértala	Blasted_Steps	Coral_35	need:flea		coral_35
+shards	-14.826	0.551	Great Shard	Coral_36	Shell Shard Collectable Item Pickup Instant		Great Shard			Blasted_Steps	Coral_36			coral_36
+memento	-20.525	1.315	Grey Memento				Grey Memento	item		Coral_Caves	Coral_39			coral_39
+mapper	-16.357	1.901	Shakra (mapas)	Coral_40	Mapper Sit NPC					Coral_Caves	Coral_40			coral_40
+misc	-18.028	2.706	Coral Ingredient	Coral_41	Collectable Item Pickup		Coral Ingredient			Coral_Caves	Coral_41			coral_41
+memento	-15.805	-0.863	Memento Garmond				Memento Garmond	item		Blasted_Steps	Coral_43			coral_43
+bench	-9.845	0.612	Banco						Tras derrotar a last judge	Blasted_Steps	Coral_Judge_Arena		defeatedLastJudge	coral_judge_arena
+bench	-19.055	3.777	Banco							Coral_Caves	Coral_Tower_01			coral_tower_01
+tool	-19.809	3.757	Conch Drill	Coral_Tower_01	Collectable Item Pickup Stand		Conch Drill	item		Coral_Caves	Coral_Tower_01	1		coral_tower_01
+memento	-19.781	3.741	Coral Heart	Coral_Tower_01	Collectable Item Pickup Heart		Coral Heart	item		Coral_Caves	Coral_Tower_01			coral_tower_01
+ability	2.796	15.927	Pale Nails			hasSilkBossNeedle	Silk Boss Needle	item		Cradle	Cradle_03_Destroyed	1		cradle_03_destroyed
+mapper	-15.998	-7.918	Shakra (mapas)							Crawl	Crawl_01			crawl_01
+tool	-15.622	-7.477	Dead Mans Purse	Crawl_01	Collectable Item Pickup - Satchel		Dead Mans Purse|Shell Satchel	item		Crawl	Crawl_01	1		crawl_01
+mask	-16.626	-9.693	Fragmento de máscara	Crawl_02	Heart Piece		Heart Piece			Crawl	Crawl_02	1		crawl_02
+rosary	-16.957	-7.382	Rosary Set Frayed	Crawl_02	Collectable Item Pickup		Rosary_Set_Frayed			Crawl	Crawl_02			crawl_02
+ability	-23.310	-8.753	Santuario: Sharpdart			hasSilkCharge	Silk Charge	item		Crawl	Crawl_05	1		crawl_05
+bench	-18.414	-7.635	Banco							Crawl	Crawl_08			crawl_08
+locket	-18.682	-10.291	Crest Socket Unlocker	Crawl_09	Collectable Item Pickup		Crest Socket Unlocker			Crawl	Crawl_09			crawl_09
+bellway	2.640	-10.253	Estación de Vía Campana	Dock_01	bell_toll_machine					Dock	Dock_01			dock_01
+bench	2.644	-10.357	Banco							Dock	Dock_01			dock_01
+shards	6.495	-13.826	Shard Pouch	Dock_02	Collectable Item Pickup		Shard Pouch			Dock	Dock_02			dock_02
+tool	8.331	-12.244	Flintstone	Dock_02b	Collectable Item Pickup		Flintstone	item		Dock	Dock_02b	1		dock_02b
+craftmetal	9.530	-12.529	Tool Metal	Dock_03	Collectable Item Pickup		Tool Metal		Dentro de un cofre · En esta sala se usa Clawline (garfio)	Dock	Dock_03	need:craftmetal	room:hasHarpoonDash	dock_03
+tool	11.985	-12.086	Bell Bind	Dock_03b	Collectable Item Pickup		Bell Bind	item		Wilds	Dock_03b	1		dock_03b
+spool	11.604	-13.066	Fragmento de carrete	Dock_03c	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Dock	Dock_03c	1	room:hasHarpoonDash	dock_03c
+flea	11.051	-12.789	Pulga perdida			SavedFlea_Dock_03d			Pulga dormida: despiértala	Dock	Dock_03d	need:flea		dock_03d
+bench	2.152	-14.234	Banco							Dock	Dock_06_Church			dock_06_church
+mask	1.358	-11.099	Fragmento de máscara	Dock_08	Heart Piece		Heart Piece			Dock	Dock_08	1		dock_08
+bench	3.760	-14.097	Banco							Dock	Dock_10			dock_10
+shards	6.196	-15.749	Great Shard	Dock_11	Collectable Item Pickup		Great Shard			Dock	Dock_11			dock_11
+locket	3.819	-15.467	Crest Socket Unlocker	Dock_13	Collectable Item Pickup		Crest Socket Unlocker			Dock	Dock_13			dock_13
+flea	1.450	-11.764	Pulga perdida			SavedFlea_Dock_16			Pulga dormida: despiértala (en el Acto 3, envuelta en seda negra)	Dock	Dock_16	need:flea		dock_16
+rosary	9.243	-3.490	Rosary Set Frayed	Dust_01	Collectable Item Pickup		Rosary_Set_Frayed			Dust	Dust_01			dust_01
+key	14.150	0.139	Simple Key	Dust_06	Collectable Item SimpleKey	CollectedDustCageKey	Simple Key		No: collected dust cage key	Dust	Dust_06	need:key	!CollectedDustCageKey	dust_06
+shards	14.572	-1.177	Shard Pouch	Dust_06	Collectable Item Pickup		Shard Pouch			Dust	Dust_06			dust_06
+flea	8.356	0.372	Pulga perdida			SavedFlea_Dust_09			Atrapada entre ramas: córtalas	Swamp	Dust_09	need:flea		dust_09
+bellway	9.931	-2.137	Estación de Vía Campana	Dust_10	bell_toll_machine					Dust	Dust_10			dust_10
+mapper	9.777	-2.241	Shakra (mapas)	Dust_10	Mapper Sit NPC					Dust	Dust_10			dust_10
+bench	9.935	-2.238	Banco							Dust	Dust_10			dust_10
+bench	16.416	-2.778	Banco							Dust	Dust_11			dust_11
+flea	15.021	-1.855	Pulga perdida			SavedFlea_Dust_12			Pulga dormida: despiértala	Dust	Dust_12	need:flea		dust_12
+tool	13.281	-3.968	Barbed Wire	Dust_Barb	Collectable Item Pickup		Barbed Wire	item		Dust	Dust_Barb	1		dust_barb
+misc	13.666	-2.262	Pickled Roach Egg	Dust_Chef	Return Pickup	gotPickledRoachEgg	Pickled Roach Egg		Supera la arena de combate	Dust	Dust_Chef			dust_chef
+bench	7.559	-1.177	Banco							Dust Maze	Dust_Maze_09_entrance			dust_maze_09_entrance
+tool	12.521	-1.920	Tack	Dust_Shack	Collectable Item Dustpilo		Tack	item		Dust	Dust_Shack	1		dust_shack
+bench	14.508	-5.335	Banco							Greymoor	Greymoor_02			greymoor_02
+mapper	14.599	-5.317	Shakra (mapas)	Greymoor_02	Mapper Sit NPC					Greymoor	Greymoor_02			greymoor_02
+spool	13.993	-3.138	Fragmento de carrete	Greymoor_02	Silk Spool		Silk Spool			Greymoor	Greymoor_02	1		greymoor_02
+shards	4.877	-4.596	Shard Pouch	Greymoor_05	Collectable Item Pickup		Shard Pouch			Greymoor	Greymoor_05			greymoor_05
+flea	3.639	-3.921	Pulga perdida			SavedFlea_Greymoor_06			Pulga dormida: despiértala	Greymoor	Greymoor_06	need:flea		greymoor_06
+rosary	2.428	-5.847	Alijo de rosarios							Greymoor	Greymoor_07			greymoor_07
+mapper	1.821	-6.898	Shakra (mapas)							Greymoor	Greymoor_08			greymoor_08
+shards	9.347	-4.458	Shard Pouch	Greymoor_12	Collectable Item Pickup		Shard Pouch			Greymoor	Greymoor_12			greymoor_12
+rosary	16.110	-5.127	Rosary Set Frayed	Greymoor_15	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Greymoor_15			greymoor_15
+flea	17.984	-4.614	Pulga perdida			SavedFlea_Greymoor_15b			Dentro de un barril: rómpelo	Greymoor	Greymoor_15b	need:flea		greymoor_15b
+tool	18.071	-3.847	Tri Pin	Greymoor_15b	Collectable Item Pickup (1)		Tri Pin	item		Greymoor	Greymoor_15b	1		greymoor_15b
+rosary	16.562	-4.913	Rosary Set Frayed	Greymoor_15b	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Greymoor_15b			greymoor_15b
+locket	5.367	-6.097	Crest Socket Unlocker	Greymoor_16	Collectable Item Pickup		Crest Socket Unlocker			Greymoor	Greymoor_16			greymoor_16
+crest	1.613	-4.777	Emblema del Segador				Reaper	item		Greymoor	Greymoor_20c	1		greymoor_20c
+relic	10.648	-5.462	Bone Record Greymoor flooded corridor	Greymoor_21	Collectable Item Pickup		Bone Record Greymoor_flooded_corridor	item		Greymoor	Greymoor_21			greymoor_21
+ability	17.318	-2.541	Santuario: Thread Storm			hasThreadSphere	Thread Sphere	item		Greymoor	Greymoor_22	1		greymoor_22
+bench	7.630	-5.067	Banco							Greymoor	Halfway_01			halfway_01
+locket	7.010	-5.016	Crest Socket Unlocker	Halfway_01	Collectable Item Pickup		Crest Socket Unlocker			Greymoor	Halfway_01			halfway_01
+bench	-3.989	7.936	Banco						En esta sala se usa Clawline (garfio)	Song	Hang_01		room:hasHarpoonDash	hang_01
+spool	-1.332	12.461	Fragmento de carrete	Hang_03_top	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Hang	Hang_03_top	1	room:hasHarpoonDash	hang_03_top
+rosary	-0.044	8.781	Rosary Set Huge White	Hang_06_bank	Collectable Item Pickup		Rosary_Set_Huge_White		Dentro de un cofre	Hang	Hang_06_bank			hang_06_bank
+tool	-0.581	8.462	Rosary Cannon	Hang_06_bank	Rosary Cannon Pickup		Rosary Cannon	item		Hang	Hang_06_bank	1		hang_06_bank
+bench	1.217	8.473	Banco							Hang	Hang_06b			hang_06b
+tool	-0.282	10.378	Cogfly				Cogwork Flier	item		Hang	Hang_09	1		hang_09
+relic	0.134	9.486	Psalm Cylinder Hang	Hang_10	Collectable Item Pickup		Psalm Cylinder Hang	item		Hang	Hang_10			hang_10
+relic	-2.481	8.595	Weaver Record Conductor	Hang_12	Collectable Item Pickup		Weaver Record Conductor	item		Hang	Hang_12			hang_12
+melody	-2.539	8.653	Melodía del Director			HasMelodyConductor		item		Hang	Hang_12	need:cradle		hang_12
+rosary	-0.127	8.992	Rosary Set Frayed	Hang_16	Collectable Item Pickup		Rosary_Set_Frayed			Hang	Hang_16			hang_16
+tool	1.580	8.954	Reserve Bind	Hang_17b	Collectable Item Pickup		Reserve Bind	item	Tras derrotar a song chevalier boss	Hang	Hang_17b	1	defeatedSongChevalierBoss	hang_17b
+flea	8.447	6.914	Pulga perdida			SavedFlea_Library_01			Está en una jaula: rómpela	Library	Library_01	need:flea		library_01
+rosary	6.896	7.721	Rosary Set Large	Library_02	Collectable Item Pickup		Rosary_Set_Large		Supera la arena de combate	Library	Library_02			library_02
+paleoil	5.727	6.413	Pale Oil	Library_03	Collectable Item Pickup		Pale_Oil			Library	Library_03	1		library_03
+rosary	9.519	5.189	Alijo de rosarios							Library	Library_04			library_04
+mask	10.046	5.829	Fragmento de máscara	Library_05	Heart Piece		Heart Piece			Library	Library_05	1		library_05
+rosary	11.180	5.652	Alijo de rosarios							Library	Library_06			library_06
+rosary	12.342	6.264	Alijo de rosarios						En esta sala se usa Clawline (garfio)	Library	Library_07		room:hasHarpoonDash	library_07
+bench	10.215	6.387	Banco							Library	Library_08			library_08
+locket	11.532	6.520	Crest Socket Unlocker	Library_08	Collectable Item Pickup		Crest Socket Unlocker			Library	Library_08			library_08
+relic	11.338	6.471	Psalm Cylinder Librarian	Library_08	Collectable Item Pickup Librarian		Psalm Cylinder Librarian	item		Library	Library_08			library_08
+melody	10.272	6.194	Melodía de la Guardiana			HasMelodyLibrarian		item		Library	Library_08	need:cradle		library_08
+flea	11.839	8.468	Pulga perdida			SavedFlea_Library_09			Pulga dormida: despiértala · En esta sala se usa Clawline (garfio)	Library	Library_09	need:flea	room:hasHarpoonDash	library_09
+rosary	9.944	7.416	Rosary Set Large	Library_09	Collectable Item Pickup (1)		Rosary_Set_Large		En esta sala se usa Clawline (garfio)	Library	Library_09		room:hasHarpoonDash	library_09
+relic	10.136	7.014	Psalm Cylinder Library Roof	Library_09	Collectable Item Pickup		Psalm Cylinder Library Roof	item	En esta sala se usa Clawline (garfio)	Library	Library_09		room:hasHarpoonDash	library_09
+bench	11.421	4.035	Banco							Library	Library_10			library_10
+relic	10.014	4.022	Librarian Melody Cylinder	Library_10	Collectable Item Pickup - Melody		Librarian Melody Cylinder	item		Library	Library_10			library_10
+spool	5.964	-0.321	Fragmento de carrete	Library_11b	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Under	Library_11b	1	room:hasHarpoonDash	library_11b
+shards	10.192	1.681	Shard Pouch	Library_12	Collectable Item Pickup		Shard Pouch			Under	Library_12			library_12
+tool	6.725	4.787	Dazzle Bind Upgraded	Library_13	Re-Entry Pickup Upgrade		Dazzle Bind Upgraded	item	Aparece al derrotar al jefe de la sala	Library	Library_13	1		library_13
+misc	7.847	5.188	Trobbio Quill Red	Library_13b	Collectable Item Pickup - Quill Red		Trobbio Quill Red			Library	Library_13b			library_13b
+misc	8.343	4.564	Cog Heart Pieces	Library_16	Collectable Item Pickup		Cog Heart Pieces			Library	Library_16			library_16
+ability	-11.391	-8.374	Santuario: Silkspear			hasNeedleThrow	Silk Spear	item		Bonetown	Mosstown_02	1		mosstown_02
+rosary	-12.330	-8.600	Rosary Set Frayed	Mosstown_02	Collectable Item Pickup		Rosary_Set_Frayed			Bonetown	Mosstown_02			mosstown_02
+bench	-9.859	-8.755	Banco							Bonetown	Mosstown_02c			mosstown_02c
+bench	-8.527	-7.976	Banco							Shellwood	Mosstown_03			mosstown_03
+bench	9.615	-1.234	Banco	Organ_01	Organ Webbed Bench					Swamp	Organ_01			organ_01
+ability	10.031	-0.013	Cross Stitch (puntada cruzada)			hasParry	Parry	item	Aparece al derrotar al jefe de la sala	Swamp	Organ_01	1		organ_01
+spool	-11.828	6.854	Fragmento de carrete	Peak_01	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Peak	Peak_01	1	room:hasHarpoonDash	peak_01
+bench	-13.843	4.803	Banco							Peak	Peak_02			peak_02
+mapper	-13.924	4.832	Shakra (mapas)							Peak	Peak_02			peak_02
+mask	-21.656	6.511	Fragmento de máscara	Peak_04c	Heart Piece		Heart Piece			Peak	Peak_04c	1		peak_04c
+mask	-14.563	10.653	Fragmento de máscara	Peak_06	Heart Piece		Heart Piece			Peak	Peak_06	1		peak_06
+bench	-12.995	8.737	Banco						En esta sala se usa Clawline (garfio)	Peak	Peak_07		room:hasHarpoonDash	peak_07
+ability	-12.437	13.067	Faydown Cloak (doble salto)			hasDoubleJump		item		Peak	Peak_08b	need:move		peak_08b
+bench	-12.595	12.334	Banco							Peak	Peak_12			peak_12
+memento	17.687	-6.088	Crowman Memento	Room_CrowCourt_02	Collectable Item Pickup	PickedUpCrowMemento	Crowman Memento	item	Supera la arena de combate	Greymoor	Room_CrowCourt_02			room_crowcourt_02
+misc	17.434	-5.691	Crawbell	Room_CrowCourt_02	Collectable Item Pickup Crawbell		Crawbell			Greymoor	Room_CrowCourt_02			room_crowcourt_02
+bench	7.455	-14.969	Banco							Dock	Room_Diving_Bell			room_diving_bell
+bench	7.441	-17.894	Banco	Room_Diving_Bell_Abyss	Wake Up Scene					Abyss	Room_Diving_Bell_Abyss			room_diving_bell_abyss
+bench	7.441	-17.894	Banco							Abyss	Room_Diving_Bell_Abyss_Fixed			room_diving_bell_abyss_fixed
+bench	4.518	-12.292	Banco							Dock	Room_Forge			room_forge
+shards	3.632	-12.200	Shard Pouch	Room_Forge	Collectable Item Pickup		Shard Pouch			Dock	Room_Forge			room_forge
+bench	14.002	7.078	Banco							Aqueduct	Room_Huntress			room_huntress
+bench	-19.633	-1.789	Banco							Blasted_Steps	Room_Pinstress			room_pinstress
+ability	-19.494	-1.778	Needle Strike (golpe de aguja)			hasChargeSlash		item		Blasted_Steps	Room_Pinstress	1		room_pinstress
+rosary	15.355	2.957	Rosary Set Frayed	Shadow_02	Collectable Item Pickup		Rosary_Set_Frayed			Swamp	Shadow_02			shadow_02
+bench	20.046	4.188	Banco							Swamp	Shadow_08			shadow_08
+flea	19.024	5.625	Pulga perdida			SavedFlea_Shadow_10			Atrapada entre ramas: córtalas	Swamp	Shadow_10	need:flea		shadow_10
+tool	16.337	3.718	Quick Sling	Shadow_11	Collectable Item Pickup (1)		Quick Sling	item		Swamp	Shadow_11	1		shadow_11
+mask	21.318	3.661	Fragmento de máscara	Shadow_13	Heart Piece		Heart Piece			Swamp	Shadow_13	1		shadow_13
+bench	14.169	5.597	Banco	Shadow_15	Fake Bench Collapser				Tras una pared o suelo rompible	Swamp	Shadow_15			shadow_15
+bench	16.703	6.219	Banco							Swamp	Shadow_18			shadow_18
+misc	12.105	2.104	Wood Witch Item	Shadow_20	Collectable Item Pickup (1)		Wood Witch Item			Swamp	Shadow_20			shadow_20
+locket	10.641	1.699	Crest Socket Unlocker	Shadow_20	Collectable Item Pickup		Crest Socket Unlocker			Swamp	Shadow_20			shadow_20
+mapper	16.358	1.572	Shakra (mapas)	Shadow_23	Mapper Sit NPC					Swamp	Shadow_23			shadow_23
+mapper	24.785	6.411	Shakra (mapas)							Swamp	Shadow_24			shadow_24
+locket	19.507	4.289	Crest Socket Unlocker	Shadow_27	Sack Corpse Pickup		Crest Socket Unlocker		Cuelga de un hilo: golpéalo para que caiga	Swamp	Shadow_27			shadow_27
+flea	17.794	0.076	Pulga perdida			SavedFlea_Shadow_28				Swamp	Shadow_28	need:flea		shadow_28
+misc	16.465	6.257	Snare Soul Swamp Bug	Shadow_Bilehaven_Room	Collectable Item Pickup (1)		Snare Soul Swamp Bug			Swamp	Shadow_Bilehaven_Room			shadow_bilehaven_room
+misc	21.739	-0.707	Broken SilkShot	Shadow_Weavehome	Collectable Item Pickup		Broken SilkShot			Swamp	Shadow_Weavehome			shadow_weavehome
+mapper	-3.450	-6.562	Shakra (mapas)							Shellwood	Shellwood_01			shellwood_01
+rosary	-4.555	-6.304	Rosary Set Frayed	Shellwood_01	Collectable Item Pickup		Rosary_Set_Frayed			Shellwood	Shellwood_01			shellwood_01
+bellway	-4.986	-4.936	Estación de Vía Campana	Shellwood_01b	bell_toll_machine					Shellwood	Shellwood_01b			shellwood_01b
+rosary	-4.816	-4.460	Rosary Set Small	Shellwood_01b	Collectable Item Pickup		Rosary_Set_Small			Shellwood	Shellwood_01b			shellwood_01b
+bench	-4.982	-5.036	Banco							Shellwood	Shellwood_01b			shellwood_01b
+flea	-8.331	-5.710	Pulga perdida			SavedFlea_Shellwood_03			Atrapada entre ramas: córtalas	Shellwood	Shellwood_03	need:flea		shellwood_03
+bellway	-12.663	-6.209	Estación de Vía Campana	Shellwood_08c	bell_toll_machine					Shellwood	Shellwood_08c			shellwood_08c
+bench	-12.660	-6.306	Banco							Shellwood	Shellwood_08c			shellwood_08c
+ability	-7.441	-3.471	Santuario: Cling Grip (agarre a paredes)			hasWalljump		item		Shellwood	Shellwood_10	1		shellwood_10
+memento	-11.678	-0.374	Flower Heart	Shellwood_11b	Collectable Item Pickup		Flower Heart	item		Song_Gate	Shellwood_11b			shellwood_11b
+shards	-3.262	-3.147	Shard Pouch	Shellwood_13	Collectable Item Pickup		Shard Pouch			Shellwood	Shellwood_13			shellwood_13
+mask	-6.047	-4.829	Fragmento de máscara	Shellwood_14	Heart Piece		Heart Piece			Shellwood	Shellwood_14	1		shellwood_14
+mapper	-7.324	-6.316	Shakra (mapas)							Shellwood	Shellwood_16			shellwood_16
+rosary	-6.814	-6.903	Rosary Set Small	Shellwood_25	Collectable Item Pickup (1)		Rosary_Set_Small			Shellwood	Shellwood_25			shellwood_25
+relic	-3.568	-6.889	Weaver Totem Witch	Shellwood_25	Collectable Item Pickup		Weaver Totem Witch	item		Shellwood	Shellwood_25			shellwood_25
+rosary	-8.526	6.191	Rosary Set Frayed	Slab_02	Collectable Item Pickup		Rosary_Set_Frayed		Está en una jaula: rómpela	Slab	Slab_02			slab_02
+shards	-11.394	6.106	Shard Pouch	Slab_04	Collectable Item Pickup		Shard Pouch		Está en una jaula: rómpela	Slab	Slab_04			slab_04
+bench	-10.095	4.810	Banco							Slab	Slab_06			slab_06
+flea	-10.220	5.122	Pulga perdida			SavedFlea_Slab_06			Pulga dormida: despiértala	Slab	Slab_06	need:flea		slab_06
+ability	-8.223	4.335	Rune Rage (furia rúnica)			hasSilkBomb	Silk Bomb	item		Slab	Slab_10b	1		slab_10b
+relic	-7.755	4.108	Weaver Totem Slab Bottom	Slab_12	Collectable Item Pickup		Weaver Totem Slab_Bottom	item		Slab	Slab_12			slab_12
+key	-11.354	7.024	Slab Key A	Slab_14	Collectable Item Pickup (1)		Slab Key A			Slab	Slab_14	need:key		slab_14
+bench	-11.284	8.758	Banco							Slab	Slab_16			slab_16
+bench	-10.490	8.168	Banco							Slab	Slab_16			slab_16
+key	-11.153	8.252	Slab Key B	Slab_16	Collectable Item Pickup		Slab Key B			Slab	Slab_16	need:key		slab_16
+misc	-10.629	8.115	Broodmother Remains			broodMotherEyeCollected	Broodmother Remains		No: tiny brood mother appeared	Slab	Slab_16b		!tinyBroodMotherAppeared	slab_16b
+mask	-9.115	9.048	Fragmento de máscara	Slab_17	Heart Piece		Heart Piece		Está en una jaula: rómpela	Slab	Slab_17	1		slab_17
+rosary	-9.132	7.672	Rosary Set Frayed	Slab_18	Collectable Item Pickup		Rosary_Set_Frayed			Slab	Slab_18			slab_18
+map	-7.969	7.108	Slab Map			HasSlabMap	Slab Map	item		Slab	Slab_20			slab_20
+bench	-8.812	7.016	Banco							Slab	Slab_20			slab_20
+rosary	-11.139	9.684	Rosary Set Frayed	Slab_22	Collectable Item Pickup		Rosary_Set_Frayed			Slab	Slab_22			slab_22
+locket	-8.879	6.102	Crest Socket Unlocker	Slab_Cell_Quiet	Collectable Item Pickup		Crest Socket Unlocker			Slab	Slab_Cell_Quiet			slab_cell_quiet
+bench	-5.420	4.111	Banco							Song	Song_01b			song_01b
+rosary	-3.752	5.711	Rosary Set Large	Song_04	Collectable Item Pickup		Rosary_Set_Large			Song	Song_04			song_04
+rosary	-1.483	4.892	Rosary Set Medium	Song_07	Collectable Item Pickup		Rosary_Set_Medium			Song	Song_07			song_07
+mask	0.254	7.298	Fragmento de máscara	Song_09	Heart Piece		Heart Piece			Song	Song_09	1		song_09
+rosary	0.219	6.720	Rosary Set Medium	Song_09	Collectable Item Pickup		Rosary_Set_Medium			Song	Song_09			song_09
+bench	-2.903	5.413	Banco							Song	Song_10			song_10
+flea	-0.541	7.835	Pulga perdida			SavedFlea_Song_11			Pulga dormida: despiértala	Song	Song_11	need:flea		song_11
+flea	-1.797	6.644	Pulga perdida			SavedFlea_Song_14			Está en una jaula: rómpela	Song	Song_14	need:flea		song_14
+bench	0.687	5.840	Banco							Song	Song_18			song_18
+spool	-7.057	2.164	Fragmento de carrete	Song_19_entrance	Silk Spool		Silk Spool			Song_Gate	Song_19_entrance	1		song_19_entrance
+misc	-3.722	6.892	Cog Heart Pieces	Song_26	Collectable Item Pickup		Cog Heart Pieces			Song	Song_26			song_26
+bench	8.205	7.749	Banco							Song	Song_Enclave			song_enclave
+key	9.238	7.742	Ward Key	Song_Enclave	Collectable Item Pickup	collectedWardKey	Ward Key			Song	Song_Enclave	need:key		song_enclave
+silkheart	2.639	13.058	Corazón de seda			defeatedLaceTower	Silk Heart			Cradle	Song_Tower_01	1		song_tower_01
+bench	22.172	-9.201	Banco							Wilds	Sprintmaster_Cave			sprintmaster_cave
+bench	4.785	13.112	Banco							Cradle	Tube_Hub			tube_hub
+map	3.507	12.962	Cradle Map	Tube_Hub	Collectable Item Pickup	HasCradleMap	Cradle Map	item		Cradle	Tube_Hub			tube_hub
+rosary	-13.351	-13.182	Rosary Set Frayed	Tut_01	Collectable Item Pickup		Rosary_Set_Frayed			Tut	Tut_01			tut_01
+bench	-14.611	-11.944	Banco							Tut	Tut_03			tut_03
+bench	-15.859	-11.850	Banco							Tut	Tut_04			tut_04
+crest	-15.866	-11.842	Emblema del Chamán				Spell	item		Tut	Tut_04	1		tut_04
+melody	-15.856	-11.834	Elegía de lo profundo			hasNeedolinMemoryPowerup		item		Tut	Tut_04	need:elegy		tut_04
+bench	-5.016	-1.200	Banco							Under	Under_01b			under_01b
+shards	-3.363	-0.263	Shard Pouch	Under_03	Collectable Item Pickup		Shard Pouch			Under	Under_03			under_03
+bench	-3.228	2.696	Banco							Song	Under_07b			under_07b
+rosary	-2.598	2.108	Rosary Set Frayed	Under_07c	Collectable Item Pickup		Rosary_Set_Frayed			Under	Under_07c			under_07c
+relic	-1.309	1.846	Psalm Cylinder Ward	Under_08	Collectable Item Pickup (1)		Psalm Cylinder Ward	item		Under	Under_08			under_08
+locket	-1.419	1.301	Crest Socket Unlocker	Under_08	Collectable Item Pickup		Crest Socket Unlocker			Under	Under_08			under_08
+bench	-1.034	1.305	Banco							Under	Under_08			under_08
+spool	1.041	-0.075	Fragmento de carrete	Under_10	Silk Spool		Silk Spool			Under	Under_10	1		under_10
+rosary	1.223	0.575	Rosary Set Frayed	Under_12	Collectable Item Pickup		Rosary_Set_Frayed			Under	Under_12			under_12
+tool	-2.879	-2.091	Screw Attack	Under_14	Collectable Item Pickup		Screw Attack	item		Under	Under_14	1		under_14
+relic	-4.684	-0.101	Bone Record Understore Map Room	Under_16	Collectable Item Pickup		Bone Record Understore_Map_Room	item		Under	Under_16			under_16
+map	-4.779	0.240	Understore Map			HasCitadelUnderstoreMap	Understore Map	item		Under	Under_16			under_16
+bench	3.440	1.202	Banco						En esta sala se usa Clawline (garfio)	Under	Under_17		room:hasHarpoonDash	under_17
+misc	4.101	1.372	Pristine Core	Under_17	Collectable Item Pickup		Pristine Core		En esta sala se usa Clawline (garfio)	Under	Under_17		room:hasHarpoonDash	under_17
+ability	3.254	0.353	Santuario: Clawline (garfio)			hasHarpoonDash		item		Under	Under_18	1		under_18
+shards	3.384	0.702	Shard Pouch	Under_18	Collectable Item Pickup (1)		Shard Pouch		En esta sala se usa Clawline (garfio)	Under	Under_18		room:hasHarpoonDash	under_18
+craftmetal	2.967	-0.136	Tool Metal	Under_19b	Collectable Item Pickup - Tool Metal		Tool Metal			Under	Under_19b	need:craftmetal		under_19b
+crest	3.116	1.549	Emblema del Arquitecto				Toolmaster	item		Under	Under_20	1		under_20
+flea	0.836	-0.404	Pulga perdida			SavedFlea_Under_21			Dentro de un barril: rómpelo	Under	Under_21	need:flea		under_21
+flea	-2.194	-0.623	Pulga perdida			SavedFlea_Under_23			Dentro de un barril: rómpelo	Under	Under_23	need:flea		under_23
+bench	1.400	4.228	Banco							Ward	Ward_01			ward_01
+spool	0.895	2.718	Fragmento de carrete	Ward_01	Silk Spool		Silk Spool			Ward	Ward_01	1		ward_01
+silkheart	-1.228	2.217	Corazón de seda			wardBossDefeated	Silk Heart			Ward	Ward_02	1		ward_02
+relic	-1.227	3.448	Seal Chit Ward Corpse	Ward_02b	Collectable Item Pickup		Seal Chit Ward Corpse	item		Ward	Ward_02b			ward_02b
+tool	3.297	3.236	Quickbind	Ward_03	Collectable Item Pickup		Quickbind	item		Ward	Ward_03	1		ward_03
+relic	3.922	3.887	Seal Chit Silk Siphon	Ward_05	Collectable Item Pickup		Seal Chit Silk Siphon	item		Ward	Ward_05			ward_05
+key	3.719	3.614	Ward Boss Key	Ward_07	Collectable Item Pickup		Ward Boss Key		En esta sala se usa Clawline (garfio)	Ward	Ward_07	need:key	room:hasHarpoonDash	ward_07
+tool	-15.450	-13.620	White Ring	Weave_03	Collectable Item Pickup		White Ring	item	Aparece al derrotar al jefe de la sala	Weavehome	Weave_03	1		weave_03
+mask	-6.732	-12.817	Fragmento de máscara	Weave_05b	Heart Piece		Heart Piece			Weavehome	Weave_05b	1		weave_05b
+bench	-10.565	-13.706	Banco							Weavehome	Weave_07			weave_07
+relic	-8.155	-12.504	Weaver Record Weave 08	Weave_08	Collectable Item Pickup		Weaver Record Weave_08	item		Weavehome	Weave_08			weave_08
+crest	-8.583	-13.970	Mejora del Emblema del Cazador	Weave_10	crest_shrine_break_tube		Hunter_v3	item		Weavehome	Weave_10			weave_10
+melody	-8.372	-13.970	Canto de las sílfides			HasBoundCrestUpgrader		item		Weavehome	Weave_10	1		weave_10
+spool	-11.840	-13.232	Fragmento de carrete	Weave_11	Silk Spool		Silk Spool			Weavehome	Weave_11	1		weave_11
+map	-9.107	-12.453	Weavehome Map			HasWeavehomeMap	Weavehome Map	item		Weavehome	Weave_12			weave_12
+tool	-10.091	-12.869	Silk Snare	Weave_14	Collectable Item Pickup (1)		Silk Snare	item		Weavehome	Weave_14	1		weave_14
+rosary	1.219	-2.122	Rosary Set Medium	Wisp_02	Collectable Item Pickup		Rosary_Set_Medium			Wisp	Wisp_02			wisp_02
+rosary	1.045	-3.832	Rosary Set Frayed	Wisp_03	Collectable Item Pickup		Rosary_Set_Frayed			Greymoor	Wisp_03			wisp_03
+crest	0.820	-4.390	Emblema de la Bruja				Witch	item	Recompensa de un evento o personaje	Greymoor	Wisp_03	1		wisp_03
+bench	4.124	-2.561	Banco							Wisp	Wisp_04			wisp_04
+craftmetal	1.807	-1.116	Tool Metal	Wisp_05	Collectable Item Pickup - Tool Metal		Tool Metal			Wisp	Wisp_05	need:craftmetal		wisp_05
+tool	1.027	-3.535	Pimpillo				Pimpilo	item		Greymoor	Wisp_06	1		wisp_06
+mask	7.475	-1.818	Fragmento de máscara	Wisp_07	Heart Piece		Heart Piece			Wisp	Wisp_07	1		wisp_07
+relic	4.594	-0.869	Bone Record Wisp Top	Wisp_08	Collectable Item Pickup		Bone Record Wisp Top	item		Wisp	Wisp_08			wisp_08
+gate	2.682	16.934	Capa (planear)			hasBrolly			Requiere Capa (planear)	Surface	Abandoned_Town		hasBrolly	abandoned_town
+gate	4.683	-19.086	Needolin			hasNeedolin		visited:Abyss_08	Requiere Needolin	Abyss	Abyss_05		hasNeedolin	abyss_05
+gate	1.719	-20.204	Needolin			hasNeedolin			Requiere Needolin	Abyss	Abyss_12		hasNeedolin	abyss_12
+gate	10.791	-7.890	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_09		hasHarpoonDash	ant_09
+gate	10.875	-8.858	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_19		hasHarpoonDash	ant_19
+gate	23.097	7.963	Needolin			hasNeedolin			Requiere Needolin	Aqueduct	Aqueduct_05		hasNeedolin	aqueduct_05_caravan
+gate	30.647	0.880	Capa (planear)			hasBrolly			Requiere Capa (planear)	Bay_Fort	Bay_Fort_12		hasBrolly	bay_armada
+gate	30.647	0.880	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_12		hasHarpoonDash	bay_armada
+gate	34.950	3.341	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_05		hasHarpoonDash	bay_fort_05
+gate	29.700	2.961	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_06		hasHarpoonDash	bay_fort_06
+gate	39.543	0.970	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_07		hasHarpoonDash	bay_fort_07
+gate	35.641	1.775	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_09		hasHarpoonDash	bay_fort_09
+gate	40.042	3.109	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_10		hasHarpoonDash	bay_fort_10
+gate	35.650	4.592	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_13		hasHarpoonDash	bay_fort_13
+gate	36.081	4.016	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Bay_Fort	Bay_Fort_14		hasHarpoonDash	bay_fort_14
+gate	34.805	1.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_01		hasBrolly	bay_ship_01
+gate	33.266	1.188	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_02		hasBrolly	bay_ship_02
+gate	32.361	1.257	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_03		hasBrolly	bay_ship_03
+gate	34.395	1.072	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_04		hasBrolly	bay_ship_04
+gate	35.145	1.155	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_05		hasBrolly	bay_ship_05
+gate	34.488	1.187	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_06		hasBrolly	bay_ship_06
+gate	34.488	1.187	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Galleon	Bay_Ship_06		hasHarpoonDash	bay_ship_06
+gate	32.763	1.043	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_07		hasBrolly	bay_ship_07
+gate	32.593	0.853	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_08		hasBrolly	bay_ship_08
+gate	36.790	1.830	Capa (planear)			hasBrolly			Requiere Capa (planear)	Galleon	Bay_Ship_09		hasBrolly	bay_ship_09
+gate	16.180	-12.144	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_09		hasHarpoonDash	bone_east_09
+gate	22.013	-12.773	Needolin			hasNeedolin		visited:Bone_East_Weavehome	Requiere Needolin	Wilds	Bone_East_14b		hasNeedolin	bone_east_14b
+gate	19.560	-12.343	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_14b		hasHarpoonDash	bone_east_14b
+gate	20.675	-9.542	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_18b		hasHarpoonDash	bone_east_18b
+gate	15.046	-7.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_24		hasHarpoonDash	bone_east_24
+gate	19.035	-8.278	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Wilds	Bone_East_26		hasHarpoonDash	bone_east_26
+gate	2.719	9.988	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_08		hasHarpoonDash	cog_08
+gate	2.694	8.295	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Cog	Cog_Dancers		hasHarpoonDash	cog_dancers
+gate	-15.956	-3.272	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_02		hasBrolly	coral_02
+gate	-13.464	-2.176	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_03		hasBrolly	coral_03
+gate	-15.466	-2.017	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11		hasBrolly	coral_11
+gate	-17.161	-2.031	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_11b		hasBrolly	coral_11b
+gate	-12.239	-2.446	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_12		hasBrolly	coral_12
+gate	-18.533	-3.581	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_19b		hasBrolly	coral_19b
+gate	-18.313	0.931	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_23		hasBrolly	coral_23
+gate	-13.645	1.990	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_24		hasBrolly	coral_24
+gate	-20.687	0.058	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_25		hasBrolly	coral_25
+gate	-11.888	2.040	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_26		hasBrolly	coral_26
+gate	-17.311	3.590	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_27		hasBrolly	coral_27
+gate	-19.882	4.230	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_28		hasBrolly	coral_28
+gate	-11.589	0.139	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_32		hasBrolly	coral_32
+gate	-18.084	-1.300	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_33		hasBrolly	coral_33
+gate	-19.859	-1.505	Capa (planear)			hasBrolly			Requiere Capa (planear)	Blasted_Steps	Coral_34		hasBrolly	coral_34
+gate	-19.859	-1.505	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Blasted_Steps	Coral_34		hasHarpoonDash	coral_34
+gate	-20.598	1.756	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_39		hasBrolly	coral_39
+gate	-13.646	3.065	Capa (planear)			hasBrolly			Requiere Capa (planear)	Coral_Caves	Coral_44		hasBrolly	coral_44
+gate	-19.895	-8.837	Needolin			hasNeedolin		visited:Crawl_05	Requiere Needolin	Crawl	Crawl_03		hasNeedolin	crawl_03
+gate	10.797	-12.850	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03		hasHarpoonDash	dock_03
+gate	10.771	-13.309	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Dock	Dock_03c		hasHarpoonDash	dock_03c
+gate	17.502	-3.396	Needolin			hasNeedolin			Requiere Needolin	Greymoor	Greymoor_15b		hasNeedolin	greymoor_15b
+gate	-3.790	8.684	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Song	Hang_01		hasHarpoonDash	hang_01
+gate	-2.498	9.601	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_02		hasHarpoonDash	hang_02
+gate	-1.328	10.122	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03		hasHarpoonDash	hang_03
+gate	-1.328	11.264	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_03_top		hasHarpoonDash	hang_03_top
+gate	0.715	10.785	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_08		hasHarpoonDash	hang_08
+gate	-0.283	11.047	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Hang	Hang_13		hasHarpoonDash	hang_13
+gate	12.342	5.401	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_07		hasHarpoonDash	library_07
+gate	11.052	7.691	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Library	Library_09		hasHarpoonDash	library_09
+gate	6.510	0.803	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Library_11b		hasHarpoonDash	library_11b
+gate	-11.426	-8.704	Needolin			hasNeedolin			Requiere Needolin	Bonetown	Mosstown_02		hasNeedolin	mosstown_02
+gate	-12.403	6.146	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_01		hasBrolly	peak_01
+gate	-12.403	6.146	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_01		hasHarpoonDash	peak_01
+gate	-19.720	6.489	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_04		hasHarpoonDash	peak_04
+gate	-19.821	8.323	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05		hasBrolly	peak_05
+gate	-19.821	8.323	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_05		hasHarpoonDash	peak_05
+gate	-19.398	9.760	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_05d		hasBrolly	peak_05d
+gate	-12.180	9.971	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_07		hasBrolly	peak_07
+gate	-12.180	9.971	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Peak	Peak_07		hasHarpoonDash	peak_07
+gate	-16.542	11.374	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08		hasBrolly	peak_08
+gate	-12.513	12.819	Needolin			hasNeedolin			Requiere Needolin	Peak	Peak_08b		hasNeedolin	peak_08b
+gate	-14.305	12.458	Capa (planear)			hasBrolly			Requiere Capa (planear)	Peak	Peak_08b		hasBrolly	peak_08b
+gate	20.443	-0.685	Needolin			hasNeedolin		visited:Shadow_Weavehome	Requiere Needolin	Swamp	Shadow_09		hasNeedolin	shadow_09
+gate	-7.473	-4.481	Needolin			hasNeedolin			Requiere Needolin	Shellwood	Shellwood_10		hasNeedolin	shellwood_10
+gate	-11.653	-12.484	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Tut	Tut_01b		hasNeedolin	tut_01b
+gate	4.213	1.383	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_17		hasHarpoonDash	under_17
+gate	4.146	0.548	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Under	Under_18		hasHarpoonDash	under_18
+gate	4.608	3.662	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ward	Ward_07		hasHarpoonDash	ward_07
+gate	-10.034	-12.437	Needolin			hasNeedolin		visited:Weave_04	Requiere Needolin	Weavehome	Weave_02		hasNeedolin	weave_02
+gate	-9.144	-12.450	Needolin			hasNeedolin		visited:Weave_02	Requiere Needolin	Weavehome	Weave_12		hasNeedolin	weave_12
+gate	-7.121	-9.143	Needolin			bellShrineBoneForest	Ability Needolin		Requiere Needolin	Bone	Bellshrine		hasNeedolin	bellshrine
+gate	13.717	-4.674	Needolin			bellShrineGreymoor	Ability Needolin		Requiere Needolin	Greymoor	Bellshrine_02		hasNeedolin	bellshrine_02
+gate	-10.887	-4.476	Needolin			bellShrineShellwood	Ability Needolin		Requiere Needolin	Shellwood	Bellshrine_03		hasNeedolin	bellshrine_03
+gate	6.593	-11.525	Needolin			bellShrineWilds	Ability Needolin		Requiere Needolin	Dock	Bellshrine_05		hasNeedolin	bellshrine_05
+gate	-1.305	-5.207	Needolin			bellShrineBellhart	Ability Needolin		Requiere Needolin	Belltown	Belltown_Shrine		hasNeedolin	belltown_shrine
+gate	8.656	7.794	Needolin			bellShrineEnclave	Ability Needolin		Requiere Needolin	Song	Bellshrine_Enclave		hasNeedolin	bellshrine_enclave
+gate	14.749	-11.308	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Wilds	Bellway_03		hasWalljump	bellway_03
+gate	7.404	-9.920	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Dock	Bone_East_04		hasWalljump	bone_east_04
+gate	-1.056	-10.986	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_09		hasWalljump	bone_09
+gate	-2.749	-11.210	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_16		hasWalljump	bone_16
+gate	7.660	-7.978	Clawline (garfio)			hasHarpoonDash			Requiere Clawline (garfio)	Ant	Ant_14		hasHarpoonDash	ant_14
+gate	9.113	-8.453	Silk Soar (supersalto)			hasSuperJump			Requiere Silk Soar (supersalto)	Ant	Ant_05c		hasSuperJump	ant_05c
+gate	-6.158	-8.389	Cling Grip (agarre a paredes)			hasWalljump			Requiere Cling Grip (agarre a paredes)	Bone	Bone_18		hasWalljump	bone_18
+gate	-15.893	-0.013	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Blasted_Steps	Coral_42		hasDoubleJump	coral_42
+gate	-10.554	-13.359	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Weavehome	Weave_11		hasDoubleJump	weave_11
+gate	13.422	-3.350	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Dust	Dust_03		hasDoubleJump	dust_03
+gate	1.666	6.907	Faydown Cloak (doble salto)			hasDoubleJump			Requiere Faydown Cloak (doble salto)	Cog	Cog_05		hasDoubleJump	cog_05
+misc	-9.443	-10.065	Rock Roller Item	Bone_01	Rock Roller	rockRollerDefeated_bone01	Rock Roller Item			Bone	Bone_01			bone_01
+misc	-7.967	-9.480	Rock Roller Item	Bone_04	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_04			bone_04
+misc	-6.768	-7.871	Rock Roller Item	Bone_06	Rock Roller	rockRollerDefeated_bone06	Rock Roller Item			Bone	Bone_06			bone_06
+misc	-2.759	-9.332	Rock Roller Item	Bone_07	Rock Roller	rockRollerDefeated_bone07	Rock Roller Item			Bone	Bone_07			bone_07
+misc	-3.830	-5.304	Shell Flower	Shellwood_01	Nectar Pickup		Shell Flower			Shellwood	Shellwood_01			shellwood_01
+misc	-5.446	-5.340	Shell Flower	Shellwood_02	Nectar Pickup		Shell Flower			Shellwood	Shellwood_02			shellwood_02
+misc	-7.917	-4.245	Shell Flower	Shellwood_10	Nectar Pickup		Shell Flower			Shellwood	Shellwood_10			shellwood_10
+misc	-4.439	-4.849	Shell Flower	Shellwood_15	Nectar Pickup		Shell Flower			Shellwood	Shellwood_15			shellwood_15
+misc	-6.191	-3.962	Shell Flower	Shellwood_20	Nectar Pickup		Shell Flower			Shellwood	Shellwood_20			shellwood_20
+misc	-6.408	-2.818	Shell Flower	Shellwood_26	Nectar Pickup		Shell Flower			Shellwood	Shellwood_26			shellwood_26
+misc	6.314	8.742	Mossberry	Arborium_04	moss_berry_fruit		Mossberry			Arborium	Arborium_04			arborium_04
+misc	-12.606	-11.950	Mossberry	Tut_01b	moss_berry_fruit		Mossberry			Tut	Tut_01b			tut_01b
+misc	-14.226	-12.627	Mossberry	Tut_02	moss_berry_fruit		Mossberry			Tut	Tut_02			tut_02
+misc	-13.009	-13.590	Mossberry	Weave_03	moss_berry_fruit		Mossberry			Weavehome	Weave_03			weave_03
+misc	-9.831	-8.881	Mossberry				Mossberry			Bonetown	Bone_05b			bone_05b
+misc	-17.720	-10.963	Mossberry				Mossberry			Bonetown	Bonegrave			bonegrave
+misc	-11.526	-10.607	Mossberry				Mossberry			Bonetown	Bonetown			bonetown
+misc	14.219	-12.618	Beastfly Remains	Bone_East_08_boss_beastfly	Collectable Item Pickup		Beastfly Remains			Wilds	Bone_East_08			bone_east_08
+misc	-15.292	-11.318	Snare Soul Churchkeeper				Snare Soul Churchkeeper			Bonetown	Bonetown			bonetown
+misc	-2.768	-7.712	Snare Soul Bell Hermit				Snare Soul Bell Hermit			Belltown	Belltown_basement_03			belltown_basement_03
+misc	-13.683	-7.884	Save Courier Short				Save Courier Short			Bonetown	Aspid_01			aspid_01
+misc	11.564	-1.803	Save Courier Tall				Save Courier Tall			Dust	Dust_04			dust_04
+misc	-0.903	4.906	Save City Merchant				Save City Merchant			Song	Song_07			song_07
+misc	9.891	8.714	Save City Merchant Bridge				Save City Merchant Bridge			Arborium	Arborium_11			arborium_11
+misc	3.472	3.120	Save Sherma				Save Sherma			Ward	Ward_09			ward_09
+misc	-12.523	10.249	Pinstress Battle				Pinstress Battle			Peak	Peak_07			peak_07
+misc	-15.138	-11.714	Mr Mushroom				Mr Mushroom			Tut	Tut_03			tut_03
+misc	3.396	-3.065	Mr Mushroom				Mr Mushroom			Greymoor	Greymoor_06			greymoor_06
+misc	-11.253	-11.023	Mr Mushroom				Mr Mushroom			Bonetown	Bonetown			bonetown
+misc	21.073	-12.605	Mr Mushroom				Mr Mushroom			Wilds	Bone_East_14b			bone_east_14b
+misc	-12.348	13.031	Mr Mushroom				Mr Mushroom			Peak	Peak_08b			peak_08b
+misc	-8.604	4.506	Mr Mushroom				Mr Mushroom			Slab	Slab_10c			slab_10c
+misc	2.761	20.540	Mr Mushroom				Mr Mushroom			Surface	Cradle_Destroyed_Challenge_01			cradle_destroyed_challenge_01
+misc	6.726	4.829	Tormented Trobbio				Tormented Trobbio			Library	Library_13			library_13
+misc	-18.008	-1.761	Garmond Black Threaded				Garmond Black Threaded			Blasted_Steps	Coral_33			coral_33
+misc	16.277	-2.598	Destroy Thread Cores				Destroy Thread Cores			Dust	Dust_11			dust_11
+misc	22.038	-9.189	Sprintmaster Race				Sprintmaster Race			Wilds	Sprintmaster_Cave			sprintmaster_cave
+misc	24.785	6.410	Shakra Final Quest				Shakra Final Quest			Swamp	Shadow_24			shadow_24
+misc	1.603	8.975	Song Knight				Song Knight			Hang	Hang_17b			hang_17b
+lock	-1.359	-5.977	Belltown House Key			BelltownHouseUnlocked	Belltown House Key			Belltown	Belltown			belltown
+lock	-16.936	-9.298	Simple Key	Crawl_02	aspid_sealed_gate_stone		Simple Key			Crawl	Crawl_02			crawl_02
+lock	7.455	-14.845	Dock Key	Dock_12	Diving Bell Door		Dock Key			Dock	Dock_12			dock_12
+lock	10.847	-3.195	Simple Key			UnlockedDustCage	Simple Key			Dust	Dust_02			dust_02
+lock	-0.188	8.719	Simple Key	Hang_06	bank_door		Simple Key			Hang	Hang_06			hang_06
+lock	5.759	-12.581	Simple Key	Room_Forge	dock_sealed_gate	openedSongGateDocks	Simple Key			Dock	Room_Forge			room_forge
+lock	3.265	1.594	Architect Key	Under_17	Architect Shrine Door		Architect Key			Under	Under_17			under_17
+lock	0.904	4.235	Ward Key	Ward_01	under_lift_large		Ward Key			Ward	Ward_01			ward_01
+lock	-1.382	2.926	Ward Boss Key	Ward_02	lock_machine		Ward Boss Key			Ward	Ward_02			ward_02
+lock	-9.428	4.926	Slab Key B	Slab_03	Slab Lock (4)		Slab Key B			Slab	Slab_03			slab_03
+lock	-9.432	8.150	Slab Key C	Slab_03	Slab Lock (1)		Slab Key C			Slab	Slab_03			slab_03
+lock	-9.273	5.629	Slab Key B	Slab_03	Slab Lock (3)		Slab Key B			Slab	Slab_03			slab_03
+lock	-9.550	6.619	Slab Key B	Slab_03	Slab Lock		Slab Key B			Slab	Slab_03			slab_03
+lock	-9.902	5.451	Slab Key C	Slab_03	Slab Lock (2)		Slab Key C			Slab	Slab_03			slab_03
+lock	-9.967	5.411	Slab Key C	Slab_05	Slab Lock (2)		Slab Key C			Slab	Slab_05			slab_05
+lock	-10.181	6.983	Slab Key A	Slab_14	Slab Lock R		Slab Key A			Slab	Slab_14			slab_14
+lock	-10.211	7.459	Slab Key A	Slab_15	Slab Lock (1)		Slab Key A			Slab	Slab_15			slab_15
+lock	-10.188	8.198	Slab Key B	Slab_16	Slab Lock (2)		Slab Key B			Slab	Slab_16			slab_16
+lock	-8.143	8.191	Slab Key C	Slab_21	Slab Lock		Slab Key C			Slab	Slab_21			slab_21
+lock	-8.675	6.596	Slab Key A	Slab_23	Slab Lock L		Slab Key A			Slab	Slab_23			slab_23
+fish	6.614	-17.222	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Abyss	Abyss_03			abyss_03
+fish	2.858	-7.005	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Abyss	Abyss_09			abyss_09
+fish	14.232	8.564	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_01			aqueduct_01
+fish	18.406	7.222	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_03			aqueduct_03
+fish	13.640	7.125	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_04			aqueduct_04
+fish	20.792	7.219	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_05			aqueduct_05
+fish	24.627	7.205	Reelbugs				Reelbug White Flit	fish:Reelbug White Flit=45=0,Reelbug Redwing=23=0,Reelbug Long Kite=23=0		Aqueduct	Aqueduct_05			aqueduct_05
+fish	19.086	7.915	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=38=0,Reelbug Gourd=23=0,Reelbug Swamp Worm=12=0,Reelbug Goldsack=4=0		Aqueduct	Aqueduct_06			aqueduct_06
+fish	16.494	7.862	Reelbugs				Reelbug Mosquito Spit Larva	fish:Reelbug Mosquito Spit Larva=33=0,Reelbug Gourd=21=0,Reelbug Swamp Worm=13=0,Reelbug Goldsack=8=0		Aqueduct	Aqueduct_08			aqueduct_08
+fish	5.570	9.509	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=35=0,Reelbug Stick Insect=22=0,Reelbug Scuttler=17=0		Arborium	Arborium_05			arborium_05
+fish	4.417	9.692	Reelbugs				Reelbug Cloverleaf	fish:Reelbug Cloverleaf=48=0,Reelbug Dragonfly=24=0		Arborium	Arborium_09			arborium_09
+fish	21.820	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_01			bay_01
+fish	26.711	0.431	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=32=0,Reelbug Prawn Baby=32=0,Reelbug Sea Crab=16=0		Pharloom_Bay	Bay_01			bay_01
+fish	21.884	0.621	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_03			bay_03
+fish	19.198	1.469	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=38=0,Reelbug Prawn Baby=38=0		Pharloom_Bay	Bay_04			bay_04
+fish	16.958	1.430	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Pharloom_Bay	Bay_04			bay_04
+fish	26.920	6.485	Reelbugs				Reelbug Redwing	fish:Reelbug Redwing=40=0,Reelbug Long Kite=32=0,Reelbug White Flit=20=0		Aqueduct	Bay_05			bay_05
+fish	22.943	3.194	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Pharloom_Bay	Bay_06			bay_06
+fish	32.125	0.858	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=22=0,Reelbug Worm=22=0,Reelbug Sea Slug=22=0,Reelbug Blue Jelly=11=2,Reelbug Deep Worm=7=2,Reelbug Kelp Jelly=4=0		Kelp_Forest	Bay_Cave_01			bay_cave_01
+fish	33.360	0.847	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_01			bay_cave_01
+fish	39.603	-1.272	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_02			bay_cave_02
+fish	32.058	-2.481	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_03			bay_cave_03
+fish	36.817	-2.106	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_04			bay_cave_04
+fish	35.030	-0.974	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=21=0,Reelbug Worm=21=0,Reelbug Jelly=21=0,Reelbug Blue Jelly=10=2,Reelbug Kelp Jelly=8=0,Reelbug Deep Worm=6=2		Kelp_Forest	Bay_Cave_05			bay_cave_05
+fish	33.364	-2.451	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_06			bay_cave_06
+fish	40.103	-3.308	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_07			bay_cave_07
+fish	28.908	-2.507	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=20=0,Reelbug Kelp Jelly=20=0,Reelbug Blue Jelly=20=2,Reelbug Worm=10=0,Reelbug Jelly=10=0,Reelbug Deep Worm=10=2		Kelp_Forest	Bay_Cave_08			bay_cave_08
+fish	36.157	-5.649	Reelbugs				Reelbug Deep Fly	fish:Reelbug Deep Fly=36=0,Reelbug Grand Jelly=23=0,Reelbug Deep Worm=14=2		Kelp_Forest	Bay_Cave_10			bay_cave_10
+fish	42.482	-0.421	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=17=0,Reelbug Worm=17=0,Reelbug Kelp Jelly=17=0,Reelbug Blue Jelly=17=2,Reelbug Jelly=14=0,Reelbug Deep Worm=8=2		Kelp_Forest	Bay_Cave_11			bay_cave_11
+fish	37.946	-4.121	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_12			bay_cave_12
+fish	33.979	-2.236	Reelbugs				Reelbug Seahorse	fish:Reelbug Seahorse=19=0,Reelbug Worm=19=0,Reelbug Blue Jelly=19=2,Reelbug Deep Worm=15=2,Reelbug Jelly=9=0,Reelbug Kelp Jelly=8=0		Kelp_Forest	Bay_Cave_Sub			bay_cave_sub
+fish	29.872	0.482	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_01			bay_fort_01
+fish	33.707	0.600	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=40=0,Reelbug Sea Slug=20=0		Bay_Fort	Bay_Fort_02			bay_fort_02
+fish	38.076	0.474	Reelbugs				Reelbug Prawn Baby	fish:Reelbug Prawn Baby=34=0,Reelbug Flit=21=0,Reelbug Sea Slug=10=0		Bay_Fort	Bay_Fort_07			bay_fort_07
+fish	33.899	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=28=2,Reelbug Deep Jelly=24=2,Reelbug Blue Tock=14=2		BlueIsland	Bay_Island			bay_island
+fish	39.578	0.465	Reelbugs				Reelbug Blue Tock	fish:Reelbug Blue Tock=36=2,Reelbug Blue Prawn=18=2,Reelbug Deep Jelly=11=2		BlueIsland	Bay_Island			bay_island
+fish	29.145	0.465	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=33=2,Reelbug Blue Tock=20=2,Reelbug Deep Jelly=13=2		BlueIsland	Bay_Island			bay_island
+fish	34.588	-3.763	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement			bay_island_basement
+fish	29.220	-3.823	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=26=2,Reelbug Blue Tock=13=2,Reelbug Deep Jelly=8=2		BlueIsland	Bay_Island_Basement_03			bay_island_basement_03
+fish	31.131	0.481	Reelbugs				Reelbug Urchin	fish:Reelbug Urchin=32=0,Reelbug Sea Crab=32=0,Reelbug Red Crab=16=0		Undersea	Bay_Island_Clam			bay_island_clam
+fish	33.968	0.452	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=25=0,Reelbug Cucumber=25=0,Reelbug Red Crab=25=0		Undersea	Bay_Island_Pillars			bay_island_pillars
+fish	31.472	0.466	Reelbugs				Reelbug Sea Slug	fish:Reelbug Sea Slug=30=0,Reelbug Urchin=30=0,Reelbug Spindle=15=0		Undersea	Bay_Island_Tavern			bay_island_tavern
+fish	35.406	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=30=0,Reelbug Hermit Point=30=0,Reelbug Hermit Pod=19=0		Undersea	Bay_Island_Test			bay_island_test
+fish	44.734	0.426	Reelbugs				Reelbug Hermit Point	fish:Reelbug Hermit Point=48=0,Reelbug Hermit Pod=24=0,Reelbug Hermit Basic=19=0		Undersea	Bay_Island_Test			bay_island_test
+fish	28.241	0.426	Reelbugs				Reelbug Hermit Basic	fish:Reelbug Hermit Basic=53=0,Reelbug Hermit Point=21=0,Reelbug Hermit Pod=16=0		Undersea	Bay_Island_Test			bay_island_test
+fish	33.247	0.455	Reelbugs				Reelbug Spindle	fish:Reelbug Spindle=28=0,Reelbug Sea Slug=22=0,Reelbug Prawn Baby=22=0		Undersea	Bay_Island_Twins			bay_island_twins
+fish	29.911	0.468	Reelbugs				Reelbug Flit	fish:Reelbug Flit=28=0,Reelbug Cucumber=28=0,Reelbug Prawn Baby=28=0,Reelbug Blue Prawn=4=2		Undersea	Bay_Mansion			bay_mansion
+fish	32.713	-0.260	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=50=2		Undersea	Bay_Mansion_Basement			bay_mansion_basement
+fish	26.373	-5.412	Reelbugs				Reelbug Flit	fish:Reelbug Flit=100=0		Bay_Fort	Bay_Fort_12			bay_open_sea
+fish	32.935	0.313	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=36=2,Reelbug Flit=21=0		Undersea	Bay_Raft			bay_raft
+fish	26.373	-2.289	Reelbugs				Reelbug Blue Prawn	fish:Reelbug Blue Prawn=29=2,Reelbug Red Crab=29=0,Reelbug Flit=6=0		Bay_Fort	Bay_Fort_12			bay_treasure_island
+fish	-5.753	-11.459	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_02			bone_02
+fish	-0.608	-11.516	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Bone	Bone_09			bone_09
+fish	-3.208	-11.417	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=29=1,Reelbug Bone Worm=18=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock=4=1		Bone	Bone_16			bone_16
+fish	3.473	-11.790	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_01			bone_east_01
+fish	9.332	-11.762	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02			bone_east_02
+fish	9.414	-11.770	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_02b			bone_east_02b
+fish	12.772	-12.617	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=14=1,Reelbug Rock=14=1,Reelbug Bone Worm Tiny=11=1,Reelbug Tar Slug=6=1		Wilds	Bone_East_07			bone_east_07
+fish	14.202	-12.673	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_08			bone_east_08
+fish	16.245	-12.943	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_09			bone_east_09
+fish	5.051	-11.738	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=20=1,Reelbug Rock=12=1,Reelbug Bone Basic=8=1,Reelbug Bone Worm=8=1		Dock	Bone_East_12			bone_east_12
+fish	19.339	-12.892	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14			bone_east_14
+fish	17.792	-12.886	Reelbugs				Reelbug Bone Urchin	fish:Reelbug Bone Urchin=24=1,Reelbug Shardswimmer=24=1,Reelbug Rock=5=1,Reelbug Bone Worm Tiny=1=1		Wilds	Bone_East_14b			bone_east_14b
+fish	22.115	-12.886	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=1,Reelbug Bone Urchin=1=1,Reelbug Rock=1=1,Reelbug Shardswimmer=1=1		Wilds	Bone_East_14b			bone_east_14b
+fish	20.361	-14.823	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Wilds	Bone_East_LavaChallenge			bone_east_lavachallenge
+fish	-17.574	-11.649	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=1=0,Reelbug Moss=1=0,Reelbug Dragonfly=1=0		Bonetown	Bonegrave			bonegrave
+fish	-16.912	-9.762	Reelbugs				Reelbug Bone Worm Tiny	fish:Reelbug Bone Worm Tiny=30=0,Reelbug Moss=22=0,Reelbug Dragonfly=11=0		Crawl	Crawl_02			crawl_02
+fish	7.814	-13.859	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02			dock_02
+fish	8.931	-13.913	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_02b			dock_02b
+fish	10.991	-13.899	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_03c			dock_03c
+fish	10.936	-13.789	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_03d			dock_03d
+fish	3.249	-14.297	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=26=1,Reelbug Rock=21=1,Reelbug Rock Glow=13=1		Dock	Dock_04			dock_04
+fish	4.122	-11.318	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_05			dock_05
+fish	2.052	-11.397	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_08			dock_08
+fish	5.394	-13.979	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Dock	Dock_09			dock_09
+fish	5.241	-15.845	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_11			dock_11
+fish	7.742	-15.035	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_12			dock_12
+fish	3.994	-15.493	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_13			dock_13
+fish	4.560	-14.975	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=29=1,Reelbug Rock Glow=29=1,Reelbug Rock=14=1		Dock	Dock_15			dock_15
+fish	1.373	-12.099	Reelbugs				Reelbug Bone Worm	fish:Reelbug Bone Worm=22=1,Reelbug Bone Worm Tiny=22=1,Reelbug Bone Basic=11=1,Reelbug Rock=8=1		Dock	Dock_16			dock_16
+fish	10.741	-3.563	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_02			dust_02
+fish	11.471	-2.652	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_04			dust_04
+fish	9.401	-1.391	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_05			dust_05
+fish	14.308	-2.559	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Dust	Dust_06			dust_06
+fish	8.591	0.290	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Dust_09			dust_09
+fish	10.265	-2.405	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=36=0,Reelbug Mucklip=29=0,Reelbug Scuttler=4=0		Dust	Dust_10			dust_10
+fish	15.128	-2.653	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_11			dust_11
+fish	12.980	-4.020	Reelbugs				Reelbug Mucklip	fish:Reelbug Mucklip=30=0,Reelbug Swamp Worm=18=0,Reelbug Scuttler=6=0		Dust	Dust_Barb			dust_barb
+fish	6.888	-5.120	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_03			greymoor_03
+fish	2.873	-6.668	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_08			greymoor_08
+fish	10.047	-4.645	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_12			greymoor_12
+fish	10.285	-5.104	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_13			greymoor_13
+fish	15.694	-5.433	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_15			greymoor_15
+fish	17.288	-5.392	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Redleaf=21=0,Reelbug Greyrag=21=0		Greymoor	Greymoor_15b			greymoor_15b
+fish	4.229	-6.851	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=1=0,Reelbug Scuttler=1=0,Reelbug Greyrag=1=0,Reelbug Chunky=1=0		Greymoor	Greymoor_16			greymoor_16
+fish	10.144	-5.504	Reelbugs				Reelbug Greyrag	fish:Reelbug Greyrag=33=0,Reelbug Redleaf=27=0,Reelbug Scuttler=7=0,Reelbug Chunky=3=0		Greymoor	Greymoor_21			greymoor_21
+fish	8.870	-3.980	Reelbugs				Reelbug Redleaf	fish:Reelbug Redleaf=29=0,Reelbug Greyrag=29=0,Reelbug Scuttler=9=0		Greymoor	Greymoor_24			greymoor_24
+fish	-2.234	9.562	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_02			hang_02
+fish	-1.307	9.305	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_03			hang_03
+fish	0.043	10.237	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_09			hang_09
+fish	-0.572	9.991	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=1=0,Reelbug Angel=1=0		Hang	Hang_09			hang_09
+fish	-0.443	9.324	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=29=0,Reelbug Angel=9=0		Hang	Hang_10			hang_10
+fish	0.114	10.831	Reelbugs				Reelbug Gold Spindle	fish:Reelbug Gold Spindle=30=0,Reelbug Angel=24=0		Hang	Hang_13			hang_13
+fish	-14.759	4.731	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=45=0,Reelbug Iceflake=9=0		Peak	Peak_02			peak_02
+fish	-18.726	6.324	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_04			peak_04
+fish	-17.518	7.162	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05c			peak_05c
+fish	-15.281	8.432	Reelbugs				Reelbug Iceflake	fish:Reelbug Iceflake=39=0,Reelbug Iceshard=12=0,Reelbug Grand Iceflake=10=0		Peak	Peak_05e			peak_05e
+fish	-15.983	7.847	Reelbugs				Reelbug Iceshard	fish:Reelbug Iceshard=35=0,Reelbug Iceflake=22=0		Peak	Peak_05e			peak_05e
+fish	-14.540	6.953	Reelbugs				Reelbug Grand Iceflake	fish:Reelbug Grand Iceflake=42=0,Reelbug Iceflake=21=0,Reelbug Iceshard=21=0		Peak	Peak_06			peak_06
+fish	18.180	-5.252	Reelbugs				Reelbug Chunky	fish:Reelbug Chunky=42=0,Reelbug Greyrag=21=0		Greymoor	Room_CrowCourt_02			room_crowcourt_02
+fish	5.870	-12.752	Reelbugs				Reelbug Tar Slug	fish:Reelbug Tar Slug=1=1,Reelbug Rock=1=1,Reelbug Rock Glow=1=1		Dock	Room_Forge			room_forge
+fish	15.221	3.992	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_01			shadow_01
+fish	15.084	0.603	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_02			shadow_02
+fish	16.491	0.422	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_03			shadow_03
+fish	12.060	-0.161	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04			shadow_04
+fish	12.839	0.755	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_04b			shadow_04b
+fish	15.563	-1.382	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_05			shadow_05
+fish	20.784	4.100	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_08			shadow_08
+fish	19.538	-0.801	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_09			shadow_09
+fish	20.651	5.017	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_10			shadow_10
+fish	16.393	2.336	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_11			shadow_11
+fish	19.117	6.199	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_12			shadow_12
+fish	18.486	2.995	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=62=0		Swamp	Shadow_13			shadow_13
+fish	14.295	4.883	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_15			shadow_15
+fish	16.789	4.811	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_16			shadow_16
+fish	16.606	6.157	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_18			shadow_18
+fish	21.924	5.171	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Goldsack=14=0		Swamp	Shadow_19			shadow_19
+fish	13.739	1.416	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_20			shadow_20
+fish	16.832	0.988	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_21			shadow_21
+fish	12.707	2.445	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Goldsack=1=0		Swamp	Shadow_22			shadow_22
+fish	24.835	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=28=0,Reelbug Redwing=11=0		Swamp	Shadow_24			shadow_24
+fish	23.338	6.325	Reelbugs				Reelbug Long Kite	fish:Reelbug Long Kite=35=0,Reelbug Redwing=35=0		Swamp	Shadow_24			shadow_24
+fish	19.229	4.166	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=1=0,Reelbug Swamp Worm=1=0,Reelbug Muckbaby=1=0		Swamp	Shadow_27			shadow_27
+fish	17.701	4.166	Reelbugs				Reelbug Muckbaby	fish:Reelbug Muckbaby=26=0,Reelbug Swamp Worm=22=0,Reelbug Mosquito Larva=13=0		Swamp	Shadow_27			shadow_27
+fish	18.239	-0.285	Reelbugs				Reelbug Mosquito Larva	fish:Reelbug Mosquito Larva=36=0,Reelbug Swamp Worm=18=0,Reelbug Mucklip=11=0,Reelbug Goldsack=2=0		Swamp	Shadow_28			shadow_28
+fish	23.172	-1.046	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=36=0,Reelbug Sea Slug=23=0,Reelbug Prawn Baby=23=0		Swamp	Shadow_Weavehome			shadow_weavehome
+fish	21.548	-1.044	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=34=0,Reelbug Mosquito Larva=28=0,Reelbug Swamp Worm=17=0		Swamp	Shadow_Weavehome			shadow_weavehome
+fish	-4.389	-6.661	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_01			shellwood_01
+fish	-6.012	-6.551	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_02			shellwood_02
+fish	-10.227	-6.462	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_04b			shellwood_04b
+fish	-8.573	-3.907	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_11			shellwood_11
+fish	-4.052	-4.235	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_13			shellwood_13
+fish	-7.808	-5.028	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_14			shellwood_14
+fish	-7.750	-6.451	Reelbugs				Reelbug Pondskater	fish:Reelbug Pondskater=37=0,Reelbug Kite=19=0,Reelbug Scuttler=7=0,Reelbug Stick Insect=7=0		Shellwood	Shellwood_16			shellwood_16
+fish	-5.017	-3.731	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_18			shellwood_18
+fish	-10.109	-4.687	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_19			shellwood_19
+fish	-6.102	-4.431	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_20			shellwood_20
+fish	-4.520	-7.150	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=34=0,Reelbug Pondskater=34=0,Reelbug Scuttler=17=0		Shellwood	Shellwood_25			shellwood_25
+fish	-6.423	-2.618	Reelbugs				Reelbug Stick Insect	fish:Reelbug Stick Insect=29=0,Reelbug Kite=29=0,Reelbug Scuttler=9=0		Shellwood	Shellwood_26			shellwood_26
+fish	-9.726	4.141	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_03			slab_03
+fish	-10.495	4.055	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_07			slab_07
+fish	-8.966	3.848	Reelbugs				Reelbug Coralnut	fish:Reelbug Coralnut=40=0,Reelbug Scuttler=20=0		Slab	Slab_12			slab_12
+fish	23.593	-9.310	Reelbugs				Reelbug Sail	fish:Reelbug Sail=56=0,Reelbug Redwing=28=0		Wilds	Sprintmaster_Cave			sprintmaster_cave
+fish	-15.867	-13.344	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=32=0,Reelbug Moss=19=0,Reelbug Bone Worm Tiny=10=0		Tut	Tut_02			tut_02
+fish	2.746	-0.548	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_13			under_13
+fish	3.900	0.272	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=1=1,Reelbug Cauldron Bug=1=1		Under	Under_18			under_18
+fish	4.284	-0.547	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19			under_19
+fish	4.509	-0.195	Reelbugs				Reelbug Shardswimmer	fish:Reelbug Shardswimmer=13=1,Reelbug Cauldron Bug=13=1		Under	Under_19b			under_19b
+fish	-14.962	-14.023	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_03			weave_03
+fish	-5.705	-13.312	Reelbugs				Reelbug Rock	fish:Reelbug Rock=23=1,Reelbug Bone Worm=14=1,Reelbug Bone Worm Tiny=14=1,Reelbug Rock Glow=5=1		Weavehome	Weave_05b			weave_05b
+fish	-10.786	-13.794	Reelbugs				Reelbug Servitor	fish:Reelbug Servitor=45=0,Reelbug Dragonfly=36=0		Weavehome	Weave_07			weave_07
+fish	-7.600	-13.316	Reelbugs				Reelbug Bone Basic	fish:Reelbug Bone Basic=11=1,Reelbug Bone Worm=11=1,Reelbug Bone Worm Tiny=11=1,Reelbug Bone Urchin=11=1,Reelbug Tar Slug=11=1,Reelbug Rock=11=1,Reelbug Rock Glow=11=1		Weavehome	Weave_08			weave_08
+fish	-11.831	-13.420	Reelbugs				Reelbug Dragonfly	fish:Reelbug Dragonfly=28=0,Reelbug Moss=17=0,Reelbug Scuttler=14=0,Reelbug Bone Worm Tiny=8=0		Weavehome	Weave_11			weave_11
+fish	1.349	-2.540	Reelbugs				Reelbug Wispcroak	fish:Reelbug Wispcroak=43=0,Reelbug Scuttler=35=0,Reelbug Redleaf=9=0		Wisp	Wisp_02			wisp_02
+fish	7.527	-2.169	Reelbugs				Reelbug Swamp Worm	fish:Reelbug Swamp Worm=29=0,Reelbug Mucklip=24=0,Reelbug Scuttler=3=0		Wisp	Wisp_07			wisp_07

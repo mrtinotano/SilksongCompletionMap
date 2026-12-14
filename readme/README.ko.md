@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Hollow Knight: Silksong 인터랙티브 지도, 100% 공략 가이드, 게임 내 모드.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ko"><img src="../web/img/og.png" width="860" alt="Silksong 100% 지도 + DLC 비탄의 바다 — 수집품 인터랙티브 가이드"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=ko"><img src="../web/img/og.png" width="860" alt="Silksong 107% 지도 + DLC 비탄의 바다 — 수집품 인터랙티브 가이드"></a>
 </p>
 
 ## 주요 기능
@@ -73,6 +73,7 @@
 - **F8**: 보이는 마커에 대한 진단을 `Player.log`에 기록합니다. 버그를 신고할 때만 필요합니다.
 - **F9**: 현재 지역에서 아직 부족한 것과 얻는 방법을 보여 주는 패널을 엽니다. 다시 누르면 닫힙니다. 그 아래에는 진행 중인 소원이 팁과 보상과 함께 표시되며, 진행 중에는 필요한 아이템도 지도에 표시됩니다.
 - **F10**: 아직 발견하지 않은 방에서 부족한 것도 표시합니다(보통은 방이 지도에 나타나야 표시됩니다). 이미 가진 것은 절대 표시되지 않습니다. 게임을 시작할 때마다 꺼집니다.
+- **F11**: 게임 달성률에 포함되는 것(Sea of Sorrow 포함 107%)과 그것을 얻는 데 필요한 것(벼룩, 금속, 열쇠 등)만 표시합니다. 끄면 F9 패널이 나머지를 표시합니다. 지도의 점선이 지금 얻을 수 있는 가장 가까운 것으로 안내합니다.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

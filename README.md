@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>Hollow Knight: Silksong interactive map, 100% completion guide and in-game mod.</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=en"><img src="web/img/og.png" width="860" alt="Silksong 100% Map + Sea of Sorrow DLC — Interactive Collectibles Guide"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=en"><img src="web/img/og.png" width="860" alt="Silksong 107% Map + Sea of Sorrow DLC — Interactive Collectibles Guide"></a>
 </p>
 
 ## Highlights
@@ -73,6 +73,7 @@ What you already have hides on its own: the mod reads your save (room flags, fle
 - **F8**: write a diagnostic to `Player.log` with the markers currently visible. Only useful when reporting a bug.
 - **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it. Below it, the wishes you have in progress, with a tip and their reward; the items they ask for also show on the map while they are in progress.
 - **F10**: also show what you lack in rooms you have not discovered yet (normally an item appears once its room is on your map). What you already have never shows. It turns off every time you start the game.
+- **F11**: show only what counts for the game's completion % (107% with Sea of Sorrow) or is needed to get it (fleas, craftmetal, keys...). Without it, the F9 panel tags the rest. A dotted line on the map leads you to the nearest of those you can already get.
 
 <p align="center">
   <img src="web/img/mod/map.jpg" width="49%" alt="F6"> <img src="web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@ Regenerate the data:
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

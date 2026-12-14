@@ -1,9 +1,9 @@
 <!-- Written by tools/readme.py: edit there, not here. -->
 <p align="center">
-  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 100% Map + Sea of Sorrow DLC">
+  <img src="../web/icon.svg" width="96" height="96" alt="Silksong 107% Map + Sea of Sorrow DLC">
 </p>
 
-<h1 align="center">Silksong 100% Map + Sea of Sorrow DLC</h1>
+<h1 align="center">Silksong 107% Map + Sea of Sorrow DLC</h1>
 
 <p align="center">
   <b>空洞騎士：絲之歌 互動地圖、100% 完成指南與遊戲內模組。</b><br>
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=zh_tw"><img src="../web/img/og.png" width="860" alt="絲之歌 100% 地圖 + DLC 悲慟之海 — 收集品互動指南"></a>
+  <a href="https://mrtinotano.github.io/SilksongCompletionMap/web/?lang=zh_tw"><img src="../web/img/og.png" width="860" alt="絲之歌 107% 地圖 + DLC 悲慟之海 — 收集品互動指南"></a>
 </p>
 
 ## 主要功能
@@ -73,6 +73,7 @@
 - **F8**: 將目前可見標記的診斷資訊寫入 `Player.log`。僅在回報錯誤時有用。
 - **F9**: 開啟面板，列出你所在區域還缺的東西及取得方法。再按一次即可關閉。 下方列出進行中的願望，附提示和獎勵；進行中時，所需物品也會顯示在地圖上。
 - **F10**: 同時顯示尚未發現的房間裡缺的東西（通常房間出現在地圖上後才顯示）。已擁有的東西永遠不會顯示。每次啟動遊戲都會關閉。
+- **F11**：只顯示計入遊戲完成度的內容（含 Sea of Sorrow 為 107%）以及獲得它們所需的東西（跳蚤、金屬、鑰匙等）。關閉時，F9 面板會標出其餘內容。 地圖上的虛線會帶你前往目前已能獲得的最近一個。
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">
@@ -106,7 +107,7 @@
 ```powershell
 pip install UnityPy TypeTreeGeneratorAPI Pillow cryptography
 cd tools
-python index_assets.py; python extract.py; python mapx.py
+python index_assets.py; python extract.py; python mapx.py; python lockscan.py; python fishing.py; python transitions.py; python special_links.py
 python build_data.py .; python shops.py .; python quests.py .
 python mapimg.py; python icons.py; python i18n.py .; python ogimage.py; python readme.py
 ```

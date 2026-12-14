@@ -1,4 +1,4 @@
-ES	pending	Silksong 100% — pendiente en {x} ({n})  [F9 cierra]
+ES	pending	Silksong 107% — pendiente en {x} ({n})  [F9 cierra]
 ES	cability	Habilidades
 ES	cbellway	Vía Campana
 ES	cbench	Bancos
@@ -1757,6 +1757,10 @@ ES	wishes	Deseos en curso ({n})
 ES	f10on	F10: mostrando también salas que aún no has descubierto (activado)
 ES	f10off	F10: mostrar también salas que aún no has descubierto (desactivado)
 ES	kofi	¿Te gusta este mod? Apóyame: ko-fi.com/adriamartin
+ES	no107	no cuenta para el %
+ES	only107on	F11: solo lo que cuenta para el 107% (activado)
+ES	only107off	F11: solo lo que cuenta para el 107% (desactivado)
+ES	next	Siguiente: {x} (a {n} salas)
 ES	lure1	Señuelo de lava
 ES	lure2	Señuelo de saviavida
 ES	rb:Reelbug Angel	Éngel
@@ -1819,7 +1823,7 @@ ES	rb:Reelbug Urchin	Erizo salino
 ES	rb:Reelbug White Flit	Flur
 ES	rb:Reelbug Wispcroak	Uglig
 ES	rb:Reelbug Worm	Lidra
-EN	pending	Silksong 100% — missing in {x} ({n})  [F9 closes]
+EN	pending	Silksong 107% — missing in {x} ({n})  [F9 closes]
 EN	cability	Abilities
 EN	cbellway	Bellway
 EN	cbench	Benches
@@ -3578,6 +3582,10 @@ EN	wishes	Wishes in progress ({n})
 EN	f10on	F10: also showing rooms you have not discovered yet (on)
 EN	f10off	F10: also show rooms you have not discovered yet (off)
 EN	kofi	Do you like this mod? Support me: ko-fi.com/adriamartin
+EN	no107	does not count for the %
+EN	only107on	F11: only what counts for 107% (on)
+EN	only107off	F11: only what counts for 107% (off)
+EN	next	Next: {x} ({n} rooms away)
 EN	lure1	Lava Lure
 EN	lure2	Lifeblood Lure
 EN	rb:Reelbug Angel	Engel
@@ -3640,7 +3648,7 @@ EN	rb:Reelbug Urchin	Salt Urchin
 EN	rb:Reelbug White Flit	Fleur
 EN	rb:Reelbug Wispcroak	Ooglig
 EN	rb:Reelbug Worm	Lydra
-FR	pending	Silksong 100 % — manquant dans {x} ({n})  [F9 ferme]
+FR	pending	Silksong 107 % — manquant dans {x} ({n})  [F9 ferme]
 FR	cability	Capacités
 FR	cbellway	Clochevoies
 FR	cbench	Bancs
@@ -5399,6 +5407,10 @@ FR	wishes	Vœux en cours ({n})
 FR	f10on	F10 : affiche aussi les salles pas encore découvertes (activé)
 FR	f10off	F10 : afficher aussi les salles pas encore découvertes (désactivé)
 FR	kofi	Ce mod vous plaît ? Soutenez-moi : ko-fi.com/adriamartin
+FR	no107	ne compte pas pour le %
+FR	only107on	F11 : seulement ce qui compte pour 107 % (activé)
+FR	only107off	F11 : seulement ce qui compte pour 107 % (désactivé)
+FR	next	Suivant : {x} (à {n} salles)
 FR	lure1	Appât de Lave
 FR	lure2	Appât de Sang-de-vie
 FR	rb:Reelbug Angel	Enge
@@ -5461,7 +5473,7 @@ FR	rb:Reelbug Urchin	Iréchon de Sel
 FR	rb:Reelbug White Flit	Fleur
 FR	rb:Reelbug Wispcroak	Oglo
 FR	rb:Reelbug Worm	Lydre
-DE	pending	Silksong 100 % — fehlt in {x} ({n})  [F9 schließt]
+DE	pending	Silksong 107 % — fehlt in {x} ({n})  [F9 schließt]
 DE	cability	Fähigkeiten
 DE	cbellway	Glockenweg
 DE	cbench	Bänke
@@ -7220,6 +7232,10 @@ DE	wishes	Laufende Wünsche ({n})
 DE	f10on	F10: zeigt auch noch nicht entdeckte Räume (an)
 DE	f10off	F10: auch noch nicht entdeckte Räume zeigen (aus)
 DE	kofi	Gefällt dir dieser Mod? Unterstütze mich: ko-fi.com/adriamartin
+DE	no107	zählt nicht für die %
+DE	only107on	F11: nur was für 107 % zählt (an)
+DE	only107off	F11: nur was für 107 % zählt (aus)
+DE	next	Nächstes: {x} ({n} Räume entfernt)
 DE	lure1	Lava-Köder
 DE	lure2	Lebensblut-Köder
 DE	rb:Reelbug Angel	Kerimbu
@@ -7282,7 +7298,7 @@ DE	rb:Reelbug Urchin	Salzrundling
 DE	rb:Reelbug White Flit	Fleur
 DE	rb:Reelbug Wispcroak	Oggelick
 DE	rb:Reelbug Worm	Lydra
-IT	pending	Silksong 100% — mancanti in {x} ({n})  [F9 chiude]
+IT	pending	Silksong 107% — mancanti in {x} ({n})  [F9 chiude]
 IT	cability	Abilità
 IT	cbellway	Viacampana
 IT	cbench	Panchine
@@ -9041,6 +9057,10 @@ IT	wishes	Desideri in corso ({n})
 IT	f10on	F10: mostra anche le stanze non ancora scoperte (attivo)
 IT	f10off	F10: mostra anche le stanze non ancora scoperte (disattivo)
 IT	kofi	Ti piace questa mod? Sostienimi: ko-fi.com/adriamartin
+IT	no107	non conta per la %
+IT	only107on	F11: solo ciò che conta per il 107% (attivo)
+IT	only107off	F11: solo ciò che conta per il 107% (disattivo)
+IT	next	Prossimo: {x} (a {n} stanze)
 IT	lure1	Esca lavica
 IT	lure2	Esca di sangue vitale
 IT	rb:Reelbug Angel	Angelide
@@ -9103,7 +9123,7 @@ IT	rb:Reelbug Urchin	Ricciosale
 IT	rb:Reelbug White Flit	Fleur
 IT	rb:Reelbug Wispcroak	Melmana
 IT	rb:Reelbug Worm	Lidra
-PT	pending	Silksong 100% — faltando em {x} ({n})  [F9 fecha]
+PT	pending	Silksong 107% — faltando em {x} ({n})  [F9 fecha]
 PT	cability	Habilidades
 PT	cbellway	Via Campanária
 PT	cbench	Bancos
@@ -10862,6 +10882,10 @@ PT	wishes	Desejos em andamento ({n})
 PT	f10on	F10: mostrando também salas ainda não descobertas (ligado)
 PT	f10off	F10: mostrar também salas ainda não descobertas (desligado)
 PT	kofi	Gostou deste mod? Apoie-me: ko-fi.com/adriamartin
+PT	no107	não conta para a %
+PT	only107on	F11: só o que conta para 107% (ligado)
+PT	only107off	F11: só o que conta para 107% (desligado)
+PT	next	Próximo: {x} (a {n} salas)
 PT	lure1	Isca de Lava
 PT	lure2	Isca de Sangue Vital
 PT	rb:Reelbug Angel	Anjim
@@ -10924,7 +10948,7 @@ PT	rb:Reelbug Urchin	Salriço
 PT	rb:Reelbug White Flit	Florim
 PT	rb:Reelbug Wispcroak	Saporrubro
 PT	rb:Reelbug Worm	Lidra
-RU	pending	Silksong 100% — не собрано: {x} ({n})  [F9 закрыть]
+RU	pending	Silksong 107% — не собрано: {x} ({n})  [F9 закрыть]
 RU	cability	Способности
 RU	cbellway	Звонкий путь
 RU	cbench	Скамейки
@@ -12683,6 +12707,10 @@ RU	wishes	Желания в процессе ({n})
 RU	f10on	F10: показываются и ещё не открытые комнаты (вкл.)
 RU	f10off	F10: показывать и ещё не открытые комнаты (выкл.)
 RU	kofi	Нравится мод? Поддержите меня: ko-fi.com/adriamartin
+RU	no107	не идёт в %
+RU	only107on	F11: только то, что идёт в 107% (вкл.)
+RU	only107off	F11: только то, что идёт в 107% (выкл.)
+RU	next	Следующее: {x} (через {n} комн.)
 RU	lure1	Лавовая приманка
 RU	lure2	Живокровная приманка
 RU	rb:Reelbug Angel	Энгел
@@ -12745,7 +12773,7 @@ RU	rb:Reelbug Urchin	Соляной ёж
 RU	rb:Reelbug White Flit	Флёр
 RU	rb:Reelbug Wispcroak	Углиг
 RU	rb:Reelbug Worm	Лидра
-JA	pending	Silksong 100% — {x} の未入手 ({n})  [F9 で閉じる]
+JA	pending	Silksong 107% — {x} の未入手 ({n})  [F9 で閉じる]
 JA	cability	能力
 JA	cbellway	鐘の道
 JA	cbench	ベンチ
@@ -14504,6 +14532,10 @@ JA	wishes	進行中の願い（{n}）
 JA	f10on	F10：未発見の部屋も表示中（オン）
 JA	f10off	F10：未発見の部屋も表示（オフ）
 JA	kofi	このModが気に入りましたか？応援はこちら：ko-fi.com/adriamartin
+JA	no107	%に含まれない
+JA	only107on	F11: 107%に含まれるものだけ（オン）
+JA	only107off	F11: 107%に含まれるものだけ（オフ）
+JA	next	次: {x}（{n}部屋先）
 JA	lure1	溶岩のルアー
 JA	lure2	生命の血のルアー
 JA	rb:Reelbug Angel	エンゲル
@@ -14566,7 +14598,7 @@ JA	rb:Reelbug Urchin	シオウニ
 JA	rb:Reelbug White Flit	フリュアー
 JA	rb:Reelbug Wispcroak	ウーグリグ
 JA	rb:Reelbug Worm	ライドラ
-KO	pending	Silksong 100% — {x} 미획득 ({n})  [F9 닫기]
+KO	pending	Silksong 107% — {x} 미획득 ({n})  [F9 닫기]
 KO	cability	능력
 KO	cbellway	종의 길
 KO	cbench	벤치
@@ -16325,6 +16357,10 @@ KO	wishes	진행 중인 소원 ({n})
 KO	f10on	F10: 아직 발견하지 않은 방도 표시 중 (켜짐)
 KO	f10off	F10: 아직 발견하지 않은 방도 표시 (꺼짐)
 KO	kofi	이 모드가 마음에 드시나요? 후원하기: ko-fi.com/adriamartin
+KO	no107	%에 포함되지 않음
+KO	only107on	F11: 107%에 포함되는 것만 (켜짐)
+KO	only107off	F11: 107%에 포함되는 것만 (꺼짐)
+KO	next	다음: {x} ({n}개 방 거리)
 KO	lure1	용암 미끼
 KO	lure2	생명혈 미끼
 KO	rb:Reelbug Angel	천사고기
@@ -16387,7 +16423,7 @@ KO	rb:Reelbug Urchin	소금 성게
 KO	rb:Reelbug White Flit	흰꽃날개
 KO	rb:Reelbug Wispcroak	독개굴충
 KO	rb:Reelbug Worm	벌레드라
-ZH	pending	Silksong 100% — {x} 未收集 ({n})  [F9 关闭]
+ZH	pending	Silksong 107% — {x} 未收集 ({n})  [F9 关闭]
 ZH	cability	能力
 ZH	cbellway	钟道
 ZH	cbench	长椅
@@ -18146,6 +18182,10 @@ ZH	wishes	进行中的愿望（{n}）
 ZH	f10on	F10：同时显示尚未发现的房间（开）
 ZH	f10off	F10：同时显示尚未发现的房间（关）
 ZH	kofi	喜欢这个模组吗？支持我：ko-fi.com/adriamartin
+ZH	no107	不计入%
+ZH	only107on	F11：仅显示计入107%的内容（开）
+ZH	only107off	F11：仅显示计入107%的内容（关）
+ZH	next	下一个：{x}（相隔 {n} 个房间）
 ZH	lure1	熔岩饵
 ZH	lure2	蓝血饵
 ZH	rb:Reelbug Angel	天使鳍
@@ -18208,7 +18248,7 @@ ZH	rb:Reelbug Urchin	盐海胆
 ZH	rb:Reelbug White Flit	芙蕾
 ZH	rb:Reelbug Wispcroak	乌格利
 ZH	rb:Reelbug Worm	莉德拉
-ZH_TW	pending	Silksong 100% — {x} 未收集 ({n})  [F9 關閉]
+ZH_TW	pending	Silksong 107% — {x} 未收集 ({n})  [F9 關閉]
 ZH_TW	cability	能力
 ZH_TW	cbellway	鐘道
 ZH_TW	cbench	長椅
@@ -19967,6 +20007,10 @@ ZH_TW	wishes	進行中的願望（{n}）
 ZH_TW	f10on	F10：同時顯示尚未發現的房間（開）
 ZH_TW	f10off	F10：同時顯示尚未發現的房間（關）
 ZH_TW	kofi	喜歡這個模組嗎？支持我：ko-fi.com/adriamartin
+ZH_TW	no107	不計入%
+ZH_TW	only107on	F11：僅顯示計入107%的內容（開）
+ZH_TW	only107off	F11：僅顯示計入107%的內容（關）
+ZH_TW	next	下一個：{x}（相隔 {n} 個房間）
 ZH_TW	lure1	熔岩餌
 ZH_TW	lure2	藍血餌
 ZH_TW	rb:Reelbug Angel	天使鰭
