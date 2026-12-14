@@ -73,7 +73,6 @@ def readable(cond):
 
 rooms = {}
 for name, v in gmap.items():
-    if v["path"][1] == "Cog" and name.startswith("Hang"): v["path"][1] = "Hang"  # the DLC patch moved High Halls into the Cog folder
     if isinstance(v["b"], list) and v["b"][2] > 0.05: rooms[name] = {"area": v["path"][1], "b": v["b"]}
     else:
         # no map sprite (shrines, small rooms): estimate from scene size; median map scale is 1/60.5 units, centred pivot

@@ -11,7 +11,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.1")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 100% Map + Sea of Sorrow DLC", "1.6.2")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -210,12 +210,6 @@ public class Silksong100Map : BaseUnityPlugin
 
     void Build()
     {
-        // The Sea of Sorrow patch left the High Halls rooms (Hang_*) in Cogwork Core's map folder: the High Halls quick map
-        // came out empty and the compass showed Hornet in Cogwork Core. Put them back where they were.
-        Transform cog = map.transform.Find("Cog"), hang = map.transform.Find("Hang");
-        if (cog != null && hang != null)
-            for (int i = cog.childCount - 1; i >= 0; i--)
-                if (cog.GetChild(i).name.StartsWith("Hang_")) cog.GetChild(i).SetParent(hang, true);
         // Use the room sprites' layer/sorting so the map camera renders our markers on top of them.
         SpriteRenderer roomSr = map.GetComponentInChildren<SpriteRenderer>(true);
         root = new GameObject("Silksong100Map Markers");

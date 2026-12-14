@@ -1826,7 +1826,7 @@
 "req": [],
 "hint": [],
 "nk": "Bay/BAY_LINECASTER_NAME",
-"img": null
+"img": "Linecaster"
 },
 {
 "id": "bay_mansion_interior:Reelbug Board Groups",
@@ -1848,7 +1848,7 @@
 "reward"
 ],
 "nk": "Bay/INV_NAME_MEMENTO_REELBUG",
-"img": null
+"img": "Reelbug Memento"
 },
 {
 "id": "bay_mansion_interior_top:RestBench",
