@@ -14,7 +14,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.1")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.2")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -325,7 +325,12 @@ public class Silksong100Map : BaseUnityPlugin
             try
             {
                 var last = pd.QuestCompletionData.GetData(w.steps[w.steps.Length - 1]);
-                if (last.IsCompleted || last.WasEverCompleted) continue;
+                if (last.IsCompleted || last.WasEverCompleted)
+                {
+                    // the Druid buys the other 4 mossberries after his wish: all 7 give Druid's Eyes
+                    if (w.steps[w.steps.Length - 1] == "Mossberry Collection 1" && !Owned("Mosscreep Tool 2")) activeItems.UnionWith(w.items);
+                    continue;
+                }
                 foreach (string s in w.steps)
                     if (pd.QuestCompletionData.GetData(s).IsAccepted) { active.Add(w); activeItems.UnionWith(w.items); break; }
             }
@@ -443,6 +448,7 @@ public class Silksong100Map : BaseUnityPlugin
             return true;
         }
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
+        if (it.cat == "misc" && it.icon == "Mossberry" && string.IsNullOrEmpty(it.keyId)) return AknidBerriesTaken();
         // Loddie's Tool Pouch saves no flag of its own: won his first pin challenge, or more pouches than the shops and Nuu's wish gave
         if (it.cat == "misc" && it.icon == "Tool Pouch Pickup")
         {
@@ -462,6 +468,30 @@ public class Silksong100Map : BaseUnityPlugin
         SavedItem s;  // "A|B": the spot gives A or B depending on the game mode
         foreach (string n in it.icon.Split('|')) if (savedItems.TryGetValue(n, out s) && ItemOwned(s)) return true;
         return false;
+    }
+
+    // Mossberries carried by Aknids save no flag of their own (one sets mosstownAspidBerryCollected): count them.
+    // Picked = held + 3 handed in for the wish + sold to the Druid afterwards; minus the ground ones picked = Aknid ones picked.
+    // Only all-or-nothing: which Aknid is still carrying one cannot be told.
+    bool AknidBerriesTaken()
+    {
+        PlayerData pd = PlayerData.instance;
+        if (pd == null) return false;
+        int picked, unknown = 0;
+        try
+        {
+            var wish = pd.QuestCompletionData.GetData("Mossberry Collection 1");
+            picked = pd.Collectables.GetData("Mossberry").Amount + (wish.IsCompleted || wish.WasEverCompleted ? 3 : 0) + pd.GetInt("druidMossBerriesSold");
+        }
+        catch { return false; }
+        foreach (Item b in items)
+        {
+            if (b.cat != "misc" || b.icon != "Mossberry") continue;
+            if (!string.IsNullOrEmpty(b.keyId)) { if (Collected(b)) picked--; }
+            else if (!string.IsNullOrEmpty(b.pd) && PdBool(b.pd)) picked--;
+            else unknown++;
+        }
+        return picked >= unknown;
     }
 
     // Only unhides the % the save holds: recounting a save that is not loaded gives wrong numbers (100% showed as 37%).

@@ -1566,7 +1566,7 @@ ES	qh0	Se acepta en el Muro de deseos de Valle Óseo o hablando con Mooshka. Las
 ES	q1	Aceite de maestro alfilero
 ES	qh1	Lo pide Plinney en Campanilla tras la primera mejora de aguja. Vale cualquier Aceite pálido: hay en el mapa y también lo dan Mergwin y el festival de Pulgatopía. · Recompensa: Aguja afilada
 ES	q2	Recolección de bayas
-ES	qh2	Habla con Druida en Hogar Musgoso. Hay musgobayas en Gruta Musgosa (2), Hogar Musgoso, Valle Óseo, Cementerio Óseo, Nido de Tejedora Atla y Memorium; bastan 3. · Recompensa: Ojo del druida
+ES	qh2	Habla con Druida en Hogar Musgoso. Hay musgobayas en Gruta Musgosa (2), Hogar Musgoso, Valle Óseo, Cementerio Óseo, Nido de Tejedora Atla y Memorium; 3 cumplen el deseo y las 7 dan los Ojos del druida. · Recompensa: Ojo del druida
 ES	q3	Prendas peregrinas
 ES	qh3	Tras vencer a Bestia Campana. Las sueltan los enemigos peregrinos; el mejor sitio es Hogar Musgoso. Los de las emboscadas no las sueltan. · Recompensa: Collar de rosarios
 ES	q4	Pedernajos volátiles
@@ -3391,7 +3391,7 @@ EN	qh0	Accepted at the Bone Bottom Wishwall or by talking to Mooshka. The fleas 
 EN	q1	Pinmaster’s Oil
 EN	qh1	Asked by Plinney in Bellhart after the first needle upgrade. Any Pale Oil works: some are on the map, and Mergwin and the Fleatopia festival also give one. · Reward: Needle Sharpened
 EN	q2	Berry Picking
-EN	qh2	Talk to the Druid in Mosshome. Mossberries grow in Moss Grotto (2), Mosshome, Bone Bottom, Bonegrave, Weavenest Atla and Memorium; 3 are enough. · Reward: Druid’s Eye
+EN	qh2	Talk to the Druid in Mosshome. Mossberries grow in Moss Grotto (2), Mosshome, Bone Bottom, Bonegrave, Weavenest Atla and Memorium; 3 complete the wish, all 7 give Druid’s Eyes. · Reward: Druid’s Eye
 EN	q3	Garb of the Pilgrims
 EN	qh3	After defeating the Bell Beast. Dropped by pilgrim enemies; Mosshome is the best place. Enemies in gauntlets don't drop them. · Reward: Rosary Necklace
 EN	q4	Volatile Flintbeetles
@@ -5216,7 +5216,7 @@ FR	qh0	Se prend au Mur à souhaits de Gouffre d’os ou en parlant à Mooshka. L
 FR	q1	Huile du maître aiguiseur
 FR	qh1	Demandé par Plinney à Clochelle après la première amélioration de l'aiguille. N'importe quelle Huile Pâle convient : il y en a sur la carte, et Mergwin et le festival de Pucetopie en donnent aussi. · Récompense: Aiguille aiguisée
 FR	q2	Cueillette de baies verdissantes
-FR	qh2	Parle au Druide à Verdoison. Les baies de mousse poussent à Grotte Verdoyante (2), Verdoison, Gouffre d’os, L’Ossuaire, Tisse-nid d’Atla et Mémorium ; 3 suffisent. · Récompense: Œil druidique
+FR	qh2	Parle au Druide à Verdoison. Les baies de mousse poussent à Grotte Verdoyante (2), Verdoison, Gouffre d’os, L’Ossuaire, Tisse-nid d’Atla et Mémorium ; 3 accomplissent le vœu, les 7 donnent les Yeux druidiques. · Récompense: Œil druidique
 FR	q3	Vêtements de pèlerin
 FR	qh3	Après avoir vaincu la Bête des Cloches. Lâchés par les ennemis pèlerins ; le meilleur endroit est Verdoison. Les ennemis des embuscades n'en lâchent pas. · Récompense: Collier de perles
 FR	q4	Scaralex explosif
@@ -7041,7 +7041,7 @@ DE	qh0	Annahme am Wunschwand in Knochengrund oder im Gespräch mit Mooshka. Die 
 DE	q1	Öl des Nadelmeisters
 DE	qh1	Auftrag von Plinney in Glockenherz nach der ersten Nadelverbesserung. Jedes Bleiches Öl reicht: einige liegen auf der Karte, und Mergwin sowie das Fest von Flohtopia geben auch eins. · Belohnung: Nähnadel geschärft
 DE	q2	Beerenernte
-DE	qh2	Sprich mit dem Moosdruide in Moosheim. Moosbeeren wachsen in Moosgrotte (2), Moosheim, Knochengrund, Knochengrab, Webnest Atla und Memorium; 3 reichen. · Belohnung: Druidenauge
+DE	qh2	Sprich mit dem Moosdruide in Moosheim. Moosbeeren wachsen in Moosgrotte (2), Moosheim, Knochengrund, Knochengrab, Webnest Atla und Memorium; 3 erfüllen den Wunsch, alle 7 geben die Druidenaugen. · Belohnung: Druidenauge
 DE	q3	Gewand der Pilger
 DE	qh3	Nach dem Sieg über das Glockenbestie. Pilgergegner lassen sie fallen; am besten in Moosheim. Gegner aus Hinterhalten lassen keine fallen. · Belohnung: Rosenkranz
 DE	q4	Volatile Feuersteinkäfer
@@ -8866,7 +8866,7 @@ IT	qh0	Si accetta presso Albo dei desideri di Bossopiano o parlando con Mooshka.
 IT	q1	L’olio del Mastro Spillaio
 IT	qh1	Lo chiede Plinney a Cuorcampana dopo il primo potenziamento dell'ago. Va bene qualsiasi Olio pallido: alcuni sono sulla mappa, e ne danno uno anche Mergwin e il festival di Salteria. · Ricompensa: Ago affilato
 IT	q2	Raccolta di bacche
-IT	qh2	Parla con Druido a Borgomuschio. Le muschiobacche crescono a Grottamuschio (2), Borgomuschio, Bossopiano, Ossario, Tessinido Atla e Memorium; ne bastano 3. · Ricompensa: Occhio di druido
+IT	qh2	Parla con Druido a Borgomuschio. Le muschiobacche crescono a Grottamuschio (2), Borgomuschio, Bossopiano, Ossario, Tessinido Atla e Memorium; 3 completano il desiderio, tutte e 7 danno gli Occhi di druido. · Ricompensa: Occhio di druido
 IT	q3	Indumenti dei pellegrini
 IT	qh3	Dopo aver sconfitto Bestia Campana. Li lasciano i nemici pellegrini; il posto migliore è Borgomuschio. I nemici delle imboscate non li lasciano. · Ricompensa: Collana di grani
 IT	q4	Coleoselci volatili
@@ -10691,7 +10691,7 @@ PT	qh0	Aceito no Painel de Desejos de Vale dos Ossos ou falando com Mooshka. As 
 PT	q1	Óleo do Mestre Alfineteiro
 PT	qh1	Pedido por Plinney em Campânula após a primeira melhoria da agulha. Qualquer Óleo Pálido serve: há alguns no mapa, e Mergwin e o festival de Pulgatopia também dão um. · Recompensa: Agulha Afiada
 PT	q2	Coleta de Frutinhas
-PT	qh2	Fale com Druida em Musgália. As musgobagas crescem em Gruta Musgosa (2), Musgália, Vale dos Ossos, Necrósseo, Ninho de Tecelã Atla e Memorium; bastam 3. · Recompensa: Olho do Druida
+PT	qh2	Fale com Druida em Musgália. As musgobagas crescem em Gruta Musgosa (2), Musgália, Vale dos Ossos, Necrósseo, Ninho de Tecelã Atla e Memorium; 3 cumprem o desejo e as 7 dão os Olhos do Druida. · Recompensa: Olho do Druida
 PT	q3	Traje dos Peregrinos
 PT	qh3	Após derrotar Besta dos Sinos. Inimigos peregrinos os derrubam; o melhor lugar é Musgália. Inimigos de emboscadas não os derrubam. · Recompensa: Colar de Rosários
 PT	q4	Escaralígneos Voláteis
@@ -12516,7 +12516,7 @@ RU	qh0	Берётся у «Стена желаний» (Костяная Низ�
 RU	q1	Масло булавника
 RU	qh1	Просит персонаж «Плинни» в локации Звонвилль после первого улучшения иглы. Подойдёт любой предмет «Бледное масло»: они есть на карте, а ещё их дают «Мергвин» и фестиваль в локации Блошетопия. · Награда: Игла заточена
 RU	q2	Сбор ягод
-RU	qh2	Поговори с персонажем «друид» в локации Мохоум. Мохоягоды растут в локациях Мшистый грот (2), Мохоум, Костяная Низина, Костяной погост, Ткачедом Атла и Мемориум; хватит 3. · Награда: Око друида
+RU	qh2	Поговори с персонажем «друид» в локации Мохоум. Мохоягоды растут в локациях Мшистый грот (2), Мохоум, Костяная Низина, Костяной погост, Ткачедом Атла и Мемориум; 3 выполняют желание, все 7 дают Очи друида. · Награда: Око друида
 RU	q3	Одеяние пилигримов
 RU	qh3	После победы над боссом «Колокольный зверь». Выпадают из врагов-паломников; лучшее место — Мохоум. Враги из засад их не роняют. · Награда: Чётки-ожерелье
 RU	q4	Взрывоопасные кремнежуки
@@ -14341,7 +14341,7 @@ JA	qh0	骨溜まりの麓の願いの壁か、ムーシュカに話しかけて�
 JA	q1	ピン鍛冶の油
 JA	qh1	最初の針強化の後、ベルハートのプリンネイが依頼する。蒼白の油はどれでもよい。マップ上にあるほか、マーグウィンとノミの楽園の祭りでももらえる。 · 報酬: 針が研ぎ澄まされた
 JA	q2	果実の採集
-JA	qh2	苔の里の苔のドルイドに話しかける。コケベリーは苔の洞穴（2個）、苔の里、骨溜まりの麓、骨の墓所、紡ぎの巣アトラ、記憶庫にある。3個あれば足りる。 · 報酬: ドルイドの眼
+JA	qh2	苔の里の苔のドルイドに話しかける。コケベリーは苔の洞穴（2個）、苔の里、骨溜まりの麓、骨の墓所、紡ぎの巣アトラ、記憶庫にある。3個で願いは達成、7個すべてでドルイドの複眼がもらえる。 · 報酬: ドルイドの眼
 JA	q3	巡礼者の衣
 JA	qh3	鐘脈の獣を倒した後。巡礼者の敵が落とす。苔の里が最適。待ち伏せ戦の敵は落とさない。 · 報酬: ロザリーの首飾り
 JA	q4	ヒウチムシ
@@ -16166,7 +16166,7 @@ KO	qh0	뼈의 바닥의 소원의 벽에서 받거나 무슈카에게 말을 걸
 KO	q1	핀 장인의 기름
 KO	qh1	첫 바늘 강화 후 종의 심장부의 플리니이(가) 부탁한다. 창백 기름은(는) 아무거나 된다: 지도에 있고, 머그윈와(과) 벼룩의 낙원 축제에서도 하나씩 준다. · 보상: 바늘 연마함
 KO	q2	베리 따기
-KO	qh2	이끼 집의 드루이드에게 말을 건다. 이끼열매는 이끼 동굴(2개), 이끼 집, 뼈의 바닥, 뼈의 무덤, 방직둥지 아틀라, 보존실에 있다. 3개면 충분하다. · 보상: 드루이드의 눈
+KO	qh2	이끼 집의 드루이드에게 말을 건다. 이끼열매는 이끼 동굴(2개), 이끼 집, 뼈의 바닥, 뼈의 무덤, 방직둥지 아틀라, 보존실에 있다. 3개로 소원을 이루고, 7개 모두 주면 드루이드의 눈을 받는다. · 보상: 드루이드의 눈
 KO	q3	순례자의 의복
 KO	qh3	종 야수을(를) 처치한 후. 순례자 적이 떨어뜨린다. 이끼 집이(가) 가장 좋다. 매복전의 적은 떨어뜨리지 않는다. · 보상: 묵주 목걸이
 KO	q4	폭발하는 부싯딱정벌레
@@ -17991,7 +17991,7 @@ ZH	qh0	在骸底镇的祈愿墙接取，或与穆什卡交谈接取。跳蚤在�
 ZH	q1	针匠秘油
 ZH	qh1	第一次强化织针后，由钟心镇的普林尼委托。任何苍白油都可以：地图上有，梅尔格温和蚤托邦的节庆也会给一个。 · 奖励: 已打磨织针
 ZH	q2	莓果采集
-ZH	qh2	与苔栖乡的苔藓德鲁伊交谈。苔莓长在苔藓洞穴（2个）、苔栖乡、骸底镇、骸冢、阿特拉织巢和忆廊；3个就够。 · 奖励: 德鲁伊之眼
+ZH	qh2	与苔栖乡的苔藓德鲁伊交谈。苔莓长在苔藓洞穴（2个）、苔栖乡、骸底镇、骸冢、阿特拉织巢和忆廊；3个即可完成愿望，7个全部交给他可得德鲁伊双瞳。 · 奖励: 德鲁伊之眼
 ZH	q3	朝圣者的衣装
 ZH	qh3	击败钟道兽后。由朝圣者敌人掉落；苔栖乡最适合。伏击战中的敌人不会掉落。 · 奖励: 念珠项链
 ZH	q4	爆燃燧甲虫
@@ -19816,7 +19816,7 @@ ZH_TW	qh0	在骸底鎮的祈願牆接取，或與穆什卡交談接取。跳蚤�
 ZH_TW	q1	針匠祕油
 ZH_TW	qh1	第一次強化織針後，由鐘心鎮的普林尼委託。任何蒼白油都可以：地圖上有，梅爾格溫和蚤托邦的節慶也會給一個。 · 獎勵: 已打磨織針
 ZH_TW	q2	苔蘚漿果採集
-ZH_TW	qh2	與苔棲鄉的苔蘚德魯伊交談。苔莓長在苔蘚洞窟（2個）、苔棲鄉、骸底鎮、骸骨墓地、阿特拉織巢和銘錄館；3個就夠。 · 獎勵: 德魯伊之眼
+ZH_TW	qh2	與苔棲鄉的苔蘚德魯伊交談。苔莓長在苔蘚洞窟（2個）、苔棲鄉、骸底鎮、骸骨墓地、阿特拉織巢和銘錄館；3個即可完成願望，7個全部交給他可得德魯伊雙瞳。 · 獎勵: 德魯伊之眼
 ZH_TW	q3	朝聖者的衣裝
 ZH_TW	qh3	擊敗鐘道獸後。由朝聖者敵人掉落；苔棲鄉最適合。伏擊戰中的敵人不會掉落。 · 獎勵: 念珠項鍊
 ZH_TW	q4	爆燃燧甲蟲

@@ -13,7 +13,7 @@
 {"scene": "tut_01b", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [87.8, 93.8]},
 {"scene": "tut_02", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [138.1, 53.1]},
 {"scene": "weave_03", "go": "moss_berry_fruit", "item": "Mossberry", "pos": [164.1, 30.5]},
-{"scene": "bone_05b", "go": "Aspid Collector (5)", "item": "Mossberry", "pos": [60.2, 25.1], "nokey": true},
+{"scene": "bone_05b", "go": "Aspid Collector (5)", "item": "Mossberry", "pos": [60.2, 25.1], "nokey": true, "pd": "mosstownAspidBerryCollected"},
 {"scene": "bonegrave", "go": "Aspid Collector (4)", "item": "Mossberry", "pos": [252.6, 42.3], "nokey": true},
 {"scene": "bonetown", "go": "Aspid Collector (3)", "item": "Mossberry", "pos": [282.3, 49.3], "nokey": true},
 {"scene": "bone_east_08", "keyscene": "Bone_East_08_boss_beastfly", "go": "Collectable Item Pickup", "item": "Beastfly Remains", "pos": [80.9, 7.1]},
