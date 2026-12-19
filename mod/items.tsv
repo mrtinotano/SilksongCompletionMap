@@ -218,7 +218,7 @@ tool	11.985	-12.086	Bell Bind	Dock_03b	Collectable Item Pickup		Bell Bind	item		
 spool	11.604	-13.066	Fragmento de carrete	Dock_03c	Silk Spool		Silk Spool		En esta sala se usa Clawline (garfio)	Dock	Dock_03c	1	room:hasHarpoonDash	dock_03c
 flea	11.051	-12.789	Pulga perdida			SavedFlea_Dock_03d			Pulga dormida: despiértala	Dock	Dock_03d	need:flea		dock_03d
 bench	2.152	-14.234	Banco							Dock	Dock_06_Church			dock_06_church
-mask	1.358	-11.099	Fragmento de máscara	Dock_08	Heart Piece		Heart Piece			Dock	Dock_08	1		dock_08
+mask	1.358	-11.099	Fragmento de máscara	Dock_08	Heart Piece		Heart Piece			Dock	Dock_08	1	hasWalljump	dock_08
 bench	3.760	-14.097	Banco							Dock	Dock_10			dock_10
 shards	6.196	-15.749	Great Shard	Dock_11	Collectable Item Pickup		Great Shard			Dock	Dock_11			dock_11
 locket	3.819	-15.467	Crest Socket Unlocker	Dock_13	Collectable Item Pickup		Crest Socket Unlocker			Dock	Dock_13			dock_13

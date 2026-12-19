@@ -14,7 +14,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.2")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.3")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item

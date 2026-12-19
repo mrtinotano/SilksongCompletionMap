@@ -45,6 +45,8 @@ CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c":
          # Seafarer: its shell is in Bay_02's chapel until the pirate captain steals it (Bay_01_Boss); you bind it back in the fort.
          # (The Hatchery Rock shrine, Bay_Treasure_Island, is its upgrade: that rock has no room on the game map.)
          "bay_fort_08": ("Seafarer", "Emblema del Navegante")}
+# Abilities a pickup needs that no object in its room tells (the wiki only says "recommended", but the F11 guide sent players there without it)
+MANUAL_REQ = {"dock_08:Heart Piece": ["hasWalljump"]}
 # only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
 CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
 SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower", "ward_02": "wardBossDefeated"}
@@ -144,6 +146,7 @@ for scene, sv in scenes.items():
         if not size or not room or not size[0] or "IsDemoMode" in e["req"]: continue
         u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
         req = e["req"] + ["room:" + a for a in sv["room_abil"]]  # raw conditions; the web localises them, the mod gets readable()
+        req += MANUAL_REQ.get(f'{scene}:{e["go"]}', [])
         items.append({"id": f'{scene}:{e["go"]}', "cat": cat, "name": name, "scene": real, "room": room, "area": rooms[room]["area"],
                       "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                       "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,

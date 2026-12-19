@@ -5299,7 +5299,7 @@
 "pd": null,
 "icon": "Heart Piece",
 "check": null,
-"req": [],
+"req": ["hasWalljump"],
 "hint": [],
 "pct": true,
 "need": null,
