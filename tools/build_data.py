@@ -47,6 +47,8 @@ CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c":
          "bay_fort_08": ("Seafarer", "Emblema del Navegante")}
 # Abilities a pickup needs that no object in its room tells (the wiki only says "recommended", but the F11 guide sent players there without it)
 MANUAL_REQ = {"dock_08:Heart Piece": ["hasWalljump"]}
+# Save flags met somewhere else before a pickup shows up: only the mod's F11 guide reads them (written as pre:<flag>), the hints already tell
+MANUAL_PRE = {"bone_12:Ladybug Craft Pickup": ["spinnerDefeated"]}  # Loddie moves to the Marrow after the Widow
 # only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
 CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
 SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower", "ward_02": "wardBossDefeated"}
@@ -150,7 +152,7 @@ for scene, sv in scenes.items():
         items.append({"id": f'{scene}:{e["go"]}', "cat": cat, "name": name, "scene": real, "room": room, "area": rooms[room]["area"],
                       "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                       "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,
-                      "req": req, "hint": e["hint"]})
+                      "req": req, "pre": MANUAL_PRE.get(f'{scene}:{e["go"]}', []), "hint": e["hint"]})
 
 # Pickups that only exist until you own them: "before you get <this item>" tells the player nothing.
 # (UnlockedBaySubmersible: Boatbug's moorings are a bench until the submersible replaces the boat.)
@@ -323,7 +325,7 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"], "1" if i["pct"] else "need:" + i["need"] if i["need"] else "", ",".join(i["req"]), i["scene"].lower()]) + "\n")
+                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"], "1" if i["pct"] else "need:" + i["need"] if i["need"] else "", ",".join(i["req"] + ["pre:" + x for x in i.get("pre", [])]), i["scene"].lower()]) + "\n")
 # Room graph for the F11 guide (transitions.py): "s" scene -> map position of scene point (0,0) and units per scene unit,
 # "e" exit from a scene to another, with the exit's map position.
 TR = json.load(open(os.path.join(RAW, "transitions.json")))

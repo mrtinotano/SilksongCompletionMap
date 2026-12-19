@@ -134,7 +134,7 @@ rosary	-4.715	-10.103	Rosary Set Frayed	Bone_10	Collectable Item Pickup		Rosary_
 spool	-11.006	-10.005	Fragmento de carrete	Bone_11b	Silk Spool		Silk Spool			Bonetown	Bone_11b	1		bone_11b
 bench	-1.924	-10.549	Banco							Bone	Bone_12			bone_12
 tool	-1.551	-10.148	Straight Pin	Bone_12	Collectable Item Pickup Pin		Straight Pin	item		Bone	Bone_12	1		bone_12
-misc	-1.850	-10.520	Tool Pouch	Bone_12	Ladybug Craft Pickup		Tool Pouch Pickup			Bone	Bone_12	1		bone_12
+misc	-1.850	-10.520	Tool Pouch	Bone_12	Ladybug Craft Pickup		Tool Pouch Pickup			Bone	Bone_12	1	pre:spinnerDefeated	bone_12
 misc	-3.421	-10.185	Skull King Fragment	Bone_15	Collectable Item Pickup		Skull King Fragment		Condición: skull king defeated	Bone	Bone_15		skullKingDefeated	bone_15
 tool	-7.166	-10.160	Bone Necklace	Bone_17	Collectable Item Pickup		Bone Necklace	item		Bone	Bone_17	1		bone_17
 locket	-5.728	-8.139	Crest Socket Unlocker	Bone_18	Collectable Item Pickup		Crest Socket Unlocker		Supera la arena de combate	Bone	Bone_18			bone_18

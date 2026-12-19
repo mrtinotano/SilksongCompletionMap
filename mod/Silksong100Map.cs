@@ -14,7 +14,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.3")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.4")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -206,7 +206,8 @@ public class Silksong100Map : BaseUnityPlugin
         foreach (string r in it.req)
         {
             string c = r.StartsWith("room:") ? r.Substring(5) : r;
-            if (c == "!blackThreadWorld") { if (PdBool("blackThreadWorld")) return false; }
+            if (c.StartsWith("pre:")) { if (!PdBool(c.Substring(4))) return false; }  // done somewhere else first (the Widow before Loddie's pouch)
+            else if (c == "!blackThreadWorld") { if (PdBool("blackThreadWorld")) return false; }
             else if ((c.StartsWith("has") || c == "blackThreadWorld") && !PdBool(c)) return false;
         }
         return true;
