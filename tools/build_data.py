@@ -140,9 +140,13 @@ SHORTCUT = {("aqueduct_04", "aqueduct_02"): "open:Aqueduct_04/One Way Wall",
             ("coral_32", "coral_38"): "open:Coral_32/Coral Crust Wall Tall",
             ("coral_35", "coral_35b"): "open:Coral_35b/Coral Crust Wall Tall (1)",
             ("bone_06", "mosstown_03"): "open:Mosstown_03/explode_wall",
+            # the Far Fields' Act 3 part: its way in is Karmelita's statue in Hunter's March (wiki), the rest opens from inside
+            ("bone_east_10", "bone_east_18c"): "open:Bone_East_18c/explode_wall",
+            ("bone_east_24", "bone_east_27"): "open:Bone_East_24/ant_lever_persistent (1)",
             ("dust_11", "greymoor_17"): "hasWalljump,open:Dust_11/One Way Wall (2)",
             ("crawl_02", "crawl_03"): "open:Crawl_03/Breakable Wall (1)"}
-CLIMB = {("aspid_01", "crawl_01"): "hasWalljump,hasDoubleJump",  # the Wormways' north door, high up the shaft
+CLIMB = {("ant_05c", "ant_09"): "hasSuperJump",  # up from Karmelita's statue (wiki)
+         ("aspid_01", "crawl_01"): "hasWalljump,hasDoubleJump",  # the Wormways' north door, high up the shaft
          ("tube_hub", "song_tower_01"): "open:Tube_Hub/Understore Lever",  # the Terminus is a dead end until its way is cleared from the Cradle
          ("tube_hub", "cradle_01"): "open:Tube_Hub/Understore Lever", ("tube_hub", "cradle_03"): "open:Tube_Hub/Understore Lever",  # (wiki)
          ("aqueduct_04", "shadow_01"): "open:Aqueduct_04/drop_planks",  # plank bridge, its rope is below: broken coming up from Bilewater

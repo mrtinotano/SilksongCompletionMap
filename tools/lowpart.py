@@ -21,6 +21,8 @@ GATE_OPEN = {"coral_35b": "open:Coral_35b/Stalactite Group Top",
 WALLED = {"under_13_west": ("under_13", ["under_10", "under_11", "under_22", "under_18"],  # behind the shaft's walls; its bridge
                        [(-5, 22, 13.4, 105), (-5, 72, 17.5, 88), (36.3, 62, 60, 90)],  # is lowered from the Clawline room's side
                        {"under_18": "hasHarpoonDash"}),
+          # passages either side of the Far Fields' tall shaft, their gates and the bridge between them worked from the passages
+          "bone_east_11_cross": ("bone_east_11", ["ant_09", "bone_east_24"], [(-5, 112, 8, 122), (31.5, 112, 46, 122)], {}),
           "peak_01_spool": ("peak_01", ["slab_13"], [(89, 140, 101, 189), (78.5, 189.5, 95, 197)], {}),  # nook shut off from
           "shadow_20_low": ("shadow_20", ["shadow_04"], [(100, -5, 180, 10.2), (-5, -5, 100, 17.5), (-5, 17.5, 28, 35)], {}),  # under a plank hatch
           "library_08_nook": ("library_08", ["library_07"], [(92.9, 14, 117, 25.5), (104, 25.5, 117, 39)], {}),  # solid wall, only from library_07
@@ -32,6 +34,7 @@ WALLED = {"under_13_west": ("under_13", ["under_10", "under_11", "under_22", "un
           "peak_01_upper": ("peak_01", ["slab_15", "slab_16"], [(89.2, 207, 101, 290)], {})}  # the mountain, only the Slab leads in
 # node -> the spot of the hatch between it and the rest of its room: free to go in, out only once it is open
 HATCH = {"tube_hub_shaft": ((36.3, 43.8), "open:Tube_Hub/Understore Lever", True),  # True: the lever is on the node's side, free to go out
+         "bone_east_11_cross": ((20, 116), "open:Bone_East_11/Bone East 11 Cross Over Group", True),
          "arborium_04_bench": ((20.5, 8), "open:Arborium_04/Moss Vine Cluster"),
          "shadow_20_low": ((157.5, 10.5), "open:Shadow_20/drop_planks_horizontal")}  # its rope is cut from above
 

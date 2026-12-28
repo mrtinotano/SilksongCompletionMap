@@ -648,7 +648,6 @@ e	ant_05c	ant_14	8.040	-8.430
 e	ant_05c	ant_09	9.376	-8.024
 e	ant_08	halfway_01	7.299	-4.661
 e	ant_09	ant_05c	9.360	-8.005
-e	ant_09	bone_east_11	12.223	-7.676
 e	ant_14	ant_merchant	7.541	-7.971
 e	ant_14	ant_17	7.541	-8.347
 e	ant_14	ant_20	8.059	-9.280
@@ -1126,8 +1125,6 @@ e	bone_east_10_room	bone_east_10	14.060	-9.663
 e	bone_east_11	greymoor_01	12.531	-4.754
 e	bone_east_11	bone_east_10	12.891	-9.464
 e	bone_east_11	bone_east_07	12.540	-9.542
-e	bone_east_11	ant_09	12.205	-7.551
-e	bone_east_11	bone_east_24	12.891	-7.551
 e	bone_east_12	bone_east_01	3.653	-11.617
 e	bone_east_12	bellshrine_05	6.134	-11.617
 e	bone_east_12	room_forge	4.154	-11.720
@@ -1162,7 +1159,6 @@ e	bone_east_20	bone_east_09	15.377	-11.574
 e	bone_east_21	bone_east_07	12.879	-11.818
 e	bone_east_22	bone_east_07	12.867	-10.500
 e	bone_east_24	bone_east_18	16.770	-8.401
-e	bone_east_24	bone_east_11	12.868	-7.694
 e	bone_east_24	bone_east_27	17.224	-7.803
 e	bone_east_25	ant_queen	19.033	-7.765
 e	bone_east_25	bone_east_27	18.037	-7.747
@@ -2660,6 +2656,19 @@ g	shadow_27	shadow_08	open:Shadow_08/BreakableWallSwampBenchShortcut
 g	shellwood_01	shellwood_02	open:Shellwood_02/Hornet_pressure_plate
 g	song_03	song_04	open:Song_04/Bot Blocker
 g	song_19_entrance	coral_10	open:Coral_10/Coral10rightsidegate
+s	bone_east_11_cross	12.213	-9.533	0.01675	0.01716
+e	ant_09	bone_east_11_cross	12.223	-7.676
+e	bone_east_11_cross	ant_09	12.205	-7.551
+e	bone_east_11_cross	bone_east_24	12.891	-7.551
+e	bone_east_24	bone_east_11_cross	12.868	-7.694
+r	bone_east_11	bone_east_11_cross	-5	112	8	122
+r	bone_east_11	bone_east_11_cross	31.5	112	46	122
+e	bone_east_11	bone_east_11_cross	12.548	-7.542
+e	bone_east_11_cross	bone_east_11	12.548	-7.542
+g	bone_east_11	bone_east_11_cross	open:Bone_East_11/Bone East 11 Cross Over Group
+g	bone_east_10	bone_east_18c	open:Bone_East_18c/explode_wall
+g	bone_east_24	bone_east_27	open:Bone_East_24/ant_lever_persistent (1)
+g	ant_05c	ant_09	hasSuperJump
 b	MetCaravanTroupeLeaderGreymoor	greymoor_08	1.506	-6.594	Mooshka	caravan:1
 b	CaravanToGreymoor	bone_10	-5.643	-10.483	Mooshka	caravan:0,fleas:5
 b	CaravanToJudge	greymoor_08	1.506	-6.594	Mooshka	caravan:1,fleas:12,defeatedLastJudge,CaravanTroupeLeaderCanLeaveGreymoor
