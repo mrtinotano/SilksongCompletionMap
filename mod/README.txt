@@ -21,6 +21,7 @@ F9   List of what you still lack in your current area, with hints,
 F10  Also show items in rooms you have not discovered yet
 F11  Show only what counts for the completion %, or is needed to get it.
      A dotted line on the map leads you to the nearest item you can reach.
+     Press it again for the next target; after the last one it turns off.
 
 You can change the keys in BepInEx/config/mrtinotano.silksong100map.cfg
 (created after the first launch).

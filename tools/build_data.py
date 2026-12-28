@@ -21,6 +21,7 @@ ABIL_NAME = {"hasNeedleThrow": "Silkspear", "hasDash": "Swift Step (carrera)", "
 # Crests/skills carry their item, which the mod checks like a pickup. The Witch crest is given by the doctor behind Wisp_03's
 # door, whose room the game map does not draw: the marker goes on that door. Sylphsong comes from Eva, next to her crest upgrade.
 GRANTED = [("organ_01", "Phantom", [77.44, 104.24], "hasParry", ["boss"], "ability", "Parry", None),
+           ("greymoor_24", "Caravan Lech Strung Up", [76.09, 15.68], "CaravanLechSaved", [], "flea", None, "Pulga perdida"),  # Kratt, a flea for the wiki's count
            ("slab_10b", "Shrine First Weaver NPC", [38.49, 9.52], "hasSilkBomb", [], "ability", "Silk Bomb", None),
            ("wisp_03", "door1", [50.79, 5.92], None, ["reward"], "crest", "Witch", "Emblema de la Bruja"),
            ("peak_08b", "DJ Get Sequence", [279.5, 105.53], "hasDoubleJump", [], "ability", None, None),
@@ -46,9 +47,215 @@ CREST = {"chapel_wanderer": ("Wanderer", "Emblema del Errante"), "greymoor_20c":
          # (The Hatchery Rock shrine, Bay_Treasure_Island, is its upgrade: that rock has no room on the game map.)
          "bay_fort_08": ("Seafarer", "Emblema del Navegante")}
 # Abilities a pickup needs that no object in its room tells (the wiki only says "recommended", but the F11 guide sent players there without it)
-MANUAL_REQ = {"dock_08:Heart Piece": ["hasWalljump"]}
-# Save flags met somewhere else before a pickup shows up: only the mod's F11 guide reads them (written as pre:<flag>), the hints already tell
-MANUAL_PRE = {"bone_12:Ladybug Craft Pickup": ["spinnerDefeated"]}  # Loddie moves to the Marrow after the Widow
+# Pickups in a room with Clawline anchors that are reached without them (players got them without the Clawline)
+ROOM_ABIL_UNUSED = {"dock_03:Collectable Item Pickup"}  # Craftmetal chest in the Deep Docks
+MANUAL_REQ = {"greymoor_24:Caravan Lech Strung Up": ["hasWalljump"],  # above Halfway Home (wiki)
+              "ward_01:Silk Spool": ["pre:collectedWardKey"],  # under the lift the Ward Key opens
+              "ward_02:Silk Heart": ["pre:collectedWardBossKey"],  # the Unravelled, down the sluice the Surgeon's Key opens (wiki)
+              "song_09:Heart Piece": ["pre:defeatedCogworkDancers", "via:cog_05"],  # after the Cogwork Dancers (wiki), its gate opens from the cog_05 side
+              "library_13:Dazzle Bind Upgraded": ["pre:defeatedTormentedTrobbio"],  # second mirror: Tormented Trobbio, Act 3 (wiki)
+              "song_11:Flea Rescue Sleeping": ["hasDoubleJump"],  # past the breakable wall it is a double-jump climb (players)
+              "dock_08:Heart Piece": ["hasWalljump"],  # the wiki says "recommended" only
+              "bone_east_22:Collectable Item Pickup": ["blackThreadWorld"],  # Curveclaw upgrade: Act 3 only
+              "tut_04:Crest Get Shrine": ["blackThreadWorld", "hasSuperJump"],  # Shaman Crest: Act 3, up with Silk Soar (wiki)
+              "belltown_shrine:Boss Scene": ["hasWalljump"]}  # the Widow's shrine is up through Bellhart, Cling Grip first
+# Only the mod's F11 guide reads these, the hints already tell: pre:<flag> = met somewhere else first (buying is the shop route's), quest:<wish> = wish completed, via:<room> = reached coming in from that room, metal:<n> = crafted here, own:<item> = carried
+# items in a walled-off part of a room (lowpart.py): the route goes to that part
+ITEM_NODE = {"arborium_09:Silk Spool": "arborium_09_spool", "dock_03c:Silk Spool": "dock_03c_spool", "peak_01:Silk Spool": "peak_01_spool"}
+MANUAL_PRE = {"bay_cave_10:Pickup Return": ["pre:DiscoveredLocation_Blue", "step:DiscoveredLocation_Raft", "pre:pickedUpLightningBulb", "pre:UnlockedBaySubmersible", "pre:DiscoveredLocation_DeepCave", "pre:BayMansionAttendantGaveKey", "pre:HasLocketLure"],
+              "bay_island_test:Collectable Item Pickup Brig Key": ["quest:Bay Final Treasure Final"],  # in the wreck left once Captain Blueblood is beaten (wiki)
+              "bay_fort_08:One Way Wall": ["pre:DiscoveredLocation_Reef", "pre:DiscoveredLocation_Fort"],
+              "bay_fort_11:Collectable Item Pickup": ["pre:DiscoveredLocation_Reef", "pre:DiscoveredLocation_Fort"],
+              "bay_mansion_interior:Bay Mansion Attendant": ["pre:DiscoveredLocation_Reef", "pre:DiscoveredLocation_Fort", "pre:DiscoveredLocation_Mansion"],
+              "slab_17:Heart Piece": ["HasSlabKeyC"],  # behind a lock of the Key of Apostate (wiki)
+              "tube_hub:Collectable Item Pickup": ["blackThreadWorld"],  # the Cradle's map lies here in Act 3 only; before, a machine sells it (wiki)
+              "library_08:Librarian": ["own:Librarian Melody Cylinder"],  # the Sacred Cylinder first (wiki)
+              "under_20:Crest Get Shrine": ["own:Architect Key"],  # sold by the Architect at 25 tools (wiki)
+              "slab_10b:Shrine First Weaver NPC": ["HasSlabKeyC"],  # the First Sinner's door needs the Key of Apostate first (wiki)
+              "weave_10:Eva (Crest Upgrade Shrine)": ["pre:CrestUpgraderOfferedFinal"],  # Eva asks to be bound only at 32 crest slots
+              "bone_12:Ladybug Craft Pickup": ["pre:spinnerDefeated"],
+              "wisp_03:door1": ["quest:Wood Witch Curse", "step:WoodWitchGaveMandrake", "step:SteelSpines", "fetched:Doctor Curse Cure/Extractor Machine Pins"],  # Witch Crest: cured by Yarnaby after the Grey Root's curse
+              "shellwood_10:Shrine Weaver Ability": ["pre:defeatedSplinterQueen"],  # Cling Grip's shrine opens once Sister Splinter is beaten
+              "tut_04:Snail Shamans Set": ["pre:completedAbyssAscent"],  # the shamans teach it once you are back from the Abyss  # Loddie moves to the Marrow after the Widow
+              "ant_merchant:Collectable Item Pickup": ["pre:antMerchantKilled"], "ant_21:Collectable Item Pickup": ["pre:antMerchantKilled"],  # dropped if Skarr dies
+              "bone_east_07:Collectable Item Pickup": ["pre:mortKeptWeightedAnklet"], "bone_east_22:Collectable Item Pickup": ["own:Curve Claws"],  # Act 3, by Mort's body
+              "hang_09:Craft Pickup": ["metal:1"], "wisp_06:Craft Pickup": ["metal:1"]}  # crafting benches: metal:<n> = Craftmetal it takes
+# Doors that only open from the other side: the guide never goes through them this way
+# ponytail: blocked even once opened; the guide takes another way round. Add the door's save flag if routes get long.
+# one of several exits to the same room that only opens from the other side: (from, to, y of the exit in scene units)
+SHUT_EXIT = {("arborium_01", "arborium_09", 13)}  # ground floor window, broken from inside (arborium_09_oneWay, wiki)
+ONE_WAY = {("dock_03", "dock_02b"),  # Flintslate room, players found it shut from Dock_03
+           ("bonegrave", "crawl_07"),  # no way into the Wormways from Bonegrave (players)
+           ("under_08", "ward_02"), ("under_17", "ward_06"),  # the Whiteward drops into the Underworks, no way back up (wiki)
+           ("song_01b", "song_03"),  # behind a Citadel gate whose lever is on the song_03 side
+           ("song_20b", "cog_06"), ("song_20b", "library_02"),  # rotating passage: the levers that turn it level are on the side corridors (players)
+           ("song_09", "cog_05"),  # behind a Citadel gate that opens from the cog_05 side (players)
+           ("under_10", "under_13"), ("under_11", "under_13"),  # west and east Underworks: the bridge is lowered from the east (wiki)
+           ("under_13", "under_18"), ("under_17", "under_18"),  # the Cauldron's Clawline room is entered from the east, Under_19c (wiki)
+           ("greymoor_06", "greymoor_11"),  # the tower's top is reached from Greymoor_11, not climbing from below
+           ("shellwood_19", "bellshrine_03"),  # door that opens from the bell shrine side
+           ("belltown_06", "belltown_shrine"),  # the Widow's shrine is entered from above, through Belltown_04
+           ("bone_11", "bone_11b"),  # a drop from Bone_11b, its way in is elsewhere
+           ("bone_08", "belltown_basement_03"),  # Bellhart is only reached from Greymoor or Shellwood (wiki)
+           ("mosstown_03", "shellwood_25"), ("mosstown_03", "shellwood_03"), ("shellwood_03", "mosstown_03"), ("aspid_01", "shellwood_08c"),  # Shellwood from below only through the Wormways (wiki)
+           ("crawl_02", "crawl_01")}  # the Wormways' hatch opens from above
+# Ways between rooms that need abilities or an opened door, both directions ("g" lines: the guide skips them until the save flags are set)
+# ponytail: by hand; gate markers sit anywhere in their room, so they are not turned into these automatically
+PASS_REQ = {("slab_03", "slab_17"): "HasSlabKeyC", ("slab_03", "slab_05"): "HasSlabKeyC",  # locks of the Key of Apostate (wiki)
+            ("dock_03", "dock_03c"): "hasHarpoonDash",  # the southeast gate opens with the Clawline
+            ("shadow_22", "library_07"): "hasHarpoonDash",  # Bilewater <-> Whispering Vaults: opened with the Clawline (wiki)
+            ("song_25", "arborium_01"): "hasDoubleJump",  # the Memorium needs the Faydown Cloak (wiki)
+            ("ward_01", "ward_02"): "collectedWardKey",  # Whiteward: down the lift, opened with the Ward Key (wiki)
+            ("ward_01", "ward_02b"): "collectedWardKey",  # Whiteward: down the lift, opened with the Ward Key (wiki)
+            ("ward_01", "ward_03"): "collectedWardKey",  # Whiteward: down the lift, opened with the Ward Key (wiki)
+            ("ward_01", "ward_04"): "collectedWardKey",  # Whiteward: down the lift, opened with the Ward Key (wiki)
+            ("ward_01", "ward_05"): "collectedWardKey",  # Whiteward: down the lift, opened with the Ward Key (wiki)
+            ("bone_east_09b", "bone_east_10_church"): "hasBrolly,hasWalljump",  # secret way into the Pilgrim's Rest chapel
+            ("dock_08", "bone_09"): "hasWalljump",  # the Marrow - Deep Docks passage (its mask shard needs it too)
+            ("tut_03", "tut_04"): "blackThreadWorld",
+            ("bone_east_11", "greymoor_01"): "hasBrolly",
+            ("belltown_04", "belltown_shrine"): "hasWalljump",  # up to the Widow's shrine
+            ("dock_06_church", "abyss_09"): "blackThreadWorld", ("room_diving_bell_abyss", "abyss_03"): "blackThreadWorld", ("room_diving_bell_abyss_fixed", "abyss_03"): "blackThreadWorld",  # the Abyss: diving bell in Act 3 (wiki)
+            ("greymoor_15b", "clover_01"): "blackThreadWorld", ("cog_dancers", "clover_06"): "blackThreadWorld",  # Verdania: Act 3 only (wiki)
+            ("greymoor_06", "wisp_03"): "hasDoubleJump", ("greymoor_06", "wisp_04"): "hasDoubleJump",  # Wisp Thicket: invisible wall until Faydown Cloak (wiki)
+            ("belltown_08", "wisp_02"): "hasDoubleJump", ("belltown_room_doctor", "wisp_03"): "hasDoubleJump",
+            ("greymoor_03", "dust_01"): "hasWalljump", ("greymoor_17", "dust_11"): "hasWalljump"}  # Sinner's Road needs Cling Grip (wiki)  # the long updraft up to Greymoor (its hatch below, from Bone_East_07, opens from above)  # the Ruined Chapel's closed part opens in Act 3 (wiki)
+# Same, one direction only: exits high up a wall, a drop on the way back
+# shortcuts shut from this side until opened from the other: the gate, wall or lever that says so in the save
+SHORTCUT = {("aqueduct_04", "aqueduct_02"): "open:Aqueduct_04/One Way Wall",
+            ("shadow_23", "bay_04"): "open:Bay_04/BayReturnOnewayWall",  # broken from the bay only; first way in: the Pale Lake (wiki)
+            ("aqueduct_02", "aqueduct_08"): "open:Aqueduct_08/Breakable Wall_Silhouette",
+            ("dock_04", "dock_10"): "open:Dock_10/dock_pressure_plate_lock",
+            ("song_20b", "song_25"): "open:Song_20b/Song_lever_side",
+            ("bone_east_10", "bone_east_10_church"): "open:Bone_East_10_Church/Song_Gate_small (1)",
+            ("slab_03", "slab_02"): "open:Slab_02/slab_jail_lever",
+            ("song_enclave", "library_04"): "open:Library_04/Top Shortcut",
+            ("under_07b", "under_07c"): "open:Under_07c/Bot Blocker",
+            ("hang_07", "hang_06"): "open:Hang_06/Bot Blocker",
+            ("song_05", "song_27"): "open:Song_27/Song_lever_side",
+            ("hang_07", "song_11"): "open:Song_11/Plug_Gate",
+            ("song_20", "library_13"): "open:Library_13/Song_Gate_small",
+            ("bone_10", "bone_15"): "open:Bone_10/Song_lever_side",
+            ("bellway_city", "library_11_vent"): "open:Bellway_City/Understore Lever",
+            ("coral_32", "coral_38"): "open:Coral_32/Coral Crust Wall Tall",
+            ("coral_35", "coral_35b"): "open:Coral_35b/Coral Crust Wall Tall (1)",
+            ("bone_06", "mosstown_03"): "open:Mosstown_03/explode_wall",
+            ("dust_11", "greymoor_17"): "hasWalljump,open:Dust_11/One Way Wall (2)",
+            ("crawl_02", "crawl_03"): "open:Crawl_03/Breakable Wall (1)"}
+CLIMB = {("aspid_01", "crawl_01"): "hasWalljump,hasDoubleJump",  # the Wormways' north door, high up the shaft
+         ("tube_hub", "song_tower_01"): "open:Tube_Hub/Understore Lever",  # the Terminus is a dead end until its way is cleared from the Cradle
+         ("tube_hub", "cradle_01"): "open:Tube_Hub/Understore Lever", ("tube_hub", "cradle_03"): "open:Tube_Hub/Understore Lever",  # (wiki)
+         ("aqueduct_04", "shadow_01"): "open:Aqueduct_04/drop_planks",  # plank bridge, its rope is below: broken coming up from Bilewater
+         ("library_07", "library_09"): "open:Library_07/Plate", ("library_07_in5", "library_09"): "open:Library_07/Plate",  # piston shaft
+         ("library_07_plate", "library_09"): "hasBrolly", ("library_07", "library_07_in1"): "hasHarpoonDash",  # its way round (lowpart.py)
+         ("shadow_04", "dust_09_low"): "hasNeedolin", ("dust_05", "dust_09_low"): "hasNeedolin",  # the Mist cannot be crossed without it (wiki)
+         ("library_12", "organ_01"): "open:Library_12/Plug_Gate",  # lever on the Organ's side: the way in is the Mist
+         ("library_04", "library_09"): "open:Library_09/Song_lever_side",  # secret wall, lever behind it; the way in is library_07
+         ("dust_04", "dust_chef"): "open:Dust_Chef/greymoor_lever_simple",  # lever inside the kitchen; the way in is from below, dust_03
+         ("arborium_01", "arborium_08"): "arborium_08_oneWay",  # wall broken from inside; the way in is arborium_07
+         ("under_05", "under_23"): "open:Under_05/cog_05_shortcut",  # floor of cogs across the shaft, broken from below (wiki: from Wisp Thicket)
+         ("library_11b", "library_11"): "open:Library_11/Understore Big Plate Gate",
+         ("under_02", "under_01b"): "open:Under_01b/Understore Big Plate Gate",
+         ("under_05", "under_04"): "open:Under_04/Understore Big Plate Gate",  # big plate gates, lever on the far side
+         ("cog_dancers", "cog_08"): "hasHarpoonDash",  # up the harpoon ring above the arena
+         ("ward_02", "under_08"): "wardBossHatchOpened",  # through the Unravelled's pit, the Surgeon's Key opens it (wiki)
+         ("cog_dancers", "song_tower_01"): "HasMelodyArchitect,HasMelodyLibrarian,HasMelodyConductor,!blackThreadWorld",  # up to the Cradle: the Threefold Melody (wiki)
+         ("song_25", "cog_10_destroyed"): "blackThreadWorld,hasSuperJump", ("hang_08", "cog_11_destroyed"): "blackThreadWorld",  # the ruined Core: Act 3, up with Silk Soar (wiki)
+         ("under_18", "under_17"): "hasHarpoonDash", ("under_17", "library_11b"): "hasHarpoonDash", ("under_17", "under_20"): "hasHarpoonDash",  # out of the Cauldron and further east (wiki)
+         ("bone_east_17", "bone_east_15"): "hasWalljump",  # the west exit is up the wall
+         ("bone_16", "bone_15"): "hasWalljump",  # the other way into Bone_15 (its Bone_10 gate opens from inside)
+         ("bonetown", "bonegrave"): "hasWalljump",  # the floor way west is shut from Bone Bottom; the other door is high up
+         ("crawl_02", "crawl_06"): "hasWalljump",  # Wormways' first shaft, exits up its walls
+         ("shellwood_04b", "shellwood_04c"): "hasWalljump", ("shellwood_04c", "shellwood_08"): "hasWalljump",  # Shellwood's west shaft up
+         ("aspid_01", "coral_19"): "hasWalljump", ("shellwood_08", "coral_19"): "hasWalljump",  # Blasted Steps needs Cling Grip (wiki)
+         ("shellwood_10", "shellwood_18"): "hasWalljump", ("shellwood_10", "shellwood_26"): "hasWalljump",  # Shellwood_10's top exits (Sister Splinter) are up the walls
+         ("shellwood_02", "shellwood_01b"): "hasWalljump",  # no way up there from Shellwood_02
+         ("greymoor_11", "greymoor_06"): "hasDoubleJump",  # over to the top of Greymoor's tower (its flea)
+         ("shadow_02", "shadow_23"): "hasDoubleJump", ("shadow_02", "shadow_26"): "hasDoubleJump", ("shadow_02", "shadow_14"): "hasDoubleJump",  # Shadow_02's upper exits
+         ("coral_judge_arena", "coral_10"): "defeatedLastJudge",  # the Citadel's gate opens once the Last Judge is beaten
+         ("peak_01", "peak_02"): "hasHarpoonDash", ("peak_01", "peak_07"): "hasHarpoonDash",  # Mount Fay past the Slab needs the Clawline
+         ("coral_34", "coral_25"): "hasHarpoonDash"}  # into the Sands of Karak: the rings by Pinstress's house (wiki)
+# Bosses that set a MANUAL_PRE flag (or end Act 1): save flag -> scene, spot in the scene (its GameObject), English name; the F11 guide leads there
+BOSS = {"defeatedSplinterQueen": ("shellwood_18", 45.96, 16.88, "Sister Splinter"),
+        "defeatedCogworkDancers": ("cog_dancers", 40.0, 12.0, "Cogwork Dancers"),  # they open the way to Song_09's Mask Shard
+        "DiscoveredLocation_Reef": ("bay_island_twins", 263.7, 95.5, "Telescope"),  # each telescope opens the boat trip to the next island (wiki)
+        "DiscoveredLocation_Fort": ("bay_island_test", 739.5, 13.7, "Telescope"),
+        "DiscoveredLocation_Mansion": ("bay_fort_15", 40.9, 41.3, "Telescope"),
+        # the Deep Pearl: Gamorga's telescope, the wish that gives the bulb to sail there, and the Seaswimmer under it (wiki)
+        "DiscoveredLocation_Blue": ("bay_island_clam", 290.4, 184.4, "Telescope"),
+        "DiscoveredLocation_Raft": ("bay_island_tavern", 284.5, 73.4, "Tavern lookout\t!pickedUpLightningBulb"),
+        "DiscoveredLocation_DeepCave": ("bay_fort_12", 47.3, 54.8, "Meego\tdefeatedBayTownAssault,own:Linecaster"),  # its boss only comes to the lure of the 36 reelbugs (wiki)
+        "pickedUpLightningBulb": ("bay_raft", 367.9, 9.1, "Lightning Bulb"),
+        "UnlockedBaySubmersible": ("bay_island_basement_03", 40.7, 12.8, "Seaswimmer"),
+        "WoodWitchGaveMandrake": ("room_witch", 16.8, 8.4, "Greyroot\town:Wood Witch Item,quest:Shell Flowers"),  # takes the Twisted Bud: the Witch crest starts here (wiki)
+        "SteelSpines": ("dust_shack", 25.1, 6.2, "Crull & Benjin\t!fetched:Doctor Curse Cure/Extractor Machine Pins"),  # not a save flag: they sell what Yarnaby asks for, 160 rosaries (wiki)
+        "wokeSongChevalier": ("cog_10", 62.4, 47.2, "Second Sentinel\thave:3:Cog Heart Pieces"),
+        # met twice (a bench between), then its wish shows up in Songclave (wiki)
+        **{"songChevalierSeenInSong_" + n: ("song_" + n, x, y, "Second Sentinel\twokeSongChevalier,songChevalierActiveInSong_" + n + ",!songChevalierEncounterCooldown,!songChevalierQuestReady")
+           for n, x, y in (("25", 176.7, 8.0), ("27", 161.2, 5.9), ("04", 58.0, 4.9))},
+        "defeatedLastJudge": ("coral_judge_arena", 52.34, 30.05, "Last Judge")}  # the Grand Gate: the mod leads there once the 5 Bellshrines are rung
+# Sharpshoal Reef's chimes, in the order its HitSequence wants (2, 3, 1 and 1 hits), before its telescope
+CHIME = [(308.8, 64.5), (535.7, 57.0), (401.4, 37.0), (737.9, 17.5)]
+# wishes taken at a board whose reward counts for the % (a Mask Shard): the mod leads to the board to take them and hand them in
+# (board spots: QuestBoardInteractable in belltown / song_enclave / bonetown / bay_01)
+BOARD_WISH = {"Beastfly Hunt": ("belltown", 49.8, 6.7), "Destroy Thread Cores": ("belltown", 49.8, 6.7),
+              "Retrieve Fishing Hooks": ("bay_01", 122.4, 12.6),  # the Salt Satchel
+              "Song Knight": ("song_enclave", 73.5, 9.1)}  # Reserve Bind
+# what a wish asks for is hunted here: the craws on the Halfway Home's roof (wiki)
+HUNT = {"Crow Feathers": ("greymoor_03", 60.0, 38.7)}
+# wishes a character gives and takes back, whose reward counts (Tool Pouch, Crafting Kit, tools, Drifter's Cloak): spot, when they are there (wiki)
+NPC_WISH = {"Journal": ("halfway_01", 25.1, 20.9, ""),
+            "Crow Feathers": ("halfway_01", 31.3, 6.0, "spinnerDefeated"),
+            "Mossberry Collection 1": ("mosstown_02c", 45.7, 5.7, ""),
+            "Brolly Get": ("bone_east_umbrella", 27.6, 8.4, ""),
+            "Shell Flowers": ("room_witch", 16.8, 8.4, ""),
+            "Extractor Blue": ("crawl_08", 52.9, 10.2, "!blackThreadWorld"),
+            "Huntress Quest": ("room_huntress", 2.3, 10.4, "!blackThreadWorld"),
+            "Huntress Quest Runt": ("room_huntress", 4.9, 9.0, "blackThreadWorld,!quest:Huntress Quest"),  # only if his mother's was left undone (wiki)
+            "Roach Killing": ("dust_shack", 25.1, 6.2, "!blackThreadWorld")}
+# Citadel map machines: zone -> save flag, scene, spot (its "Map Machine"), price (wiki)
+MAP_MACHINE = {"Pharloom_Bay": ("HasBayTownMap", "bay_shop", 18.39, 8.52, 80),  # sold by Squill, not a machine; same rule: always there (wiki)
+               "Undersea": ("HasBaySeaMap", "bay_shop", 18.39, 8.52, 120),
+               "Song_Gate": ("HasSongGateMap", "song_19_entrance", 40.1, 7.0, 40),
+               "Song": ("HasHallsMap", "song_01b", 102.7, 2.9, 70),
+               "Library": ("HasLibraryMap", "library_04", 10.3, 205.8, 70),
+               "Ward": ("HasWardMap", "ward_01", 54.5, 20.0, 70),
+               "Hang": ("HasHangMap", "hang_06b", 51.0, 3.1, 70),
+               "Arborium": ("HasArboriumMap", "arborium_11", 13.4, 11.2, 70),
+               "Cradle": ("HasCradleMap", "cradle_02", 54.1, 67.2, 70)}  # wrecked in Act 3: the map lies in the Terminus then (wiki)
+# who the needle upgrades go through: Plinney, and the givers of the Pale Oil wishes (NPC spot in scene units)
+NPC = {"Plinney": ("belltown_room_pinsmith", 25.8, 8.4),
+       "Mergwin": ("song_09b", 109.6, 132.8),
+       "Druid": ("mosstown_02c", 45.7, 5.7),
+       "Couriers": ("belltown", 46.3, 23.2),
+       "Board": ("belltown", 49.8, 6.7),  # Bellhart's wish board
+       "Creige": ("halfway_01", 31.3, 6.0),
+       "FleaGames": ("aqueduct_05", 62.5, 11.4)}
+# Cogwork Core <-> Whispering Vaults: straight across Song_20b's rotating passage, a lever on each side turns it level (wiki)
+ACROSS = [("shadow_04", "dust_09_low", "[dynamic]"), ("dust_05", "dust_09_low", "[dynamic]"),  # the Mist, whose rooms change: from door to door
+          ("cog_06", "library_02", "song_20b"), ("library_02", "cog_06", "song_20b")]  # from, to, exit used
+# Bellway and Ventrica stations: save flag, scene (the game's FastTravelScenes), spot (its door_fastTravelExit / door_tubeEnter), toll (wiki)
+STATION = [("bell", "defeatedBellBeast", "bellway_01", 73.2, 8.9, 0),
+           ("bell", "defeatedBellBeast", "bone_05", 104.7, 5.8, 0),
+           ("bell", "UnlockedDocksStation", "bellway_02", 81.8, 17.1, 40),
+           ("bell", "UnlockedBoneforestEastStation", "bellway_03", 70.8, 8.9, 40),
+           ("bell", "UnlockedGreymoorStation", "bellway_04", 71.0, 8.9, 60),
+           ("bell", "UnlockedBelltownStation", "belltown_basement", 27.6, 95.8, 60),
+           ("bell", "UnlockedCoralTowerStation", "bellway_08", 93.2, 12.6, 60),
+           ("bell", "UnlockedCityStation", "bellway_city", 41.3, 10.6, 80),
+           ("bell", "UnlockedPeakStation", "slab_06", 44.6, 5.9, 40),
+           ("bell", "UnlockedShellwoodStation", "shellwood_19", 58.5, 6.3, 40),
+           ("bell", "UnlockedShadowStation", "bellway_shadow", 53.0, 22.5, 80),
+           ("bell", "UnlockedAqueductStation", "bellway_aqueduct", 53.0, 22.5, 80),
+           ("tube", "any", "tube_hub", 75.9, 39.2, 0),
+           ("tube", "UnlockedSongTube", "song_01b", 48.0, 4.2, 80),
+           ("tube", "UnlockedUnderTube", "under_22", 66.2, 4.3, 80),
+           ("tube", "UnlockedCityBellwayTube", "bellway_city", 81.7, 11.3, 80),
+           ("tube", "UnlockedHangTube", "hang_06b", 31.5, 4.3, 80),
+           ("tube", "UnlockedEnclaveTube", "song_enclave_tube", 16.1, 6.2, 80),
+           ("tube", "UnlockedArboriumTube", "arborium_tube", 16.1, 6.2, 80)]
+# Shop zone (as i18n.py's SHOP_AREA) -> the vendor's scene and spot; Frey stands with Bellhart's furnishings
+VENDOR = {"Ant": ("ant_merchant", 15.37, 16.87), "Pharloom_Bay": ("bay_shop", 18.39, 8.52), "Belltown": ("belltown", 55.43, 7.88), "Wilds": ("bone_east_10_room", 44.1, 13.85), "Bonetown": ("bonetown", 277.1, 8.04), "Blasted_Steps": ("coral_42", 24.99, 21.43), "Song": ("song_enclave", 78.99, 8.14), "Dock": ("room_forge", 114.19, 34.54), "Under": ("under_17", 76.82, 27.17)}
 # only 3 Silk Hearts exist (wiki); the object in Bone_East_08 is never given, so it is skipped
 CRAFT = {"wisp_06": ("tool", "Pimpillo", "Pimpilo"), "hang_09": ("tool", "Cogfly", "Cogwork Flier"), "bone_12": ("misc", "Tool Pouch", "Tool Pouch Pickup")}
 SILK_HEART = {"bone_05": "defeatedBellBeast", "bone_05_boss": "defeatedBellBeast", "song_tower_01": "defeatedLaceTower", "ward_02": "wardBossDefeated"}
@@ -147,12 +354,12 @@ for scene, sv in scenes.items():
         size = sv["size"]; room, b = room_for(scene)
         if not size or not room or not size[0] or "IsDemoMode" in e["req"]: continue
         u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
-        req = e["req"] + ["room:" + a for a in sv["room_abil"]]  # raw conditions; the web localises them, the mod gets readable()
+        req = e["req"] + ["room:" + a for a in sv["room_abil"] if f'{scene}:{e["go"]}' not in ROOM_ABIL_UNUSED]  # raw conditions; the web localises them, the mod gets readable()
         req += MANUAL_REQ.get(f'{scene}:{e["go"]}', [])
         items.append({"id": f'{scene}:{e["go"]}', "cat": cat, "name": name, "scene": real, "room": room, "area": rooms[room]["area"],
                       "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
                       "key": e["key"], "pd": pd, "icon": icon, "check": "item" if cat in ONE_OFF else None,
-                      "req": req, "pre": MANUAL_PRE.get(f'{scene}:{e["go"]}', []), "hint": e["hint"]})
+                      "req": req, "hint": e["hint"]})
 
 # Pickups that only exist until you own them: "before you get <this item>" tells the player nothing.
 # (UnlockedBaySubmersible: Boatbug's moorings are a bench until the submersible replaces the boat.)
@@ -231,7 +438,7 @@ for e in json.load(open(os.path.join(HERE, "quest_spots.json"))):
     u, v = e["pos"][0] / size[0], e["pos"][1] / size[1]
     out.append({"id": f'{e.get("keyscene", e["scene"]).lower()}:{e["go"]}', "cat": "misc", "name": e["item"], "scene": sv["scene"], "room": room,
                 "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4), "x": round(b[0] + u * b[2], 3), "y": round(b[1] + v * b[3], 3),
-                "key": None if e.get("nokey") else [e.get("keyscene", sv["scene"]), e["go"]], "pd": e.get("pd"), "icon": e["item"], "check": None, "req": [], "hint": [], **({"quest": e["quest"]} if "quest" in e else {})})
+                "key": None if e.get("nokey") else [e.get("keyscene", sv["scene"]), e["go"]], "pd": e.get("pd"), "icon": e["item"], "check": e.get("check"), "req": [], "hint": [], **({"quest": e["quest"]} if "quest" in e else {})})
 # Key-locked doors (lockscan.py): one marker per door, on the lock. Not part of the 100%; hidden once the door is open
 # (its scene save flag, or the PlayerData bool when the door has no flag of its own).
 for scene, locks in json.load(open(os.path.join(RAW, "locks.json"))).items():
@@ -255,6 +462,7 @@ out = [i for i in out if i["id"] not in ("bone_10:Collectable Item Pickup Locket
 # Fishing spots (fishing.py): one marker per room and catch list, on the water's surface. Not part of the 100%; "fish" = each
 # reelbug the spot can give: [item, % chance, lure needed (1 lava, 2 lifeblood, 0 none)]. Lava pools need the Lava Lure.
 F = json.load(open(os.path.join(RAW, "fishing.json")))
+SHORE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fish_shore.json")))  # fish_shore.py
 FG, FB, FI = F["groups"], F["bugs"], F["items"]
 
 
@@ -282,6 +490,8 @@ for scene, spots in sorted(F["spots"].items()):
         if not c or any(i["cat"] == "fish" and i["room"] == room and i["fish"] == c for i in out): continue
         u, v = e["pos"][0] / sv["size"][0], (e["pos"][1] + e["h"] / 2) / sv["size"][1]
         u, v = min(max(u, 0), 1), min(max(v, 0), 1)
+        fid = f"{sv['scene'].lower()}:{len([i for i in out if i['cat'] == 'fish' and i['scene'] == sv['scene']])}"
+        if fid in SHORE: u, v = SHORE[fid][0][0] / sv["size"][0], SHORE[fid][0][1] / sv["size"][1]  # stand there, not in the open sea
         region = F["regions"].get(FI[next(k for k, x in FI.items() if x["name"] == c[0][0])]["region"], {}).get("hint")
         out.append({"id": f"{scene}:fish:{len([i for i in out if i['cat'] == 'fish' and i['scene'] == sv['scene']])}", "cat": "fish", "name": "Reelbugs",
                     "scene": sv["scene"], "room": room, "area": rooms[room]["area"], "u": round(u, 4), "v": round(v, 4),
@@ -313,10 +523,26 @@ def need(i):
     if i["pd"] in ("hasBrolly", "hasDoubleJump"): return "move"
     if i["pd"] == "hasNeedolinMemoryPowerup": return "elegy"
     if i["pd"] in ("HasMelodyArchitect", "HasMelodyConductor", "HasMelodyLibrarian"): return "cradle"
+    if i["icon"] == "Librarian Melody Cylinder": return "cradle"  # the Sacred Cylinder, for the Vaultkeeper's Melody
     return None
 
 
 for i in out: i["pct"] = counts(i); i["need"] = None if i["pct"] else need(i)
+for i in out:  # Volt Filament: its boss is in that very room; Reserve Bind: the Second Sentinel, woken with the 3 Cogheart Pieces (wiki)
+    if i["req"] == ["defeatedZapCoreEnemy"]: i["req"] = []
+    if i["req"] == ["defeatedSongChevalierBoss"]: i["req"] = ["step:wokeSongChevalier"] + ["step:songChevalierSeenInSong_" + n for n in ("25", "27", "04")] + i["req"]
+    if i["name"] == "Cog Heart Pieces": i["need"] = "cogheart"
+# Abilities the wiki's how-to (howto.json) says a pickup needs ("Needs {CLING} and {FAY}"), for the mod's F11 guide only:
+# the hint already says it. Not the ones in brackets ("{SOAR} lets you skip it") nor "x or y"; keys and tools have their own markers.
+HOW_ABIL = {"CLAW": "hasHarpoonDash", "CLING": "hasWalljump", "FAY": "hasDoubleJump", "DRIFT": "hasBrolly", "NEEDOLIN": "hasNeedolin",
+            "SOAR": "hasSuperJump", "SWIFT": "hasDash", "SILKSPEAR": "hasNeedleThrow"}
+HOW = json.load(open(os.path.join(HERE, "howto.json"), encoding="utf-8"))
+def how_req(i):
+    out = []
+    for need in re.findall(r"Needs? ([^.]*)", (HOW.get(i["id"]) or {}).get("EN", "")):
+        need = re.sub(r"\(.*?\)", "", need)
+        if " or " not in need: out += [HOW_ABIL[k] for k in re.findall(r"\{(\w+)\}", need) if k in HOW_ABIL]
+    return [r for r in dict.fromkeys(out) if r not in i["req"] and "room:" + r not in i["req"]]
 json.dump(out, open(os.path.join(OUT, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # Mod data: positions local to the Game_Map_Hornet root (its prefab position is subtracted).
@@ -325,7 +551,7 @@ with open(os.path.join(HERE, "..", "mod", "items.tsv"), "w", encoding="utf-8", n
     for i in out:
         key = i["key"] or ["", ""]
         f.write("\t".join([i["cat"], f'{i["x"] - RX:.3f}', f'{i["y"] - RY:.3f}', i["name"], key[0], key[1], i["pd"] or "",
-                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"], "1" if i["pct"] else "need:" + i["need"] if i["need"] else "", ",".join(i["req"] + ["pre:" + x for x in i.get("pre", [])]), i["scene"].lower()]) + "\n")
+                           i["icon"] or "", i["check"] or "", " · ".join(dict.fromkeys([HINT[h] for h in i["hint"]] + [readable(x) for x in i["req"]])), i["area"], i["room"], "1" if i["pct"] else "need:" + i["need"] if i["need"] else "", ",".join(i["req"] + how_req(i) + MANUAL_PRE.get(i["id"], [])), ITEM_NODE.get(i["id"], i["scene"].lower())]) + "\n")
 # Room graph for the F11 guide (transitions.py): "s" scene -> map position of scene point (0,0) and units per scene unit,
 # "e" exit from a scene to another, with the exit's map position.
 TR = json.load(open(os.path.join(RAW, "transitions.json")))
@@ -342,7 +568,56 @@ with open(os.path.join(HERE, "..", "mod", "graph.tsv"), "w", encoding="utf-8", n
         if scene not in xf: continue
         x0, y0, sx, sy = xf[scene]
         for e in exits:
-            if e["to"].lower() != scene: f.write(f'e\t{scene}\t{e["to"].lower()}\t{x0 + e["pos"][0] * sx:.3f}\t{y0 + e["pos"][1] * sy:.3f}\n')
+            if e["to"].lower() != scene and (scene, e["to"].lower()) not in ONE_WAY and (scene, e["to"].lower(), round(e["pos"][1])) not in SHUT_EXIT: f.write(f'e\t{scene}\t{e["to"].lower()}\t{x0 + e["pos"][0] * sx:.3f}\t{y0 + e["pos"][1] * sy:.3f}\n')
+    # weaver doors (Needolin gates) stand in the doorway itself: the way through them needs the Needolin
+    pass_req = dict(PASS_REQ)
+    for i in out:
+        if i["cat"] != "gate" or i["pd"] != "hasNeedolin" or i["scene"].lower() not in xf: continue
+        x0, y0, sx, sy = xf[i["scene"].lower()]
+        d, to = min(((math.hypot(x0 + e["pos"][0] * sx - (i["x"] - RX), y0 + e["pos"][1] * sy - (i["y"] - RY)), e["to"].lower())
+                     for e in TR.get(i["scene"].lower(), []) if e["to"].lower() != i["scene"].lower()), default=(9, None))
+        if d < .15: pass_req[(i["scene"].lower(), to)] = "hasNeedolin"
+    # Simple Key doors in a doorway: open, or a key in your pocket ("lock:" + its scene flag or PlayerData bool)
+    for i in out:
+        if i["cat"] != "lock" or i["name"] != "Simple Key" or i["scene"].lower() not in xf: continue
+        x0, y0, sx, sy = xf[i["scene"].lower()]
+        d, to = min(((math.hypot(x0 + e["pos"][0] * sx - (i["x"] - RX), y0 + e["pos"][1] * sy - (i["y"] - RY)), e["to"].lower())
+                     for e in TR.get(i["scene"].lower(), []) if e["to"].lower() != i["scene"].lower()), default=(9, None))
+        if d < .15: pass_req[(i["scene"].lower(), to)] = "lock:" + ((i["key"] or ["", ""])[1] or i["pd"])
+    for (a, b), pd in pass_req.items(): f.write(f"g\t{a}\t{b}\t{pd}\ng\t{b}\t{a}\t{pd}\n")
+    for (a, b), pd in {**CLIMB, **SHORTCUT}.items(): f.write(f"g\t{a}\t{b}\t{pd}\n")
+    # where each shop's vendor stands (ShopOwner in the scene), for the F11 guide; Shakra moves around and is left out
+    for a, (scene, x, y) in VENDOR.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"v\t{a}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\n")
+    for flag, (scene, x, y, name) in BOSS.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"b\t{flag}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\t{name}\n")
+    for x, y in CHIME:
+        x0, y0, sx, sy = xf["bay_island_test"]
+        f.write(f"c\tDiscoveredLocation_Fort\tbay_island_test\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\n")
+    for wish, (scene, x, y) in HUNT.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"h\t{wish}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\n")
+    for wish, (scene, x, y) in BOARD_WISH.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"w\t{wish}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\n")
+    for wish, (scene, x, y, when) in NPC_WISH.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"w\t{wish}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\tnpc\t{when}\n")
+    for npc, (scene, x, y) in NPC.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"n\t{npc}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\n")
+    for a, b, by in ACROSS:
+        x0, y0, sx, sy = xf[a]
+        ex = min((e["pos"] for e in TR[a] if e["to"].lower() == by), key=lambda p: p[1])
+        f.write(f"e\t{a}\t{b}\t{x0 + ex[0] * sx:.3f}\t{y0 + ex[1] * sy:.3f}\n")
+    for kind, flag, scene, x, y, cost in STATION:
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"t\t{kind}\t{flag}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\t{cost}\n")
+    for area, (flag, scene, x, y, cost) in MAP_MACHINE.items():
+        x0, y0, sx, sy = xf[scene]
+        f.write(f"m\t{area}\t{flag}\t{scene}\t{x0 + x * sx:.3f}\t{y0 + y * sy:.3f}\t{cost}\n")
     # scene changes made by scripts (boats, lifts, the Sinner's Road maze, memories: special_links.py), both ways, from the room's centre
     SL = json.load(open(os.path.join(RAW, "special_links.json"))) if os.path.exists(os.path.join(RAW, "special_links.json")) else {}
     have = {(a, e["to"].lower()) for a, v in TR.items() for e in v}
@@ -352,6 +627,8 @@ with open(os.path.join(HERE, "..", "mod", "graph.tsv"), "w", encoding="utf-8", n
                 if (u, w) in have or u not in xf or w not in xf: continue
                 have.add((u, w)); x0, y0, sx, sy = xf[u]; sz = scenes[u]["size"]
                 f.write(f"e\t{u}\t{w}\t{x0 + sz[0] / 2 * sx:.3f}\t{y0 + sz[1] / 2 * sy:.3f}\n")
+import lowpart; lowpart.split(os.path.join(HERE, "..", "mod", "graph.tsv"))  # rooms cut by a gate
+# then, by hand: i18n.py, shops.py, indoor.py, guide_extra.py and check_guide.py
 with open(os.path.join(HERE, "..", "mod", "areas.tsv"), "w", encoding="utf-8", newline="\n") as f:  # map room -> zone folder, for the F9 panel
     for n, r in sorted(rooms.items()): f.write(f'{n.lower()}\t{r["area"]}\n')
 import collections

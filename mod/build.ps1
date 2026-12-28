@@ -10,7 +10,7 @@ if (-not (Test-Path $bep)) {
     & $csc /nologo /noconfig /nostdlib /target:library /out:$bep "/r:$m\mscorlib.dll" "/r:$m\netstandard.dll" "/r:$m\UnityEngine.CoreModule.dll" "$PSScriptRoot\BepInExStub.cs"
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
 }
-$refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","UnityEngine.ImageConversionModule","TeamCherry.SharedUtils","TeamCherry.Localization","Assembly-CSharp" | % { "/r:$m\$_.dll" }
+$refs = "mscorlib","netstandard","System","System.Core","UnityEngine","UnityEngine.CoreModule","UnityEngine.InputLegacyModule","UnityEngine.IMGUIModule","UnityEngine.ImageConversionModule","UnityEngine.Physics2DModule","TeamCherry.SharedUtils","TeamCherry.Localization","Assembly-CSharp" | % { "/r:$m\$_.dll" }
 & $csc /nologo /noconfig /nostdlib /optimize /target:library /out:"$out\Silksong100Map.dll" @refs "/r:$bep" "/r:$Game\BepInEx\core\0Harmony.dll" "$PSScriptRoot\Silksong100Map.cs"
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
 Copy-Item "$PSScriptRoot\items.tsv","$PSScriptRoot\areas.tsv","$PSScriptRoot\texts.tsv","$PSScriptRoot\graph.tsv","$PSScriptRoot\README.txt" $out

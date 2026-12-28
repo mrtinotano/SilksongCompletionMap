@@ -73,7 +73,7 @@ Ciò che hai già si nasconde da solo: la mod legge il salvataggio (flag delle s
 - **F8**: scrive in `Player.log` una diagnostica con i segnalini visibili. Serve solo per segnalare un bug.
 - **F9**: apre un pannello con ciò che ti manca nella zona in cui ti trovi e come ottenerlo. Premi di nuovo per chiuderlo. Sotto, i desideri in corso, con un consiglio e la ricompensa; gli oggetti richiesti appaiono anche sulla mappa finché sono in corso.
 - **F10**: mostra anche ciò che manca nelle stanze non ancora scoperte (di solito un oggetto appare quando la sua stanza è sulla tua mappa). Ciò che hai già non appare mai. Si disattiva a ogni avvio del gioco.
-- **F11**: mostra solo ciò che conta per la percentuale del gioco (107% con Sea of Sorrow) o serve per ottenerlo (pulci, metallo, chiavi...). Altrimenti il pannello F9 segnala il resto. Una linea tratteggiata sulla mappa ti porta al più vicino che puoi già ottenere.
+- **F11**: mostra solo ciò che conta per la percentuale del gioco (107% con Sea of Sorrow) o serve per ottenerlo (pulci, metallo, chiavi...). Altrimenti il pannello F9 segnala il resto. Una linea tratteggiata sulla mappa ti porta al più vicino che puoi già ottenere. Premi di nuovo F11 per l'obiettivo successivo; dopo l'ultimo si disattiva.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">

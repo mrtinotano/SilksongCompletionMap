@@ -1,0 +1,1342 @@
+{
+ "items": [
+  {
+   "cat": "tool",
+   "name": "Dazzle Bind",
+   "icon": "Dazzle Bind",
+   "nk": "Tools/DAZZLE_BIND_NAME",
+   "scene": "library_13",
+   "pos": [
+    73.8,
+    16.4
+   ]
+  },
+  {
+   "cat": "misc",
+   "name": "Everbloom",
+   "icon": "White Flower",
+   "pd": "CompletedRedMemory",
+   "nk": "UI/INV_NAME_WHITE_FLOWER",
+   "scene": "tut_04",
+   "pos": [
+    48,
+    6.7
+   ],
+   "req": "blackThreadWorld,hasNeedolinMemoryPowerup,hearts:3"
+  },
+  {
+   "cat": "crest",
+   "name": "Seafarer +",
+   "icon": "Seafarer_v2",
+   "pd": "upgradedSeafarerCrest",
+   "nk": "Bay/CREST_SEAFARER_V2_NAME",
+   "suffix": " +",
+   "scene": "bay_treasure_island",
+   "pos": [
+    291.8,
+    55.9
+   ],
+   "req": "own:Seafarer,step:DiscoveredLocation_DeepCave,step:Lodestone,step:MeegoBack,quest:Bay Final Treasure 2,step:DauntilusPlate,destroyedBayGalleonEngine"
+  },
+  {
+   "cat": "tool",
+   "name": "Flea Brew",
+   "icon": "Flea Brew",
+   "nk": "Tools/FLEA_BREW_NAME",
+   "scene": "greymoor_08",
+   "pos": [
+    32.4,
+    4.8
+   ],
+   "req": "caravan:1,step:CaravanToGreymoor,step:Grishkin2,step:Grishkin3"
+  },
+  {
+   "cat": "spool",
+   "name": "Silk Spool",
+   "icon": "Silk Spool",
+   "pd": "MetCaravanTroupeLeaderJudge",
+   "nk": "UI/INV_NAME_SPOOL_PIECE_HALF",
+   "scene": "coral_judge_arena",
+   "pos": [
+    29.4,
+    24.9
+   ],
+   "req": "caravan:2,step:CaravanToGreymoor,step:MetCaravanTroupeLeaderGreymoor,step:CaravanToJudge"
+  },
+  {
+   "cat": "misc",
+   "name": "Tool Pouch",
+   "icon": "Tool Pouch Pickup",
+   "key": [
+    "Aqueduct_05",
+    "Caravan Troupe Leader Fleatopia NPC"
+   ],
+   "nk": "UI/INV_NAME_TOOLPOUCH",
+   "scene": "aqueduct_05",
+   "pos": [
+    123,
+    9.8
+   ],
+   "req": "caravan:3,step:CaravanToGreymoor,step:MetCaravanTroupeLeaderGreymoor,step:CaravanToJudge,step:SeenFleatopiaEmpty,step:CaravanToAqueduct"
+  },
+  {
+   "cat": "tool",
+   "name": "Flea Charm",
+   "icon": "Flea Charm",
+   "nk": "Tools/FLEA_CHARM_NAME",
+   "scene": "aqueduct_05",
+   "pos": [
+    123,
+    9.8
+   ],
+   "req": "caravan:3,fleas:all,step:CaravanToGreymoor,step:MetCaravanTroupeLeaderGreymoor,step:CaravanToJudge,step:SeenFleatopiaEmpty,step:CaravanToAqueduct"
+  },
+  {
+   "cat": "flea",
+   "name": "Pulga perdida",
+   "pd": "SavedFlea_Crawl_06",
+   "scene": "crawl_06",
+   "pos": [
+    77.3,
+    28.1
+   ],
+   "req": "hasWalljump"
+  },
+  {
+   "cat": "flea",
+   "name": "Pulga perdida",
+   "pd": "SavedFlea_Peak_05c",
+   "scene": "peak_05c",
+   "pos": [
+    246.7,
+    115.9
+   ]
+  },
+  {
+   "cat": "flea",
+   "name": "Pulga perdida",
+   "pd": "SavedFlea_Slab_Cell",
+   "scene": "slab_cell",
+   "pos": [
+    53.5,
+    12.6
+   ]
+  },
+  {
+   "cat": "flea",
+   "name": "Vog",
+   "pd": "MetTroupeHunterWild",
+   "nk": "Titles/FLEA_TRACKER_MAIN",
+   "scene": "bellway_aqueduct",
+   "pos": [
+    71,
+    63.1
+   ]
+  },
+  {
+   "cat": "tool",
+   "name": "WebShot",
+   "icon": "WebShot Weaver|WebShot Architect|WebShot Forge",
+   "nk": "Tools/SILKSHOT_NAME",
+   "scene": "peak_12",
+   "pos": [
+    18.1,
+    7.2
+   ],
+   "req": "own:Broken SilkShot,metal:1"
+  }
+ ],
+ "steps": {
+  "MetCaravanTroupeLeaderGreymoor": [
+   "greymoor_08",
+   38,
+   5,
+   "Mooshka",
+   "caravan:1"
+  ],
+  "CaravanToGreymoor": [
+   "bone_10",
+   37.7,
+   16.8,
+   "Mooshka",
+   "caravan:0,fleas:5"
+  ],
+  "CaravanToJudge": [
+   "greymoor_08",
+   38,
+   5,
+   "Mooshka",
+   "caravan:1,fleas:12,defeatedLastJudge,CaravanTroupeLeaderCanLeaveGreymoor"
+  ],
+  "SeenFleatopiaEmpty": [
+   "aqueduct_05",
+   187.7,
+   9.7,
+   "Fleatopia",
+   "caravan:2,fleas:22"
+  ],
+  "CaravanToAqueduct": [
+   "coral_judge_arena",
+   29.4,
+   24.9,
+   "Mooshka",
+   "caravan:2,fleas:22,SeenFleatopiaEmpty,CaravanTroupeLeaderCanLeaveJudge"
+  ],
+  "Grishkin2": [
+   "coral_judge_arena",
+   33,
+   24.9,
+   "Grishkin",
+   "caravan:2"
+  ],
+  "Grishkin3": [
+   "aqueduct_05",
+   126,
+   9.8,
+   "Grishkin",
+   "caravan:3"
+  ],
+  "Lodestone": [
+   "bay_cave_11",
+   170.4,
+   51.8,
+   "Lodestone",
+   "on:Bay Final Treasure,!quest:Bay Final Treasure,!own:Bay Wayfinder Stone"
+  ],
+  "DauntilusPlate": [
+   "bay_ship_06",
+   239.5,
+   75.1,
+   "The Dauntilus",
+   "quest:Bay Final Treasure 2,!open:Bay_Ship_01/bay_ship_glow_door Plate,!destroyedBayGalleonEngine"
+  ],
+  "destroyedBayGalleonEngine": [
+   "bay_ship_08",
+   10.5,
+   74.6,
+   "The Dauntilus",
+   "quest:Bay Final Treasure 2,open:Bay_Ship_01/bay_ship_glow_door Plate"
+  ],
+  "BayDonation": [
+   "bay_01",
+   122.4,
+   12.6,
+   "Bay Donation 1",
+   "quest:Bay Final Treasure Final,!taken:Bay Donation 1,!slots:32,money:360"
+  ],
+  "GullWish": [
+   "bay_01",
+   122.4,
+   12.6,
+   "Giant Gull Hunt",
+   "quest:Bay Final Treasure Final,avail:Giant Gull Hunt Pre,!taken:Giant Gull Hunt Pre,!slots:32"
+  ],
+  "bayHugeGullChasedFromTavern": [
+   "bay_island_tavern",
+   283.8,
+   31.6,
+   "Giant Gull Hunt",
+   "quest:Bay Final Treasure Final,taken:Giant Gull Hunt Pre,!slots:32"
+  ],
+  "MeegoBack": [
+   "bay_fort_12",
+   47.3,
+   54.8,
+   "Meego",
+   "own:Bay Wayfinder Stone,!quest:Bay Final Treasure 2"
+  ],
+  "BayMansionAttendantGaveKey": [
+   "bay_mansion_interior",
+   361.1,
+   42.6,
+   "Saltservant Scratch",
+   "own:Linecaster,bugs:36"
+  ],
+  "MottledChildGivenTool": [
+   "bone_east_22",
+   46.7,
+   5.5,
+   "Mottled Skarr",
+   "blackThreadWorld,own:Curve Claws"
+  ],
+  "completedAbyssAscent": [
+   "dock_06_church",
+   36,
+   0.5,
+   "Abyss exit",
+   "hasSuperJump"
+  ],
+  "blackThreadWorld": [
+   "cradle_03",
+   50.6,
+   138.9,
+   "Grand Mother Silk",
+   "late:,soulSnareReady"
+  ],
+  "defeatedBayTownAssault": [
+   "bay_01",
+   106,
+   6.5,
+   "Captain Blueblood",
+   "UnlockedBaySubmersible,own:Seafarer"
+  ],
+  "bellShrineEnclave": [
+   "bellshrine_enclave",
+   21.5,
+   12.5,
+   "Bellshrine",
+   "hasNeedolin"
+  ],
+  "BelltownRelicDealerGaveRelic": [
+   "belltown_room_relic",
+   26.3,
+   9.3,
+   "Scrounge",
+   "late:,spinnerDefeated,relic:,!blackThreadWorld"
+  ],
+  "PavoMet": [
+   "belltown",
+   76.7,
+   8.0,
+   "Pavo",
+   "late:,spinnerDefeated,!int:1:BelltownGreeterConvo,!blackThreadWorld"
+  ],
+  "BelltownGreeterHouseFullDlg": [
+   "belltown",
+   76.7,
+   8.0,
+   "Pavo",
+   "late:,quest:Belltown House Mid,wishes:2:Shiny Bell Goomba/Save Courier Short/Save Courier Tall/Beastfly Hunt,!blackThreadWorld"
+  ],
+  "metShermaEnclave": [
+   "song_enclave",
+   54.8,
+   7.2,
+   "Sherma",
+   "shermaInEnclave,!blackThreadWorld"
+  ],
+  "HasLocketLure": [
+   "bay_mansion_interior_top",
+   410.4,
+   84.7,
+   "Lifeblood Lure",
+   "BayMansionAttendantGaveKey"
+  ],
+  "quest:Black Thread Pt1 Shamans": [
+   "tut_04",
+   48,
+   6.7,
+   "Snail Shamans",
+   "story:hasSuperJump,blackThreadWorld"
+  ],
+  "BallowMovedToDivingBell": [
+   "room_forge",
+   128.4,
+   29.8,
+   "Ballow",
+   "story:hasSuperJump,blackThreadWorld,quest:Black Thread Pt1 Shamans"
+  ],
+  "BallowGivenKey": [
+   "dock_12",
+   25.4,
+   54.8,
+   "Ballow",
+   "story:hasSuperJump,BallowMovedToDivingBell"
+  ],
+  "savedPlinney": [
+   "shellgrave",
+   61.2,
+   11.4,
+   "Plinney",
+   "story:,sawPlinneyLeft,blackThreadWorld,spinnerDefeated,!int:4:nailUpgrades"
+  ],
+  "UnlockedFastTravelTeleport": [
+   "bellway_aqueduct",
+   0,
+   0,
+   "Bell Eater",
+   "story:,blackThreadWorld,defeatedBellBeast"
+  ],
+  "sawPlinneyLeft": [
+   "belltown",
+   75.8,
+   28.2,
+   "Plinney",
+   "story:,blackThreadWorld,spinnerDefeated,!savedPlinney,!int:4:nailUpgrades"
+  ]
+ },
+ "names": {
+  "CaravanToGreymoor": "Titles/FLEAMASTER_MAIN",
+  "MetCaravanTroupeLeaderGreymoor": "Titles/FLEAMASTER_MAIN",
+  "CaravanToJudge": "Titles/FLEAMASTER_MAIN",
+  "CaravanToAqueduct": "Titles/FLEAMASTER_MAIN",
+  "SeenFleatopiaEmpty": "Titles/FLEATOPIA_MAIN",
+  "Grishkin2": "Titles/FLEAMEMBER_SHORT_MAIN",
+  "Grishkin3": "Titles/FLEAMEMBER_SHORT_MAIN",
+  "Lodestone": "Bay/INV_NAME_BAY_WAYSTONE",
+  "MeegoBack": "Bay/BAY_SMEEBUG_MAIN",
+  "blackThreadWorld": "Journal/NAME_SILK_BOSS",
+  "defeatedBayTownAssault": "Journal/NAME_PIRATE_BOSS",
+  "bellShrineEnclave": "Map Zones/BELLSHRINE",
+  "BelltownRelicDealerGaveRelic": "Titles/BELLHART_RELICDEALER_MAIN",
+  "PavoMet": "Titles/BELLHART_GREETER_MAIN",
+  "BelltownGreeterHouseFullDlg": "Titles/BELLHART_GREETER_MAIN",
+  "metShermaEnclave": "Titles/SHERMA_MAIN",
+  "HasLocketLure": "Bay/INV_NAME_LOCKET_LURE",
+  "quest:Black Thread Pt1 Shamans": "Titles/SNAIL_SHAMANS",
+  "BallowMovedToDivingBell": "Titles/BALLOW_MAIN",
+  "BallowGivenKey": "Titles/BALLOW_MAIN",
+  "savedPlinney": "Titles/PINSMITH_MAIN",
+  "UnlockedFastTravelTeleport": "Titles/BIG_CENTIPEDE_MAIN",
+  "sawPlinneyLeft": "Titles/PINSMITH_MAIN"
+ },
+ "wishes": {
+  "Shakra Final Quest": [
+   "belltown",
+   49.8,
+   6.7,
+   "",
+   ""
+  ],
+  "Ant Trapper": [
+   "belltown",
+   49.8,
+   6.7,
+   "",
+   ""
+  ],
+  "Save Courier Short": [
+   "belltown",
+   49.8,
+   6.7,
+   "",
+   ""
+  ],
+  "Save Sherma": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "",
+   ""
+  ],
+  "Save City Merchant": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "",
+   ""
+  ],
+  "Save City Merchant Bridge": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "",
+   ""
+  ],
+  "Songclave Donation 1": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "",
+   ""
+  ],
+  "Songclave Donation 2": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "",
+   ""
+  ],
+  "Pinstress Battle": [
+   "room_pinstress",
+   28.4,
+   8.8,
+   "npc",
+   "blackThreadWorld,hasChargeSlash,avail:Pinstress Battle Pre"
+  ],
+  "Sprintmaster Race": [
+   "sprintmaster_cave",
+   41.5,
+   13.7,
+   "npc",
+   "blackThreadWorld,hasSuperJump"
+  ],
+  "Soul Snare": [
+   "song_enclave",
+   59.9,
+   7.6,
+   "npc",
+   "late:,avail:Soul Snare Pre,!blackThreadWorld"
+  ],
+  "Building Materials": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld"
+  ],
+  "Building Materials (Bridge)": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld"
+  ],
+  "Building Materials (Statue)": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Pilgrim Rags": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Rock Rollers": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld,points:!slots:32"
+  ],
+  "Skull King": [
+   "bonetown",
+   285.6,
+   9.4,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Belltown House Start": [
+   "belltown",
+   49.8,
+   6.7,
+   "board",
+   "late:,!blackThreadWorld"
+  ],
+  "Belltown House Mid": [
+   "belltown",
+   49.8,
+   6.7,
+   "board",
+   "late:,!blackThreadWorld"
+  ],
+  "Shiny Bell Goomba": [
+   "belltown",
+   49.8,
+   6.7,
+   "board",
+   "late:,!blackThreadWorld,points:!wishes:2:Shiny Bell Goomba/Save Courier Short/Save Courier Tall/Beastfly Hunt"
+  ],
+  "Save Courier Tall": [
+   "belltown",
+   49.8,
+   6.7,
+   "board",
+   "late:,!blackThreadWorld"
+  ],
+  "Fine Pins": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "board",
+   "late:,!blackThreadWorld,points:!quest:Songclave Donation 2"
+  ],
+  "Song Pilgrim Cloaks": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "board",
+   "late:,!blackThreadWorld,points:!quest:Songclave Donation 2"
+  ],
+  "Broodmother Hunt": [
+   "song_enclave",
+   73.5,
+   9.1,
+   "board",
+   "late:,!blackThreadWorld,points:!quest:Songclave Donation 2"
+  ],
+  "Bay Donation 1": [
+   "bay_01",
+   122.4,
+   12.6,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Bay Donation 2": [
+   "bay_01",
+   122.4,
+   12.6,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Bay Gull Eggs": [
+   "bay_01",
+   122.4,
+   12.6,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ],
+  "Giant Gull Hunt": [
+   "bay_01",
+   122.4,
+   12.6,
+   "board",
+   "late:,!blackThreadWorld,points:"
+  ]
+ },
+ "hunts": {
+  "Fine Pins": [
+   "song_20",
+   29.0,
+   105.0
+  ],
+  "Song Pilgrim Cloaks": [
+   "song_01",
+   84.4,
+   36.7
+  ],
+  "Pilgrim Rags": [
+   "mosstown_01",
+   74.8,
+   4.5
+  ],
+  "Shiny Bell Goomba": [
+   "belltown_basement",
+   27.6,
+   95.8
+  ],
+  "Skull King": [
+   "bone_15",
+   66.2,
+   13.6
+  ],
+  "Giant Gull Hunt": [
+   "bay_island_pillars",
+   110.4,
+   175.1
+  ]
+ },
+ "shops": [
+  [
+   "Under",
+   "Arquitecto",
+   "ARCHITECT",
+   "archkey",
+   "PurchasedArchitectKey",
+   "Architect Key",
+   "hasHarpoonDash,tools:25",
+   110
+  ],
+  [
+   "Bonetown",
+   "Pebb",
+   "BB_SHOPKEEP",
+   "simplekey",
+   "PurchasedBonebottomFaithToken",
+   "Simple Key",
+   "!blackThreadWorld",
+   500
+  ],
+  [
+   "Blasted_Steps",
+   "Grindle",
+   "GRINDLE",
+   "simplekey",
+   "purchasedGrindleSimpleKey",
+   "Simple Key",
+   "blackThreadWorld",
+   600
+  ],
+  [
+   "Song",
+   "Jubilana",
+   "CITY_MERCHANT",
+   "simplekey",
+   "MerchantEnclaveSimpleKey",
+   "Simple Key",
+   "quest:Save City Merchant",
+   650
+  ],
+  [
+   "Pharloom_Bay",
+   "Escila",
+   "BAY_SHOPKEEP",
+   "simplekey",
+   "PurchasedBaySimpleKey",
+   "Simple Key",
+   "",
+   660
+  ]
+ ],
+ "tr": {
+  "UI/INV_NAME_TOOLPOUCH": {
+   "ES": "Bolsa de herramientas",
+   "EN": "Tool Pouch",
+   "FR": "Sac à outils",
+   "DE": "Werkzeugtasche",
+   "IT": "Sacca per strumenti",
+   "PT": "Bolsa de Ferramentas",
+   "RU": "Сумка с инструментами",
+   "JA": "ポーチ",
+   "KO": "도구 주머니",
+   "ZH": "工具袋",
+   "ZH_TW": "工具袋"
+  },
+  "Bay/BAY_SMEEBUG_MAIN": {
+   "DE": "Meego",
+   "EN": "Meego",
+   "ES": "Meego",
+   "FR": "Meego",
+   "IT": "Spungo",
+   "JA": "ミーゴ",
+   "KO": "미고",
+   "PT": "Maego",
+   "RU": "Миго",
+   "ZH": "米戈",
+   "ZH_TW": "米戈"
+  },
+  "Bay/CREST_SEAFARER_V2_NAME": {
+   "DE": "Seefahrer",
+   "EN": "Seafarer",
+   "ES": "Navegante",
+   "FR": "Marinier",
+   "IT": "Navigante",
+   "JA": "航海者",
+   "KO": "항해자",
+   "PT": "Marinheira",
+   "RU": "Мореплавательница",
+   "ZH": "远航者",
+   "ZH_TW": "遠航者"
+  },
+  "Bay/INV_NAME_BAY_WAYSTONE": {
+   "DE": "Magnetstein",
+   "EN": "Lodestone",
+   "ES": "Piedra de calamita",
+   "FR": "Balisque",
+   "IT": "Pietra guida",
+   "JA": "方位石",
+   "KO": "인도석",
+   "PT": "Rumopedra",
+   "RU": "Магнитный камень",
+   "ZH": "磁石",
+   "ZH_TW": "磁石"
+  },
+  "Journal/NAME_SILK_BOSS": {
+   "DE": "Große Mutter Seide",
+   "EN": "Grand Mother Silk",
+   "ES": "Gran Madre Seda",
+   "FR": "Mère Supérieure Soie",
+   "IT": "Grande Madre Seta",
+   "JA": "大いなる母シルク",
+   "KO": "위대한 어머니 실크",
+   "PT": "Grande Mãe Seda",
+   "RU": "Верховная матерь Шёлка",
+   "ZH": "崇高圣母 灵丝",
+   "ZH_TW": "聖母靈絲"
+  },
+  "Titles/FLEAMASTER_MAIN": {
+   "DE": "Mooshka",
+   "EN": "Mooshka",
+   "ES": "Mooshka",
+   "FR": "Mooshka",
+   "IT": "Mooshka",
+   "JA": "ムーシュカ",
+   "KO": "무슈카",
+   "PT": "Mooshka",
+   "RU": "Мушка",
+   "ZH": "穆什卡",
+   "ZH_TW": "穆什卡"
+  },
+  "Titles/FLEAMEMBER_SHORT_MAIN": {
+   "DE": "Grishkin",
+   "EN": "Grishkin",
+   "ES": "Grishkin",
+   "FR": "Grishkin",
+   "IT": "Grishkin",
+   "JA": "グリシュキン",
+   "KO": "그리슈킨",
+   "PT": "Grishkin",
+   "RU": "Грискин",
+   "ZH": "格里什琴",
+   "ZH_TW": "格里什琴"
+  },
+  "Titles/FLEATOPIA_MAIN": {
+   "DE": "Flohtopia",
+   "EN": "Fleatopia",
+   "ES": "Pulgatopía",
+   "FR": "Pucetopie",
+   "IT": "Salteria",
+   "JA": "ノミの楽園",
+   "KO": "낙원",
+   "PT": "Pulgatopia",
+   "RU": "Блошетопия",
+   "ZH": "蚤托邦",
+   "ZH_TW": "蚤托邦"
+  },
+  "Titles/FLEA_TRACKER_MAIN": {
+   "DE": "Vog",
+   "EN": "Vog",
+   "ES": "Vog",
+   "FR": "Vog",
+   "IT": "Vog",
+   "JA": "ヴォグ",
+   "KO": "보그",
+   "PT": "Vog",
+   "RU": "Вог",
+   "ZH": "沃葛",
+   "ZH_TW": "沃葛"
+  },
+  "Tools/DAZZLE_BIND_NAME": {
+   "DE": "Krallenspiegel",
+   "EN": "Claw Mirror",
+   "ES": "Garra espejo",
+   "FR": "Mirosserre",
+   "IT": "Specchio artiglio",
+   "JA": "爪鏡",
+   "KO": "발톱 거울",
+   "PT": "Espelho de Garra",
+   "RU": "Когтистое зеркало",
+   "ZH": "爪镜",
+   "ZH_TW": "爪鏡"
+  },
+  "Tools/FLEA_BREW_NAME": {
+   "DE": "Flohgebräu",
+   "EN": "Flea Brew",
+   "ES": "Brebaje pulgoso",
+   "FR": "Breuvage des puces",
+   "IT": "Infuso delle pulci",
+   "JA": "ノミ酒",
+   "KO": "벼룩주",
+   "PT": "Cerveja de Pulga",
+   "RU": "Блошиный отвар",
+   "ZH": "跳蚤秘酿",
+   "ZH_TW": "跳蚤祕釀"
+  },
+  "Tools/FLEA_CHARM_NAME": {
+   "DE": "Flohlia-Ei",
+   "EN": "Egg of Flealia",
+   "ES": "Huevo de Pulgalia",
+   "FR": "Œuf de Pucelia",
+   "IT": "Uovo di Pulcinea",
+   "JA": "フレアリアの卵",
+   "KO": "벼룩 정령의 알",
+   "PT": "Ovo de Pulgalia",
+   "RU": "Яйцо Блохалии",
+   "ZH": "蚤母卵",
+   "ZH_TW": "蚤母之卵"
+  },
+  "UI/INV_NAME_ARCHITECT_KEY": {
+   "DE": "Architektenschlüssel",
+   "EN": "Architect’s Key",
+   "ES": "Llave de los Arquitectos",
+   "FR": "Clé de l’architecte",
+   "IT": "Chiave dell’Artefice",
+   "JA": "設計者の鍵",
+   "KO": "설계자의 열쇠",
+   "PT": "Chave de Arquiteto",
+   "RU": "Ключ Архитектора",
+   "ZH": "建筑师钥匙",
+   "ZH_TW": "建築師鑰匙"
+  },
+  "UI/INV_NAME_SPOOL_PIECE_HALF": {
+   "DE": "Spulenfragment",
+   "EN": "Spool Fragment",
+   "ES": "Fragmento de carrete",
+   "FR": "Fragment de bobine",
+   "IT": "Frammento di spola",
+   "JA": "糸巻の破片",
+   "KO": "실타래 조각",
+   "PT": "Fragmento de Carretel",
+   "RU": "Обломок катушки",
+   "ZH": "灵丝轴碎片",
+   "ZH_TW": "靈絲軸碎片"
+  },
+  "UI/INV_NAME_TOKEN_FAITH": {
+   "DE": "Einfacher Schlüssel",
+   "EN": "Simple Key",
+   "ES": "Llave sencilla",
+   "FR": "Clé simple",
+   "IT": "Chiave semplice",
+   "JA": "単純な鍵",
+   "KO": "단순한 열쇠",
+   "PT": "Chave Simples",
+   "RU": "Простой ключ",
+   "ZH": "简易钥匙",
+   "ZH_TW": "簡易鑰匙"
+  },
+  "UI/INV_NAME_WHITE_FLOWER": {
+   "DE": "Immerblüte",
+   "EN": "Everbloom",
+   "ES": "Siempreviva",
+   "FR": "Flore éternelle",
+   "IT": "Fioreterno",
+   "JA": "永年花",
+   "KO": "영원의 꽃",
+   "PT": "Flor-da-Eternidade",
+   "RU": "Вечноцвет",
+   "ZH": "永绽花",
+   "ZH_TW": "永綻花"
+  },
+  "vendor:ARCHITECT": {
+   "DE": "Zwölfter Architekt",
+   "EN": "Twelfth Architect",
+   "ES": "Duodécimo Arquitecto",
+   "FR": "Douzième Architecte",
+   "IT": "Artefice-12",
+   "JA": "十二番目の 設計者",
+   "KO": "열두 번째 설계자",
+   "PT": "Duodécimo Arquiteto",
+   "RU": "Двенадцатый Архитектор",
+   "ZH": "第十二席 建筑师",
+   "ZH_TW": "第十二 建築師"
+  },
+  "vendor:BB_SHOPKEEP": {
+   "DE": "Pebb",
+   "EN": "Pebb",
+   "ES": "Pebb",
+   "FR": "Pebb",
+   "IT": "Pebb",
+   "JA": "ペブ",
+   "KO": "펩",
+   "PT": "Pebb",
+   "RU": "Пебб",
+   "ZH": "佩珀",
+   "ZH_TW": "佩珀"
+  },
+  "vendor:GRINDLE": {
+   "DE": "Grindle",
+   "EN": "Grindle",
+   "ES": "Grindle",
+   "FR": "Grindle",
+   "IT": "Grindle",
+   "JA": "グリンドル",
+   "KO": "그린들",
+   "PT": "Grindle",
+   "RU": "Гриндл",
+   "ZH": "格林德尔",
+   "ZH_TW": "格林德爾"
+  },
+  "vendor:CITY_MERCHANT": {
+   "DE": "Jubilana",
+   "EN": "Jubilana",
+   "ES": "Jubilana",
+   "FR": "Jubilana",
+   "IT": "Jubilana",
+   "JA": "ジュビラナ",
+   "KO": "주빌라나",
+   "PT": "Jubilana",
+   "RU": "Юбилана",
+   "ZH": "朱比拉娜",
+   "ZH_TW": "朱比拉娜"
+  },
+  "vendor:BAY_SHOPKEEP": {
+   "DE": "Squill",
+   "EN": "Squill",
+   "ES": "Escila",
+   "FR": "Squill",
+   "IT": "Squill",
+   "JA": "スクイル",
+   "KO": "스퀼",
+   "PT": "Lulena",
+   "RU": "Кальми",
+   "ZH": "斯葵",
+   "ZH_TW": "斯葵"
+  },
+  "Tools/SILKSHOT_NAME": {
+   "DE": "Seidenschuss",
+   "EN": "Silkshot",
+   "ES": "Honda sedeña",
+   "FR": "Tire-soie",
+   "IT": "Sparaseta",
+   "JA": "シルクショット",
+   "KO": "실크샷",
+   "PT": "Tiro de Seda",
+   "RU": "Шёлкострел",
+   "ZH": "丝弹",
+   "ZH_TW": "絲彈"
+  },
+  "Journal/NAME_PIRATE_BOSS": {
+   "DE": "Käpt’n Blaublut",
+   "EN": "Captain Blueblood",
+   "ES": "Capitán Sangreazul",
+   "FR": "Capitaine Sang-Bleu",
+   "IT": "Capitano Sangueblu",
+   "JA": "青き血の船長",
+   "KO": "선장 푸른 피",
+   "PT": "Capitão Sangrezul",
+   "RU": "Капитан Синекровных",
+   "ZH": "蓝血船长",
+   "ZH_TW": "藍血船長"
+  },
+  "Map Zones/BELLSHRINE": {
+   "DE": "Glockenschrein",
+   "EN": "Bellshrine",
+   "ES": "Santuario de Campana",
+   "FR": "Sanctuaire de Clochelle",
+   "IT": "Campanario",
+   "JA": "鐘の聖堂",
+   "KO": "종의 성소",
+   "PT": "Templo do Campanário",
+   "RU": "Звонкий алтарь",
+   "ZH": "钟殿",
+   "ZH_TW": "鐘殿"
+  },
+  "Titles/BELLHART_RELICDEALER_MAIN": {
+   "DE": "Schrapp",
+   "EN": "Scrounge",
+   "ES": "Scrounge",
+   "FR": "Scrounge",
+   "IT": "Arraffia",
+   "JA": "スクラウンジ",
+   "KO": "스크라운지",
+   "PT": "Scrounge",
+   "RU": "Канюк",
+   "ZH": "拾荒奇",
+   "ZH_TW": "拾荒奇"
+  },
+  "Titles/BELLHART_GREETER_MAIN": {
+   "DE": "Pavo",
+   "EN": "Pavo",
+   "ES": "Pabo",
+   "FR": "Pavo",
+   "IT": "Pavo",
+   "JA": "パヴォ",
+   "KO": "파보",
+   "PT": "Pavo",
+   "RU": "Паво",
+   "ZH": "帕沃",
+   "ZH_TW": "帕沃"
+  },
+  "Titles/SHERMA_MAIN": {
+   "ES": "Sherma",
+   "EN": "Sherma",
+   "FR": "Sherma",
+   "DE": "Sherma",
+   "IT": "Sherma",
+   "PT": "Sherma",
+   "RU": "Шерма",
+   "JA": "シェルマ",
+   "KO": "셰르마",
+   "ZH": "谢尔玛",
+   "ZH_TW": "謝爾瑪"
+  },
+  "Bay/INV_NAME_LOCKET_LURE": {
+   "EN": "Lifeblood Lure",
+   "ES": "Señuelo de saviavida",
+   "FR": "Appât de Sang-de-vie",
+   "DE": "Lebensblut-Köder",
+   "IT": "Esca di sangue vitale",
+   "PT": "Isca de Sangue Vital",
+   "RU": "Живокровная приманка",
+   "JA": "生命の血のルアー",
+   "KO": "생명혈 미끼",
+   "ZH": "生命血饵",
+   "ZH_TW": "生命血餌"
+  },
+  "Titles/BALLOW_MAIN": {
+   "DE": "Ballow",
+   "EN": "Ballow",
+   "ES": "Ballow",
+   "FR": "Ballow",
+   "IT": "Ballow",
+   "JA": "バロウ",
+   "KO": "발로우",
+   "PT": "Ballow",
+   "RU": "Боллоу",
+   "ZH": "巴洛",
+   "ZH_TW": "巴洛"
+  },
+  "Titles/PINSMITH_MAIN": {
+   "DE": "Plinney",
+   "EN": "Plinney",
+   "ES": "Plinney",
+   "FR": "Plinney",
+   "IT": "Plinney",
+   "JA": "プリンネイ",
+   "KO": "플리니",
+   "PT": "Plinney",
+   "RU": "Плинни",
+   "ZH": "普林尼",
+   "ZH_TW": "普林尼"
+  },
+  "Titles/BIG_CENTIPEDE_MAIN": {
+   "DE": "Glockenfresser",
+   "EN": "Bell Eater",
+   "ES": "Tragacampanas",
+   "FR": "Dévoreur De Cloches",
+   "IT": "Mangiacampane",
+   "JA": "鐘を喰らう者",
+   "KO": "종 포식자",
+   "PT": "Devoradora",
+   "RU": "Пожиратель колоколов",
+   "ZH": "噬钟者",
+   "ZH_TW": "噬鐘獸"
+  },
+  "Titles/SNAIL_SHAMANS": {
+   "DE": "Schneckenschamanen",
+   "EN": "Snail Shamans",
+   "ES": "Chamanes Caracol",
+   "FR": "Chamans Escargot",
+   "IT": "Sciamani Lumaca",
+   "JA": "カタツムリの霊媒師",
+   "KO": "달팽이 주술사들",
+   "PT": "Xamãs Caracóis",
+   "RU": "Улиточные шаманы",
+   "ZH": "蜗牛萨满",
+   "ZH_TW": "蝸牛薩滿"
+  }
+ },
+ "hints": {
+  "WebShot": {
+   "EN": "Take the Ruined Tool and 1 Craftmetal to the workbench in Mount Fay, below where you get the Faydown Cloak: repairing it there costs no rosaries. It can also be repaired elsewhere: Twelfth Architect · 130 rosaries; Forge Daughter · 240 rosaries. One of the three is enough.",
+   "ES": "Lleva la Herramienta estropeada y 1 de Metal de fabricación al banco de trabajo de Monte Fay, debajo de donde se consigue la Capa de fayforno: ahí repararla no cuesta rosarios. También se puede reparar en otros sitios: Duodécimo Arquitecto · 130 rosarios; Hija de la Forja · 240 rosarios. Basta con una de las tres.",
+   "FR": "Apportez l’objet « Outil endommagé » et 1 « Métal d'artisanat » à l’établi de la zone Mont Fay, sous l’endroit où l’on obtient « Cape de plumes » : la réparation n’y coûte aucun chapelet. Autres réparateurs : Douzième Architecte · 130 chapelets ; Fille De La Forge · 240 chapelets. Une seule des trois versions suffit.",
+   "DE": "Bringe „Ramponiertes Werkzeug“ und 1× „Handwerksmetall“ zur Werkbank in Feiberg, unterhalb der Stelle, an der man „Feidaunen-Umhang“ erhält: Dort kostet die Reparatur keine Rosenkränze. Auch hier möglich: Zwölfter Architekt · 130 Rosenkränze; Schmiedetochter · 240 Rosenkränze. Eine der drei Varianten genügt.",
+   "IT": "Porta «Strumento rovinato» e 1 «Metallo da forgia» al banco da lavoro di Monte Fatato, sotto il punto in cui si ottiene «Mantello fatato»: lì la riparazione non costa rosari. Si può riparare anche altrove: Artefice-12 · 130 rosari; Figlia della Forgia · 240 rosari. Basta una delle tre versioni.",
+   "PT": "Leve \"Ferramenta Arruinada\" e 1 \"Metal de criação\" à bancada em Monte Plumídio, abaixo de onde se obtém \"Manto de Plumídio\": ali o reparo não custa rosários. Também dá para reparar em outros lugares: Duodécimo Arquiteto · 130 rosários; Filha da Forja · 240 rosários. Basta uma das três versões.",
+   "RU": "Отнесите «Испорченный инструмент» и 1 «Ремесленный металл» к верстаку в локации «Гора Фей», ниже места, где получают «Плащ из пуха фейфорнов»: там починка не стоит чёток. Починить можно и у других: Двенадцатый Архитектор · 130 чётки; Дочь Кузни · 240 чётки. Достаточно одного из трёх вариантов.",
+   "JA": "「壊れた道具」と「クラフト用金属」1個を、フェイの山で「フェイのクローク」を得る場所の下にある作業台へ持っていく。ここでの修理にロザリオは不要。他でも修理できる：十二番目の 設計者 · 130 ロザリオ、炉の娘 · 240 ロザリオ。3種のうち1つで十分。",
+   "KO": "「망가진 도구」와 「제작용 금속」 1개를 페이 산지에서 「페이 털 망토」를 얻는 곳 아래의 작업대로 가져간다. 여기서는 수리에 로사리오가 들지 않는다. 다른 곳에서도 수리 가능: 열두 번째 설계자 · 130 묵주; 화로의 여식 · 240 묵주. 셋 중 하나면 충분하다.",
+   "ZH": "带上“损坏的工具”和1个“工艺金属”，前往雪灵山中获得“雪灵披风”处下方的工作台，在那里修复不花念珠。也可在别处修复：第十二席 建筑师 · 130 念珠；熔炉之女 · 240 念珠。三种版本有其一即可。",
+   "ZH_TW": "帶上「損壞的工具」和1個「工藝金屬」，前往雪靈山中獲得「雪靈斗篷」處下方的工作台，在那裡修復不花念珠。也可在別處修復：第十二 建築師 · 130 念珠；熔爐之女 · 240 念珠。三種版本有其一即可。"
+  },
+  "Dazzle Bind": {
+   "EN": "Whispering Vaults: dropped by Trobbio when you beat him on his stage.",
+   "ES": "Bóvedas Susurrantes: lo suelta Trobbio al derrotarlo en su escenario.",
+   "FR": "Voûtes des Murmures : laissé par Trobbio une fois vaincu sur sa scène.",
+   "DE": "Raunendes Archiv: Trobbio lässt es fallen, wenn du ihn auf seiner Bühne besiegst.",
+   "IT": "Volte dei Sussurri: lo lascia Farfleto quando lo sconfiggi sul suo palco.",
+   "PT": "Câmaras Sussurrantes: deixado por Trobbio ao derrotá-lo em seu palco.",
+   "RU": "Шепчущие катакомбы: выпадает после победы над боссом «Троббио» на его сцене.",
+   "JA": "囁きの貯蔵庫：舞台でトロッビオを倒すと落とす。",
+   "KO": "속삭이는 금고: 무대에서 트로비오을(를) 쓰러뜨리면 떨어뜨린다.",
+   "ZH": "低语书库：在舞台上击败特罗比奥后掉落。",
+   "ZH_TW": "低語書庫：在舞台上擊敗特羅比奧後掉落。"
+  },
+  "CompletedRedMemory": {
+   "EN": "Act 3: with three of the old hearts, you are given it inside the red memory in Moss Grotto.",
+   "ES": "Acto 3: con tres de los corazones antiguos, te la dan dentro del recuerdo rojo de Gruta Musgosa.",
+   "FR": "Acte 3 : avec trois des anciens cœurs, on vous la remet dans le souvenir rouge de Grotte Verdoyante.",
+   "DE": "Akt 3: Mit drei der alten Herzen erhältst du sie in der roten Erinnerung in Moosgrotte.",
+   "IT": "Atto 3: con tre dei cuori antichi, ti viene dato nel ricordo rosso di Grottamuschio.",
+   "PT": "Ato 3: com três dos corações antigos, você a recebe dentro da memória vermelha em Gruta Musgosa.",
+   "RU": "Акт 3: с тремя древними сердцами его вручают внутри красного воспоминания в локации «Мшистый грот».",
+   "JA": "第3幕：古の心臓を3つ集め、苔の洞穴の赤い記憶の中で受け取る。",
+   "KO": "3막: 오래된 심장 3개를 모으면 이끼 동굴의 붉은 기억 속에서 받는다.",
+   "ZH": "第三幕：集齐三颗古老之心后，在苔藓洞穴的红色记忆中获得。",
+   "ZH_TW": "第三幕：集齊三顆古老之心後，在苔蘚洞窟的紅色記憶中獲得。"
+  },
+  "upgradedSeafarerCrest": {
+   "EN": "After Meego reveals the last rock: destroy the engines of The Dauntilus, then beat Captain Blueblood on top of the rock.",
+   "ES": "Cuando Meego te revele la última roca: destruye las máquinas de El Bravilus y vence a Capitán Sangreazul en lo alto de la roca.",
+   "FR": "Quand Meego a révélé le dernier rocher : détruisez les machines du navire (Le Dauntilus), puis battez Capitaine Sang-Bleu au sommet du rocher.",
+   "DE": "Sobald Meego den letzten Felsen verrät: Zerstöre die Maschinen des Schiffs (Die Klabautilus) und besiege Käpt’n Blaublut oben auf dem Felsen.",
+   "IT": "Quando Spungo rivela l’ultimo scoglio: distruggi i motori della nave (L’Infaustilus), poi sconfiggi Capitano Sangueblu in cima allo scoglio.",
+   "PT": "Depois que Maego revelar o último rochedo: destrua os motores do navio (O Amedrontilus) e vença Capitão Sangrezul no topo do rochedo.",
+   "RU": "Когда Миго укажет последнюю скалу: уничтожьте машины корабля («Неукротилус»), затем победите босса «Капитан Синекровных» на вершине скалы.",
+   "JA": "ミーゴが最後の岩場を教えてくれたら、ドーンチラス号の機関を破壊し、岩場の頂上で青き血の船長を倒す。",
+   "KO": "미고이(가) 마지막 바위섬을 알려 주면 돈틸러스호의 기관을 파괴하고 바위섬 꼭대기에서 선장 푸른 피을(를) 쓰러뜨린다.",
+   "ZH": "米戈透露最后的岩岛后：摧毁无畏号的引擎，再于岩岛顶端击败蓝血船长。",
+   "ZH_TW": "米戈透露最後的岩島後：摧毀無畏號的引擎，再於岩島頂端擊敗藍血船長。"
+  },
+  "Flea Brew": {
+   "EN": "With 5 fleas rescued and the caravan moved to Greymoor: talk to Grishkin.",
+   "ES": "Con 5 pulgas rescatadas y la caravana ya en Páramo Gris: habla con Grishkin.",
+   "FR": "Avec 5 puces sauvées et la caravane arrivée à Sombrevale : parlez à Grishkin.",
+   "DE": "Mit 5 geretteten Flöhen, wenn die Karawane in Graumoor ist: Sprich mit Grishkin.",
+   "IT": "Con 5 pulci salvate e la carovana giunta a Terruggiosa: parla con Grishkin.",
+   "PT": "Com 5 pulgas resgatadas e a caravana já em Pântano Cinzento: fale com Grishkin.",
+   "RU": "Спасите 5 блох и дождитесь переезда каравана в локацию «Мрачная топь»: поговорите с персонажем Грискин.",
+   "JA": "ノミを5匹助け、キャラバンが灰色の丘陵に移った後、グリシュキンに話しかける。",
+   "KO": "벼룩 5마리를 구하고 캐러밴이 회색 황야(으)로 옮긴 뒤 그리슈킨에게 말을 건다.",
+   "ZH": "救出5只跳蚤且商队迁至灰沼后，与格里什琴交谈。",
+   "ZH_TW": "救出5隻跳蚤且商隊遷至灰沼後，與格里什琴交談。"
+  },
+  "MetCaravanTroupeLeaderJudge": {
+   "EN": "With 12 fleas rescued and the Last Judge beaten, the caravan moves to Blasted Steps: talk to Mooshka there.",
+   "ES": "Con 12 pulgas rescatadas y Última Jueza derrotada, la caravana se muda a Escalones Ajados: habla allí con Mooshka.",
+   "FR": "Avec 12 puces sauvées et Dernière Juge vaincu, la caravane s’installe à Marches Érodées : parlez-y à Mooshka.",
+   "DE": "Mit 12 geretteten Flöhen und nach dem Sieg über Letzter Richter zieht die Karawane nach Windgepeitschte Stufen: Sprich dort mit Mooshka.",
+   "IT": "Con 12 pulci salvate e Ultima Giudice sconfitto, la carovana si sposta a Gradini Distrutti: lì parla con Mooshka.",
+   "PT": "Com 12 pulgas resgatadas e Última Juíza derrotado, a caravana vai para Degraus Devastados: fale lá com Mooshka.",
+   "RU": "Спасите 12 блох и победите босса «Последняя судья»: караван переедет в локацию «Подточенные ступени», поговорите там с персонажем Мушка.",
+   "JA": "ノミを12匹助けて最後の審判者を倒すと、キャラバンが暴風の石段へ移る。そこでムーシュカに話しかける。",
+   "KO": "벼룩 12마리를 구하고 마지막 심판을(를) 쓰러뜨리면 캐러밴이 풍화된 계단(으)로 옮긴다. 거기서 무슈카에게 말을 건다.",
+   "ZH": "救出12只跳蚤并击败末代裁决者后，商队迁至风蚀长阶：在那里与穆什卡交谈。",
+   "ZH_TW": "救出12隻跳蚤並擊敗最後裁決者後，商隊遷至風蝕長階：在那裡與穆什卡交談。"
+  },
+  "Flea Charm": {
+   "EN": "Rescue every flea, then talk to Mooshka in Fleatopia.",
+   "ES": "Rescata todas las pulgas y habla con Mooshka en Pulgatopía.",
+   "FR": "Sauvez toutes les puces, puis parlez à Mooshka à Pucetopie.",
+   "DE": "Rette alle Flöhe und sprich dann mit Mooshka in Flohtopia.",
+   "IT": "Salva tutte le pulci, poi parla con Mooshka a Salteria.",
+   "PT": "Resgate todas as pulgas e fale com Mooshka em Pulgatopia.",
+   "RU": "Спасите всех блох и поговорите с персонажем Мушка в локации «Блошетопия».",
+   "JA": "すべてのノミを助け、ノミの楽園でムーシュカに話しかける。",
+   "KO": "모든 벼룩을 구한 뒤 낙원에서 무슈카에게 말을 건다.",
+   "ZH": "救出所有跳蚤后，在蚤托邦与穆什卡交谈。",
+   "ZH_TW": "救出所有跳蚤後，在蚤托邦與穆什卡交談。"
+  },
+  "Tool Pouch": {
+   "EN": "With 22 fleas rescued, the caravan moves to Fleatopia: talk to Mooshka there.",
+   "ES": "Con 22 pulgas rescatadas, la caravana se muda a Pulgatopía: habla allí con Mooshka.",
+   "FR": "Avec 22 puces sauvées, la caravane s’installe à Pucetopie : parlez-y à Mooshka.",
+   "DE": "Mit 22 geretteten Flöhen zieht die Karawane nach Flohtopia: Sprich dort mit Mooshka.",
+   "IT": "Con 22 pulci salvate, la carovana si sposta a Salteria: lì parla con Mooshka.",
+   "PT": "Com 22 pulgas resgatadas, a caravana vai para Pulgatopia: fale lá com Mooshka.",
+   "RU": "Спасите 22 блохи: караван переедет в локацию «Блошетопия», поговорите там с персонажем Мушка.",
+   "JA": "ノミを22匹助けると、キャラバンがノミの楽園へ移る。そこでムーシュカに話しかける。",
+   "KO": "벼룩 22마리를 구하면 캐러밴이 낙원(으)로 옮긴다. 거기서 무슈카에게 말을 건다.",
+   "ZH": "救出22只跳蚤后，商队迁至蚤托邦：在那里与穆什卡交谈。",
+   "ZH_TW": "救出22隻跳蚤後，商隊遷至蚤托邦：在那裡與穆什卡交談。"
+  },
+  "SavedFlea_Crawl_06": {
+   "EN": "Wormways: an enemy is carrying it. Beat it to free the flea.",
+   "ES": "Gusaneras: la lleva agarrada un enemigo. Derrótalo para liberarla.",
+   "FR": "Vermiterres : un ennemi la transporte. Battez-le pour la libérer.",
+   "DE": "Wurmwege: Ein Gegner trägt ihn. Besiege ihn, um den Floh zu befreien.",
+   "IT": "Vie dei Vermi: la trasporta un nemico. Sconfiggilo per liberarla.",
+   "PT": "Covil dos Vermes: um inimigo a carrega. Derrote-o para libertá-la.",
+   "RU": "Червоточины: её несёт враг. Победите его, чтобы освободить блоху.",
+   "JA": "地虫の穴：敵に運ばれている。倒して助ける。",
+   "KO": "벌레의 길: 적이 붙잡고 있다. 쓰러뜨려 구한다.",
+   "ZH": "沙噬虫道：被敌人抓着，击败它即可救出。",
+   "ZH_TW": "蠕蟲甬道：被敵人抓著，擊敗牠即可救出。"
+  },
+  "SavedFlea_Peak_05c": {
+   "EN": "Mount Fay: frozen in ice. Hit the ice to free it.",
+   "ES": "Monte Fay: está congelada en el hielo. Golpéalo para liberarla.",
+   "FR": "Mont Fay : prise dans la glace. Frappez la glace pour la libérer.",
+   "DE": "Feiberg: Im Eis eingefroren. Schlage auf das Eis, um ihn zu befreien.",
+   "IT": "Monte Fatato: è congelata nel ghiaccio. Colpiscilo per liberarla.",
+   "PT": "Monte Plumídio: está congelada no gelo. Golpeie-o para libertá-la.",
+   "RU": "Гора Фей: вмёрзла в лёд. Разбейте лёд, чтобы освободить её.",
+   "JA": "フェイの山：氷に閉じ込められている。氷を叩いて助ける。",
+   "KO": "페이 산지: 얼음 속에 얼어 있다. 얼음을 쳐서 구한다.",
+   "ZH": "雪灵山：冻在冰里，击碎冰块即可救出。",
+   "ZH_TW": "雪靈山：凍在冰裡，擊碎冰塊即可救出。"
+  },
+  "SavedFlea_Slab_Cell": {
+   "EN": "The Slab: caged behind a door covered in mist. You can hear it from outside.",
+   "ES": "La Losa: enjaulada tras una puerta cubierta de niebla. Se la oye desde fuera.",
+   "FR": "Le Bloc : en cage derrière une porte couverte de brume. On l’entend de l’extérieur.",
+   "DE": "Der Brocken: Eingesperrt hinter einer nebelverhangenen Tür. Man hört ihn von draußen.",
+   "IT": "La Lastra: in gabbia dietro una porta coperta di nebbia. Si sente da fuori.",
+   "PT": "O Rochedo: enjaulada atrás de uma porta coberta de névoa. Dá para ouvi-la de fora.",
+   "RU": "Плита: в клетке за дверью, окутанной туманом. Её слышно снаружи.",
+   "JA": "巨石の牢：霧に覆われた扉の奥の檻の中。外から声が聞こえる。",
+   "KO": "석판: 안개로 덮인 문 안쪽 우리에 갇혀 있다. 밖에서 소리가 들린다.",
+   "ZH": "罪石牢狱：关在被雾气笼罩的门后，在外面能听到叫声。",
+   "ZH_TW": "罪石牢獄：關在被霧氣籠罩的門後，在外面能聽到叫聲。"
+  },
+  "MetTroupeHunterWild": {
+   "EN": "Putrified Ducts: in a camp above the Bellway station, past a platforming stretch.",
+   "ES": "Conductos Putrefactos: en un campamento encima de la estación de Vía Campana, tras un tramo de plataformas.",
+   "FR": "Conduits Putrides : dans un campement au-dessus de la station Clochevoies, après un passage de plateformes.",
+   "DE": "Verseuchtes Aquädukt: In einem Lager über der Station (Glockenweg), nach einer Kletterpassage.",
+   "IT": "Dotti Putridi: in un accampamento sopra la stazione Viacampana, dopo un tratto a piattaforme.",
+   "PT": "Canais Pestilentos: em um acampamento acima da estação Via Campanária, após um trecho de plataformas.",
+   "RU": "Гнилые стоки: в лагере над станцией (Звонкий путь), за участком с платформами.",
+   "JA": "悪臭の水路：鐘の道の駅の上にある野営地。足場を渡った先。",
+   "KO": "부패한 송수로: 종의 길 역 위쪽 야영지. 발판 구간을 지나야 한다.",
+   "ZH": "腐殖渠：钟道站上方的营地，需通过一段平台跳跃。",
+   "ZH_TW": "腐敗溝渠：鐘道站上方的營地，需通過一段平台跳躍。"
+  },
+  "Emblema del Navegante": {
+   "EN": "Scourer’s Fort: bind the corpse at the very top of the fort.",
+   "ES": "Fortaleza de los saqueadores: usa Enlazar en el cadáver de lo más alto.",
+   "FR": "Bastion des Écumeurs : liez le cadavre tout en haut du fort.",
+   "DE": "Raubfahrer-Festung: Binde die Leiche ganz oben in der Festung.",
+   "IT": "Forte Solcamari: lega il cadavere in cima al forte.",
+   "PT": "Forte dos Saqueadores: vincule o cadáver no ponto mais alto do forte.",
+   "RU": "Крепость разбойников: свяжите шёлком труп на самом верху форта.",
+   "JA": "海賊の砦：砦の頂上にある亡骸を糸で縛る。",
+   "KO": "약탈꾼의 요새: 요새 꼭대기의 시체를 실로 묶는다.",
+   "ZH": "劫掠者堡垒：在要塞最高处对尸体使用丝缚。",
+   "ZH_TW": "劫掠者堡壘：在要塞最高處對屍體使用絲縛。"
+  },
+  "Dustpilo": {
+   "EN": "Scourer’s Fort: beat the enemy ambush in the centre of the fort.",
+   "ES": "Fortaleza de los saqueadores: supera la emboscada de enemigos del centro de la fortaleza.",
+   "FR": "Bastion des Écumeurs : survivez à l’embuscade au centre du fort.",
+   "DE": "Raubfahrer-Festung: Überstehe den Hinterhalt in der Mitte der Festung.",
+   "IT": "Forte Solcamari: supera l’imboscata al centro del forte.",
+   "PT": "Forte dos Saqueadores: vença a emboscada no centro do forte.",
+   "RU": "Крепость разбойников: отбейте засаду врагов в центре форта.",
+   "JA": "海賊の砦：砦の中央で敵の待ち伏せを切り抜ける。",
+   "KO": "약탈꾼의 요새: 요새 중앙의 적 매복을 물리친다.",
+   "ZH": "劫掠者堡垒：击退要塞中央的敌人伏击。",
+   "ZH_TW": "劫掠者堡壘：擊退要塞中央的敵人伏擊。"
+  },
+  "Crest Socket Unlocker": {
+   "EN": "Scourer’s Fort: inside the vessel moored at the southeast dock.",
+   "ES": "Fortaleza de los saqueadores: dentro de la nave amarrada en el muelle del sureste.",
+   "FR": "Bastion des Écumeurs : dans le vaisseau amarré au quai sud-est.",
+   "DE": "Raubfahrer-Festung: Im Schiff, das am südöstlichen Dock liegt.",
+   "IT": "Forte Solcamari: dentro l’imbarcazione ormeggiata al molo di sud-est.",
+   "PT": "Forte dos Saqueadores: dentro da embarcação atracada na doca sudeste.",
+   "RU": "Крепость разбойников: внутри судна у юго-восточного причала.",
+   "JA": "海賊の砦：南東の船着き場に停泊した船の中。",
+   "KO": "약탈꾼의 요새: 남동쪽 선착장에 정박한 배 안.",
+   "ZH": "劫掠者堡垒：在停靠于东南码头的船内。",
+   "ZH_TW": "劫掠者堡壘：在停靠於東南碼頭的船內。"
+  },
+  "Bay Island Lab Key": {
+   "EN": "Gamorga: in the laboratory at the top. To get in, turn the three valves spread across the island.",
+   "ES": "Gamorga: en el laboratorio de lo más alto. Para entrar, gira las tres válvulas repartidas por la isla.",
+   "FR": "Gamorga : dans le laboratoire au sommet. Pour y entrer, tournez les trois vannes réparties sur l’île.",
+   "DE": "Gamorga: Im Labor ganz oben. Um hineinzukommen, drehe die drei Ventile, die auf der Insel verteilt sind.",
+   "IT": "Gamorga: nel laboratorio in cima. Per entrare, gira le tre valvole sparse per l’isola.",
+   "PT": "Gamorga: no laboratório no topo. Para entrar, gire as três válvulas espalhadas pela ilha.",
+   "RU": "Гаморга: в лаборатории наверху. Чтобы войти, поверните три вентиля, разбросанные по острову.",
+   "JA": "ガモルガ：頂上の研究室の中。入るには島の各所にある3つのバルブを回す。",
+   "KO": "가모르가: 꼭대기의 연구실 안. 들어가려면 섬 곳곳의 밸브 3개를 돌린다.",
+   "ZH": "加莫加：在顶部的实验室内。需转动岛上三处阀门才能进入。",
+   "ZH_TW": "加莫加：在頂部的實驗室內。需轉動島上三處閥門才能進入。"
+  },
+  "Fort Cell Key": {
+   "EN": "Sharpshoal Reef: after beating Captain Blueblood and Abersham the Insatiable, in the wreck at the far end of the island. Touching it triggers an ambush.",
+   "ES": "Arrecife Punzante: tras vencer a Capitán Sangreazul y a Abersham el Insaciable, en el barco estrellado del extremo de la isla. Al tocarla salta una emboscada.",
+   "FR": "Récif Tranchécume : après avoir battu Capitaine Sang-Bleu et Abersham L’Insatiable, dans l’épave au bout de l’île. La toucher déclenche une embuscade.",
+   "DE": "Scharfschal-Riff: Nach dem Sieg über Käpt’n Blaublut und Abersham der Unersättliche im Wrack am Ende der Insel. Berührst du ihn, folgt ein Hinterhalt.",
+   "IT": "Barriera Tagliente: dopo aver sconfitto Capitano Sangueblu e Abersham il Vorace, nel relitto in fondo all’isola. Toccandola scatta un’imboscata.",
+   "PT": "Recife Baixocorte: após vencer Capitão Sangrezul e Abersham, o Insaciável, nos destroços na ponta da ilha. Tocá-la inicia uma emboscada.",
+   "RU": "Риф острой отмели: после победы над боссами «Капитан Синекровных» и «Абершам Ненасытный» — в обломках судна на краю острова. Прикосновение вызовет засаду.",
+   "JA": "切り裂きの岩礁：青き血の船長と強欲なるアベルシャムを倒した後、島の端にある難破船の中。触れると敵が襲ってくる。",
+   "KO": "뾰족여울 암초: 선장 푸른 피, 끝없는 욕망의 애버샴을(를) 쓰러뜨린 뒤 섬 끝의 난파선에 있다. 건드리면 적이 습격한다.",
+   "ZH": "尖滩礁：击败蓝血船长和贪食者阿伯沙姆后，在岛屿尽头的残骸中。触碰会引来伏击。",
+   "ZH_TW": "尖灘礁：擊敗藍血船長和貪食者阿伯沙姆後，在島嶼盡頭的殘骸中。觸碰會引來伏擊。"
+  },
+  "Linecaster": {
+   "EN": "Saltbreak Manor: the servant there gives it to you with their fishing wish. You need a «Simple Key» to discover the manor.",
+   "ES": "Mansión Rompesal: te la da quien sirve allí, con su encargo de pesca. Para descubrir la mansión necesitas una Llave sencilla.",
+   "FR": "Manoir Brise-Sel : remis sur place avec la requête de pêche. Il faut « Clé simple » pour découvrir le manoir.",
+   "DE": "Villa Salzbruch: Erhältst du dort zusammen mit dem Angelwunsch. Um das Anwesen zu entdecken, brauchst du „Einfacher Schlüssel“.",
+   "IT": "Villa Salgemma: ti viene data lì con la richiesta di pesca. Per scoprire la villa serve «Chiave semplice».",
+   "PT": "Mansão Rompessal: entregue lá junto com o pedido de pesca. Para descobrir a mansão é preciso \"Chave Simples\".",
+   "RU": "«Солёный прибой»: выдаётся там вместе с просьбой о рыбалке. Чтобы открыть поместье, нужен предмет «Простой ключ».",
+   "JA": "塩砕きの屋敷：そこで釣りの依頼とともにもらえる。館の発見には「単純な鍵」が必要。",
+   "KO": "소금절벽 저택: 그곳에서 낚시 의뢰와 함께 받는다. 저택을 발견하려면 「단순한 열쇠」가 필요하다.",
+   "ZH": "盐沫庄园：在那里接受钓鱼委托时获得。发现庄园需要“简易钥匙”。",
+   "ZH_TW": "鹽沫莊園：在那裡接受釣魚委託時獲得。發現莊園需要「簡易鑰匙」。"
+  },
+  "Deep Pearl": {
+   "EN": "Saltbreak Manor: catch 36 different reelbugs for the servant to get a key; behind the gate it opens is the «Lifeblood Lure». Cast it in the deepest pool of Drowned Depths and beat Plasmidia.",
+   "ES": "Mansión Rompesal: pesca 36 bichos distintos para quien sirve allí y te dará una llave; tras la reja que abre está el Señuelo de saviavida. Lánzalo en la poza más honda de Profundidades Ahogadas y vence a Plasmidia.",
+   "FR": "Manoir Brise-Sel : attrapez 36 espèces différentes pour obtenir une clé sur place ; derrière la grille qu’elle ouvre se trouve « Appât de Sang-de-vie ». Lancez-le dans le bassin le plus profond de Profondeurs Englouties et battez Plasmidia.",
+   "DE": "Villa Salzbruch: Fange 36 verschiedene Arten, um dort einen Schlüssel zu erhalten; hinter dem Tor, das er öffnet, liegt „Lebensblut-Köder“. Wirf ihn im tiefsten Becken von Versunkene Tiefen aus und besiege Plasmidia.",
+   "IT": "Villa Salgemma: pesca 36 specie diverse per ricevere lì una chiave; dietro il cancello che apre c’è «Esca di sangue vitale». Lancialo nella pozza più profonda di Abissi Sommersi e sconfiggi Plasmidia.",
+   "PT": "Mansão Rompessal: pesque 36 espécies diferentes para receber uma chave ali; atrás do portão que ela abre está \"Isca de Sangue Vital\". Lance-o na poça mais funda de Profundezas Submersas e derrote Plasmídia.",
+   "RU": "«Солёный прибой»: поймайте 36 разных видов, чтобы получить там ключ; за решёткой, которую он открывает, лежит «Живокровная приманка». Забросьте её в самый глубокий водоём локации «Затопленные впадины» и победите босса «Плазмидия».",
+   "JA": "塩砕きの屋敷：36種類を釣り上げると、そこで鍵がもらえる。その鍵で開く扉の先に「生命の血のルアー」がある。深海の穴の最も深い水場で使い、プラスミディアを倒す。",
+   "KO": "소금절벽 저택: 서로 다른 36종을 낚으면 그곳에서 열쇠를 준다. 그 열쇠로 여는 문 너머에 「생명혈 미끼」가 있다. 익사자들의 심해의 가장 깊은 웅덩이에 던지고 플라스미디아를 물리친다.",
+   "ZH": "盐沫庄园：钓到36种不同的生物，可在那里获得钥匙；钥匙打开的门后有“生命血饵”。在溺亡海渊最深的水池中使用它，并击败生质迪娅。",
+   "ZH_TW": "鹽沫莊園：釣到36種不同的生物，可在那裡獲得鑰匙；鑰匙打開的門後有「生命血餌」。在溺亡海淵最深的水池中使用它，並擊敗原質黛雅。"
+  }
+ }
+}

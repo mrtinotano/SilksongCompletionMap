@@ -87,6 +87,7 @@ COND = {"defeatedGreyWarrior": ("req.defeated", "req.beforeDefeat", ["Journal/NA
         "ArchitectMentionedWebShot": ("c.mentioned", "c.mentioned", ["vendor:ARCHITECT"]),
         "ForgeDaughterMentionedWebShot": ("c.mentioned", "c.mentioned", ["vendor:FORGEDAUGHTER"]),
         "quest:Save Courier Short": ("c.questDone", "c.questBefore", ["Quests/QUEST_SAVE_COURIER_SHORT_NAME"]),
+        "quest:Save City Merchant": ("c.questDone", "c.questBefore", ["Quests/QUEST_SAVE_CITYMERCHANT_NAME"]),
         "quest:Save City Merchant Bridge": ("c.questDone", "c.questBefore", ["Quests/QUEST_SAVE_CITYMERCHANT_BRIDGE_NAME"])}
 unknown = {c.lstrip("!") for i in items for c in i["req"] if not c.startswith("room:")} - set(COND) - set(ABIL) - {"blackThreadWorld"}
 assert not unknown, f"conditions without a translation: {unknown}"
@@ -163,12 +164,20 @@ with open(os.path.join(HERE, "..", "mod", "texts.tsv"), "w", encoding="utf-8", n
         rows += [(f"s{n}", f"{d['names'].get(e['nk']) or e['item']} · {d['vendors'][e['vendor']]} · {e['cost']} {T['cat.rosary'] if lang == 'DE' else T['cat.rosary'].lower()}") for n, e in enumerate(buy)]
         rows += [(f"sn{n}", " · ".join(cond(c) for c in e["need"])) for n, e in enumerate(buy) if e["need"]]  # shown while not yet in the shop
         rows += [("progress", T["mod.progress"]), ("shop", T["mod.shop"]), ("wishes", T["mod.wishes"]), ("f10on", T["mod.f10on"]), ("f10off", T["mod.f10off"]), ("kofi", T["mod.kofi"]), ("no107", T["mod.no107"]), ("only107on", T["mod.only107on"]), ("only107off", T["mod.only107off"]), ("next", T["mod.next"]), ("lure1", T["lure.1"]), ("lure2", T["lure.2"])]
+        rows += [("nbdefeatedSplinterQueen", {"ES": "Hermana Vastiguera"}.get(lang, "Sister Splinter")),  # build_data.py's BOSS, the F11 guide's targets
+                 ("nbdefeatedLastJudge", {"ES": "Última Jueza"}.get(lang, "Last Judge")), ("nbell", {"ES": "Santuario de Campana"}.get(lang, "Bellshrine")),
+                 ("nbdefeatedCogworkDancers", {"ES": "Bailarines Mecánicos"}.get(lang, "Cogwork Dancers")),
+                 *((f"nbDiscoveredLocation_{x}", {"ES": "Telescopio"}.get(lang, "Telescope")) for x in ("Reef", "Fort", "Mansion")),
+                 *((f"nb{k}", {"ES": es}.get(lang, en)) for k, en, es in [("DiscoveredLocation_Blue", "Telescope", "Telescopio"), ("DiscoveredLocation_Raft", "Tavern lookout", "Vigía de la taberna"), ("pickedUpLightningBulb", "Lightning Bulb", "Bombilla de rayos"), ("UnlockedBaySubmersible", "Seaswimmer", "Nadamares")]),
+                 *((f"nchime{i}", {"ES": f"Campana ({n})"}.get(lang, f"Chime ({n})")) for i, n in ((1, "×2"), (2, "×3"), (3, "×1"), (4, "×1"))),
+                 ("board", {"ES": "Tablón de encargos"}.get(lang, "Wish board")),
+                 ("tube", {"IT": "Ventricoli", "PT": "Ventrícula", "RU": "Артерио", "JA": "聖脈行路", "KO": "벤트리카", "ZH": "圣脉枢管", "ZH_TW": "聖脈樞管"}.get(lang, "Ventrica"))]
         rows += [("rb:" + n, d["names"][k]) for n, k in sorted({(f["item"], f["nk"]) for i in items for f in i.get("fish", [])})]  # reelbug names, for the F9 panel
         mod.writelines(f"{lang}\t{k}\t{v}\n" for k, v in rows)
     # i<i> = the web's icon for line i (icons/<name>.png in the mod folder), for markers whose item has no sprite in the game
     mod.writelines(f"*\ti{n}\t{i['img']}\n" for n, i in enumerate(items) if i["img"])
     # sh<i> = zone|cat|save bool set on purchase, or the tool to check if there is none|when it shows up ("!" = not; "quest:" = wish completed)
-    mod.writelines(f"*\tsh{n}\t{SHOP_AREA[e['vendor']]}|{e['cat']}|{e['pd'] or ''}|{'WebShot Architect,WebShot Forge,WebShot Weaver' if e['item'].startswith('WebShot') else e['item']}|{','.join(e['need'])}\n" for n, e in enumerate(buy))
+    mod.writelines(f"*\tsh{n}\t{SHOP_AREA[e['vendor']]}|{e['cat']}|{e['pd'] or ''}|{'WebShot Architect,WebShot Forge,WebShot Weaver' if e['item'].startswith('WebShot') else e['item']}|{','.join(e['need'])}|{e['cost'] or 0}|{e.get('metal', 0)}\n" for n, e in enumerate(buy))
     # qs<i> = save names of wish i's steps; qi<i> = lines of items.tsv that are its objectives (shown while it is in progress)
     row = {i["id"]: n for n, i in enumerate(items)}
     for n, q in enumerate(quests):

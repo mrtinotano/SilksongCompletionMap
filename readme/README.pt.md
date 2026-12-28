@@ -73,7 +73,7 @@ O que você já tem se oculta sozinho: o mod lê o seu save (flags das salas, pu
 - **F8**: grava em `Player.log` um diagnóstico com os marcadores visíveis. Só serve para relatar um bug.
 - **F9**: abre um painel com o que falta na área em que você está e como conseguir cada item. Pressione de novo para fechar. Abaixo, os desejos em andamento, com uma dica e a recompensa; os itens que eles pedem também aparecem no mapa enquanto estão em andamento.
 - **F10**: mostra também o que falta em salas ainda não descobertas (normalmente um item aparece quando a sala dele já está no seu mapa). O que você já tem nunca aparece. Desliga toda vez que você abre o jogo.
-- **F11**: mostra só o que conta para a porcentagem do jogo (107% com Sea of Sorrow) ou é necessário para obtê-lo (pulgas, metal, chaves...). Sem ele, o painel F9 marca o resto. Uma linha pontilhada no mapa leva você ao mais próximo que já pode obter.
+- **F11**: mostra só o que conta para a porcentagem do jogo (107% com Sea of Sorrow) ou é necessário para obtê-lo (pulgas, metal, chaves...). Sem ele, o painel F9 marca o resto. Uma linha pontilhada no mapa leva você ao mais próximo que já pode obter. Pressione F11 de novo para o próximo objetivo; depois do último, ele se desativa.
 
 <p align="center">
   <img src="../web/img/mod/map.jpg" width="49%" alt="F6"> <img src="../web/img/mod/panel.jpg" width="49%" alt="F9">

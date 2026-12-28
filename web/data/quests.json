@@ -298,7 +298,11 @@
 "Extractor Blue"
 ],
 "act": "1",
-"items": []
+"items": [
+"crawl_03:pustule_set_small (1)",
+"crawl_07:pustule_set_small (1)",
+"crawl_09:pustule_set_small (1)"
+]
 },
 {
 "id": "Save Courier Short",

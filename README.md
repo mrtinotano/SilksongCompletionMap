@@ -73,7 +73,7 @@ What you already have hides on its own: the mod reads your save (room flags, fle
 - **F8**: write a diagnostic to `Player.log` with the markers currently visible. Only useful when reporting a bug.
 - **F9**: open a panel with what you still lack in the area you are in and how to get each item. Press again to close it. Below it, the wishes you have in progress, with a tip and their reward; the items they ask for also show on the map while they are in progress.
 - **F10**: also show what you lack in rooms you have not discovered yet (normally an item appears once its room is on your map). What you already have never shows. It turns off every time you start the game.
-- **F11**: show only what counts for the game's completion % (107% with Sea of Sorrow) or is needed to get it (fleas, craftmetal, keys...). Without it, the F9 panel tags the rest. A dotted line on the map leads you to the nearest of those you can already get.
+- **F11**: show only what counts for the game's completion % (107% with Sea of Sorrow) or is needed to get it (fleas, craftmetal, keys...). Without it, the F9 panel tags the rest. A dotted line on the map leads you to the nearest of those you can already get. Press F11 again for the next target; after the last one it turns off.
 
 <p align="center">
   <img src="web/img/mod/map.jpg" width="49%" alt="F6"> <img src="web/img/mod/panel.jpg" width="49%" alt="F9">
