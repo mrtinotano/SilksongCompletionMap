@@ -139,9 +139,9 @@ SHORTCUT = {("aqueduct_04", "aqueduct_02"): "open:Aqueduct_04/One Way Wall",
             ("bellway_city", "library_11_vent"): "open:Bellway_City/Understore Lever",
             ("coral_32", "coral_38"): "open:Coral_32/Coral Crust Wall Tall",
             ("coral_35", "coral_35b"): "open:Coral_35b/Coral Crust Wall Tall (1)",
-            ("bone_06", "mosstown_03"): "open:Mosstown_03/explode_wall",
+            ("bone_06", "mosstown_03"): "explodeWallMosstown3",
             # the Far Fields' Act 3 part: its way in is Karmelita's statue in Hunter's March (wiki), the rest opens from inside
-            ("bone_east_10", "bone_east_18c"): "open:Bone_East_18c/explode_wall",
+            ("bone_east_10", "bone_east_18c"): "explodeWallBoneEast18c",
             ("ant_05b", "ant_14"): "act:Ant_05b/ant_lever_persistent|Ant_05b/One Way Wall",  # Act 3 shuts it again: round by the Marrow (wiki)
             ("bone_east_24", "bone_east_27"): "open:Bone_East_24/ant_lever_persistent (1)",
             ("dust_11", "greymoor_17"): "hasWalljump,open:Dust_11/One Way Wall (2)",

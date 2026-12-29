@@ -152,7 +152,7 @@ bellway	8.050	-10.188	Estación de Vía Campana	Bone_East_15	bell_toll_machine		
 bench	8.054	-10.289	Banco							Wilds	Bone_East_15			bone_east_15
 flea	11.651	-10.696	Pulga perdida			SavedFlea_Bone_East_17b			Está en una jaula: rómpela	Wilds	Bone_East_17b	need:flea		bone_east_17b
 bench	20.826	-9.115	Banco						En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b		room:hasHarpoonDash	bone_east_18b
-misc	19.705	-10.140	Ant Trapper Item	Bone_East_18b	Collectable Item Pickup		Ant Trapper Item		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b		room:hasHarpoonDash	bone_east_18b
+misc	19.705	-10.140	Ant Trapper Item	Bone_East_18b	Collectable Item Pickup		Ant Trapper Item		Cuelga de un hilo: golpéalo para que caiga · En esta sala se usa Clawline (garfio)	Wilds	Bone_East_18b		room:hasHarpoonDash,defeatedAntTrapper	bone_east_18b
 mask	14.465	-11.699	Fragmento de máscara	Bone_East_20	Heart Piece		Heart Piece			Wilds	Bone_East_20	1	hasBrolly	bone_east_20
 mapper	13.208	-11.822	Shakra (mapas)	Bone_East_21	Mapper Sit NPC					Wilds	Bone_East_21			bone_east_21
 tool	13.655	-10.509	Curve Claws Upgraded	Bone_East_22	Collectable Item Pickup		Curve Claws Upgraded	item	Condición: mottled child new tool	Wilds	Bone_East_22	1	MottledChildNewTool,blackThreadWorld,step:MottledChildGivenTool	bone_east_22

@@ -363,6 +363,13 @@
    28.2,
    "Plinney",
    "story:,blackThreadWorld,spinnerDefeated,!savedPlinney,!int:4:nailUpgrades"
+  ],
+  "defeatedAntTrapper": [
+   "bone_east_18b",
+   172.2,
+   78.8,
+   "Gurr",
+   "story:,taken:Ant Trapper"
   ]
  },
  "names": {
@@ -388,7 +395,8 @@
   "BallowGivenKey": "Titles/BALLOW_MAIN",
   "savedPlinney": "Titles/PINSMITH_MAIN",
   "UnlockedFastTravelTeleport": "Titles/BIG_CENTIPEDE_MAIN",
-  "sawPlinneyLeft": "Titles/PINSMITH_MAIN"
+  "sawPlinneyLeft": "Titles/PINSMITH_MAIN",
+  "defeatedAntTrapper": "Journal/NAME_BONE_HUNTER_TRAPPER"
  },
  "wishes": {
   "Shakra Final Quest": [
@@ -1088,6 +1096,19 @@
    "RU": "Улиточные шаманы",
    "ZH": "蜗牛萨满",
    "ZH_TW": "蝸牛薩滿"
+  },
+  "Journal/NAME_BONE_HUNTER_TRAPPER": {
+   "DE": "Gurr der Verstoßene",
+   "EN": "Gurr the Outcast",
+   "ES": "Gurr el Proscrito",
+   "FR": "Gurr le Banni",
+   "IT": "Gurr il Reietto",
+   "JA": "追放されしグルル",
+   "KO": "추방자 구르",
+   "PT": "Gurr, o Proscrito",
+   "RU": "Гурр-изгой",
+   "ZH": "被放逐的格尔",
+   "ZH_TW": "被放逐的格爾"
   }
  },
  "hints": {

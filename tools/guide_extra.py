@@ -24,6 +24,7 @@ for r in items:
     if r[0] == "locket" and "!slots:32" not in r[13]: r[12], r[13] = "need:slots", ",".join(filter(None, [r[13], "!slots:32"]))  # until Eva has the 32 she asks for
     if r[3] == "Reserve Bind" and "bellShrineEnclave" not in r[13]: r[13] += ",step:bellShrineEnclave"  # Songclave's wishes start with its bell
     if r[3] == "Fort Cell Key": r[13] = "quest:Bay Final Treasure Final,step:BayDonation,step:GullWish,bayHugeGullChasedFromTavern,!slots:32"  # the crash shows once the gull is off the tavern
+    if r[3] == "Ant Trapper Item": r[13] = "room:hasHarpoonDash,defeatedAntTrapper"  # in Gurr's den: the way in is the trap bench above (a step)
     if r[3] == "Broken SilkShot": r[12] = "need:silkshot"  # mended for nothing in Mount Fay
     if r[6] == "HasBoundCrestUpgrader": r[13] = "slots:32"
     if r[0] == "memento" and r[3] in HEART: r[6], r[12], r[13] = HEART[r[3]], "need:bloom", "blackThreadWorld,hasNeedolinMemoryPowerup,!hearts:3"

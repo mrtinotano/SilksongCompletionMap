@@ -2446,7 +2446,7 @@ e	coral_35	coral_35b_low	-15.397	1.500
 g	coral_35	coral_35b_low	open:Coral_35b/Coral Crust Wall Tall (1)
 g	coral_35	coral_35b	open:Coral_35b/Coral Crust Wall Tall (1)
 e	bone_06	mosstown_03	-8.201	-8.360
-g	bone_06	mosstown_03	open:Mosstown_03/explode_wall
+g	bone_06	mosstown_03	explodeWallMosstown3
 e	dust_11	greymoor_17	15.527	-2.824
 g	dust_11	greymoor_17	hasWalljump,open:Dust_11/One Way Wall (2)
 e	crawl_02	crawl_03	-17.011	-7.892
@@ -2666,7 +2666,7 @@ r	bone_east_11	bone_east_11_cross	31.5	112	46	122
 e	bone_east_11	bone_east_11_cross	12.548	-7.542
 e	bone_east_11_cross	bone_east_11	12.548	-7.542
 g	bone_east_11	bone_east_11_cross	open:Bone_East_11/Bone East 11 Cross Over Group
-g	bone_east_10	bone_east_18c	open:Bone_East_18c/explode_wall
+g	bone_east_10	bone_east_18c	explodeWallBoneEast18c
 g	bone_east_24	bone_east_27	open:Bone_East_24/ant_lever_persistent (1)
 g	ant_05c	ant_09	hasSuperJump
 g	ant_05b	ant_14	act:Ant_05b/ant_lever_persistent|Ant_05b/One Way Wall
@@ -2701,6 +2701,7 @@ b	BallowGivenKey	dock_12	7.375	-14.436	Ballow	story:hasSuperJump,BallowMovedToDi
 b	savedPlinney	shellgrave	-10.250	-5.636	Plinney	story:,sawPlinneyLeft,blackThreadWorld,spinnerDefeated,!int:4:nailUpgrades
 b	UnlockedFastTravelTeleport	bellway_aqueduct	15.515	8.510	Bell Eater	story:,blackThreadWorld,defeatedBellBeast
 b	sawPlinneyLeft	belltown	-1.100	-6.177	Plinney	story:,blackThreadWorld,spinnerDefeated,!savedPlinney,!int:4:nailUpgrades
+b	defeatedAntTrapper	bone_east_18b	20.826	-9.115	Gurr	story:,taken:Ant Trapper
 w	Shakra Final Quest	belltown	-1.548	-6.538
 w	Ant Trapper	belltown	-1.548	-6.538
 w	Save Courier Short	belltown	-1.548	-6.538
