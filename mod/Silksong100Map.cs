@@ -15,7 +15,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.6")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.7")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -395,6 +395,7 @@ public class Silksong100Map : BaseUnityPlugin
                 case "taken": { var q = pd.QuestCompletionData.GetData(v); return q.IsAccepted || q.IsCompleted; }  // that wish, done or not
                 case "money": return anyFare || Money() >= int.Parse(v);
                 case "open": return GateOpen(v);  // something broken, pressed or opened
+                case "act": return GateOpen(v.Split('|')[pd.blackThreadWorld ? 1 : 0]);  // "act:<gate>|<another in its place in Act 3>"
                 case "int": { string[] f = v.Split(':'); return pd.GetInt(f[1]) >= int.Parse(f[0]); }  // "int:<n>:<save number>"
                 case "wishes": { string[] f = v.Split(':'); return f[1].Split('/').Count(WishDone) >= int.Parse(f[0]); }  // "wishes:<n>:<wish>/<wish>..."
                 case "relic": return items.Exists(i => i.cat == "relic" && Owned(i.icon));  // any, for Scrounge

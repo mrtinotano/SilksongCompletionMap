@@ -2254,7 +2254,7 @@ g	bone_east_09b	bone_east_10_church	hasBrolly,hasWalljump
 g	bone_east_10_church	bone_east_09b	hasBrolly,hasWalljump
 g	dock_08	bone_09	hasWalljump
 g	bone_09	dock_08	hasWalljump
-g	bone_east_17	bone_east_15	hasWalljump
+g	bone_east_17	bone_east_15	open:Bone_East_17/ant_lever_persistent
 g	room_forge	dock_02	lock:openedSongGateDocks
 g	dock_02	room_forge	lock:openedSongGateDocks
 g	crawl_02	crawl_03b	lock:aspid_sealed_gate_stone
@@ -2669,6 +2669,7 @@ g	bone_east_11	bone_east_11_cross	open:Bone_East_11/Bone East 11 Cross Over Grou
 g	bone_east_10	bone_east_18c	open:Bone_East_18c/explode_wall
 g	bone_east_24	bone_east_27	open:Bone_East_24/ant_lever_persistent (1)
 g	ant_05c	ant_09	hasSuperJump
+g	ant_05b	ant_14	act:Ant_05b/ant_lever_persistent|Ant_05b/One Way Wall
 b	MetCaravanTroupeLeaderGreymoor	greymoor_08	1.506	-6.594	Mooshka	caravan:1
 b	CaravanToGreymoor	bone_10	-5.643	-10.483	Mooshka	caravan:0,fleas:5
 b	CaravanToJudge	greymoor_08	1.506	-6.594	Mooshka	caravan:1,fleas:12,defeatedLastJudge,CaravanTroupeLeaderCanLeaveGreymoor

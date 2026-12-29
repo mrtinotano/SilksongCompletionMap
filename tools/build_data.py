@@ -142,6 +142,7 @@ SHORTCUT = {("aqueduct_04", "aqueduct_02"): "open:Aqueduct_04/One Way Wall",
             ("bone_06", "mosstown_03"): "open:Mosstown_03/explode_wall",
             # the Far Fields' Act 3 part: its way in is Karmelita's statue in Hunter's March (wiki), the rest opens from inside
             ("bone_east_10", "bone_east_18c"): "open:Bone_East_18c/explode_wall",
+            ("ant_05b", "ant_14"): "act:Ant_05b/ant_lever_persistent|Ant_05b/One Way Wall",  # Act 3 shuts it again: round by the Marrow (wiki)
             ("bone_east_24", "bone_east_27"): "open:Bone_East_24/ant_lever_persistent (1)",
             ("dust_11", "greymoor_17"): "hasWalljump,open:Dust_11/One Way Wall (2)",
             ("crawl_02", "crawl_03"): "open:Crawl_03/Breakable Wall (1)"}
@@ -166,7 +167,7 @@ CLIMB = {("ant_05c", "ant_09"): "hasSuperJump",  # up from Karmelita's statue (w
          ("cog_dancers", "song_tower_01"): "HasMelodyArchitect,HasMelodyLibrarian,HasMelodyConductor,!blackThreadWorld",  # up to the Cradle: the Threefold Melody (wiki)
          ("song_25", "cog_10_destroyed"): "blackThreadWorld,hasSuperJump", ("hang_08", "cog_11_destroyed"): "blackThreadWorld",  # the ruined Core: Act 3, up with Silk Soar (wiki)
          ("under_18", "under_17"): "hasHarpoonDash", ("under_17", "library_11b"): "hasHarpoonDash", ("under_17", "under_20"): "hasHarpoonDash",  # out of the Cauldron and further east (wiki)
-         ("bone_east_17", "bone_east_15"): "hasWalljump",  # the west exit is up the wall
+         ("bone_east_17", "bone_east_15"): "open:Bone_East_17/ant_lever_persistent",  # secret passage above the ceiling, its trapdoor opens from inside
          ("bone_16", "bone_15"): "hasWalljump",  # the other way into Bone_15 (its Bone_10 gate opens from inside)
          ("bonetown", "bonegrave"): "hasWalljump",  # the floor way west is shut from Bone Bottom; the other door is high up
          ("crawl_02", "crawl_06"): "hasWalljump",  # Wormways' first shaft, exits up its walls

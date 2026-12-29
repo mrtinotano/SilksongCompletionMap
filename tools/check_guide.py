@@ -57,7 +57,7 @@ def play(verbose, act3=False):
         if k == "hearts": return sum("CollectedHeart" + h in flags for h in ("Flower", "Coral", "Hunter", "Clover")) >= int(v)
         if k == "tools": return sum(ITEMS[n][0] == "tool" for n in got) >= int(v)
         if k == "slots": return True
-        if k == "open": return False
+        if k in ("open", "act"): return False
         raise SystemExit("unknown condition: " + c)
     def rooms():
         todo, out = ["tut_01"], {"tut_01"}
