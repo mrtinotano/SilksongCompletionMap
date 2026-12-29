@@ -539,8 +539,8 @@ misc	-12.606	-11.950	Mossberry	Tut_01b	moss_berry_fruit		Mossberry			Tut	Tut_01b
 misc	-14.226	-12.627	Mossberry	Tut_02	moss_berry_fruit		Mossberry			Tut	Tut_02			tut_02
 misc	-13.009	-13.590	Mossberry	Weave_03	moss_berry_fruit		Mossberry			Weavehome	Weave_03			weave_03
 misc	-9.831	-8.881	Mossberry			mosstownAspidBerryCollected	Mossberry			Bonetown	Bone_05b			bone_05b
-misc	-17.720	-10.963	Mossberry				Mossberry			Bonetown	Bonegrave			bonegrave
-misc	-11.526	-10.607	Mossberry				Mossberry			Bonetown	Bonetown			bonetown
+misc	-17.720	-10.963	Mossberry			bonegraveAspidBerryCollected	Mossberry			Bonetown	Bonegrave			bonegrave
+misc	-11.526	-10.607	Mossberry			bonetownAspidBerryCollected	Mossberry			Bonetown	Bonetown			bonetown
 misc	14.219	-12.618	Beastfly Remains	Bone_East_08_boss_beastfly	Collectable Item Pickup		Beastfly Remains			Wilds	Bone_East_08			bone_east_08
 misc	-15.292	-11.318	Snare Soul Churchkeeper				Snare Soul Churchkeeper	item		Bonetown	Bonetown			bonetown
 misc	-1.262	-7.712	Snare Soul Bell Hermit				Snare Soul Bell Hermit	item		Belltown	Belltown_basement_03			belltown_basement_03

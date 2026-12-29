@@ -15,7 +15,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.8")]
+[BepInPlugin("mrtinotano.silksong100map", "Silksong 107% In-Game Map", "2.0.9")]
 public class Silksong100Map : BaseUnityPlugin
 {
     class Item
@@ -1182,7 +1182,6 @@ public class Silksong100Map : BaseUnityPlugin
         if (!string.IsNullOrEmpty(it.pd) && PdBool(it.pd)) return true;
         // the Slab's locks open with their own key (A, B, C): picked up = open (its inventory name is not "Slab Key A")
         if (it.cat == "lock" && it.name.StartsWith("Slab Key")) { Item k = items.Find(i => i.cat == "key" && i.name == it.name); return k != null && Collected(k); }
-        if (it.cat == "misc" && it.icon == "Mossberry" && string.IsNullOrEmpty(it.keyId)) return AknidBerriesTaken();
         // Loddie's Tool Pouch saves no flag of its own: won his first pin challenge, or more pouches than the shop, Nuu's wish and Mooshka gave
         if (it.cat == "misc" && it.icon == "Tool Pouch Pickup" && it.scene == "bone_12")
         {
@@ -1198,30 +1197,6 @@ public class Silksong100Map : BaseUnityPlugin
         SavedItem s;  // "A|B": the spot gives A or B depending on the game mode
         foreach (string n in it.icon.Split('|')) if (savedItems.TryGetValue(n, out s) && ItemOwned(s)) return true;
         return false;
-    }
-
-    // Mossberries carried by Aknids save no flag of their own (one sets mosstownAspidBerryCollected): count them.
-    // Picked = held + 3 handed in for the wish + sold to the Druid afterwards; minus the ground ones picked = Aknid ones picked.
-    // Only all-or-nothing: which Aknid is still carrying one cannot be told.
-    bool AknidBerriesTaken()
-    {
-        PlayerData pd = PlayerData.instance;
-        if (pd == null) return false;
-        int picked, unknown = 0;
-        try
-        {
-            var wish = pd.QuestCompletionData.GetData("Mossberry Collection 1");
-            picked = pd.Collectables.GetData("Mossberry").Amount + (wish.IsCompleted || wish.WasEverCompleted ? 3 : 0) + pd.GetInt("druidMossBerriesSold");
-        }
-        catch { return false; }
-        foreach (Item b in items)
-        {
-            if (b.cat != "misc" || b.icon != "Mossberry") continue;
-            if (!string.IsNullOrEmpty(b.keyId)) { if (Collected(b)) picked--; }
-            else if (!string.IsNullOrEmpty(b.pd) && PdBool(b.pd)) picked--;
-            else unknown++;
-        }
-        return picked >= unknown;
     }
 
     // Only unhides the % the save holds: recounting a save that is not loaded gives wrong numbers (100% showed as 37%).
